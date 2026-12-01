@@ -1,3 +1,11 @@
+const WORDS_PER_SEC = 2.45;
+const CHUNK = 18;
+
+export function mockMicEnabled() {
+  if (typeof location === "undefined") return false;
+  return new URLSearchParams(location.search).get("mockMic") === "1";
+}
+
 export function canSpeak() {
   return typeof window !== "undefined" && "speechSynthesis" in window && typeof SpeechSynthesisUtterance !== "undefined";
 }
@@ -8,20 +16,29 @@ export function hasVoices() {
 }
 
 export function canRecognize() {
+  if (mockMicEnabled()) return true;
   return typeof window !== "undefined" && !!(window.SpeechRecognition || window.webkitSpeechRecognition);
 }
 
-export function speak(text, { rate = 0.9, lang = "en-US" } = {}) {
-  if (!canSpeak() || !text) return false;
+export function speak(text, { rate = 0.9, lang = "en-US", onend } = {}) {
+  if (!canSpeak() || !text) {
+    onend?.();
+    return false;
+  }
   const utterance = new SpeechSynthesisUtterance(text);
   utterance.lang = lang;
   utterance.rate = rate;
+  utterance.onend = () => onend?.();
+  utterance.onerror = () => onend?.();
   window.speechSynthesis.cancel();
-  window.speechSynthesis.speak(utterance);
+  window.setTimeout(() => {
+    window.speechSynthesis.speak(utterance);
+  }, 60);
   return true;
 }
 
 export function createRecognizer({ onText, onEnd, onError }) {
+  if (mockMicEnabled()) return mockRecognizer({ onText, onEnd, onError });
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
   if (!SR) {
     onError?.("unsupported");
@@ -41,7 +58,11 @@ export function createRecognizer({ onText, onEnd, onError }) {
     }
     onText?.({ finalText, interim });
   };
-  rec.onerror = (event) => onError?.(event.error || "error");
+  rec.onerror = (event) => {
+    const code = event.error || "error";
+    if (code === "aborted") return;
+    onError?.(code);
+  };
   rec.onend = () => onEnd?.();
   try {
     rec.start();
@@ -52,166 +73,257 @@ export function createRecognizer({ onText, onEnd, onError }) {
   return rec;
 }
 
+function mockRecognizer({ onText, onEnd }) {
+  let stopped = false;
+  const timers = [
+    window.setTimeout(() => {
+      if (!stopped) onText?.({ finalText: "", interim: "Hello" });
+    }, 180),
+    window.setTimeout(() => {
+      if (!stopped) onText?.({ finalText: "Hello, I am Deni.", interim: "" });
+    }, 420),
+  ];
+  return {
+    stop() {
+      stopped = true;
+      timers.forEach((id) => window.clearTimeout(id));
+      onEnd?.();
+    },
+  };
+}
+
+export function wordsOf(sentence) {
+  return String(sentence || "").trim().split(/\s+/).filter(Boolean);
+}
+
+export function buildTimeline(sentences, rate) {
+  let at = 0;
+  const items = (sentences || []).map((text) => {
+    const words = wordsOf(text);
+    const seconds = Math.max(1.15, words.length / (WORDS_PER_SEC * rate));
+    const start = at;
+    at += seconds;
+    return { text, words, seconds, start, end: at };
+  });
+  return { items, total: at, rate };
+}
+
+export function locate(timeline, time) {
+  if (!timeline.items.length) return { index: 0, local: 0, word: 0, time: 0 };
+  const t = Math.max(0, Math.min(time, Math.max(0, timeline.total - 0.05)));
+  let index = timeline.items.findIndex((row) => t < row.end);
+  if (index < 0) index = timeline.items.length - 1;
+  const item = timeline.items[index];
+  const local = Math.max(0, t - item.start);
+  const word = item.words.length
+    ? Math.min(item.words.length - 1, Math.floor((local / item.seconds) * item.words.length))
+    : 0;
+  return { index, local, word, time: item.start + local };
+}
+
 /**
- * Reproductor por frases. El retroceso es aproximado:
- * usa límites de palabra cuando el navegador los da y, si no, salta frases.
+ * Reproductor continuo por frases. La pausa no usa speechSynthesis.pause
+ * (en Chrome se queda trabada): cancela y vuelve a hablar desde la frase actual.
+ * Cada frase tiene una duración estimada; −3s/−5s/−10s restan ese tiempo.
  */
-export function createStoryPlayer(sentences, hooks) {
-  let index = 0;
-  let wordIndex = 0;
-  let playing = false;
+export function createStoryPlayer(sentences, hooks = {}) {
   let rate = 0.75;
-  let generation = 0;
-  let hadBoundary = false;
-  let keep = null;
+  let timeline = buildTimeline(sentences, rate);
+  let index = 0;
+  let local = 0;
+  let word = 0;
+  let playing = false;
+  let raf = 0;
+  let last = 0;
+  let speakGen = 0;
+  let speechState = "idle";
 
-  const wordsOf = (i) => String(sentences[i] || "").split(/\s+/).filter(Boolean);
-
-  function stopKeep() {
-    if (keep) {
-      clearInterval(keep);
-      keep = null;
-    }
-  }
-
-  function armKeep() {
-    if (keep || !canSpeak()) return;
-    keep = setInterval(() => {
-      if (!playing || !window.speechSynthesis?.speaking) return;
-      window.speechSynthesis.pause();
-      window.speechSynthesis.resume();
-    }, 10000);
+  function elapsed() {
+    const item = timeline.items[index];
+    if (!item) return timeline.total;
+    return item.start + Math.min(local, item.seconds);
   }
 
   function emit() {
-    hooks.onPosition?.({ sentence: index, word: wordIndex, playing, rate, ended: index >= sentences.length });
+    hooks.onPosition?.({
+      sentence: index,
+      word,
+      playing,
+      rate,
+      elapsed: elapsed(),
+      total: timeline.total,
+      ended: index >= timeline.items.length,
+    });
   }
 
-  function speakFrom(i, w) {
+  function cancelSpeech() {
+    speakGen += 1;
+    speechState = "idle";
+    window.speechSynthesis?.cancel();
+  }
+
+  function startUtterance() {
+    const item = timeline.items[index];
+    if (!item || !playing) return;
     if (!canSpeak()) {
-      playing = false;
-      hooks.onUnavailable?.();
+      speechState = "idle";
       return;
     }
-    generation += 1;
-    const gen = generation;
+    speakGen += 1;
+    const gen = speakGen;
     window.speechSynthesis.cancel();
-    if (i >= sentences.length) {
-      playing = false;
-      stopKeep();
-      hooks.onEnd?.();
-      emit();
+    const slice = item.words.slice(word, word + CHUNK);
+    if (!slice.length) {
+      speechState = "done";
+      local = item.seconds;
       return;
     }
-    const words = wordsOf(i);
-    const start = Math.min(w, Math.max(0, words.length - 1));
-    const text = words.slice(start).join(" ");
-    if (!text) {
-      index = i + 1;
-      wordIndex = 0;
-      if (playing) speakFrom(index, 0);
-      return;
-    }
-    const utterance = new SpeechSynthesisUtterance(text);
+    const utterance = new SpeechSynthesisUtterance(slice.join(" "));
     utterance.lang = "en-US";
     utterance.rate = rate;
-    utterance.onboundary = (event) => {
-      if (gen !== generation || event.name !== "word") return;
-      hadBoundary = true;
-      const spoken = text.slice(0, event.charIndex).trim();
-      const extra = spoken ? spoken.split(/\s+/).length : 0;
-      wordIndex = start + extra;
-      emit();
+    speechState = "starting";
+    utterance.onstart = () => {
+      if (gen === speakGen) speechState = "speaking";
     };
     utterance.onend = () => {
-      if (gen !== generation || !playing) return;
-      index = i + 1;
-      wordIndex = 0;
-      if (index >= sentences.length) {
-        playing = false;
-        stopKeep();
-        hooks.onEnd?.();
-        emit();
+      if (gen !== speakGen || !playing) return;
+      const nextWord = word + slice.length;
+      if (nextWord < item.words.length) {
+        word = nextWord;
+        startUtterance();
         return;
       }
-      emit();
-      speakFrom(index, 0);
+      speechState = "done";
+      local = item.seconds;
     };
-    utterance.onerror = () => {
-      if (gen !== generation) return;
-      playing = false;
-      stopKeep();
-      hooks.onError?.();
+    utterance.onerror = (event) => {
+      if (gen !== speakGen) return;
+      const code = event?.error || "";
+      if (code === "interrupted" || code === "canceled" || code === "cancelled") return;
+      speechState = "idle";
     };
     window.setTimeout(() => {
-      if (gen !== generation) return;
-      window.speechSynthesis.speak(utterance);
-    }, 70);
+      if (gen !== speakGen || !playing) return;
+      try {
+        window.speechSynthesis.speak(utterance);
+      } catch {
+        speechState = "idle";
+      }
+    }, 50);
+    window.setTimeout(() => {
+      if (gen === speakGen && speechState === "starting") speechState = "idle";
+    }, 700);
+  }
+
+  function advance() {
+    index += 1;
+    local = 0;
+    word = 0;
+    speechState = "idle";
+    if (index >= timeline.items.length) {
+      playing = false;
+      cancelSpeech();
+      emit();
+      hooks.onEnd?.();
+      return;
+    }
+    startUtterance();
     emit();
   }
 
-  function jumpWords(back) {
-    let left = back;
-    while (left > 0 && (index > 0 || wordIndex > 0)) {
-      if (wordIndex > 0) {
-        const step = Math.min(wordIndex, left);
-        wordIndex -= step;
-        left -= step;
-      } else {
-        index -= 1;
-        wordIndex = wordsOf(index).length;
-      }
+  function frame(now) {
+    if (!playing) return;
+    const dt = Math.min(0.25, (now - last) / 1000);
+    last = now;
+    const item = timeline.items[index];
+    if (!item) {
+      advance();
+      return;
     }
+    local += dt;
+    const waitingOnSpeech = speechState === "speaking" || speechState === "starting";
+    const cap = item.seconds + (waitingOnSpeech ? 2 : 0);
+    if (local >= item.seconds && speechState === "done") advance();
+    else if (local >= item.seconds && !waitingOnSpeech) advance();
+    else if (local >= cap) advance();
+    else emit();
+    if (playing) raf = window.requestAnimationFrame(frame);
+  }
+
+  function play() {
+    if (!timeline.items.length) {
+      hooks.onEnd?.();
+      return;
+    }
+    if (index >= timeline.items.length) {
+      index = 0;
+      local = 0;
+      word = 0;
+    }
+    playing = true;
+    last = performance.now();
+    const item = timeline.items[index];
+    if (item?.words.length) {
+      word = Math.min(item.words.length - 1, Math.floor((Math.min(local, item.seconds) / item.seconds) * item.words.length));
+    }
+    startUtterance();
+    cancelAnimationFrame(raf);
+    raf = window.requestAnimationFrame(frame);
+    emit();
+  }
+
+  function pause() {
+    playing = false;
+    cancelAnimationFrame(raf);
+    cancelSpeech();
+    emit();
+  }
+
+  function place(time) {
+    const spot = locate(timeline, time);
+    index = spot.index;
+    local = spot.local;
+    word = spot.word;
+    if (playing) startUtterance();
+    else cancelSpeech();
+    emit();
   }
 
   return {
-    play() {
-      if (index >= sentences.length) {
-        index = 0;
-        wordIndex = 0;
-      }
-      playing = true;
-      armKeep();
-      speakFrom(index, wordIndex);
-    },
+    play,
     pause() {
-      playing = false;
-      generation += 1;
-      stopKeep();
-      window.speechSynthesis?.cancel();
-      emit();
+      pause();
+    },
+    toggle() {
+      if (playing) pause();
+      else play();
     },
     setRate(next) {
+      const item = timeline.items[index];
+      const frac = item && item.seconds ? Math.min(1, local / item.seconds) : 0;
       rate = next;
-      if (playing) speakFrom(index, wordIndex);
-      else emit();
+      timeline = buildTimeline(sentences, rate);
+      if (timeline.items[index]) local = frac * timeline.items[index].seconds;
+      if (playing) startUtterance();
+      emit();
     },
     rewind(seconds) {
-      if (!hadBoundary) {
-        const jump = seconds >= 10 ? 2 : 1;
-        index = Math.max(0, index - jump);
-        wordIndex = 0;
-      } else {
-        const wordsBack = Math.max(1, Math.round(seconds * 2.3 * rate));
-        jumpWords(wordsBack);
-      }
-      if (playing) speakFrom(index, wordIndex);
-      else emit();
+      place(elapsed() - seconds);
     },
     repeat() {
-      wordIndex = 0;
-      playing = true;
-      armKeep();
-      speakFrom(index, 0);
+      local = 0;
+      word = 0;
+      if (!playing) play();
+      else startUtterance();
+      emit();
     },
     stop() {
       playing = false;
-      generation += 1;
-      stopKeep();
-      window.speechSynthesis?.cancel();
+      cancelAnimationFrame(raf);
+      cancelSpeech();
     },
     get() {
-      return { index, wordIndex, playing, rate };
+      return { index, playing, rate, elapsed: elapsed(), total: timeline.total };
     },
   };
 }

@@ -22,7 +22,7 @@ function renderInteractive(step) {
     return `
       <div class="subjects" data-subjects>
         ${data.items.map((item) => `
-          <button class="subject ${item.subject === start ? `active-${item.verb}` : ""}" type="button" data-subject="${esc(item.subject)}" data-verb="${esc(item.verb)}">${esc(item.subject)}</button>
+          <button class="subject ${item.subject === start ? `active-${item.verb}` : ""}" type="button" data-subject="${esc(item.subject)}" data-verb="${esc(item.verb)}" data-label="${esc(item.label || item.verb)}">${esc(item.subject)}</button>
         `).join("")}
       </div>`;
   }
@@ -220,7 +220,7 @@ export function bindGrammar(root, content, topicId, { onUnlock }) {
         const tile = stepEl.querySelector("[data-verb-tile]");
         if (subj) subj.textContent = btn.dataset.subject;
         if (tile) {
-          tile.textContent = verb;
+          tile.textContent = btn.dataset.label || verb;
           tile.className = `tile ${verb}`;
         }
       });

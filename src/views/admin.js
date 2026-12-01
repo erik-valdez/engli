@@ -1,5 +1,5 @@
 import { bi } from "../i18n.js";
-import { getContent } from "../content/index.js";
+import { getContent, listeningQuestions } from "../content/index.js";
 import { BLOCKS, TOPICS, topicsInBlock } from "../syllabus.js";
 import { getState, gradeSpeaking, gradeWriting, setUnlock } from "../store.js";
 import { getSyncStatus, syncNow } from "../sync.js";
@@ -18,7 +18,7 @@ function topicRow(topic) {
     ? `${state.exercises.points}/${(content?.exercises?.length || 20) * 5}`
     : mark(false);
   const listenScore = state?.listening?.completed
-    ? `${state.listening.correct || 0}/${state.listening.total || content?.listening?.questions?.length || 0}`
+    ? `${state.listening.correct || 0}/${state.listening.total || listeningQuestions(content?.listening).length || 0}`
     : mark(false);
   return `
     <tr>

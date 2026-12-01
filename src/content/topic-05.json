@@ -1,0 +1,1574 @@
+{
+  "id": 5,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "negative",
+      "title": {
+        "es": "Negativo: not",
+        "en": "Negative: not"
+      },
+      "lead": {
+        "es": "Am, is y are siguen al sujeto. Not va después: I am not, he is not, they are not.",
+        "en": "Am, is and are still follow the subject. Not comes next: I am not, he is not, they are not."
+      },
+      "lina": {
+        "es": "Con **I** la forma normal es **I'm not**, no *I aren't*.",
+        "en": "With **I** the normal form is **I'm not**, not *I aren't*."
+      },
+      "rule": {
+        "text": {
+          "es": "Negativo = forma de **be** + **not**. El sujeto del tema 3 no cambia.",
+          "en": "Negative = the **be** form + **not**. The topic 3 subject does not change."
+        },
+        "table": [
+          {
+            "left": "I",
+            "right": "am not",
+            "klass": "am"
+          },
+          {
+            "left": "He / She / It",
+            "right": "is not",
+            "klass": "is"
+          },
+          {
+            "left": "You / We / They",
+            "right": "are not",
+            "klass": "are"
+          }
+        ],
+        "tip": {
+          "es": "I'm not es la contracción de I. Isn't y aren't son las otras.",
+          "en": "I'm not is the contraction with I. Isn't and aren't are the others."
+        },
+        "bad": "I aren't a developer.",
+        "ok": "I'm not a developer."
+      },
+      "quiz": {
+        "id": "q1",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "options": [
+          {
+            "id": "is",
+            "label": "is"
+          },
+          {
+            "id": "am",
+            "label": "am"
+          },
+          {
+            "id": "are",
+            "label": "are"
+          }
+        ],
+        "answer": "is",
+        "sentence": "She ____ not the manager."
+      },
+      "highlight": "not",
+      "interactive": {
+        "type": "subjects",
+        "start": "I",
+        "items": [
+          {
+            "subject": "I",
+            "verb": "am"
+          },
+          {
+            "subject": "You",
+            "verb": "are"
+          },
+          {
+            "subject": "He",
+            "verb": "is"
+          },
+          {
+            "subject": "She",
+            "verb": "is"
+          },
+          {
+            "subject": "It",
+            "verb": "is"
+          },
+          {
+            "subject": "We",
+            "verb": "are"
+          },
+          {
+            "subject": "They",
+            "verb": "are"
+          }
+        ]
+      },
+      "formula": [
+        {
+          "text": "I"
+        },
+        {
+          "text": "am",
+          "klass": "am"
+        },
+        {
+          "text": "not"
+        }
+      ],
+      "pairs": [
+        {
+          "from": "I am not",
+          "to": "I'm not"
+        },
+        {
+          "from": "is not",
+          "to": "isn't"
+        },
+        {
+          "from": "are not",
+          "to": "aren't"
+        }
+      ],
+      "examples": [
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "He",
+          "verb": "is",
+          "klass": "is",
+          "after": "not late.",
+          "es": "Él no llega tarde."
+        },
+        {
+          "image": "maletin",
+          "alt": "Maletín",
+          "before": "It",
+          "verb": "is",
+          "klass": "is",
+          "after": "not my bag.",
+          "es": "No es mi maletín."
+        }
+      ]
+    },
+    {
+      "id": "contractions-not",
+      "title": {
+        "es": "Contracciones negativas",
+        "en": "Negative contractions"
+      },
+      "lead": {
+        "es": "I'm not, isn't y aren't son las formas que vas a oír. La forma larga también es correcta.",
+        "en": "I'm not, isn't and aren't are the forms you will hear. The long form is correct too."
+      },
+      "lina": {
+        "es": "**Isn't** es he, she o it. **Aren't** es you, we o they.",
+        "en": "**Isn't** is he, she or it. **Aren't** is you, we or they."
+      },
+      "rule": {
+        "text": {
+          "es": "No mezcles el sujeto. He aren't y they isn't están mal.",
+          "en": "Do not mix the subject. He aren't and they isn't are wrong."
+        },
+        "table": [
+          {
+            "left": "I'm not",
+            "right": "yo no soy / no estoy",
+            "klass": "am"
+          },
+          {
+            "left": "isn't",
+            "right": "él / ella / eso no",
+            "klass": "is"
+          },
+          {
+            "left": "aren't",
+            "right": "tú / nosotros / ellos no",
+            "klass": "are"
+          }
+        ],
+        "tip": {
+          "es": "En un email formal puedes escribir is not, sin contracción.",
+          "en": "In a formal email you can write is not, with no contraction."
+        },
+        "bad": "They isn't ready.",
+        "ok": "They aren't ready."
+      },
+      "quiz": {
+        "id": "q2",
+        "type": "choice",
+        "prompt": {
+          "es": "They are not ready se dice…",
+          "en": "They are not ready is said…"
+        },
+        "options": [
+          {
+            "id": "a",
+            "label": "They aren't ready."
+          },
+          {
+            "id": "b",
+            "label": "They isn't ready."
+          },
+          {
+            "id": "c",
+            "label": "They am not ready."
+          }
+        ],
+        "answer": "a"
+      },
+      "pairs": [
+        {
+          "from": "He is not",
+          "to": "He isn't"
+        },
+        {
+          "from": "We are not",
+          "to": "We aren't"
+        },
+        {
+          "from": "I am not",
+          "to": "I'm not"
+        }
+      ]
+    },
+    {
+      "id": "yes-no",
+      "title": {
+        "es": "Preguntas de sí o no",
+        "en": "Yes/no questions"
+      },
+      "lead": {
+        "es": "El verbo pasa adelante: Am I…? Is she…? Are they…? La respuesta corta repite el pronombre de quien contesta.",
+        "en": "The verb moves first: Am I…? Is she…? Are they…? The short answer uses the pronoun of the person who answers."
+      },
+      "lina": {
+        "es": "Are you ready? → **Yes, I am.** No digas Yes, you are si hablas de ti.",
+        "en": "Are you ready? → **Yes, I am.** Do not say Yes, you are if you mean yourself."
+      },
+      "rule": {
+        "text": {
+          "es": "Pregunta: **be + sujeto**. Respuesta: **Yes/No + pronombre + be**.",
+          "en": "Question: **be + subject**. Answer: **Yes/No + pronoun + be**."
+        },
+        "table": [
+          {
+            "left": "Are you…?",
+            "right": "Yes, I am. / No, I'm not.",
+            "klass": "are"
+          },
+          {
+            "left": "Is he…?",
+            "right": "Yes, he is. / No, he isn't.",
+            "klass": "is"
+          },
+          {
+            "left": "Are they…?",
+            "right": "Yes, they are. / No, they aren't.",
+            "klass": "are"
+          }
+        ],
+        "tip": {
+          "es": "Repasa el afirmativo del tema 4: la respuesta usa am, is o are.",
+          "en": "Review topic 4: the answer uses am, is or are."
+        },
+        "bad": "Are you a developer? Yes, you are. (si respondes por ti)",
+        "ok": "Are you a developer? Yes, I am."
+      },
+      "quiz": {
+        "id": "q3",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "options": [
+          {
+            "id": "is",
+            "label": "is"
+          },
+          {
+            "id": "are",
+            "label": "are"
+          },
+          {
+            "id": "am",
+            "label": "am"
+          }
+        ],
+        "answer": "is",
+        "sentence": "Is she the manager? Yes, she ____."
+      },
+      "examples": [
+        {
+          "image": "amigos",
+          "alt": "Amigos",
+          "before": "Are they friends?",
+          "verb": "",
+          "after": "Yes, they are.",
+          "es": "¿Son amigos? Sí."
+        }
+      ]
+    },
+    {
+      "id": "wh",
+      "title": {
+        "es": "What, where, who",
+        "en": "What, where, who"
+      },
+      "lead": {
+        "es": "What pregunta qué. Where pregunta dónde. Who pregunta quién. Después va el verbo to be.",
+        "en": "What asks what. Where asks where. Who asks who. Then comes the verb to be."
+      },
+      "lina": {
+        "es": "El orden es **Where is the mug?**, no *Where the mug is?*",
+        "en": "The order is **Where is the mug?**, not *Where the mug is?*"
+      },
+      "rule": {
+        "text": {
+          "es": "Wh- + **be** + sujeto. Puedes responder con una frase del tema 4 o con una negativa.",
+          "en": "Wh- + **be** + subject. You can answer with a topic 4 sentence or with a negative."
+        },
+        "table": [
+          {
+            "left": "What is…?",
+            "right": "qué es",
+            "klass": "is"
+          },
+          {
+            "left": "Where are…?",
+            "right": "dónde están",
+            "klass": "are"
+          },
+          {
+            "left": "Who is…?",
+            "right": "quién es",
+            "klass": "is"
+          }
+        ],
+        "tip": {
+          "es": "What's = what is. Where's = where is.",
+          "en": "What's = what is. Where's = where is."
+        },
+        "bad": "Where the meeting is?",
+        "ok": "Where is the meeting?"
+      },
+      "quiz": {
+        "id": "q4",
+        "type": "order",
+        "prompt": {
+          "es": "Ordena la pregunta.",
+          "en": "Order the question."
+        },
+        "options": [
+          {
+            "id": "where",
+            "label": "Where"
+          },
+          {
+            "id": "is",
+            "label": "is"
+          },
+          {
+            "id": "tom",
+            "label": "Tom"
+          }
+        ],
+        "answer": [
+          "where",
+          "is",
+          "tom"
+        ]
+      },
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Laptop",
+          "before": "Where",
+          "verb": "is",
+          "klass": "is",
+          "after": "the laptop?",
+          "es": "¿Dónde está la laptop?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Completa.",
+        "en": "Complete."
+      },
+      "options": [
+        {
+          "id": "am",
+          "label": "am"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "are",
+          "label": "are"
+        }
+      ],
+      "answer": "am",
+      "sentence": "I ____ not late."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": {
+        "es": "Elige la contracción correcta.",
+        "en": "Choose the right contraction."
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "I'm not tired."
+        },
+        {
+          "id": "b",
+          "label": "I aren't tired."
+        },
+        {
+          "id": "c",
+          "label": "I isn't tired."
+        }
+      ],
+      "answer": "a"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "Completa.",
+        "en": "Complete."
+      },
+      "options": [
+        {
+          "id": "isnt",
+          "label": "isn't"
+        },
+        {
+          "id": "arent",
+          "label": "aren't"
+        },
+        {
+          "id": "am",
+          "label": "am not"
+        }
+      ],
+      "answer": "isnt",
+      "sentence": "She ____ the manager. She is a developer."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": {
+        "es": "They are not here.",
+        "en": "They are not here."
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "They aren't here."
+        },
+        {
+          "id": "b",
+          "label": "They isn't here."
+        },
+        {
+          "id": "c",
+          "label": "They am not here."
+        }
+      ],
+      "answer": "a"
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál pregunta está bien?",
+        "en": "Which question is correct?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "Are you ready?"
+        },
+        {
+          "id": "b",
+          "label": "You are ready?"
+        },
+        {
+          "id": "c",
+          "label": "Ready you are?"
+        }
+      ],
+      "answer": "a"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "Respuesta corta.",
+        "en": "Short answer."
+      },
+      "options": [
+        {
+          "id": "am",
+          "label": "am"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "are",
+          "label": "are"
+        }
+      ],
+      "answer": "am",
+      "sentence": "Are you a developer? Yes, I ____."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": {
+        "es": "Is he Tom? No…",
+        "en": "Is he Tom? No…"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "No, he isn't."
+        },
+        {
+          "id": "b",
+          "label": "No, he aren't."
+        },
+        {
+          "id": "c",
+          "label": "No, I isn't."
+        }
+      ],
+      "answer": "a"
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": {
+        "es": "Are they in the kitchen? No…",
+        "en": "Are they in the kitchen? No…"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "No, they aren't."
+        },
+        {
+          "id": "b",
+          "label": "No, they isn't."
+        },
+        {
+          "id": "c",
+          "label": "No, she aren't."
+        }
+      ],
+      "answer": "a"
+    },
+    {
+      "id": "e9",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "is",
+          "label": "Is"
+        },
+        {
+          "id": "she",
+          "label": "she"
+        },
+        {
+          "id": "ana",
+          "label": "Ana"
+        }
+      ],
+      "answer": [
+        "is",
+        "she",
+        "ana"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "fill",
+      "prompt": {
+        "es": "Completa.",
+        "en": "Complete."
+      },
+      "options": [
+        {
+          "id": "where",
+          "label": "Where"
+        },
+        {
+          "id": "who",
+          "label": "Who"
+        },
+        {
+          "id": "am",
+          "label": "Am"
+        }
+      ],
+      "answer": "where",
+      "sentence": "____ is the meeting?"
+    },
+    {
+      "id": "e11",
+      "type": "choice",
+      "prompt": {
+        "es": "Who pregunta…",
+        "en": "Who asks about…"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "una persona"
+        },
+        {
+          "id": "b",
+          "label": "un lugar"
+        },
+        {
+          "id": "c",
+          "label": "una hora"
+        }
+      ],
+      "answer": "a"
+    },
+    {
+      "id": "e12",
+      "type": "choice",
+      "prompt": {
+        "es": "Where is Tom?",
+        "en": "Where is Tom?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "He is in the kitchen."
+        },
+        {
+          "id": "b",
+          "label": "Yes, he is the kitchen."
+        },
+        {
+          "id": "c",
+          "label": "They isn't Tom."
+        }
+      ],
+      "answer": "a"
+    },
+    {
+      "id": "e13",
+      "type": "choice",
+      "prompt": {
+        "es": "Repaso: con I en afirmativo…",
+        "en": "Review: with I, affirmative…"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "I am"
+        },
+        {
+          "id": "b",
+          "label": "I is"
+        },
+        {
+          "id": "c",
+          "label": "I are"
+        }
+      ],
+      "answer": "a",
+      "review": 4
+    },
+    {
+      "id": "e14",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso del pronombre.",
+        "en": "Pronoun review."
+      },
+      "options": [
+        {
+          "id": "she",
+          "label": "She"
+        },
+        {
+          "id": "he",
+          "label": "He"
+        },
+        {
+          "id": "it",
+          "label": "It"
+        }
+      ],
+      "answer": "she",
+      "sentence": "Ana is busy. ____ isn't free.",
+      "review": 3
+    },
+    {
+      "id": "e15",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "what",
+          "label": "What"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "this",
+          "label": "this"
+        }
+      ],
+      "answer": [
+        "what",
+        "is",
+        "this"
+      ]
+    },
+    {
+      "id": "e16",
+      "type": "choice",
+      "prompt": {
+        "es": "What's your name? Respuesta.",
+        "en": "What's your name? Answer."
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "My name is Lina."
+        },
+        {
+          "id": "b",
+          "label": "Yes, she isn't."
+        },
+        {
+          "id": "c",
+          "label": "Where are they?"
+        }
+      ],
+      "answer": "a",
+      "review": 2
+    },
+    {
+      "id": "e17",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál orden está mal?",
+        "en": "Which order is wrong?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "Where the mug is?"
+        },
+        {
+          "id": "b",
+          "label": "Where is the mug?"
+        },
+        {
+          "id": "c",
+          "label": "Who is the manager?"
+        }
+      ],
+      "answer": "a"
+    },
+    {
+      "id": "e18",
+      "type": "fill",
+      "prompt": {
+        "es": "Completa.",
+        "en": "Complete."
+      },
+      "options": [
+        {
+          "id": "are",
+          "label": "are"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "am",
+          "label": "am"
+        }
+      ],
+      "answer": "are",
+      "sentence": "We ____ not in the kitchen."
+    },
+    {
+      "id": "e19",
+      "type": "choice",
+      "prompt": {
+        "es": "Is it your laptop? Yes…",
+        "en": "Is it your laptop? Yes…"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "Yes, it is."
+        },
+        {
+          "id": "b",
+          "label": "Yes, it are."
+        },
+        {
+          "id": "c",
+          "label": "Yes, I isn't."
+        }
+      ],
+      "answer": "a"
+    },
+    {
+      "id": "e20",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena la negativa.",
+        "en": "Order the negative."
+      },
+      "options": [
+        {
+          "id": "i",
+          "label": "I"
+        },
+        {
+          "id": "am",
+          "label": "am"
+        },
+        {
+          "id": "not",
+          "label": "not"
+        }
+      ],
+      "answer": [
+        "i",
+        "am",
+        "not"
+      ]
+    }
+  ],
+  "readings": [
+    {
+      "id": "questions-day",
+      "title": {
+        "es": "El día de las preguntas",
+        "en": "The day of questions"
+      },
+      "glossary": {
+        "office": {
+          "es": "oficina",
+          "ipa": "/ˈɑː.fɪs/"
+        },
+        "desk": {
+          "es": "escritorio",
+          "ipa": "/desk/"
+        },
+        "laptop": {
+          "es": "laptop",
+          "ipa": "/ˈlæp.tɑːp/"
+        },
+        "developer": {
+          "es": "desarrollador",
+          "ipa": "/dɪˈvel.ə.pɚ/"
+        },
+        "manager": {
+          "es": "jefa, gerente",
+          "ipa": "/ˈmæn.ɪ.dʒɚ/"
+        },
+        "coffee": {
+          "es": "café",
+          "ipa": "/ˈkɑː.fi/"
+        },
+        "morning": {
+          "es": "mañana",
+          "ipa": "/ˈmɔːr.nɪŋ/"
+        },
+        "team": {
+          "es": "equipo",
+          "ipa": "/tiːm/"
+        },
+        "meeting": {
+          "es": "reunión",
+          "ipa": "/ˈmiː.tɪŋ/"
+        },
+        "window": {
+          "es": "ventana",
+          "ipa": "/ˈwɪn.doʊ/"
+        },
+        "mug": {
+          "es": "taza",
+          "ipa": "/mʌɡ/"
+        },
+        "bag": {
+          "es": "bolsa",
+          "ipa": "/bæɡ/"
+        },
+        "friend": {
+          "es": "amigo",
+          "ipa": "/frend/"
+        },
+        "friends": {
+          "es": "amigos",
+          "ipa": "/frendz/"
+        },
+        "spell": {
+          "es": "deletrear",
+          "ipa": "/spel/"
+        },
+        "letter": {
+          "es": "letra",
+          "ipa": "/ˈlet.ɚ/"
+        },
+        "name": {
+          "es": "nombre",
+          "ipa": "/neɪm/"
+        },
+        "hello": {
+          "es": "hola",
+          "ipa": "/həˈloʊ/"
+        },
+        "welcome": {
+          "es": "bienvenida",
+          "ipa": "/ˈwel.kəm/"
+        },
+        "kind": {
+          "es": "amable",
+          "ipa": "/kaɪnd/"
+        },
+        "ready": {
+          "es": "lista",
+          "ipa": "/ˈred.i/"
+        },
+        "notebook": {
+          "es": "cuaderno",
+          "ipa": "/ˈnoʊt.bʊk/"
+        },
+        "subject": {
+          "es": "sujeto",
+          "ipa": "/ˈsʌb.dʒekt/"
+        },
+        "pronoun": {
+          "es": "pronombre",
+          "ipa": "/ˈproʊ.naʊn/"
+        },
+        "question": {
+          "es": "pregunta",
+          "ipa": "/ˈkwes.tʃən/"
+        },
+        "answer": {
+          "es": "respuesta",
+          "ipa": "/ˈæn.sɚ/"
+        },
+        "negative": {
+          "es": "negativo",
+          "ipa": "/ˈneɡ.ə.tɪv/"
+        },
+        "contraction": {
+          "es": "contracción",
+          "ipa": "/kənˈtræk.ʃən/"
+        },
+        "kitchen": {
+          "es": "cocina",
+          "ipa": "/ˈkɪtʃ.ən/"
+        },
+        "email": {
+          "es": "correo",
+          "ipa": "/ˈiː.meɪl/"
+        },
+        "password": {
+          "es": "contraseña",
+          "ipa": "/ˈpæs.wɝːd/"
+        },
+        "busy": {
+          "es": "ocupada",
+          "ipa": "/ˈbɪz.i/"
+        },
+        "tired": {
+          "es": "cansada",
+          "ipa": "/taɪrd/"
+        },
+        "tomorrow": {
+          "es": "mañana (el día siguiente)",
+          "ipa": "/təˈmɑː.roʊ/"
+        },
+        "evening": {
+          "es": "tarde-noche",
+          "ipa": "/ˈiːv.nɪŋ/"
+        },
+        "night": {
+          "es": "noche",
+          "ipa": "/naɪt/"
+        },
+        "afternoon": {
+          "es": "tarde",
+          "ipa": "/ˌæf.tɚˈnuːn/"
+        }
+      },
+      "paragraphs": [
+        {
+          "text": "It is Thursday, and Lina is not late. She is at the office, and Tom is at his desk.",
+          "image": "oficina",
+          "alt": "La oficina"
+        },
+        {
+          "text": "Tom asks, Are you a developer? Lina says, Yes, I am. I'm not the manager."
+        },
+        {
+          "text": "Is Ana busy? No, she isn't. She is free, and she is kind.",
+          "image": "tom",
+          "alt": "Tom"
+        },
+        {
+          "text": "Where is the laptop? It is on the desk. It isn't in the bag.",
+          "image": "laptop-cafe",
+          "alt": "Laptop"
+        },
+        {
+          "text": "Are Sam and Mia in the kitchen? No, they aren't. They are near the window.",
+          "image": "amigos",
+          "alt": "Amigos"
+        },
+        {
+          "text": "What is your name? My name is Lina. Who is your manager? Ana is my manager."
+        },
+        {
+          "text": "Where are you from? I'm from this city. I'm not from another country."
+        },
+        {
+          "text": "Is the coffee cold? No, it isn't. It is hot, and it is good."
+        },
+        {
+          "text": "Am I clear? Tom says, Yes, you are. You aren't lost, and you aren't late."
+        },
+        {
+          "text": "Lina smiles. She isn't afraid of questions now. Where, what, and who are easy friends."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Preguntas y negativos",
+      "en": "Questions and negatives"
+    },
+    "tracks": [
+      {
+        "id": "not",
+        "title": {
+          "es": "La forma negativa",
+          "en": "The negative"
+        },
+        "sentences": [
+          "On Thursday, Lina learns the negative of the verb to be, because not every sentence at work is yes.",
+          "Tom writes am, is, and are, and then he adds the word not after each form.",
+          "I am not late, he is not angry, and they are not in the kitchen are clear negative sentences.",
+          "With I, the negative is am not, and the usual contraction is I'm not, not I amn't.",
+          "Lina says, I'm not a manager, I'm not from this city, and I'm not lost in the office.",
+          "She does not say I aren't a developer, because aren't does not go with I in standard English.",
+          "For he, she, and it, the negative is is not, and the contraction is isn't.",
+          "He isn't late, she isn't busy now, and it isn't a problem are short and very common.",
+          "Tom says, The coffee isn't cold, the laptop isn't old, and Ana isn't in the meeting room.",
+          "For you, we, and they, the negative is are not, and the contraction is aren't.",
+          "You aren't alone, we aren't finished, and they aren't at their desks are the matching plural forms.",
+          "Lina looks at two closed laptops and says, They aren't open, and they aren't on the wrong desks.",
+          "She makes a chart: I'm not, isn't, and aren't, and she circles the subject next to each one.",
+          "The word not can stay full, so I am not, is not, and are not are also correct.",
+          "Contractions are friendlier in speech, and full forms are clear when she writes a careful email.",
+          "Tom gives her true and false facts, and she must correct the false ones with a negative.",
+          "Sam is the manager is false, so she says, Sam isn't the manager, Ana is the manager.",
+          "The meeting is on Sunday is false, so she says, The meeting isn't on Sunday, it is on Wednesday.",
+          "We are in the kitchen is false, so she says, We aren't in the kitchen, we are at our desks.",
+          "Lina repeats the three negatives until the subjects feel automatic: I with I'm not, he with isn't, they with aren't.",
+          "She writes one honest line in her notebook: I'm not perfect, but I'm not afraid of this verb.",
+          "Tom smiles and says that sentence is excellent, because it is true and the grammar is right."
+        ],
+        "questions": [
+          {
+            "id": "a1",
+            "type": "choice",
+            "prompt": {
+              "es": "La negativa de I am es…",
+              "en": "The negative of I am is…"
+            },
+            "options": [
+              {
+                "id": "imnot",
+                "label": "I'm not"
+              },
+              {
+                "id": "iarent",
+                "label": "I aren't"
+              },
+              {
+                "id": "iamnt",
+                "label": "I amn't"
+              }
+            ],
+            "answer": "imnot"
+          },
+          {
+            "id": "a2",
+            "type": "choice",
+            "prompt": {
+              "es": "He is not se contrae…",
+              "en": "He is not contracts to…"
+            },
+            "options": [
+              {
+                "id": "isnt",
+                "label": "isn't"
+              },
+              {
+                "id": "arent",
+                "label": "aren't"
+              },
+              {
+                "id": "amnot",
+                "label": "am not"
+              }
+            ],
+            "answer": "isnt"
+          },
+          {
+            "id": "a3",
+            "type": "choice",
+            "prompt": {
+              "es": "They are not se contrae…",
+              "en": "They are not contracts to…"
+            },
+            "options": [
+              {
+                "id": "arent",
+                "label": "aren't"
+              },
+              {
+                "id": "isnt",
+                "label": "isn't"
+              },
+              {
+                "id": "imnot",
+                "label": "I'm not"
+              }
+            ],
+            "answer": "arent"
+          },
+          {
+            "id": "a4",
+            "type": "choice",
+            "prompt": {
+              "es": "Sam isn't the manager porque…",
+              "en": "Sam isn't the manager because…"
+            },
+            "options": [
+              {
+                "id": "ana",
+                "label": "Ana es la manager"
+              },
+              {
+                "id": "sam",
+                "label": "Sam es la manager"
+              },
+              {
+                "id": "no",
+                "label": "no hay manager"
+              }
+            ],
+            "answer": "ana"
+          }
+        ]
+      },
+      {
+        "id": "yesno",
+        "title": {
+          "es": "Preguntas de sí o no",
+          "en": "Yes/no questions"
+        },
+        "sentences": [
+          "After the chart, Tom turns the sentences around and teaches yes or no questions with the verb to be.",
+          "In a question, the verb comes first, so Am I late, Is he here, and Are they ready change the order.",
+          "Lina practices, Am I in the right room, and Tom answers, Yes, you are, you are in Maple room.",
+          "A short answer uses the pronoun and the verb, so Yes, I am, or No, I'm not.",
+          "She asks, Are you a developer, Tom, and he says, Yes, I am, I am a developer.",
+          "She asks Ana, Are you busy, and Ana says, No, I'm not, I am free for five minutes.",
+          "Is he your teammate is a question about Tom, and the answer is Yes, he is.",
+          "Is she the manager is a question about Ana, and the answer is Yes, she is.",
+          "Is it your laptop is a question about a thing, and Lina says, Yes, it is, it is mine.",
+          "Are we early, she asks the team, and Tom says, Yes, we are, the meeting starts at ten.",
+          "Are they in the kitchen, she asks about Sam and Mia, and Ana says, No, they aren't, they are here.",
+          "The short negative answers are No, I'm not, No, he isn't, No, she isn't, No, it isn't, and No, they aren't.",
+          "You do not answer a yes or no question with only yes or no in this practice, because the verb matters.",
+          "Tom says the full short answer shows you remember am, is, or are after the pronoun.",
+          "Lina asks five real questions about the office, and the team answers with short forms only.",
+          "Is the coffee hot, Are the plants green, Is the window open, Are you ready, and Am I clear.",
+          "The answers come back: Yes, it is, Yes, they are, No, it isn't, Yes, we are, and Yes, you are.",
+          "She notices that the question starts with the verb, but the short answer starts with yes or no.",
+          "Then the pronoun returns, and the verb matches that pronoun, not the word order of the question.",
+          "Are you ready becomes Yes, I am, because the listener answers as I, not as you.",
+          "Lina writes that change in her notebook, because it is the step people often forget.",
+          "By the end, she can ask and answer without looking at the board, one short question at a time."
+        ],
+        "questions": [
+          {
+            "id": "b1",
+            "type": "choice",
+            "prompt": {
+              "es": "En la pregunta, el verbo va…",
+              "en": "In the question, the verb comes…"
+            },
+            "options": [
+              {
+                "id": "first",
+                "label": "primero"
+              },
+              {
+                "id": "last",
+                "label": "al final"
+              },
+              {
+                "id": "never",
+                "label": "no aparece"
+              }
+            ],
+            "answer": "first"
+          },
+          {
+            "id": "b2",
+            "type": "choice",
+            "prompt": {
+              "es": "Are you a developer? Tom responde…",
+              "en": "Are you a developer? Tom answers…"
+            },
+            "options": [
+              {
+                "id": "yes",
+                "label": "Yes, I am."
+              },
+              {
+                "id": "no",
+                "label": "No, they aren't."
+              },
+              {
+                "id": "she",
+                "label": "Yes, she is."
+              }
+            ],
+            "answer": "yes"
+          },
+          {
+            "id": "b3",
+            "type": "choice",
+            "prompt": {
+              "es": "Are they in the kitchen? Ana dice…",
+              "en": "Are they in the kitchen? Ana says…"
+            },
+            "options": [
+              {
+                "id": "no",
+                "label": "No, they aren't."
+              },
+              {
+                "id": "yes",
+                "label": "Yes, he is."
+              },
+              {
+                "id": "am",
+                "label": "Yes, I am."
+              }
+            ],
+            "answer": "no"
+          },
+          {
+            "id": "b4",
+            "type": "choice",
+            "prompt": {
+              "es": "Are you ready? se contesta…",
+              "en": "Are you ready? is answered…"
+            },
+            "options": [
+              {
+                "id": "iam",
+                "label": "Yes, I am."
+              },
+              {
+                "id": "youare",
+                "label": "Yes, you are."
+              },
+              {
+                "id": "itis",
+                "label": "Yes, it is."
+              }
+            ],
+            "answer": "iam"
+          }
+        ]
+      },
+      {
+        "id": "wh",
+        "title": {
+          "es": "What, where, who",
+          "en": "What, where, who"
+        },
+        "sentences": [
+          "In the last practice, Lina learns Wh- questions with the verb to be, the questions that ask for information.",
+          "What, where, and who come first, then the verb, then the subject, as in Where is the meeting.",
+          "Where are you is a question about place, and Lina answers, I am at my desk, near the window.",
+          "Where is Tom, she asks, and Mia says, He is in the kitchen, he is making coffee.",
+          "Where is the laptop, Tom asks, and Lina says, It is on my desk, next to the pink mug.",
+          "What is your name is a question she already knows, and the answer is My name is Lina, or I am Lina.",
+          "What is your job, Ana asks, and Lina says, I am a developer, I am new on the team.",
+          "What is this, Tom asks, holding a key, and Lina says, It is a key, it is for the drawer.",
+          "Who is the manager is a question about a person, and the answer is Ana, she is the manager.",
+          "Who are they, Lina asks about two people at the door, and Tom says, They are Sam and Mia.",
+          "Who is he, a visitor asks, and Lina says, He is Tom, he is my teammate.",
+          "The word order is important: Where is the mug, not Where the mug is, in a direct question.",
+          "What are they is correct for plural things or people, and What is it is correct for one thing.",
+          "Lina mixes negatives and questions, because real talk uses both in the same conversation.",
+          "She asks, Are you busy, and if the answer is No, I'm not, she asks, Where is the meeting room.",
+          "Tom is not at his desk, so she asks, Where is he, and Ana says, He isn't here, he is with a client.",
+          "The client isn't in the office, so the negative and the question work together to explain the situation.",
+          "Lina writes a tiny dialogue: What's your name, Where are you from, and Who is your manager.",
+          "She answers it herself: I'm Lina, I'm from this city, and Ana is my manager.",
+          "Tom listens and says the dialogue is perfect for a first day with any new colleague.",
+          "She asks the team one last round: Who are you, Where is your desk, and What is your job.",
+          "Every person answers with am, is, or are, and Lina hears the whole verb, affirmative, negative, and question.",
+          "She saves the dialogue on her laptop and says she can start a real conversation on Monday."
+        ],
+        "questions": [
+          {
+            "id": "c1",
+            "type": "choice",
+            "prompt": {
+              "es": "Where pregunta…",
+              "en": "Where asks about…"
+            },
+            "options": [
+              {
+                "id": "place",
+                "label": "el lugar"
+              },
+              {
+                "id": "person",
+                "label": "la persona"
+              },
+              {
+                "id": "time",
+                "label": "el precio"
+              }
+            ],
+            "answer": "place"
+          },
+          {
+            "id": "c2",
+            "type": "choice",
+            "prompt": {
+              "es": "Who is the manager?",
+              "en": "Who is the manager?"
+            },
+            "options": [
+              {
+                "id": "ana",
+                "label": "Ana"
+              },
+              {
+                "id": "tom",
+                "label": "Tom"
+              },
+              {
+                "id": "key",
+                "label": "la llave"
+              }
+            ],
+            "answer": "ana"
+          },
+          {
+            "id": "c3",
+            "type": "choice",
+            "prompt": {
+              "es": "El orden correcto es…",
+              "en": "The correct order is…"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "Where is the mug?"
+              },
+              {
+                "id": "bad",
+                "label": "Where the mug is?"
+              },
+              {
+                "id": "bad2",
+                "label": "The mug where is?"
+              }
+            ],
+            "answer": "ok"
+          },
+          {
+            "id": "c4",
+            "type": "choice",
+            "prompt": {
+              "es": "Si Tom no está, Ana dice…",
+              "en": "If Tom is away, Ana says…"
+            },
+            "options": [
+              {
+                "id": "isnt",
+                "label": "He isn't here."
+              },
+              {
+                "id": "am",
+                "label": "I am the mug."
+              },
+              {
+                "id": "are",
+                "label": "They are the manager."
+              }
+            ],
+            "answer": "isnt"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre tu día. Incluye 3 frases negativas (I'm not, isn't, aren't) y 3 preguntas (Are you…?, Where is…?, Who is…?).",
+      "en": "Write 2 or 3 paragraphs about your day. Include 3 negative sentences (I'm not, isn't, aren't) and 3 questions (Are you…?, Where is…?, Who is…?)."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "Puedes corregir una frase: He is the manager. No, he isn't.",
+      "en": "You can correct a sentence: He is the manager. No, he isn't."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Hoy niegas y preguntas con to be.",
+      "en": "Today you make negatives and questions with to be."
+    },
+    "prompts": [
+      {
+        "say": "Say two negative sentences about you. Use I'm not.",
+        "tip": {
+          "es": "I'm not…",
+          "en": "I'm not…"
+        },
+        "keywords": [
+          "not",
+          "i'm",
+          "im"
+        ]
+      },
+      {
+        "say": "Say a negative sentence about a man. Use isn't.",
+        "tip": {
+          "es": "He isn't…",
+          "en": "He isn't…"
+        },
+        "keywords": [
+          "isn't",
+          "isnt",
+          "not"
+        ]
+      },
+      {
+        "say": "Say a negative sentence about your team. Use aren't.",
+        "tip": {
+          "es": "We aren't… or They aren't…",
+          "en": "We aren't… or They aren't…"
+        },
+        "keywords": [
+          "aren't",
+          "arent",
+          "not"
+        ]
+      },
+      {
+        "say": "Ask me a yes/no question. Start with Are you.",
+        "tip": {
+          "es": "Are you…?",
+          "en": "Are you…?"
+        },
+        "keywords": [
+          "are",
+          "you"
+        ]
+      },
+      {
+        "say": "Answer this: Are you a student? Use Yes, I am or No, I'm not.",
+        "tip": {
+          "es": "Respuesta corta.",
+          "en": "Short answer."
+        },
+        "keywords": [
+          "yes",
+          "no",
+          "am",
+          "not"
+        ]
+      },
+      {
+        "say": "Ask where I am. Start with Where.",
+        "tip": {
+          "es": "Where are you?",
+          "en": "Where are you?"
+        },
+        "keywords": [
+          "where"
+        ]
+      },
+      {
+        "say": "Ask who your manager is, then answer.",
+        "tip": {
+          "es": "Who is…? Ana is…",
+          "en": "Who is…? Ana is…"
+        },
+        "keywords": [
+          "who"
+        ]
+      },
+      {
+        "say": "Ask what this is, about an object near you.",
+        "tip": {
+          "es": "What is this? It is…",
+          "en": "What is this? It is…"
+        },
+        "keywords": [
+          "what",
+          "it"
+        ]
+      }
+    ]
+  }
+}

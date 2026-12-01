@@ -4,7 +4,7 @@ import { completeReading, getState } from "../store.js";
 import { esc, scene, tokenize, tx } from "../util.js";
 import { speak } from "../speech.js";
 
-function paragraphHtml(paragraph, glossary) {
+function paragraphHtml(paragraph) {
   const parts = tokenize(paragraph.text || "");
   const words = parts.map((part) => {
     if (part.type !== "word") return esc(part.text);
@@ -25,11 +25,11 @@ export function renderReading(content, topicId) {
   return `
     <div class="card reading">
       <h2>${tx(active.title)}</h2>
-      ${readings.length > 1 ? `<p class="sub">${readings.length}</p>` : ""}
-      ${active.paragraphs.map((paragraph) => paragraphHtml(paragraph, active.glossary)).join("")}
+      ${active.paragraphs.map((paragraph) => paragraphHtml(paragraph)).join("")}
       <button class="btn btn-primary" type="button" id="markRead" ${done ? "disabled" : ""}>${done ? bi("readingDone") : bi("markRead")}</button>
     </div>
     <div class="word-pop float" id="wordPop" hidden>
+      <button class="pop-x" type="button" id="popClose" aria-label="${bi("close").replace(/<[^>]+>/g, "")}">×</button>
       <div class="en" id="popWord"></div>
       <div class="ipa" id="popIpa"></div>
       <div class="mean" id="popMean"></div>
@@ -41,6 +41,14 @@ export function bindReading(root, content, topicId) {
   const reading = content.readings?.[0];
   if (!reading) return;
   const pop = root.querySelector("#wordPop");
+
+  const hide = () => {
+    if (!pop) return;
+    pop.hidden = true;
+    pop.classList.remove("show");
+    root.querySelectorAll(".word.on").forEach((node) => node.classList.remove("on"));
+  };
+
   const show = (button) => {
     const word = button.dataset.word || "";
     root.querySelectorAll(".word.on").forEach((node) => node.classList.remove("on"));
@@ -50,12 +58,12 @@ export function bindReading(root, content, topicId) {
     pop.classList.add("show");
     root.querySelector("#popWord").textContent = word;
     root.querySelector("#popIpa").textContent = info?.ipa || "";
-    root.querySelector("#popMean").textContent = info?.es || "";
-    root.querySelector("#popMean").classList.toggle("missing", !info?.es);
-    if (!info?.es) root.querySelector("#popMean").textContent = "";
+    const mean = root.querySelector("#popMean");
+    mean.textContent = info?.es || "";
+    mean.classList.toggle("missing", !info?.es);
     const note = root.querySelector("#popNote");
     if (!info?.es) {
-      if (!root.querySelector("#popNote")) {
+      if (!note) {
         const p = document.createElement("div");
         p.id = "popNote";
         p.className = "mean missing";
@@ -67,24 +75,39 @@ export function bindReading(root, content, topicId) {
     if (paragraph) paragraph.after(pop);
     speak(word, { rate: 0.85 });
   };
+
   root.querySelectorAll(".word").forEach((button) => {
     button.addEventListener("click", (event) => {
       event.stopPropagation();
       show(button);
     });
   });
-  document.getElementById("speakWord")?.addEventListener("click", (event) => {
+  root.querySelector("#popClose")?.addEventListener("click", (event) => {
+    event.stopPropagation();
+    hide();
+  });
+  root.querySelector("#speakWord")?.addEventListener("click", (event) => {
     event.stopPropagation();
     const word = root.querySelector("#popWord")?.textContent || "";
     speak(word, { rate: 0.8 });
   });
-  const close = (event) => {
+
+  const onPointer = (event) => {
     if (!pop || pop.hidden) return;
     if (event.target.closest?.(".word") || event.target.closest?.("#wordPop")) return;
-    pop.hidden = true;
+    hide();
   };
-  document.addEventListener("click", close);
-  window.addEventListener("hashchange", () => document.removeEventListener("click", close), { once: true });
+  const onKey = (event) => {
+    if (event.key === "Escape") hide();
+  };
+  document.addEventListener("pointerdown", onPointer);
+  document.addEventListener("keydown", onKey);
+  window.addEventListener("hashchange", () => {
+    document.removeEventListener("pointerdown", onPointer);
+    document.removeEventListener("keydown", onKey);
+    hide();
+  }, { once: true });
+
   root.querySelector("#markRead")?.addEventListener("click", () => {
     completeReading(topicId, reading.id);
     const btn = root.querySelector("#markRead");

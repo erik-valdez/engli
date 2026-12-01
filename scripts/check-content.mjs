@@ -33,36 +33,43 @@ function need(id, checks) {
   });
 }
 
-need(1, [
-  [byId[1]?.status === "ready", "debe estar listo"],
-  [(byId[1]?.grammar || []).length >= 4, "faltan subtemas de gramática"],
-  [(byId[1]?.exercises || []).length === 20, "deben ser 20 ejercicios"],
-  [(byId[1]?.readings?.[0]?.paragraphs || []).length >= 10, "la lectura necesita 10 párrafos"],
-  [(byId[1]?.listening?.sentences || []).length >= 6, "el listening está corto"],
-  [(byId[1]?.listening?.questions || []).length >= 3, "faltan preguntas de listening"],
-  [Boolean(byId[1]?.writing?.prompt?.es), "falta el writing"],
-  [(byId[1]?.speaking?.prompts || []).length >= 4, "faltan prompts de speaking"],
-  [byId[1]?.speaking?.minutes === 15, "speaking debe durar 15 minutos"],
-]);
-need(4, [
-  [byId[4]?.status === "ready", "debe estar listo"],
-  [(byId[4]?.grammar || []).length === 4, "el tema 4 tiene 4 subtemas"],
-  [(byId[4]?.exercises || []).length === 20, "deben ser 20 ejercicios"],
-  [(byId[4]?.readings?.[0]?.paragraphs || []).length >= 10, "la lectura necesita 10 párrafos"],
-  [Boolean((byId[4]?.readings?.[0]?.paragraphs || []).some((p) => p.image === "oficina")), "falta oficina.jpg en la lectura"],
-  [(byId[4]?.listening?.questions || []).length >= 3, "faltan preguntas de listening"],
-  [byId[4]?.speaking?.minutes === 15, "speaking debe durar 15 minutos"],
-]);
+function tracksOf(topic) {
+  return topic?.listening?.tracks || [];
+}
+
+function wordsIn(track) {
+  return (track.sentences || []).join(" ").split(/\s+/).filter(Boolean).length;
+}
+
+function readyLesson(id, extra = []) {
+  const topic = byId[id];
+  const tracks = tracksOf(topic);
+  need(id, [
+    [topic?.status === "ready", "debe estar listo"],
+    [(topic?.grammar || []).length >= 4, "faltan subtemas de gramática"],
+    [(topic?.exercises || []).length === 20, "deben ser 20 ejercicios"],
+    [(topic?.readings?.[0]?.paragraphs || []).length >= 10, "la lectura necesita 10 párrafos"],
+    [tracks.length === 3, "hacen falta 3 audios"],
+    [tracks.every((track) => {
+      const n = wordsIn(track);
+      return n >= 380 && n <= 450 && (track.questions || []).length >= 3;
+    }), "cada audio necesita 380-450 palabras y preguntas"],
+    [Boolean(topic?.writing?.prompt?.es), "falta el writing"],
+    [(topic?.speaking?.prompts || []).length >= 4, "faltan prompts de speaking"],
+    [topic?.speaking?.minutes === 15, "speaking debe durar 15 minutos"],
+    ...extra,
+  ]);
+}
+
+readyLesson(1);
+readyLesson(2);
+readyLesson(3);
+readyLesson(4, [[Boolean((byId[4]?.readings?.[0]?.paragraphs || []).some((p) => p.image === "oficina")), "falta oficina.jpg en la lectura"]]);
+readyLesson(5);
 need(58, [
   [byId[58]?.status === "exam", "el examen debe marcarse como exam"],
   [["reading", "writing", "listening"].every((id) => (byId[58]?.parts || []).some((part) => part.id === id)), "faltan partes del examen"],
 ]);
-
-if (!byId[2] && !byId[3]) {
-  /* Los temas 2 y 3 se publican después. */
-} else {
-  errors.push("Los temas 2 y 3 deben seguir como Próximamente, sin archivo.");
-}
 
 if (errors.length) {
   console.error(errors.join("\n"));
