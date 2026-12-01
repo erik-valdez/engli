@@ -1,0 +1,45 @@
+{
+  "id": 58,
+  "status": "exam",
+  "model": "Cambridge English A2 Key",
+  "title": { "es": "Examen final tipo A2 Key", "en": "Final exam, A2 Key style" },
+  "note": {
+    "es": "La estructura está lista. El contenido del examen se agregará más adelante.",
+    "en": "The structure is ready. Exam content will be added later."
+  },
+  "parts": [
+    {
+      "id": "reading",
+      "title": { "es": "Reading", "en": "Reading" },
+      "minutes": 40,
+      "tasks": [
+        { "name": "Part 1", "es": "Seis textos muy cortos: letreros, mensajes o notas. Eliges la opción correcta (A, B o C).", "en": "Six very short texts: signs, messages or notes. Choose the correct option (A, B or C)." },
+        { "name": "Part 2", "es": "Tres textos breves sobre una misma situación. Emparejas a siete personas con el texto adecuado.", "en": "Three short texts about one situation. Match seven people to the right text." },
+        { "name": "Part 3", "es": "Un texto más largo (artículo, correo o diario). Cinco preguntas de opción múltiple.", "en": "A longer text (article, email or diary). Five multiple-choice questions." },
+        { "name": "Part 4", "es": "Un texto con huecos. Eliges la palabra correcta: gramática y vocabulario, tres opciones.", "en": "A text with gaps. Choose the correct word: grammar and vocabulary, three options." },
+        { "name": "Part 5", "es": "Un texto con huecos abiertos. Escribes una sola palabra en cada hueco.", "en": "A text with open gaps. You write one word in each gap." }
+      ]
+    },
+    {
+      "id": "writing",
+      "title": { "es": "Writing", "en": "Writing" },
+      "minutes": 20,
+      "tasks": [
+        { "name": "Part 6", "es": "Escribes un mensaje corto (25 palabras o más) a partir de un aviso. Debes cubrir tres puntos.", "en": "You write a short message (25 words or more) from a notice. You must cover three points." },
+        { "name": "Part 7", "es": "Escribes una historia corta (35 palabras o más) a partir de tres imágenes.", "en": "You write a short story (35 words or more) based on three pictures." }
+      ]
+    },
+    {
+      "id": "listening",
+      "title": { "es": "Listening", "en": "Listening" },
+      "minutes": 30,
+      "tasks": [
+        { "name": "Part 1", "es": "Cinco diálogos cortos. Eliges la imagen correcta.", "en": "Five short dialogues. Choose the correct picture." },
+        { "name": "Part 2", "es": "Una conversación más larga. Emparejas personas con actividades o lugares.", "en": "A longer conversation. Match people with activities or places." },
+        { "name": "Part 3", "es": "Una conversación. Cinco preguntas de opción múltiple.", "en": "A conversation. Five multiple-choice questions." },
+        { "name": "Part 4", "es": "Una conversación con huecos: números, nombres, precios u horas.", "en": "A conversation with gaps: numbers, names, prices or times." },
+        { "name": "Part 5", "es": "Un monólogo. Completas cinco huecos con una o dos palabras.", "en": "A monologue. Fill five gaps with one or two words." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "id": 4,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "i-am",
+      "title": { "es": "I am", "en": "I am" },
+      "highlight": "am",
+      "lead": { "es": "Toca un sujeto y mira qué forma le toca.", "en": "Tap a subject and see which form it takes." },
+      "lina": { "es": "Usa **am** solo con **I**.", "en": "Use **am** only with **I**." },
+      "interactive": {
+        "type": "subjects",
+        "start": "I",
+        "items": [
+          { "subject": "I", "verb": "am" },
+          { "subject": "You", "verb": "are" },
+          { "subject": "He", "verb": "is" },
+          { "subject": "She", "verb": "is" },
+          { "subject": "It", "verb": "is" },
+          { "subject": "We", "verb": "are" },
+          { "subject": "They", "verb": "are" }
+        ]
+      },
+      "formula": [
+        { "text": "I" },
+        { "text": "am", "klass": "am" },
+        { "text": { "es": "complemento", "en": "complement" } }
+      ],
+      "examples": [
+        { "image": "laptop-cafe", "alt": "Laptop y café", "before": "I", "verb": "am", "klass": "am", "after": "a developer.", "es": "Yo soy desarrollador." },
+        { "image": "maletin", "alt": "Maletín", "before": "I", "verb": "am", "klass": "am", "after": "at the office.", "es": "Estoy en la oficina." }
+      ],
+      "rule": {
+        "text": { "es": "Con **I** (yo) siempre usamos **am**. Nunca *is* ni *are*. En español separamos *ser* y *estar*; en inglés los dos son **am**.", "en": "With **I** we always use **am**. Never *is* or *are*. English uses **am** for both identity and location." },
+        "table": [{ "left": "I", "right": "am", "klass": "am" }],
+        "tip": { "es": "Recuerda: I am = yo soy / yo estoy.", "en": "Remember: I am = I am (identity or place)." },
+        "bad": "I is a developer.",
+        "ok": "I am a developer."
+      },
+      "quiz": {
+        "type": "fill",
+        "prompt": { "es": "Quiz rápido", "en": "Quick quiz" },
+        "sentence": "I ____ a developer.",
+        "options": [
+          { "id": "am", "label": "am" },
+          { "id": "is", "label": "is" },
+          { "id": "are", "label": "are" }
+        ],
+        "answer": "am"
+      }
+    },
+    {
+      "id": "he-she-it",
+      "title": { "es": "He, She, It is", "en": "He, She, It is" },
+      "highlight": "is",
+      "lead": { "es": "Con él, ella, eso — o un nombre como Tom — usamos **is**.", "en": "With he, she, it — or a name like Tom — we use **is**." },
+      "lina": { "es": "Tom es como **he**: por eso usamos **is**.", "en": "Tom is like **he**: that is why we use **is**." },
+      "formula": [
+        { "text": "He / She / It" },
+        { "text": "is", "klass": "is" },
+        { "text": { "es": "complemento", "en": "complement" } }
+      ],
+      "examples": [
+        { "image": "tom", "alt": "Tom, un desarrollador", "before": "Tom", "verb": "is", "klass": "is", "after": "a developer.", "es": "Tom es desarrollador." },
+        { "image": "laptop-cafe", "alt": "Laptop", "before": "It", "verb": "is", "klass": "is", "after": "a new laptop.", "es": "Es una laptop nueva." }
+      ],
+      "rule": {
+        "text": { "es": "Con **he, she, it** o un nombre (Tom, María, the office) usamos **is**.", "en": "With **he, she, it** or a name (Tom, Maria, the office) we use **is**." },
+        "table": [
+          { "left": "He / She / It", "right": "is", "klass": "is" },
+          { "left": "Tom", "right": "is", "klass": "is" }
+        ],
+        "tip": { "es": "Si es una sola persona o cosa (menos I y you), lleva **is**.", "en": "One person or thing (not I or you) takes **is**." },
+        "bad": "Tom are a developer.",
+        "ok": "Tom is a developer."
+      },
+      "quiz": {
+        "type": "fill",
+        "prompt": { "es": "Quiz rápido", "en": "Quick quiz" },
+        "sentence": "Tom ____ a developer.",
+        "options": [
+          { "id": "am", "label": "am" },
+          { "id": "is", "label": "is" },
+          { "id": "are", "label": "are" }
+        ],
+        "answer": "is"
+      }
+    },
+    {
+      "id": "you-we-they",
+      "title": { "es": "You, We, They are", "en": "You, We, They are" },
+      "highlight": "are",
+      "lead": { "es": "Para tú, nosotros y ellos usamos **are**.", "en": "For you, we and they we use **are**." },
+      "lina": { "es": "Varias personas llevan **are**. **You** también, aunque sea una sola.", "en": "More than one person takes **are**. **You** does too, even for one person." },
+      "formula": [
+        { "text": "You / We / They" },
+        { "text": "are", "klass": "are" },
+        { "text": { "es": "complemento", "en": "complement" } }
+      ],
+      "examples": [
+        { "image": "amigos", "alt": "Juan y sus amigos", "before": "Juan and his friends", "verb": "are", "klass": "are", "after": "happy.", "es": "Juan y sus amigos están felices." }
+      ],
+      "rule": {
+        "text": { "es": "Con **you, we, they** o un grupo usamos **are**.", "en": "With **you, we, they** or a group we use **are**." },
+        "table": [
+          { "left": "You / We / They", "right": "are", "klass": "are" },
+          { "left": "Juan and his friends", "right": "are", "klass": "are" }
+        ],
+        "tip": { "es": "**You** también lleva *are*, aunque hables con una sola persona.", "en": "**You** also takes *are*, even for one person." },
+        "bad": "They is happy.",
+        "ok": "They are happy."
+      },
+      "quiz": {
+        "type": "fill",
+        "prompt": { "es": "Quiz rápido", "en": "Quick quiz" },
+        "sentence": "Juan and his friends ____ happy.",
+        "options": [
+          { "id": "am", "label": "am" },
+          { "id": "is", "label": "is" },
+          { "id": "are", "label": "are" }
+        ],
+        "answer": "are"
+      }
+    },
+    {
+      "id": "contractions",
+      "title": { "es": "Contracciones", "en": "Contractions" },
+      "lead": { "es": "Juntamos el sujeto y el verbo: *I am* se vuelve **I'm**.", "en": "We join the subject and the verb: *I am* becomes **I'm**." },
+      "lina": { "es": "**I'm** es lo mismo que **I am**.", "en": "**I'm** is the same as **I am**." },
+      "pairs": [
+        { "from": "I am", "to": "I'm" },
+        { "from": "He is", "to": "He's" },
+        { "from": "She is", "to": "She's" },
+        { "from": "It is", "to": "It's" },
+        { "from": "You are", "to": "You're" },
+        { "from": "We are", "to": "We're" },
+        { "from": "They are", "to": "They're" },
+        { "from": "Tom is", "to": "Tom's" }
+      ],
+      "rule": {
+        "text": { "es": "En el día a día juntamos el sujeto y el verbo. El apóstrofo ocupa el lugar de la letra que quitamos.", "en": "In everyday English we join the subject and the verb. The apostrophe takes the place of the letter we drop." },
+        "table": [
+          { "left": "I am", "right": "I'm", "klass": "am" },
+          { "left": "She is", "right": "She's", "klass": "is" },
+          { "left": "They are", "right": "They're", "klass": "are" }
+        ],
+        "tip": { "es": "Tom's a developer = Tom is. Ojo: Tom's laptop = la laptop de Tom. La posesión llega en el tema 10.", "en": "Tom's a developer = Tom is. Careful: Tom's laptop = the laptop belongs to Tom. Possession is topic 10." },
+        "bad": "Im a developer.",
+        "ok": "I'm a developer."
+      },
+      "quiz": {
+        "type": "choice",
+        "prompt": { "es": "Quiz rápido", "en": "Quick quiz" },
+        "sentence": "____ a developer.",
+        "options": [
+          { "id": "iis", "label": "I is" },
+          { "id": "im", "label": "I'm" },
+          { "id": "iare", "label": "I are" }
+        ],
+        "answer": "im"
+      }
+    }
+  ],
+  "exercises": [
+    { "id": "e1", "type": "fill", "prompt": { "es": "Elige la forma correcta.", "en": "Choose the correct form." }, "sentence": "I ____ a developer.", "options": [{ "id": "am", "label": "am" }, { "id": "is", "label": "is" }, { "id": "are", "label": "are" }], "answer": "am" },
+    { "id": "e2", "type": "fill", "prompt": { "es": "Elige la forma correcta.", "en": "Choose the correct form." }, "sentence": "She ____ happy.", "options": [{ "id": "am", "label": "am" }, { "id": "is", "label": "is" }, { "id": "are", "label": "are" }], "answer": "is" },
+    { "id": "e3", "type": "fill", "prompt": { "es": "Elige la forma correcta.", "en": "Choose the correct form." }, "sentence": "They ____ at the office.", "options": [{ "id": "am", "label": "am" }, { "id": "is", "label": "is" }, { "id": "are", "label": "are" }], "answer": "are" },
+    { "id": "e4", "type": "fill", "prompt": { "es": "Elige la forma correcta.", "en": "Choose the correct form." }, "sentence": "Tom ____ a developer.", "options": [{ "id": "am", "label": "am" }, { "id": "is", "label": "is" }, { "id": "are", "label": "are" }], "answer": "is" },
+    { "id": "e5", "type": "fill", "prompt": { "es": "Elige la forma correcta.", "en": "Choose the correct form." }, "sentence": "You ____ kind.", "options": [{ "id": "am", "label": "am" }, { "id": "is", "label": "is" }, { "id": "are", "label": "are" }], "answer": "are" },
+    { "id": "e6", "type": "fill", "prompt": { "es": "Elige la forma correcta.", "en": "Choose the correct form." }, "sentence": "We ____ friends.", "options": [{ "id": "am", "label": "am" }, { "id": "is", "label": "is" }, { "id": "are", "label": "are" }], "answer": "are" },
+    { "id": "e7", "type": "fill", "prompt": { "es": "Elige la forma correcta.", "en": "Choose the correct form." }, "sentence": "It ____ a laptop.", "options": [{ "id": "am", "label": "am" }, { "id": "is", "label": "is" }, { "id": "are", "label": "are" }], "answer": "is" },
+    { "id": "e8", "type": "choice", "prompt": { "es": "¿Cuál es la contracción de I am?", "en": "Which is the contraction of I am?" }, "options": [{ "id": "im", "label": "I'm" }, { "id": "iam", "label": "I'am" }, { "id": "im2", "label": "Im" }], "answer": "im" },
+    { "id": "e9", "type": "choice", "prompt": { "es": "¿Cuál es la contracción de She is?", "en": "Which is the contraction of She is?" }, "options": [{ "id": "shes", "label": "She's" }, { "id": "shes2", "label": "Shes" }, { "id": "she", "label": "She'" }], "answer": "shes" },
+    { "id": "e10", "type": "choice", "prompt": { "es": "¿Cuál es la contracción de They are?", "en": "Which is the contraction of They are?" }, "options": [{ "id": "theyre", "label": "They're" }, { "id": "their", "label": "Their" }, { "id": "theyar", "label": "Theyar" }], "answer": "theyre" },
+    { "id": "e11", "type": "order", "prompt": { "es": "Ordena la oración.", "en": "Put the sentence in order." }, "options": [{ "id": "dev", "label": "developer" }, { "id": "i", "label": "I" }, { "id": "a", "label": "a" }, { "id": "am", "label": "am" }], "answer": ["i", "am", "a", "dev"] },
+    { "id": "e12", "type": "order", "prompt": { "es": "Ordena la oración.", "en": "Put the sentence in order." }, "options": [{ "id": "happy", "label": "happy" }, { "id": "tom", "label": "Tom" }, { "id": "is", "label": "is" }], "answer": ["tom", "is", "happy"] },
+    { "id": "e13", "type": "order", "prompt": { "es": "Ordena la oración.", "en": "Put the sentence in order." }, "options": [{ "id": "friends", "label": "friends" }, { "id": "we", "label": "We" }, { "id": "are", "label": "are" }], "answer": ["we", "are", "friends"] },
+    { "id": "e14", "type": "fill", "prompt": { "es": "Elige la forma correcta.", "en": "Choose the correct form." }, "sentence": "He ____ at the office.", "options": [{ "id": "am", "label": "am" }, { "id": "is", "label": "is" }, { "id": "are", "label": "are" }], "answer": "is" },
+    { "id": "e15", "type": "fill", "prompt": { "es": "Elige la forma correcta.", "en": "Choose the correct form." }, "sentence": "Maria and Ana ____ developers.", "options": [{ "id": "am", "label": "am" }, { "id": "is", "label": "is" }, { "id": "are", "label": "are" }], "answer": "are" },
+    { "id": "e16", "review": 1, "type": "choice", "prompt": { "es": "Repaso: ¿cómo se llama la letra A en inglés?", "en": "Review: what is the English name of the letter A?" }, "options": [{ "id": "a", "label": "/a/ como en español" }, { "id": "ei", "label": "/eɪ/ (ei)" }, { "id": "ae", "label": "/æ/ (a corta)" }], "answer": "ei" },
+    { "id": "e17", "review": 1, "type": "choice", "prompt": { "es": "Repaso: ¿cuál es una vocal?", "en": "Review: which one is a vowel?" }, "options": [{ "id": "b", "label": "B" }, { "id": "o", "label": "O" }, { "id": "t", "label": "T" }, { "id": "m", "label": "M" }], "answer": "o" },
+    { "id": "e18", "review": 1, "type": "order", "prompt": { "es": "Repaso: ordena las letras de LINA.", "en": "Review: order the letters in LINA." }, "options": [{ "id": "n", "label": "N" }, { "id": "l", "label": "L" }, { "id": "a", "label": "A" }, { "id": "i", "label": "I" }], "answer": ["l", "i", "n", "a"] },
+    { "id": "e19", "type": "fill", "prompt": { "es": "Elige la forma correcta.", "en": "Choose the correct form." }, "sentence": "My friends ____ happy.", "options": [{ "id": "am", "label": "am" }, { "id": "is", "label": "is" }, { "id": "are", "label": "are" }], "answer": "are" },
+    { "id": "e20", "type": "choice", "prompt": { "es": "You're significa…", "en": "You're means…" }, "options": [{ "id": "youare", "label": "You are" }, { "id": "youis", "label": "You is" }, { "id": "youam", "label": "You am" }], "answer": "youare" }
+  ],
+  "readings": [
+    {
+      "id": "lina-first-day",
+      "title": { "es": "El primer día de Lina en la oficina", "en": "Lina's first day at the office" },
+      "paragraphs": [
+        { "image": "oficina", "alt": "Lina en su primer día en la oficina", "text": "Today is Lina's first day at the office. She is a new developer. She is happy, and she is a little nervous." },
+        { "image": "laptop-cafe", "alt": "Laptop y café en el escritorio", "text": "Her laptop is new. Her coffee is hot. The cup is on the desk. Lina is ready for the day." },
+        { "image": "maletin", "alt": "Maletín de Lina", "text": "Her bag is brown. It is next to the chair. The bag is heavy. Her notebook is inside the bag." },
+        { "text": "The office is bright and the team is small. The computers are on. The plants are green. Everything is clean." },
+        { "image": "tom", "alt": "Tom, compañero de Lina", "text": "Tom is her teammate. He is a developer too. He is kind and he is calm. His desk is near the window." },
+        { "text": "I am Tom, he says. I am happy you are here. Lina smiles. I am Lina. I am a developer." },
+        { "image": "amigos", "alt": "Los amigos del equipo", "text": "Her new friends are in the kitchen. They are friendly. They are developers on the same team. They are happy to meet Lina." },
+        { "text": "The manager is Ana. She is clear and she is patient. The plan for the week is simple. The meeting is short." },
+        { "text": "Lina's chair is comfortable. Her screen is big. Her password is new. She is calm now." },
+        { "text": "It is a good first day. Lina is proud. Her friends are kind. Tom is helpful. She is a developer at the office." }
+      ],
+      "glossary": {
+        "lina's": { "es": "de Lina", "ipa": "/ˈliːnəz/" },
+        "office": { "es": "oficina", "ipa": "/ˈɑːfɪs/" },
+        "developer": { "es": "desarrollador, desarrolladora", "ipa": "/dɪˈveləpər/" },
+        "nervous": { "es": "nerviosa", "ipa": "/ˈnɜːrvəs/" },
+        "laptop": { "es": "laptop, computadora portátil", "ipa": "/ˈlæptɑːp/" },
+        "coffee": { "es": "café", "ipa": "/ˈkɔːfi/" },
+        "hot": { "es": "caliente", "ipa": "/hɑːt/" },
+        "cup": { "es": "taza", "ipa": "/kʌp/" },
+        "desk": { "es": "escritorio", "ipa": "/desk/" },
+        "ready": { "es": "lista", "ipa": "/ˈredi/" },
+        "bag": { "es": "bolsa, maletín", "ipa": "/bæɡ/" },
+        "brown": { "es": "café, marrón", "ipa": "/braʊn/" },
+        "chair": { "es": "silla", "ipa": "/tʃer/" },
+        "heavy": { "es": "pesado", "ipa": "/ˈhevi/" },
+        "notebook": { "es": "cuaderno", "ipa": "/ˈnoʊtbʊk/" },
+        "bright": { "es": "iluminado, brillante", "ipa": "/braɪt/" },
+        "team": { "es": "equipo", "ipa": "/tiːm/" },
+        "small": { "es": "pequeño", "ipa": "/smɔːl/" },
+        "computers": { "es": "computadoras", "ipa": "/kəmˈpjuːtərz/" },
+        "plants": { "es": "plantas", "ipa": "/plænts/" },
+        "green": { "es": "verdes", "ipa": "/ɡriːn/" },
+        "everything": { "es": "todo", "ipa": "/ˈevriθɪŋ/" },
+        "clean": { "es": "limpio", "ipa": "/kliːn/" },
+        "tom": { "es": "Tom (nombre)", "ipa": "/tɑːm/" },
+        "teammate": { "es": "compañero de equipo", "ipa": "/ˈtiːmmeɪt/" },
+        "kind": { "es": "amable", "ipa": "/kaɪnd/" },
+        "calm": { "es": "tranquilo, tranquila", "ipa": "/kɑːm/" },
+        "window": { "es": "ventana", "ipa": "/ˈwɪndoʊ/" },
+        "smiles": { "es": "sonríe", "ipa": "/smaɪlz/" },
+        "lina": { "es": "Lina (nombre)", "ipa": "/ˈliːnə/" },
+        "friends": { "es": "amigos", "ipa": "/frendz/" },
+        "kitchen": { "es": "cocina", "ipa": "/ˈkɪtʃən/" },
+        "friendly": { "es": "amigables", "ipa": "/ˈfrendli/" },
+        "developers": { "es": "desarrolladores", "ipa": "/dɪˈveləpərz/" },
+        "meet": { "es": "conocer", "ipa": "/miːt/" },
+        "manager": { "es": "jefa, gerente", "ipa": "/ˈmænɪdʒər/" },
+        "ana": { "es": "Ana (nombre)", "ipa": "/ˈɑːnə/" },
+        "clear": { "es": "clara", "ipa": "/klɪr/" },
+        "patient": { "es": "paciente", "ipa": "/ˈpeɪʃənt/" },
+        "plan": { "es": "plan", "ipa": "/plæn/" },
+        "week": { "es": "semana", "ipa": "/wiːk/" },
+        "simple": { "es": "sencillo", "ipa": "/ˈsɪmpəl/" },
+        "meeting": { "es": "reunión", "ipa": "/ˈmiːtɪŋ/" },
+        "short": { "es": "corta", "ipa": "/ʃɔːrt/" },
+        "comfortable": { "es": "cómoda", "ipa": "/ˈkʌmftəbəl/" },
+        "screen": { "es": "pantalla", "ipa": "/skriːn/" },
+        "big": { "es": "grande", "ipa": "/bɪɡ/" },
+        "password": { "es": "contraseña", "ipa": "/ˈpæswɜːrd/" },
+        "proud": { "es": "orgullosa", "ipa": "/praʊd/" },
+        "helpful": { "es": "útil, servicial", "ipa": "/ˈhelpfəl/" }
+      }
+    }
+  ],
+  "listening": {
+    "title": { "es": "El primer día, en voz alta", "en": "The first day, out loud" },
+    "sentences": [
+      "Today is Lina's first day.",
+      "She is a developer.",
+      "Her coffee is hot.",
+      "Tom is her teammate.",
+      "He is kind.",
+      "Her friends are in the kitchen.",
+      "They are happy.",
+      "The office is bright.",
+      "Lina is calm.",
+      "It is a good day."
+    ],
+    "questions": [
+      { "id": "q1", "type": "choice", "prompt": { "es": "Lina es…", "en": "Lina is…" }, "options": [{ "id": "dev", "label": "a developer" }, { "id": "teacher", "label": "a teacher" }, { "id": "chef", "label": "a chef" }], "answer": "dev" },
+      { "id": "q2", "type": "choice", "prompt": { "es": "El café está…", "en": "The coffee is…" }, "options": [{ "id": "hot", "label": "hot" }, { "id": "cold", "label": "cold" }, { "id": "old", "label": "old" }], "answer": "hot" },
+      { "id": "q3", "type": "choice", "prompt": { "es": "Tom es…", "en": "Tom is…" }, "options": [{ "id": "team", "label": "her teammate" }, { "id": "brother", "label": "her brother" }, { "id": "student", "label": "a student" }], "answer": "team" },
+      { "id": "q4", "type": "choice", "prompt": { "es": "¿Sus amigos están felices?", "en": "Are her friends happy?" }, "options": [{ "id": "yes", "label": "Yes, they are." }, { "id": "no", "label": "No, they are not." }, { "id": "sad", "label": "They are sad." }], "answer": "yes" },
+      { "id": "q5", "type": "choice", "prompt": { "es": "La oficina está…", "en": "The office is…" }, "options": [{ "id": "bright", "label": "bright" }, { "id": "dark", "label": "dark" }, { "id": "closed", "label": "closed" }], "answer": "bright" }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre ti. Usa am, is y are. Di quién eres, dónde estás ahora y describe a dos personas (familia, amigos o del trabajo).",
+      "en": "Write 2 or 3 paragraphs about you. Use am, is and are. Say who you are, where you are now, and describe two people (family, friends or work)."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": { "es": "Puedes empezar con I'm… y seguir con She is… / They are…", "en": "You can start with I'm… and continue with She is… / They are…" }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": { "es": "Lina te hace preguntas. Responde en inglés con am, is o are. El cronómetro de 15 minutos tiene que llegar a cero.", "en": "Lina asks you questions. Answer in English with am, is or are. The 15-minute timer must reach zero." },
+    "prompts": [
+      { "say": "Hi! I am Lina. Who are you?", "tip": { "es": "Responde con I am o I'm y tu nombre.", "en": "Answer with I am or I'm and your name." }, "keywords": ["i am", "i'm", "im"] },
+      { "say": "Are you a student or a developer?", "tip": { "es": "Di I am a…", "en": "Say I am a…" }, "keywords": ["i am", "i'm", "student", "developer"] },
+      { "say": "Tell me about one friend. Use he is or she is.", "tip": { "es": "Describe a una persona con is.", "en": "Describe one person with is." }, "keywords": ["is", "he", "she"] },
+      { "say": "Talk about your family or your team. Use we are or they are.", "tip": { "es": "Usa we are o they are.", "en": "Use we are or they are." }, "keywords": ["are", "we", "they"] },
+      { "say": "Where are you right now? Use a contraction.", "tip": { "es": "Prueba I'm at home o I'm at the office.", "en": "Try I'm at home or I'm at the office." }, "keywords": ["i'm", "im", "you're", "we're", "it's"] }
+    ]
+  }
+}
