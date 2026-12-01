@@ -4,7 +4,7 @@ Cada tema listo es un archivo `src/content/topic-NN.json`. `NN` es el número de
 
 Si el tema no tiene archivo, en el camino dice **Próximamente** y no se puede abrir.
 
-El tema 58 usa `"status": "exam"` y solo describe las partes del examen. Los temas 1 y 4 usan `"status": "ready"`.
+El tema 58 usa `"status": "exam"` y solo describe las partes del examen. Los temas 1, 2, 3, 4 y 5 usan `"status": "ready"`. Si un tema no tiene archivo, el camino dice **Próximamente**.
 
 ## Esquema
 
@@ -55,7 +55,12 @@ El tema 58 usa `"status": "exam"` y solo describe las partes del examen. Los tem
   ],
   "exercises": [],
   "readings": [],
-  "listening": { "title": { "es": "", "en": "" }, "sentences": [], "questions": [] },
+  "listening": {
+    "title": { "es": "", "en": "" },
+    "tracks": [
+      { "id": "audio-1", "title": { "es": "", "en": "" }, "sentences": [], "questions": [] }
+    ]
+  },
   "writing": {
     "prompt": { "es": "", "en": "" },
     "minParagraphs": 2,
@@ -114,7 +119,13 @@ Apunta a unos 10 párrafos, de vida diaria o de una oficina de desarrollo, con e
 
 ### Listening
 
-`sentences` es el guion, frase por frase. El reproductor usa la voz del navegador: normal a 0.75 y lento a 0.6. −3s, −5s y −10s saltan palabras o frases; no es un audio con minutero exacto. Después de escuchar (o si el navegador no tiene voz) aparecen las `questions`, con el mismo formato de quiz.
+Cada tema listo lleva **3 audios** en `listening.tracks`. Cada audio tiene unas **380 a 450 palabras** (unos 3 minutos con la voz del navegador a velocidad normal) y sus `questions`.
+
+`sentences` es el guion, una frase por elemento. El reproductor las lee de corrido: solo el botón grande pausa o reanuda. Normal es 0.75 y lento es 0.6. La pausa no usa `speechSynthesis.pause` (en Chrome se queda trabada): cancela y vuelve a hablar desde la frase actual.
+
+Cada frase tiene una duración estimada. −3s, −5s y −10s restan ese tiempo y saltan a la frase que corresponde. El minutero es una estimación, no un archivo de audio.
+
+Si el navegador no tiene voz en inglés, la barra igual avanza y se muestra la transcripción.
 
 ### Writing
 
@@ -122,7 +133,7 @@ El texto pide 2 o 3 párrafos. La app exige al menos `minParagraphs` (2) y `minW
 
 ### Speaking
 
-`minutes` debe ser 15. El cronómetro corre solo con la página abierta, se puede pausar y tiene que llegar a cero para completar la sección. `prompts` son las líneas de Lina. `keywords` sirven para un comentario sencillo, no bloquean el avance.
+`minutes` debe ser 15. El cronómetro empieza con **Empezar sesión de speaking (15 min)** y solo corre mientras la sesión está activa. A los 15:00 se envía sola. **Terminar y enviar** también la entrega antes. `prompts` son las preguntas de Lina; el alumno pasa a la siguiente con el botón. El micrófono es el modo principal (Chrome o Edge, `en-US`, reconocimiento continuo). Escribir es un respaldo. `keywords` sirven para un comentario sencillo y no bloquean el avance.
 
 `src/ai/adapter.js` está apagado (`enabled: false`). Más adelante se puede conectar un chat en `complete()` sin tocar el resto de Speaking.
 
@@ -142,4 +153,4 @@ npm run check
 npm run build
 ```
 
-`scripts/check-content.mjs` revisa que el sílabo tenga 58 temas y que los temas 1, 4 y 58 cumplan el mínimo.
+`scripts/check-content.mjs` revisa que el sílabo tenga 58 temas y que los temas 1, 2, 3, 4, 5 y 58 cumplan el mínimo, incluidos 3 audios de 380 a 450 palabras.

@@ -1,8 +1,8 @@
-import { bi, I18N } from "../i18n.js";
+import { bi } from "../i18n.js";
 import { chatAdapter } from "../ai/adapter.js";
 import { completeSpeaking, getState, saveSpeakingProgress } from "../store.js";
 import { canRecognize, createRecognizer, speak } from "../speech.js";
-import { cutout, esc, formatClock, tx, txf } from "../util.js";
+import { cutout, esc, formatClock, tx } from "../util.js";
 
 function hits(text, keywords) {
   const norm = text.toLowerCase();
@@ -16,35 +16,50 @@ export function renderSpeaking(content, topicId) {
   const elapsed = Math.min(saved?.elapsedSec || 0, total);
   const done = Boolean(saved?.completed);
   const transcript = saved?.transcript || [];
+  const started = elapsed > 0 || transcript.some((line) => line.role === "learner");
+  const unsupported = !canRecognize();
   return `
     <div class="card speaking-card">
       <div class="speaking-head">
         <img class="float-anim" src="${cutout(done ? "lina-celebra" : "lina-explica")}" alt="Lina">
         <div>
           <h2>Speaking</h2>
-          <p class="sub">${tx(speaking.intro) || bi("speakingIntro")}</p>
+          <p class="speak-help">${bi("speakLine1")}</p>
+          <p class="speak-help">${bi("speakLine2")}</p>
+          <p class="speak-help">${bi("speakLine3")}</p>
         </div>
       </div>
-      <div class="timer ${elapsed > total - 60 ? "warn" : ""}" id="timer">${formatClock(total - elapsed)}</div>
       ${done ? `<p class="status ${saved.status === "graded" ? "ok" : "wait"}">${saved.status === "graded" ? bi("graded") : bi("speakingDone")}</p>` : `
-        <div class="player-controls">
-          <button class="btn btn-primary" type="button" id="timerBtn">${bi("play")}</button>
+        ${started ? "" : `<button class="btn btn-primary btn-xl" type="button" id="startSession">${bi("startSpeaking")}</button>`}
+        <div id="sessionLive" ${started ? "" : "hidden"}>
+          <div class="timer" id="timer">${formatClock(total - elapsed)}</div>
+          <p class="sub center" id="pauseNote" hidden>${bi("sessionPaused")}</p>
+          <button class="btn btn-primary btn-xl" type="button" id="resumeSession" hidden>${bi("resumeSession")}</button>
         </div>`}
-      <div class="prompt-card">
+      <div class="prompt-card" id="promptCard" ${started || done ? "" : "hidden"}>
         <p class="kicker">${bi("partner")}</p>
         <p class="prompt" id="partnerLine"></p>
         <p class="sub" id="partnerTip"></p>
+        ${done ? "" : `<button class="btn btn-ghost" type="button" id="nextPrompt">${bi("nextPrompt")}</button>`}
       </div>
       ${saved?.status === "graded" ? `<div class="feedback-box"><strong>${bi("feedback")} · ${saved.score}/100</strong><p>${esc(saved.feedback || "")}</p></div>` : ""}
-      <div class="speaking-controls">
-        ${done ? "" : `<button class="mic" type="button" id="micBtn" ${canRecognize() ? "" : "hidden"}>${bi("mic")}</button>`}
-      </div>
-      ${canRecognize() || done ? "" : `<p class="note">${bi("voiceUnsupported")}</p>`}
       ${done ? "" : `
-        <label class="pin-label" for="speakType">${bi("typeFallback")}</label>
-        <div class="type-row">
-          <input id="speakType" class="text-input" type="text" autocomplete="off" />
-          <button class="btn btn-ghost" type="button" id="typeSend">${bi("sendLine")}</button>
+        <div class="mic-wrap" id="micWrap" ${started ? "" : "hidden"}>
+          ${unsupported ? "" : `
+            <button class="mic" type="button" id="micBtn" aria-pressed="false">${bi("mic")}</button>
+            <p class="mic-state" id="micState">${bi("micReady")}</p>`}
+          <p class="note" id="micError" hidden></p>
+          <p class="live-line" id="liveLine">${bi("liveEmpty")}</p>
+          ${unsupported ? `<p class="note">${bi("voiceUnsupported")}</p>` : `
+            <button class="linkish" type="button" id="showType">${bi("typeInstead")}</button>`}
+          <div id="typeBox" ${unsupported ? "" : "hidden"}>
+            <label class="pin-label" for="speakType">${bi("typeFallback")}</label>
+            <div class="type-row">
+              <input id="speakType" class="text-input" type="text" autocomplete="off" />
+              <button class="btn btn-ghost" type="button" id="typeSend">${bi("sendLine")}</button>
+            </div>
+          </div>
+          <button class="btn btn-primary" type="button" id="finishSend">${bi("finishSend")}</button>
         </div>`}
       <div class="transcript" id="speakLog">
         ${transcript.map((line) => `<p class="${line.role}"><strong>${line.role === "learner" ? "Deni" : "Lina"}:</strong> ${esc(line.text)}</p>`).join("")}
@@ -58,31 +73,50 @@ export function bindSpeaking(root, content, topicId) {
   const prompts = speaking.prompts || [];
   const total = (speaking.minutes || 15) * 60;
   const saved = getState().topics[String(topicId)]?.speaking || {};
+  if (saved.completed) {
+    const lineEl = root.querySelector("#partnerLine");
+    const tipEl = root.querySelector("#partnerTip");
+    const item = prompts[Math.min(saved.promptIndex || 0, Math.max(0, prompts.length - 1))];
+    if (lineEl && item) lineEl.textContent = item.say;
+    if (tipEl && item) tipEl.innerHTML = tx(item.tip);
+    return;
+  }
+
   let elapsed = saved.elapsedSec || 0;
-  let promptIndex = saved.promptIndex || 0;
-  let transcript = Array.isArray(saved.transcript) ? [...saved.transcript] : [];
+  let promptIndex = Math.min(saved.promptIndex || 0, Math.max(0, prompts.length - 1));
+  let transcript = Array.isArray(saved.transcript) ? saved.transcript.map((line) => ({ ...line })) : [];
   let running = false;
   let last = 0;
   let timerId = null;
   let rec = null;
+  let wantListen = false;
   let heard = "";
   let interim = "";
+  let restartTimer = null;
+
   const timerEl = root.querySelector("#timer");
-  const timerBtn = root.querySelector("#timerBtn");
   const lineEl = root.querySelector("#partnerLine");
   const tipEl = root.querySelector("#partnerTip");
   const log = root.querySelector("#speakLog");
   const feedback = root.querySelector("#speakFeedback");
   const mic = root.querySelector("#micBtn");
+  const micState = root.querySelector("#micState");
+  const live = root.querySelector("#liveLine");
+  const micError = root.querySelector("#micError");
+  const nextBtn = root.querySelector("#nextPrompt");
 
-  const prompt = () => prompts[promptIndex % Math.max(prompts.length, 1)];
+  const prompt = () => prompts[promptIndex] || prompts[prompts.length - 1];
 
-  const paintPrompt = (sayIt) => {
+  const paintPrompt = () => {
     const item = prompt();
     if (!item) return;
     if (lineEl) lineEl.textContent = item.say;
     if (tipEl) tipEl.innerHTML = tx(item.tip);
-    if (sayIt) speak(item.say, { rate: 0.9 });
+    if (nextBtn) {
+      const last = promptIndex >= prompts.length - 1;
+      nextBtn.disabled = last;
+      nextBtn.innerHTML = last ? bi("lastPrompt") : bi("nextPrompt");
+    }
   };
 
   const paintLog = () => {
@@ -93,18 +127,50 @@ export function bindSpeaking(root, content, topicId) {
     log.scrollTop = log.scrollHeight;
   };
 
+  const setMicState = (state) => {
+    if (!mic || !micState) return;
+    mic.classList.remove("listening", "processing");
+    mic.setAttribute("aria-pressed", state === "listening" ? "true" : "false");
+    if (state === "listening") mic.classList.add("listening");
+    if (state === "processing") mic.classList.add("processing");
+    const key = state === "listening" ? "micListening" : state === "processing" ? "micProcessing" : "micReady";
+    micState.innerHTML = bi(key);
+  };
+
+  const showError = (html) => {
+    if (!micError) return;
+    if (!html) {
+      micError.hidden = true;
+      micError.innerHTML = "";
+      return;
+    }
+    micError.hidden = false;
+    micError.innerHTML = html;
+    const box = root.querySelector("#typeBox");
+    if (box) box.hidden = false;
+  };
+
   const persist = () => {
-    if (saved.completed || getState().topics[String(topicId)]?.speaking?.completed) return;
+    if (getState().topics[String(topicId)]?.speaking?.completed) return;
     saveSpeakingProgress(topicId, { elapsedSec: Math.round(elapsed), transcript, promptIndex });
   };
 
+  const stopRec = () => {
+    wantListen = false;
+    clearTimeout(restartTimer);
+    const current = rec;
+    rec = null;
+    current?.stop?.();
+    setMicState("ready");
+  };
+
   const finish = () => {
+    if (getState().topics[String(topicId)]?.speaking?.completed) return;
     running = false;
     clearTimeout(timerId);
-    rec?.stop?.();
-    elapsed = total;
-    if (timerEl) timerEl.textContent = formatClock(0);
-    completeSpeaking(topicId, { transcript, elapsedSec: total });
+    stopRec();
+    const sent = Math.max(1, Math.round(Math.min(total, elapsed)));
+    completeSpeaking(topicId, { transcript, elapsedSec: sent });
     window.dispatchEvent(new HashChangeEvent("hashchange"));
   };
 
@@ -119,6 +185,7 @@ export function bindSpeaking(root, content, topicId) {
       timerEl.classList.toggle("warn", left < 60);
     }
     if (left <= 0) {
+      elapsed = total;
       finish();
       return;
     }
@@ -129,49 +196,62 @@ export function bindSpeaking(root, content, topicId) {
   const setRunning = (on) => {
     if (getState().topics[String(topicId)]?.speaking?.completed) return;
     running = on;
-    if (timerBtn) timerBtn.innerHTML = on ? bi("pause") : (elapsed > 0 ? bi("resume") : bi("play"));
+    const note = root.querySelector("#pauseNote");
+    const resume = root.querySelector("#resumeSession");
+    if (note) note.hidden = on;
+    if (resume) resume.hidden = on || elapsed <= 0;
     if (on) {
       last = Date.now();
+      clearTimeout(timerId);
       tick();
     } else {
       clearTimeout(timerId);
+      stopRec();
       persist();
     }
   };
 
-  timerBtn?.addEventListener("click", () => setRunning(!running));
+  const revealSession = () => {
+    const liveBox = root.querySelector("#sessionLive");
+    const card = root.querySelector("#promptCard");
+    const wrap = root.querySelector("#micWrap");
+    const start = root.querySelector("#startSession");
+    if (liveBox) liveBox.hidden = false;
+    if (card) card.hidden = false;
+    if (wrap) wrap.hidden = false;
+    if (start) start.hidden = true;
+  };
 
-  const respond = async (text) => {
+  const sayCurrent = (resumeMic) => {
+    const item = prompt();
+    if (!item) return;
+    const was = resumeMic || wantListen;
+    stopRec();
+    speak(item.say, {
+      rate: 0.9,
+      onend: () => {
+        if (was && running) startRec();
+      },
+    });
+  };
+
+  const addLearner = async (text) => {
     const clean = text.trim();
     if (!clean) {
-      if (feedback) {
-        feedback.className = "feedback show bad";
-        feedback.innerHTML = bi("nothingHeard");
-      }
+      showError(bi("micNoSpeech"));
       return;
     }
-    transcript.push({ role: "learner", text: clean, at: new Date().toISOString() });
+    showError("");
+    transcript.push({ role: "learner", text: clean, promptIndex, at: new Date().toISOString() });
     const item = prompt();
     const found = hits(clean, item?.keywords || []);
-    let reply = "";
     if (chatAdapter.enabled) {
       try {
-        const ai = await chatAdapter.complete(transcript, clean);
-        reply = ai?.text || "";
+        await chatAdapter.complete(transcript, clean);
       } catch {
-        reply = "";
+        /* El adaptador sigue apagado. */
       }
     }
-    if (!reply) {
-      promptIndex += 1;
-      reply = prompt()?.say || "";
-    }
-    if (reply) {
-      transcript.push({ role: "partner", text: reply, at: new Date().toISOString() });
-      speak(reply, { rate: 0.9 });
-    }
-    paintPrompt(false);
-    if (lineEl && reply) lineEl.textContent = reply;
     paintLog();
     if (feedback) {
       if (!item?.keywords?.length || found.length) {
@@ -182,51 +262,107 @@ export function bindSpeaking(root, content, topicId) {
         feedback.innerHTML = `${bi("almostKeyword")}: ${esc((item.keywords || []).slice(0, 3).join(", "))}`;
       }
     }
+    if (live) live.innerHTML = bi("liveEmpty");
     persist();
   };
 
-  mic?.addEventListener("click", () => {
-    if (rec) {
-      rec.stop();
-      rec = null;
-      mic.innerHTML = bi("mic");
-      mic.classList.remove("on");
-      const said = `${heard} ${interim}`.trim();
-      heard = "";
-      interim = "";
-      if (said) respond(said);
-      return;
-    }
+  function startRec() {
+    if (!canRecognize() || !running) return;
+    wantListen = true;
     heard = "";
-    mic.classList.add("on");
-    mic.innerHTML = bi("micStop");
+    interim = "";
+    setMicState("listening");
+    showError("");
     rec = createRecognizer({
-      onText: ({ finalText, interim: live }) => {
+      onText: ({ finalText, interim: liveText }) => {
         if (finalText) heard = `${heard} ${finalText}`.trim();
-        interim = live || "";
-        if (feedback && (interim || heard)) {
-          feedback.className = "feedback show";
-          feedback.textContent = `${heard} ${interim}`.trim();
+        interim = liveText || "";
+        if (live) live.textContent = `${heard} ${interim}`.trim() || "…";
+        if (finalText) {
+          setMicState("processing");
+          const said = heard;
+          heard = "";
+          interim = "";
+          addLearner(said);
+          setMicState(wantListen ? "listening" : "ready");
         }
       },
       onEnd: () => {
-        mic.classList.remove("on");
-        mic.innerHTML = bi("mic");
         rec = null;
+        if (!wantListen) {
+          setMicState("ready");
+          return;
+        }
+        setMicState("processing");
+        restartTimer = window.setTimeout(() => {
+          if (wantListen) startRec();
+        }, 250);
       },
-      onError: () => {
-        mic.classList.remove("on");
-        mic.innerHTML = bi("mic");
-        rec = null;
+      onError: (code) => {
+        if (code === "no-speech") {
+          showError(bi("micNoSpeech"));
+          return;
+        }
+        wantListen = false;
+        if (code === "not-allowed" || code === "service-not-allowed") showError(bi("micDenied"));
+        else if (code === "network") showError(bi("micNetwork"));
+        else if (code === "unsupported") showError(bi("voiceUnsupported"));
+        else showError(bi("micError"));
+        setMicState("ready");
       },
     });
+    if (!rec) {
+      wantListen = false;
+      showError(bi("voiceUnsupported"));
+    }
+  }
+
+  root.querySelector("#startSession")?.addEventListener("click", () => {
+    revealSession();
+    if (transcript.length === 0 && prompts[0]) {
+      transcript.push({ role: "partner", text: prompts[0].say, at: new Date().toISOString() });
+    }
+    paintPrompt();
+    paintLog();
+    setRunning(true);
+    sayCurrent(false);
+    persist();
   });
 
+  root.querySelector("#resumeSession")?.addEventListener("click", () => setRunning(true));
+
+  nextBtn?.addEventListener("click", () => {
+    if (promptIndex >= prompts.length - 1) return;
+    promptIndex += 1;
+    const item = prompt();
+    if (item) transcript.push({ role: "partner", text: item.say, at: new Date().toISOString() });
+    paintPrompt();
+    paintLog();
+    persist();
+    sayCurrent(wantListen);
+  });
+
+  mic?.addEventListener("click", () => {
+    if (!running) return;
+    if (wantListen) {
+      const pending = `${heard} ${interim}`.trim();
+      stopRec();
+      if (pending) addLearner(pending);
+      return;
+    }
+    startRec();
+  });
+
+  root.querySelector("#showType")?.addEventListener("click", () => {
+    const box = root.querySelector("#typeBox");
+    if (box) box.hidden = false;
+  });
   root.querySelector("#typeSend")?.addEventListener("click", () => {
     const input = root.querySelector("#speakType");
     const text = input?.value || "";
     if (input) input.value = "";
-    respond(text);
+    if (!running) return;
+    addLearner(text);
   });
   root.querySelector("#speakType")?.addEventListener("keydown", (event) => {
     if (event.key === "Enter") {
@@ -234,19 +370,25 @@ export function bindSpeaking(root, content, topicId) {
       root.querySelector("#typeSend")?.click();
     }
   });
+  root.querySelector("#finishSend")?.addEventListener("click", finish);
 
-  if (!saved.completed && transcript.length === 0 && prompts[0]) {
-    transcript.push({ role: "partner", text: prompts[0].say, at: new Date().toISOString() });
-  }
-  paintPrompt(!saved.completed && transcript.filter((line) => line.role === "learner").length === 0);
+  const started = elapsed > 0 || transcript.some((line) => line.role === "learner");
+  paintPrompt();
   paintLog();
   if (timerEl) timerEl.textContent = formatClock(Math.max(0, total - elapsed));
-  if (timerBtn && elapsed > 0) timerBtn.innerHTML = bi("resume");
+  if (started) {
+    revealSession();
+    setRunning(false);
+    const resume = root.querySelector("#resumeSession");
+    if (resume) resume.hidden = false;
+    const note = root.querySelector("#pauseNote");
+    if (note) note.hidden = false;
+  }
 
   const stop = () => {
     running = false;
     clearTimeout(timerId);
-    rec?.stop?.();
+    stopRec();
     persist();
   };
   window.addEventListener("hashchange", stop, { once: true });

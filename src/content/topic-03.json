@@ -1,0 +1,1636 @@
+{
+  "id": 3,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "i-you",
+      "title": {
+        "es": "I y you",
+        "en": "I and you"
+      },
+      "lead": {
+        "es": "I es quien habla. You es quien escucha, una persona o varias. La I siempre va en mayúscula.",
+        "en": "I is the speaker. You is the listener, one person or many. I is always a capital letter."
+      },
+      "lina": {
+        "es": "Toca el pronombre y mira el significado.",
+        "en": "Tap the pronoun and see the meaning."
+      },
+      "rule": {
+        "text": {
+          "es": "**I** = yo. **You** = tú, usted o ustedes. You no cambia de forma.",
+          "en": "**I** = I. **You** = you (one or many). You does not change form."
+        },
+        "table": [
+          {
+            "left": "I",
+            "right": "yo",
+            "klass": "am"
+          },
+          {
+            "left": "You",
+            "right": "tú / usted / ustedes",
+            "klass": "are"
+          }
+        ],
+        "tip": {
+          "es": "No escribas i en minúscula.",
+          "en": "Do not write a small i."
+        },
+        "bad": "i am Lina.",
+        "ok": "I am Lina."
+      },
+      "quiz": {
+        "id": "q1",
+        "type": "choice",
+        "prompt": {
+          "es": "¿Quién habla si la frase empieza con I?",
+          "en": "Who is speaking if the sentence starts with I?"
+        },
+        "options": [
+          {
+            "id": "i",
+            "label": "La persona que habla"
+          },
+          {
+            "id": "you",
+            "label": "Solo quien escucha"
+          },
+          {
+            "id": "it",
+            "label": "Una cosa"
+          }
+        ],
+        "answer": "i"
+      },
+      "highlight": "I",
+      "interactive": {
+        "type": "subjects",
+        "start": "I",
+        "items": [
+          {
+            "subject": "I",
+            "verb": "am",
+            "label": "yo"
+          },
+          {
+            "subject": "You",
+            "verb": "are",
+            "label": "tú / usted"
+          }
+        ]
+      },
+      "formula": [
+        {
+          "text": "I"
+        },
+        {
+          "text": "yo",
+          "klass": "am"
+        },
+        {
+          "text": {
+            "es": "sujeto",
+            "en": "subject"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-explica",
+          "alt": "Lina",
+          "before": "I am Lina, and",
+          "verb": "",
+          "after": "you are Tom.",
+          "es": "Yo soy Lina y tú eres Tom."
+        }
+      ]
+    },
+    {
+      "id": "he-she-it",
+      "title": {
+        "es": "He, she, it",
+        "en": "He, she, it"
+      },
+      "lead": {
+        "es": "He es un hombre. She es una mujer. It es una cosa, un lugar o un animal.",
+        "en": "He is a man. She is a woman. It is a thing, a place, or an animal."
+      },
+      "lina": {
+        "es": "No uses **it** para Tom o Ana.",
+        "en": "Do not use **it** for Tom or Ana."
+      },
+      "rule": {
+        "text": {
+          "es": "Una persona, un pronombre. **He** él, **she** ella, **it** eso.",
+          "en": "One person, one pronoun. **He**, **she**, **it**."
+        },
+        "table": [
+          {
+            "left": "Tom",
+            "right": "he",
+            "klass": "is"
+          },
+          {
+            "left": "Ana",
+            "right": "she",
+            "klass": "is"
+          },
+          {
+            "left": "the laptop",
+            "right": "it",
+            "klass": "is"
+          }
+        ],
+        "tip": {
+          "es": "It no es amable para hablar de personas.",
+          "en": "It is not polite for people."
+        },
+        "bad": "Ana is kind. It is the manager.",
+        "ok": "Ana is kind. She is the manager."
+      },
+      "quiz": {
+        "id": "q2",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "options": [
+          {
+            "id": "he",
+            "label": "He"
+          },
+          {
+            "id": "she",
+            "label": "She"
+          },
+          {
+            "id": "it",
+            "label": "It"
+          }
+        ],
+        "answer": "he",
+        "sentence": "Tom is here. ____ is kind."
+      },
+      "interactive": {
+        "type": "subjects",
+        "start": "He",
+        "items": [
+          {
+            "subject": "He",
+            "verb": "is",
+            "label": "él"
+          },
+          {
+            "subject": "She",
+            "verb": "is",
+            "label": "ella"
+          },
+          {
+            "subject": "It",
+            "verb": "is",
+            "label": "eso"
+          }
+        ]
+      },
+      "formula": [
+        {
+          "text": "He"
+        },
+        {
+          "text": "él",
+          "klass": "is"
+        },
+        {
+          "text": {
+            "es": "sujeto",
+            "en": "subject"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "He is Tom.",
+          "verb": "",
+          "after": "",
+          "es": "Él es Tom."
+        },
+        {
+          "image": "laptop-cafe",
+          "alt": "Laptop",
+          "before": "It is a laptop.",
+          "verb": "",
+          "after": "",
+          "es": "Es una laptop."
+        }
+      ]
+    },
+    {
+      "id": "we-they",
+      "title": {
+        "es": "We y they",
+        "en": "We and they"
+      },
+      "lead": {
+        "es": "We me incluye. They son otras personas o varias cosas. You sigue igual en singular y en plural.",
+        "en": "We includes me. They are other people or several things. You stays the same in singular and plural."
+      },
+      "lina": {
+        "es": "Una taza es **it**. Dos tazas son **they**.",
+        "en": "One mug is **it**. Two mugs are **they**."
+      },
+      "rule": {
+        "text": {
+          "es": "**We** = yo + otros. **They** = ellos, ellas o varias cosas. El sujeto va primero.",
+          "en": "**We** = I + others. **They** = other people or plural things. The subject comes first."
+        },
+        "table": [
+          {
+            "left": "We",
+            "right": "nosotros",
+            "klass": "are"
+          },
+          {
+            "left": "They (personas)",
+            "right": "ellos / ellas",
+            "klass": "are"
+          },
+          {
+            "left": "They (cosas)",
+            "right": "ellas (cosas)",
+            "klass": "are"
+          }
+        ],
+        "tip": {
+          "es": "En inglés no borres el pronombre.",
+          "en": "In English, do not drop the pronoun."
+        },
+        "bad": "Are developers. (sin sujeto)",
+        "ok": "We are developers."
+      },
+      "quiz": {
+        "id": "q3",
+        "type": "choice",
+        "prompt": {
+          "es": "Sam y Mia, si yo no estoy en el grupo, son…",
+          "en": "Sam and Mia, if I am not in the group, are…"
+        },
+        "options": [
+          {
+            "id": "they",
+            "label": "they"
+          },
+          {
+            "id": "we",
+            "label": "we"
+          },
+          {
+            "id": "it",
+            "label": "it"
+          }
+        ],
+        "answer": "they"
+      },
+      "interactive": {
+        "type": "subjects",
+        "start": "We",
+        "items": [
+          {
+            "subject": "We",
+            "verb": "are",
+            "label": "nosotros"
+          },
+          {
+            "subject": "You",
+            "verb": "are",
+            "label": "ustedes"
+          },
+          {
+            "subject": "They",
+            "verb": "are",
+            "label": "ellos / ellas"
+          }
+        ]
+      },
+      "formula": [
+        {
+          "text": "We"
+        },
+        {
+          "text": "nosotros",
+          "klass": "are"
+        },
+        {
+          "text": {
+            "es": "sujeto",
+            "en": "subject"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "image": "amigos",
+          "alt": "Amigos",
+          "before": "They are friends.",
+          "verb": "",
+          "after": "",
+          "es": "Ellos son amigos."
+        }
+      ]
+    },
+    {
+      "id": "subject-first",
+      "title": {
+        "es": "El sujeto va primero",
+        "en": "The subject comes first"
+      },
+      "lead": {
+        "es": "El pronombre dice quién hace la acción y casi siempre abre la frase. Repasa I, you, he, she, it, we, they.",
+        "en": "The pronoun says who does the action and it usually opens the sentence. Review I, you, he, she, it, we, they."
+      },
+      "lina": {
+        "es": "Si en español omites el sujeto, en inglés lo pones.",
+        "en": "If Spanish drops the subject, English keeps it."
+      },
+      "rule": {
+        "text": {
+          "es": "Orden: **pronombre + verbo**. I, you, he, she, it, we, they.",
+          "en": "Order: **pronoun + verb**. I, you, he, she, it, we, they."
+        },
+        "table": [
+          {
+            "left": "I",
+            "right": "quien habla",
+            "klass": "am"
+          },
+          {
+            "left": "He / She / It",
+            "right": "una persona o cosa",
+            "klass": "is"
+          },
+          {
+            "left": "We / You / They",
+            "right": "varias, o you",
+            "klass": "are"
+          }
+        ],
+        "tip": {
+          "es": "Repasa un saludo del tema 2 antes de la frase: Hi, I am…",
+          "en": "Review a topic 2 greeting before the sentence: Hi, I am…"
+        },
+        "bad": "Is Tom. He kind.",
+        "ok": "He is Tom. He is kind."
+      },
+      "quiz": {
+        "id": "q4",
+        "type": "order",
+        "prompt": {
+          "es": "Ordena.",
+          "en": "Order the words."
+        },
+        "options": [
+          {
+            "id": "she",
+            "label": "She"
+          },
+          {
+            "id": "is",
+            "label": "is"
+          },
+          {
+            "id": "ana",
+            "label": "Ana"
+          }
+        ],
+        "answer": [
+          "she",
+          "is",
+          "ana"
+        ]
+      },
+      "interactive": {
+        "type": "subjects",
+        "start": "I",
+        "items": [
+          {
+            "subject": "I",
+            "verb": "am",
+            "label": "yo"
+          },
+          {
+            "subject": "You",
+            "verb": "are",
+            "label": "tú"
+          },
+          {
+            "subject": "He",
+            "verb": "is",
+            "label": "él"
+          },
+          {
+            "subject": "She",
+            "verb": "is",
+            "label": "ella"
+          },
+          {
+            "subject": "It",
+            "verb": "is",
+            "label": "eso"
+          },
+          {
+            "subject": "We",
+            "verb": "are",
+            "label": "nosotros"
+          },
+          {
+            "subject": "They",
+            "verb": "are",
+            "label": "ellos"
+          }
+        ]
+      },
+      "formula": [
+        {
+          "text": "She"
+        },
+        {
+          "text": "ella",
+          "klass": "is"
+        },
+        {
+          "text": {
+            "es": "sujeto",
+            "en": "subject"
+          }
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": {
+        "es": "Quien habla.",
+        "en": "The speaker."
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "I"
+        },
+        {
+          "id": "b",
+          "label": "She"
+        },
+        {
+          "id": "c",
+          "label": "They"
+        }
+      ],
+      "answer": "a"
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": {
+        "es": "Tom, un hombre.",
+        "en": "Tom, a man."
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "He"
+        },
+        {
+          "id": "b",
+          "label": "She"
+        },
+        {
+          "id": "c",
+          "label": "It"
+        }
+      ],
+      "answer": "a"
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": {
+        "es": "Ana, una mujer.",
+        "en": "Ana, a woman."
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "She"
+        },
+        {
+          "id": "b",
+          "label": "He"
+        },
+        {
+          "id": "c",
+          "label": "It"
+        }
+      ],
+      "answer": "a"
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": {
+        "es": "La laptop.",
+        "en": "The laptop."
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "It"
+        },
+        {
+          "id": "b",
+          "label": "He"
+        },
+        {
+          "id": "c",
+          "label": "We"
+        }
+      ],
+      "answer": "a"
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": {
+        "es": "Tú y yo.",
+        "en": "You and I."
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "We"
+        },
+        {
+          "id": "b",
+          "label": "They"
+        },
+        {
+          "id": "c",
+          "label": "It"
+        }
+      ],
+      "answer": "a"
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": {
+        "es": "Sam y Mia, sin mí.",
+        "en": "Sam and Mia, without me."
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "They"
+        },
+        {
+          "id": "b",
+          "label": "We"
+        },
+        {
+          "id": "c",
+          "label": "I"
+        }
+      ],
+      "answer": "a"
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": {
+        "es": "You puede ser…",
+        "en": "You can be…"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "una o varias personas"
+        },
+        {
+          "id": "b",
+          "label": "solo una cosa"
+        },
+        {
+          "id": "c",
+          "label": "solo él"
+        }
+      ],
+      "answer": "a"
+    },
+    {
+      "id": "e8",
+      "type": "fill",
+      "prompt": {
+        "es": "Completa.",
+        "en": "Complete."
+      },
+      "options": [
+        {
+          "id": "i",
+          "label": "I"
+        },
+        {
+          "id": "he",
+          "label": "He"
+        },
+        {
+          "id": "they",
+          "label": "They"
+        }
+      ],
+      "answer": "i",
+      "sentence": "____ am Lina."
+    },
+    {
+      "id": "e9",
+      "type": "fill",
+      "prompt": {
+        "es": "Completa.",
+        "en": "Complete."
+      },
+      "options": [
+        {
+          "id": "it",
+          "label": "It"
+        },
+        {
+          "id": "they",
+          "label": "They"
+        },
+        {
+          "id": "we",
+          "label": "We"
+        }
+      ],
+      "answer": "it",
+      "sentence": "____ is my laptop."
+    },
+    {
+      "id": "e10",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "he",
+          "label": "He"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "tom",
+          "label": "Tom"
+        }
+      ],
+      "answer": [
+        "he",
+        "is",
+        "tom"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "choice",
+      "prompt": {
+        "es": "Dos tazas.",
+        "en": "Two mugs."
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "They"
+        },
+        {
+          "id": "b",
+          "label": "It"
+        },
+        {
+          "id": "c",
+          "label": "She"
+        }
+      ],
+      "answer": "a"
+    },
+    {
+      "id": "e12",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál está mal para una persona?",
+        "en": "Which is wrong for a person?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "It is Ana."
+        },
+        {
+          "id": "b",
+          "label": "She is Ana."
+        },
+        {
+          "id": "c",
+          "label": "Ana is the manager."
+        }
+      ],
+      "answer": "a"
+    },
+    {
+      "id": "e13",
+      "type": "choice",
+      "prompt": {
+        "es": "Repaso: a las 9 a.m. dices…",
+        "en": "Review: at 9 a.m. you say…"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "Good morning"
+        },
+        {
+          "id": "b",
+          "label": "Good night"
+        },
+        {
+          "id": "c",
+          "label": "See you yesterday"
+        }
+      ],
+      "answer": "a",
+      "review": 2
+    },
+    {
+      "id": "e14",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso.",
+        "en": "Review."
+      },
+      "options": [
+        {
+          "id": "name",
+          "label": "name"
+        },
+        {
+          "id": "night",
+          "label": "night"
+        },
+        {
+          "id": "they",
+          "label": "they"
+        }
+      ],
+      "answer": "name",
+      "sentence": "My ____ is Lina.",
+      "review": 2
+    },
+    {
+      "id": "e15",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "we",
+          "label": "We"
+        },
+        {
+          "id": "are",
+          "label": "are"
+        },
+        {
+          "id": "developers",
+          "label": "developers"
+        }
+      ],
+      "answer": [
+        "we",
+        "are",
+        "developers"
+      ]
+    },
+    {
+      "id": "e16",
+      "type": "choice",
+      "prompt": {
+        "es": "La I se escribe…",
+        "en": "I is written…"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "siempre en mayúscula"
+        },
+        {
+          "id": "b",
+          "label": "siempre en minúscula"
+        },
+        {
+          "id": "c",
+          "label": "solo al final"
+        }
+      ],
+      "answer": "a"
+    },
+    {
+      "id": "e17",
+      "type": "fill",
+      "prompt": {
+        "es": "Completa.",
+        "en": "Complete."
+      },
+      "options": [
+        {
+          "id": "he",
+          "label": "He"
+        },
+        {
+          "id": "it",
+          "label": "It"
+        },
+        {
+          "id": "we",
+          "label": "We"
+        }
+      ],
+      "answer": "he",
+      "sentence": "Tom helps me. ____ is kind."
+    },
+    {
+      "id": "e18",
+      "type": "choice",
+      "prompt": {
+        "es": "En inglés el pronombre sujeto…",
+        "en": "In English the subject pronoun…"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "normalmente se dice"
+        },
+        {
+          "id": "b",
+          "label": "siempre se omite"
+        },
+        {
+          "id": "c",
+          "label": "va después del punto"
+        }
+      ],
+      "answer": "a"
+    },
+    {
+      "id": "e19",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "they",
+          "label": "They"
+        },
+        {
+          "id": "are",
+          "label": "are"
+        },
+        {
+          "id": "friends",
+          "label": "friends"
+        }
+      ],
+      "answer": [
+        "they",
+        "are",
+        "friends"
+      ]
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "Repaso del alfabeto: H se llama…",
+        "en": "Alphabet review: H is called…"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "aitch"
+        },
+        {
+          "id": "b",
+          "label": "jota"
+        },
+        {
+          "id": "c",
+          "label": "double U"
+        }
+      ],
+      "answer": "a",
+      "review": 1
+    }
+  ],
+  "readings": [
+    {
+      "id": "who-is-who",
+      "title": {
+        "es": "Quién es quién en la oficina",
+        "en": "Who is who at the office"
+      },
+      "glossary": {
+        "office": {
+          "es": "oficina",
+          "ipa": "/ˈɑː.fɪs/"
+        },
+        "desk": {
+          "es": "escritorio",
+          "ipa": "/desk/"
+        },
+        "laptop": {
+          "es": "laptop",
+          "ipa": "/ˈlæp.tɑːp/"
+        },
+        "developer": {
+          "es": "desarrollador",
+          "ipa": "/dɪˈvel.ə.pɚ/"
+        },
+        "manager": {
+          "es": "jefa, gerente",
+          "ipa": "/ˈmæn.ɪ.dʒɚ/"
+        },
+        "coffee": {
+          "es": "café",
+          "ipa": "/ˈkɑː.fi/"
+        },
+        "morning": {
+          "es": "mañana",
+          "ipa": "/ˈmɔːr.nɪŋ/"
+        },
+        "team": {
+          "es": "equipo",
+          "ipa": "/tiːm/"
+        },
+        "meeting": {
+          "es": "reunión",
+          "ipa": "/ˈmiː.tɪŋ/"
+        },
+        "window": {
+          "es": "ventana",
+          "ipa": "/ˈwɪn.doʊ/"
+        },
+        "mug": {
+          "es": "taza",
+          "ipa": "/mʌɡ/"
+        },
+        "bag": {
+          "es": "bolsa",
+          "ipa": "/bæɡ/"
+        },
+        "friend": {
+          "es": "amigo",
+          "ipa": "/frend/"
+        },
+        "friends": {
+          "es": "amigos",
+          "ipa": "/frendz/"
+        },
+        "spell": {
+          "es": "deletrear",
+          "ipa": "/spel/"
+        },
+        "letter": {
+          "es": "letra",
+          "ipa": "/ˈlet.ɚ/"
+        },
+        "name": {
+          "es": "nombre",
+          "ipa": "/neɪm/"
+        },
+        "hello": {
+          "es": "hola",
+          "ipa": "/həˈloʊ/"
+        },
+        "welcome": {
+          "es": "bienvenida",
+          "ipa": "/ˈwel.kəm/"
+        },
+        "kind": {
+          "es": "amable",
+          "ipa": "/kaɪnd/"
+        },
+        "ready": {
+          "es": "lista",
+          "ipa": "/ˈred.i/"
+        },
+        "notebook": {
+          "es": "cuaderno",
+          "ipa": "/ˈnoʊt.bʊk/"
+        },
+        "subject": {
+          "es": "sujeto",
+          "ipa": "/ˈsʌb.dʒekt/"
+        },
+        "pronoun": {
+          "es": "pronombre",
+          "ipa": "/ˈproʊ.naʊn/"
+        },
+        "question": {
+          "es": "pregunta",
+          "ipa": "/ˈkwes.tʃən/"
+        },
+        "answer": {
+          "es": "respuesta",
+          "ipa": "/ˈæn.sɚ/"
+        },
+        "negative": {
+          "es": "negativo",
+          "ipa": "/ˈneɡ.ə.tɪv/"
+        },
+        "contraction": {
+          "es": "contracción",
+          "ipa": "/kənˈtræk.ʃən/"
+        },
+        "kitchen": {
+          "es": "cocina",
+          "ipa": "/ˈkɪtʃ.ən/"
+        },
+        "email": {
+          "es": "correo",
+          "ipa": "/ˈiː.meɪl/"
+        },
+        "password": {
+          "es": "contraseña",
+          "ipa": "/ˈpæs.wɝːd/"
+        },
+        "busy": {
+          "es": "ocupada",
+          "ipa": "/ˈbɪz.i/"
+        },
+        "tired": {
+          "es": "cansada",
+          "ipa": "/taɪrd/"
+        },
+        "tomorrow": {
+          "es": "mañana (el día siguiente)",
+          "ipa": "/təˈmɑː.roʊ/"
+        },
+        "evening": {
+          "es": "tarde-noche",
+          "ipa": "/ˈiːv.nɪŋ/"
+        },
+        "night": {
+          "es": "noche",
+          "ipa": "/naɪt/"
+        },
+        "afternoon": {
+          "es": "tarde",
+          "ipa": "/ˌæf.tɚˈnuːn/"
+        }
+      },
+      "paragraphs": [
+        {
+          "text": "I am Lina, and I am new. You are Tom, and you sit next to me.",
+          "image": "oficina",
+          "alt": "La oficina"
+        },
+        {
+          "text": "He is Tom. He is kind, and he helps me with new words."
+        },
+        {
+          "text": "She is Ana. She is the manager, and she is in a meeting now.",
+          "image": "tom",
+          "alt": "Tom"
+        },
+        {
+          "text": "It is my laptop. It is open on the desk, next to a pink mug.",
+          "image": "laptop-cafe",
+          "alt": "Laptop"
+        },
+        {
+          "text": "We are developers. We are in the office, and we have a meeting today."
+        },
+        {
+          "text": "You are my team. You are early, and you say good morning."
+        },
+        {
+          "text": "They are Sam and Mia. They are friends, and they are in the kitchen.",
+          "image": "amigos",
+          "alt": "Amigos"
+        },
+        {
+          "text": "The two mugs are on the table. They are pink, and they are hot."
+        },
+        {
+          "text": "I write an email. He reads the note. She spells her name: A, N, A."
+        },
+        {
+          "text": "We are happy. It is a good office, and they are my team."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Los pronombres en el equipo",
+      "en": "Pronouns on the team"
+    },
+    "tracks": [
+      {
+        "id": "i-you",
+        "title": {
+          "es": "I y you",
+          "en": "I and you"
+        },
+        "sentences": [
+          "In the morning meeting, Tom writes two small words on the board, I and you, and he underlines them.",
+          "He says these words are subject pronouns, and the subject is the person who does the action.",
+          "I means the person who is speaking, so Lina uses I when she talks about herself.",
+          "You means the person she is talking to, so she uses you when she looks at Tom.",
+          "Lina says, I am at my desk, and you are at your desk, and Tom nods at the sentence.",
+          "The word I is always a capital letter in English, even in the middle of a sentence.",
+          "You do not say i am happy with a small i, and Tom circles that common mistake.",
+          "You is special, because it can mean one person or many people, and the word does not change.",
+          "Lina says, You are kind, Tom, and then she looks at the team and says, You are early today.",
+          "The same pronoun you works for Tom alone and for Tom, Ana, and Mia together.",
+          "Tom asks, Who is the subject in the sentence I open my laptop, and Lina says, The subject is I.",
+          "Then he asks, Who is the subject in You spell your name, and she says, The subject is you.",
+          "They practice with office actions: I write an email, you read the email, I hold the mug, you hold the key.",
+          "Ana listens and says, I am the manager, and you are the new developers on this team.",
+          "Lina repeats, I am new, and you are my teammate, and she points gently so the subject is clear.",
+          "Tom says the subject usually comes first, before the verb, so people hear who the sentence is about.",
+          "I comes before am, and you comes before are, but today the lesson is the pronoun, not the whole verb.",
+          "They make a two-column card: I is yo, and you is tú or usted or ustedes.",
+          "Lina writes five sentences about her morning, and every sentence starts with I or with you.",
+          "I have a pink mug, I sit near the window, you sit next to me, you help me spell.",
+          "Tom reads them aloud and asks her to tap the subject each time before she continues.",
+          "At the end, Lina can choose I or you without stopping, and the meeting feels simple and clear."
+        ],
+        "questions": [
+          {
+            "id": "a1",
+            "type": "choice",
+            "prompt": {
+              "es": "I significa…",
+              "en": "I means…"
+            },
+            "options": [
+              {
+                "id": "me",
+                "label": "la persona que habla"
+              },
+              {
+                "id": "you",
+                "label": "la persona que escucha"
+              },
+              {
+                "id": "they",
+                "label": "otras personas"
+              }
+            ],
+            "answer": "me"
+          },
+          {
+            "id": "a2",
+            "type": "choice",
+            "prompt": {
+              "es": "You puede ser…",
+              "en": "You can be…"
+            },
+            "options": [
+              {
+                "id": "both",
+                "label": "una persona o varias"
+              },
+              {
+                "id": "only",
+                "label": "solo una mujer"
+              },
+              {
+                "id": "never",
+                "label": "solo cosas"
+              }
+            ],
+            "answer": "both"
+          },
+          {
+            "id": "a3",
+            "type": "choice",
+            "prompt": {
+              "es": "La I siempre va…",
+              "en": "The word I is always…"
+            },
+            "options": [
+              {
+                "id": "cap",
+                "label": "en mayúscula"
+              },
+              {
+                "id": "small",
+                "label": "en minúscula"
+              },
+              {
+                "id": "end",
+                "label": "al final"
+              }
+            ],
+            "answer": "cap"
+          },
+          {
+            "id": "a4",
+            "type": "choice",
+            "prompt": {
+              "es": "El sujeto suele ir…",
+              "en": "The subject usually comes…"
+            },
+            "options": [
+              {
+                "id": "first",
+                "label": "antes del verbo"
+              },
+              {
+                "id": "last",
+                "label": "después del verbo"
+              },
+              {
+                "id": "never",
+                "label": "no se dice"
+              }
+            ],
+            "answer": "first"
+          }
+        ]
+      },
+      {
+        "id": "he-she-it",
+        "title": {
+          "es": "He, she, it",
+          "en": "He, she, it"
+        },
+        "sentences": [
+          "After the break, the board gets three new pronouns: he, she, and it, next to the photos of the team.",
+          "Tom points to himself and says, I am Tom, but when Lina talks about him, she says he.",
+          "Lina says, He is Tom, he sits next to me, and he helps me with new English words.",
+          "He is for one man or one boy, and she is for one woman or one girl.",
+          "Lina looks at Ana and says, She is Ana, she is the manager, and she is in a meeting now.",
+          "She looks at Mia and says, She is Mia, she is a developer, and she is in the kitchen.",
+          "Tom says, Do not use he for Ana, and do not use she for Tom, because the pronoun follows the person.",
+          "It is for one thing, one place, or one animal when we do not use he or she.",
+          "Lina touches her laptop and says, It is my laptop, it is new, and it is on the desk.",
+          "She points to the office and says, It is a bright office, and it has many green plants.",
+          "The pink mug is it, the email is it, and the meeting room is it, because they are things.",
+          "Tom holds his bag and says, It is my bag, and then he puts the bag next to the desk.",
+          "Lina makes a little table in her notebook: he is él, she is ella, and it is eso or esa cosa.",
+          "She writes, He spells his name, she writes the email, and it is a short password.",
+          "Tom asks, What pronoun is right for the window, and Lina says, It, because a window is a thing.",
+          "What pronoun is right for Ana, and Lina says, She, because Ana is one woman.",
+          "What pronoun is right for Tom, and Lina says, He, because Tom is one man.",
+          "They do not use it for Tom or Ana, because it is not polite for people.",
+          "Sam walks in, and Lina practices live: He is Sam, she is Mia, and it is Sam's notebook.",
+          "The sentences stay short, the subject comes first, and everybody can hear who or what the sentence is about.",
+          "Lina reads the table again, closes the notebook, and says he, she, and it now feel like friends."
+        ],
+        "questions": [
+          {
+            "id": "b1",
+            "type": "choice",
+            "prompt": {
+              "es": "Para Tom, Lina dice…",
+              "en": "For Tom, Lina says…"
+            },
+            "options": [
+              {
+                "id": "he",
+                "label": "he"
+              },
+              {
+                "id": "she",
+                "label": "she"
+              },
+              {
+                "id": "it",
+                "label": "it"
+              }
+            ],
+            "answer": "he"
+          },
+          {
+            "id": "b2",
+            "type": "choice",
+            "prompt": {
+              "es": "Para Ana, el pronombre es…",
+              "en": "For Ana, the pronoun is…"
+            },
+            "options": [
+              {
+                "id": "she",
+                "label": "she"
+              },
+              {
+                "id": "he",
+                "label": "he"
+              },
+              {
+                "id": "it",
+                "label": "it"
+              }
+            ],
+            "answer": "she"
+          },
+          {
+            "id": "b3",
+            "type": "choice",
+            "prompt": {
+              "es": "Para la laptop, Lina dice…",
+              "en": "For the laptop, Lina says…"
+            },
+            "options": [
+              {
+                "id": "it",
+                "label": "it"
+              },
+              {
+                "id": "he",
+                "label": "he"
+              },
+              {
+                "id": "they",
+                "label": "they"
+              }
+            ],
+            "answer": "it"
+          },
+          {
+            "id": "b4",
+            "type": "choice",
+            "prompt": {
+              "es": "It no se usa para…",
+              "en": "It is not polite for…"
+            },
+            "options": [
+              {
+                "id": "people",
+                "label": "las personas"
+              },
+              {
+                "id": "things",
+                "label": "las cosas"
+              },
+              {
+                "id": "rooms",
+                "label": "los lugares"
+              }
+            ],
+            "answer": "people"
+          }
+        ]
+      },
+      {
+        "id": "we-they",
+        "title": {
+          "es": "We, you, they",
+          "en": "We, you, they"
+        },
+        "sentences": [
+          "In the afternoon, Tom adds the plural pronouns, we, you, and they, because the team often speaks as a group.",
+          "We means I and other people together, so Lina says we when she includes herself with Tom or Ana.",
+          "Lina says, We are developers, we sit in this office, and we have a meeting on Wednesday.",
+          "You still means the people she is talking to, one person or many, and the form does not change.",
+          "She says to Sam and Mia, You are my friends at work, and you sit near the kitchen.",
+          "They means other people, not including I and not including you, when the group has more than one person.",
+          "Lina points to Sam and Mia across the room and says, They are developers, and they are talking now.",
+          "They is also for plural things, so they can be people or objects in the same grammar pattern.",
+          "Lina looks at the two laptops and says, They are new, they are open, and they are on the desks.",
+          "Tom writes a map: I becomes we, he or she becomes they, and it becomes they when there are many things.",
+          "One mug is it, but two mugs are they, and Lina moves the mugs together to see the change.",
+          "One manager is she, but Ana and Mia together are they, because the subject is now plural.",
+          "Tom asks the team to start every example with the pronoun, so the subject is never missing.",
+          "We write emails, you read the cards, they spell their names, and the pattern is easy to hear.",
+          "Lina says a longer line: I am new, you are kind, he is Tom, she is Ana, and they are the team.",
+          "We are happy, she adds, and it is a good office for a first week.",
+          "Tom says you must not drop the subject in English, because the verb does not show the person clearly.",
+          "In Spanish you can say estoy bien with no pronoun, but in English you need I am fine.",
+          "Lina rewrites three old sentences and puts I, we, or they at the start of each one.",
+          "The team repeats them together, and the pronouns sound like a short song around the desks.",
+          "At the end, Lina can point to any person or thing and choose I, you, he, she, it, we, or they.",
+          "She sticks the pronoun map next to her spelling list, and both papers help her speak at work."
+        ],
+        "questions": [
+          {
+            "id": "c1",
+            "type": "choice",
+            "prompt": {
+              "es": "We incluye…",
+              "en": "We includes…"
+            },
+            "options": [
+              {
+                "id": "me",
+                "label": "a quien habla y a otros"
+              },
+              {
+                "id": "only",
+                "label": "solo a quien escucha"
+              },
+              {
+                "id": "things",
+                "label": "solo cosas"
+              }
+            ],
+            "answer": "me"
+          },
+          {
+            "id": "c2",
+            "type": "choice",
+            "prompt": {
+              "es": "Sam y Mia, vistos desde lejos, son…",
+              "en": "Sam and Mia, seen from across the room, are…"
+            },
+            "options": [
+              {
+                "id": "they",
+                "label": "they"
+              },
+              {
+                "id": "we",
+                "label": "we"
+              },
+              {
+                "id": "it",
+                "label": "it"
+              }
+            ],
+            "answer": "they"
+          },
+          {
+            "id": "c3",
+            "type": "choice",
+            "prompt": {
+              "es": "Dos laptops son…",
+              "en": "Two laptops are…"
+            },
+            "options": [
+              {
+                "id": "they",
+                "label": "they"
+              },
+              {
+                "id": "it",
+                "label": "it"
+              },
+              {
+                "id": "he",
+                "label": "he"
+              }
+            ],
+            "answer": "they"
+          },
+          {
+            "id": "c4",
+            "type": "choice",
+            "prompt": {
+              "es": "En inglés el sujeto…",
+              "en": "In English the subject…"
+            },
+            "options": [
+              {
+                "id": "need",
+                "label": "hace falta"
+              },
+              {
+                "id": "drop",
+                "label": "se omite como en español"
+              },
+              {
+                "id": "end",
+                "label": "va al final"
+              }
+            ],
+            "answer": "need"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre tu equipo o tu familia. Usa I, you, he, she, it, we y they al menos una vez. Di quién es cada persona.",
+      "en": "Write 2 or 3 paragraphs about your team or your family. Use I, you, he, she, it, we and they at least once. Say who each person is."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "Empieza con I am… Luego He is… / She is… / They are…",
+      "en": "Start with I am… Then He is… / She is… / They are…"
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Hoy eliges el pronombre sujeto correcto.",
+      "en": "Today you choose the right subject pronoun."
+    },
+    "prompts": [
+      {
+        "say": "Say three sentences about you. Start with I.",
+        "tip": {
+          "es": "I am…",
+          "en": "I am…"
+        },
+        "keywords": [
+          "i"
+        ]
+      },
+      {
+        "say": "Talk to me. Start with You.",
+        "tip": {
+          "es": "You are…",
+          "en": "You are…"
+        },
+        "keywords": [
+          "you"
+        ]
+      },
+      {
+        "say": "Describe a man you know. Use he.",
+        "tip": {
+          "es": "He is…",
+          "en": "He is…"
+        },
+        "keywords": [
+          "he"
+        ]
+      },
+      {
+        "say": "Describe a woman you know. Use she.",
+        "tip": {
+          "es": "She is…",
+          "en": "She is…"
+        },
+        "keywords": [
+          "she"
+        ]
+      },
+      {
+        "say": "Describe an object on your desk. Use it.",
+        "tip": {
+          "es": "It is…",
+          "en": "It is…"
+        },
+        "keywords": [
+          "it"
+        ]
+      },
+      {
+        "say": "Talk about you and other people. Use we.",
+        "tip": {
+          "es": "We are…",
+          "en": "We are…"
+        },
+        "keywords": [
+          "we"
+        ]
+      },
+      {
+        "say": "Talk about two other people. Use they.",
+        "tip": {
+          "es": "They are…",
+          "en": "They are…"
+        },
+        "keywords": [
+          "they"
+        ]
+      },
+      {
+        "say": "Say hello and your name, then one sentence with I.",
+        "tip": {
+          "es": "Repasa el tema 2.",
+          "en": "Review topic 2."
+        },
+        "keywords": [
+          "hello",
+          "i"
+        ]
+      }
+    ]
+  }
+}

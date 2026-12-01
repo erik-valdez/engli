@@ -4,295 +4,1714 @@
   "grammar": [
     {
       "id": "letter-names",
-      "title": { "es": "Los nombres de las letras", "en": "Letter names" },
-      "lead": { "es": "Toca una letra y escucha su nombre en inglés. El nombre no suena como en español.", "en": "Tap a letter and hear its English name. The name does not sound like Spanish." },
-      "lina": { "es": "La letra **A** se llama /eɪ/, como la palabra *day*.", "en": "The letter **A** is named /eɪ/, like the word *day*." },
+      "title": {
+        "es": "Los nombres de las letras",
+        "en": "Letter names"
+      },
+      "lead": {
+        "es": "Toca una letra y escucha su nombre en inglés. El nombre no suena como en español.",
+        "en": "Tap a letter and hear its English name. The name does not sound like Spanish."
+      },
+      "lina": {
+        "es": "La letra **A** se llama /eɪ/, como la palabra *day*.",
+        "en": "The letter **A** is named /eɪ/, like the word *day*."
+      },
       "interactive": {
         "type": "letters",
         "letters": [
-          { "letter": "A", "name": "/eɪ/", "word": "apple", "es": "manzana" },
-          { "letter": "B", "name": "/biː/", "word": "bag", "es": "bolsa" },
-          { "letter": "C", "name": "/siː/", "word": "cat", "es": "gato" },
-          { "letter": "D", "name": "/diː/", "word": "desk", "es": "escritorio" },
-          { "letter": "E", "name": "/iː/", "word": "email", "es": "correo" },
-          { "letter": "F", "name": "/ef/", "word": "file", "es": "archivo" },
-          { "letter": "G", "name": "/dʒiː/", "word": "green", "es": "verde" },
-          { "letter": "H", "name": "/eɪtʃ/", "word": "hello", "es": "hola" },
-          { "letter": "I", "name": "/aɪ/", "word": "idea", "es": "idea" },
-          { "letter": "J", "name": "/dʒeɪ/", "word": "job", "es": "trabajo" },
-          { "letter": "K", "name": "/keɪ/", "word": "key", "es": "llave" },
-          { "letter": "L", "name": "/el/", "word": "laptop", "es": "laptop" },
-          { "letter": "M", "name": "/em/", "word": "mug", "es": "taza" },
-          { "letter": "N", "name": "/en/", "word": "name", "es": "nombre" },
-          { "letter": "O", "name": "/oʊ/", "word": "office", "es": "oficina" },
-          { "letter": "P", "name": "/piː/", "word": "pen", "es": "pluma" },
-          { "letter": "Q", "name": "/kjuː/", "word": "question", "es": "pregunta" },
-          { "letter": "R", "name": "/ɑːr/", "word": "red", "es": "rojo" },
-          { "letter": "S", "name": "/es/", "word": "sun", "es": "sol" },
-          { "letter": "T", "name": "/tiː/", "word": "tea", "es": "té" },
-          { "letter": "U", "name": "/juː/", "word": "user", "es": "usuario" },
-          { "letter": "V", "name": "/viː/", "word": "video", "es": "video" },
-          { "letter": "W", "name": "double U", "word": "week", "es": "semana" },
-          { "letter": "X", "name": "/eks/", "word": "box", "es": "caja" },
-          { "letter": "Y", "name": "/waɪ/", "word": "yes", "es": "sí" },
-          { "letter": "Z", "name": "/ziː/", "word": "zip", "es": "cierre" }
+          {
+            "letter": "A",
+            "name": "/eɪ/",
+            "word": "apple",
+            "es": "manzana"
+          },
+          {
+            "letter": "B",
+            "name": "/biː/",
+            "word": "bag",
+            "es": "bolsa"
+          },
+          {
+            "letter": "C",
+            "name": "/siː/",
+            "word": "cat",
+            "es": "gato"
+          },
+          {
+            "letter": "D",
+            "name": "/diː/",
+            "word": "desk",
+            "es": "escritorio"
+          },
+          {
+            "letter": "E",
+            "name": "/iː/",
+            "word": "email",
+            "es": "correo"
+          },
+          {
+            "letter": "F",
+            "name": "/ef/",
+            "word": "file",
+            "es": "archivo"
+          },
+          {
+            "letter": "G",
+            "name": "/dʒiː/",
+            "word": "green",
+            "es": "verde"
+          },
+          {
+            "letter": "H",
+            "name": "/eɪtʃ/",
+            "word": "hello",
+            "es": "hola"
+          },
+          {
+            "letter": "I",
+            "name": "/aɪ/",
+            "word": "idea",
+            "es": "idea"
+          },
+          {
+            "letter": "J",
+            "name": "/dʒeɪ/",
+            "word": "job",
+            "es": "trabajo"
+          },
+          {
+            "letter": "K",
+            "name": "/keɪ/",
+            "word": "key",
+            "es": "llave"
+          },
+          {
+            "letter": "L",
+            "name": "/el/",
+            "word": "laptop",
+            "es": "laptop"
+          },
+          {
+            "letter": "M",
+            "name": "/em/",
+            "word": "mug",
+            "es": "taza"
+          },
+          {
+            "letter": "N",
+            "name": "/en/",
+            "word": "name",
+            "es": "nombre"
+          },
+          {
+            "letter": "O",
+            "name": "/oʊ/",
+            "word": "office",
+            "es": "oficina"
+          },
+          {
+            "letter": "P",
+            "name": "/piː/",
+            "word": "pen",
+            "es": "pluma"
+          },
+          {
+            "letter": "Q",
+            "name": "/kjuː/",
+            "word": "question",
+            "es": "pregunta"
+          },
+          {
+            "letter": "R",
+            "name": "/ɑːr/",
+            "word": "red",
+            "es": "rojo"
+          },
+          {
+            "letter": "S",
+            "name": "/es/",
+            "word": "sun",
+            "es": "sol"
+          },
+          {
+            "letter": "T",
+            "name": "/tiː/",
+            "word": "tea",
+            "es": "té"
+          },
+          {
+            "letter": "U",
+            "name": "/juː/",
+            "word": "user",
+            "es": "usuario"
+          },
+          {
+            "letter": "V",
+            "name": "/viː/",
+            "word": "video",
+            "es": "video"
+          },
+          {
+            "letter": "W",
+            "name": "double U",
+            "word": "week",
+            "es": "semana"
+          },
+          {
+            "letter": "X",
+            "name": "/eks/",
+            "word": "box",
+            "es": "caja"
+          },
+          {
+            "letter": "Y",
+            "name": "/waɪ/",
+            "word": "yes",
+            "es": "sí"
+          },
+          {
+            "letter": "Z",
+            "name": "/ziː/",
+            "word": "zip",
+            "es": "cierre"
+          }
         ]
       },
       "examples": [
-        { "image": "laptop-cafe", "alt": "Laptop", "before": "L is for laptop.", "verb": "", "after": "", "es": "L es de laptop." }
+        {
+          "image": "laptop-cafe",
+          "alt": "Laptop",
+          "before": "L is for laptop.",
+          "verb": "",
+          "after": "",
+          "es": "L es de laptop."
+        }
       ],
       "rule": {
-        "text": { "es": "Cada letra tiene un **nombre**. Ese nombre sirve para deletrear. No es lo mismo que el sonido dentro de una palabra.", "en": "Each letter has a **name**. We use that name to spell. It is not the same as the sound inside a word." },
+        "text": {
+          "es": "Cada letra tiene un **nombre**. Ese nombre sirve para deletrear. No es lo mismo que el sonido dentro de una palabra.",
+          "en": "Each letter has a **name**. We use that name to spell. It is not the same as the sound inside a word."
+        },
         "table": [
-          { "left": "A", "right": "/eɪ/", "klass": "am" },
-          { "left": "E", "right": "/iː/", "klass": "is" },
-          { "left": "I", "right": "/aɪ/", "klass": "are" }
+          {
+            "left": "A",
+            "right": "/eɪ/",
+            "klass": "am"
+          },
+          {
+            "left": "E",
+            "right": "/iː/",
+            "klass": "is"
+          },
+          {
+            "left": "I",
+            "right": "/aɪ/",
+            "klass": "are"
+          }
         ],
-        "tip": { "es": "A rima con day, E rima con me, I rima con hi.", "en": "A rhymes with day, E rhymes with me, I rhymes with hi." },
+        "tip": {
+          "es": "A rima con day, E rima con me, I rima con hi.",
+          "en": "A rhymes with day, E rhymes with me, I rhymes with hi."
+        },
         "bad": "La A se dice «a» como en casa.",
         "ok": "La A se dice /eɪ/, como en day."
       },
       "quiz": {
         "type": "choice",
-        "prompt": { "es": "¿Cuál es el nombre de la letra A?", "en": "What is the name of the letter A?" },
+        "prompt": {
+          "es": "¿Cuál es el nombre de la letra A?",
+          "en": "What is the name of the letter A?"
+        },
         "sentence": "A = ____",
         "options": [
-          { "id": "a", "label": "/a/ (como en español)" },
-          { "id": "ei", "label": "/eɪ/ (ei)" },
-          { "id": "ae", "label": "/æ/ (a corta)" }
+          {
+            "id": "a",
+            "label": "/a/ (como en español)"
+          },
+          {
+            "id": "ei",
+            "label": "/eɪ/ (ei)"
+          },
+          {
+            "id": "ae",
+            "label": "/æ/ (a corta)"
+          }
         ],
         "answer": "ei"
       }
     },
     {
       "id": "vowels",
-      "title": { "es": "Las vocales", "en": "The vowels" },
+      "title": {
+        "es": "Las vocales",
+        "en": "The vowels"
+      },
       "highlight": "A E I O U",
-      "lead": { "es": "En inglés hay cinco vocales: A, E, I, O, U. A veces Y también suena como vocal.", "en": "English has five vowels: A, E, I, O, U. Sometimes Y is a vowel too." },
-      "lina": { "es": "Si la letra está en **A E I O U**, es vocal.", "en": "If the letter is in **A E I O U**, it is a vowel." },
+      "lead": {
+        "es": "En inglés hay cinco vocales: A, E, I, O, U. A veces Y también suena como vocal.",
+        "en": "English has five vowels: A, E, I, O, U. Sometimes Y is a vowel too."
+      },
+      "lina": {
+        "es": "Si la letra está en **A E I O U**, es vocal.",
+        "en": "If the letter is in **A E I O U**, it is a vowel."
+      },
       "interactive": {
         "type": "letters",
         "letters": [
-          { "letter": "A", "name": "/eɪ/", "word": "cake", "es": "pastel. Aquí A dice su nombre." },
-          { "letter": "E", "name": "/iː/", "word": "me", "es": "yo (objeto). E dice su nombre." },
-          { "letter": "I", "name": "/aɪ/", "word": "hi", "es": "hola. I dice su nombre." },
-          { "letter": "O", "name": "/oʊ/", "word": "no", "es": "no. O dice su nombre." },
-          { "letter": "U", "name": "/juː/", "word": "use", "es": "usar. U dice su nombre." }
+          {
+            "letter": "A",
+            "name": "/eɪ/",
+            "word": "cake",
+            "es": "pastel. Aquí A dice su nombre."
+          },
+          {
+            "letter": "E",
+            "name": "/iː/",
+            "word": "me",
+            "es": "yo (objeto). E dice su nombre."
+          },
+          {
+            "letter": "I",
+            "name": "/aɪ/",
+            "word": "hi",
+            "es": "hola. I dice su nombre."
+          },
+          {
+            "letter": "O",
+            "name": "/oʊ/",
+            "word": "no",
+            "es": "no. O dice su nombre."
+          },
+          {
+            "letter": "U",
+            "name": "/juː/",
+            "word": "use",
+            "es": "usar. U dice su nombre."
+          }
         ]
       },
       "rule": {
-        "text": { "es": "El **nombre** de la vocal y el **sonido corto** no son iguales. Hoy aprendemos el nombre. El sonido corto (cat, bed, sit) llega poco a poco.", "en": "A vowel's **name** and its **short sound** are different. Today we learn the name. Short sounds (cat, bed, sit) come step by step." },
+        "text": {
+          "es": "El **nombre** de la vocal y el **sonido corto** no son iguales. Hoy aprendemos el nombre. El sonido corto (cat, bed, sit) llega poco a poco.",
+          "en": "A vowel's **name** and its **short sound** are different. Today we learn the name. Short sounds (cat, bed, sit) come step by step."
+        },
         "table": [
-          { "left": "A", "right": "cake /eɪ/", "klass": "am" },
-          { "left": "E", "right": "me /iː/", "klass": "is" },
-          { "left": "I O U", "right": "hi, no, use", "klass": "are" }
+          {
+            "left": "A",
+            "right": "cake /eɪ/",
+            "klass": "am"
+          },
+          {
+            "left": "E",
+            "right": "me /iː/",
+            "klass": "is"
+          },
+          {
+            "left": "I O U",
+            "right": "hi, no, use",
+            "klass": "are"
+          }
         ],
-        "tip": { "es": "Canta despacito: A, E, I, O, U.", "en": "Sing slowly: A, E, I, O, U." },
+        "tip": {
+          "es": "Canta despacito: A, E, I, O, U.",
+          "en": "Sing slowly: A, E, I, O, U."
+        },
         "bad": "E se llama «e» como en español.",
         "ok": "E se llama /iː/, como en me."
       },
       "quiz": {
         "type": "choice",
-        "prompt": { "es": "¿Cuál de estas letras es una vocal?", "en": "Which of these letters is a vowel?" },
+        "prompt": {
+          "es": "¿Cuál de estas letras es una vocal?",
+          "en": "Which of these letters is a vowel?"
+        },
         "options": [
-          { "id": "b", "label": "B" },
-          { "id": "e", "label": "E" },
-          { "id": "t", "label": "T" },
-          { "id": "m", "label": "M" }
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "t",
+            "label": "T"
+          },
+          {
+            "id": "m",
+            "label": "M"
+          }
         ],
         "answer": "e"
       }
     },
     {
       "id": "tricky",
-      "title": { "es": "Consonantes que cuestan", "en": "Tricky consonants" },
-      "lead": { "es": "Estas letras suelen confundirse si tu primera lengua es el español. Tócalas y repite.", "en": "These letters are easy to mix up if your first language is Spanish. Tap them and repeat." },
-      "lina": { "es": "**H** no es muda. Es un soplo suave, como en *hello*.", "en": "**H** is not silent. It is a soft breath, as in *hello*." },
+      "title": {
+        "es": "Consonantes que cuestan",
+        "en": "Tricky consonants"
+      },
+      "lead": {
+        "es": "Estas letras suelen confundirse si tu primera lengua es el español. Tócalas y repite.",
+        "en": "These letters are easy to mix up if your first language is Spanish. Tap them and repeat."
+      },
+      "lina": {
+        "es": "**H** no es muda. Es un soplo suave, como en *hello*.",
+        "en": "**H** is not silent. It is a soft breath, as in *hello*."
+      },
       "interactive": {
         "type": "letters",
         "letters": [
-          { "letter": "H", "name": "/eɪtʃ/", "word": "hello", "es": "hola. La H suena: un soplo." },
-          { "letter": "J", "name": "/dʒeɪ/", "word": "job", "es": "trabajo. Suena como en jeans, no como la jota." },
-          { "letter": "R", "name": "/ɑːr/", "word": "red", "es": "rojo. No se hace vibrar la lengua." },
-          { "letter": "V", "name": "/viː/", "word": "very", "es": "muy. Los dientes tocan el labio de abajo." },
-          { "letter": "W", "name": "double U", "word": "we", "es": "nosotros. Los labios se redondean." },
-          { "letter": "Y", "name": "/waɪ/", "word": "yes", "es": "sí. El nombre de la letra es why." },
-          { "letter": "Z", "name": "/ziː/", "word": "zip", "es": "En Estados Unidos la Z se llama /ziː/." }
+          {
+            "letter": "H",
+            "name": "/eɪtʃ/",
+            "word": "hello",
+            "es": "hola. La H suena: un soplo."
+          },
+          {
+            "letter": "J",
+            "name": "/dʒeɪ/",
+            "word": "job",
+            "es": "trabajo. Suena como en jeans, no como la jota."
+          },
+          {
+            "letter": "R",
+            "name": "/ɑːr/",
+            "word": "red",
+            "es": "rojo. No se hace vibrar la lengua."
+          },
+          {
+            "letter": "V",
+            "name": "/viː/",
+            "word": "very",
+            "es": "muy. Los dientes tocan el labio de abajo."
+          },
+          {
+            "letter": "W",
+            "name": "double U",
+            "word": "we",
+            "es": "nosotros. Los labios se redondean."
+          },
+          {
+            "letter": "Y",
+            "name": "/waɪ/",
+            "word": "yes",
+            "es": "sí. El nombre de la letra es why."
+          },
+          {
+            "letter": "Z",
+            "name": "/ziː/",
+            "word": "zip",
+            "es": "En Estados Unidos la Z se llama /ziː/."
+          }
         ]
       },
       "examples": [
-        { "image": "maletin", "alt": "Bolsa", "before": "B is for bag.", "verb": "", "after": "", "es": "B es de bag (bolsa)." }
+        {
+          "image": "maletin",
+          "alt": "Bolsa",
+          "before": "B is for bag.",
+          "verb": "",
+          "after": "",
+          "es": "B es de bag (bolsa)."
+        }
       ],
       "rule": {
-        "text": { "es": "No traduzcas el nombre español de la letra. **J** no es jota, **H** no es hache muda, **W** es *double U* y **R** no vibra.", "en": "Do not use the Spanish letter name. **J** is not jota, **H** is not a silent hache, **W** is double U, and **R** is not rolled." },
+        "text": {
+          "es": "No traduzcas el nombre español de la letra. **J** no es jota, **H** no es hache muda, **W** es *double U* y **R** no vibra.",
+          "en": "Do not use the Spanish letter name. **J** is not jota, **H** is not a silent hache, **W** is double U, and **R** is not rolled."
+        },
         "table": [
-          { "left": "H", "right": "/eɪtʃ/", "klass": "am" },
-          { "left": "J", "right": "/dʒeɪ/", "klass": "is" },
-          { "left": "W", "right": "double U", "klass": "are" }
+          {
+            "left": "H",
+            "right": "/eɪtʃ/",
+            "klass": "am"
+          },
+          {
+            "left": "J",
+            "right": "/dʒeɪ/",
+            "klass": "is"
+          },
+          {
+            "left": "W",
+            "right": "double U",
+            "klass": "are"
+          }
         ],
-        "tip": { "es": "Para la V, muerde suave el labio de abajo. Para la B, los dos labios se juntan.", "en": "For V, gently bite your bottom lip. For B, both lips meet." },
+        "tip": {
+          "es": "Para la V, muerde suave el labio de abajo. Para la B, los dos labios se juntan.",
+          "en": "For V, gently bite your bottom lip. For B, both lips meet."
+        },
         "bad": "Hello empieza con una H muda.",
         "ok": "Hello empieza con un soplo: /h/."
       },
       "quiz": {
         "type": "choice",
-        "prompt": { "es": "¿Cómo es la H al inicio de hello?", "en": "What is H like at the start of hello?" },
+        "prompt": {
+          "es": "¿Cómo es la H al inicio de hello?",
+          "en": "What is H like at the start of hello?"
+        },
         "options": [
-          { "id": "silent", "label": "Muda, como en español" },
-          { "id": "breath", "label": "Un soplo suave" },
-          { "id": "jota", "label": "Como la jota" }
+          {
+            "id": "silent",
+            "label": "Muda, como en español"
+          },
+          {
+            "id": "breath",
+            "label": "Un soplo suave"
+          },
+          {
+            "id": "jota",
+            "label": "Como la jota"
+          }
         ],
         "answer": "breath"
       }
     },
     {
       "id": "spelling",
-      "title": { "es": "Deletrear", "en": "Spelling" },
-      "lead": { "es": "Para decir cómo se escribe una palabra, usamos el **nombre** de cada letra.", "en": "To say how a word is written, we use each letter's **name**." },
-      "lina": { "es": "Lina se deletrea **L-I-N-A**. Tom se deletrea **T-O-M**.", "en": "Lina is spelled **L-I-N-A**. Tom is spelled **T-O-M**." },
+      "title": {
+        "es": "Deletrear",
+        "en": "Spelling"
+      },
+      "lead": {
+        "es": "Para decir cómo se escribe una palabra, usamos el **nombre** de cada letra.",
+        "en": "To say how a word is written, we use each letter's **name**."
+      },
+      "lina": {
+        "es": "Lina se deletrea **L-I-N-A**. Tom se deletrea **T-O-M**.",
+        "en": "Lina is spelled **L-I-N-A**. Tom is spelled **T-O-M**."
+      },
       "pairs": [
-        { "from": "Lina", "to": "L-I-N-A" },
-        { "from": "Tom", "to": "T-O-M" },
-        { "from": "Hi", "to": "H-I" },
-        { "from": "Cat", "to": "C-A-T" }
+        {
+          "from": "Lina",
+          "to": "L-I-N-A"
+        },
+        {
+          "from": "Tom",
+          "to": "T-O-M"
+        },
+        {
+          "from": "Hi",
+          "to": "H-I"
+        },
+        {
+          "from": "Cat",
+          "to": "C-A-T"
+        }
       ],
       "examples": [
-        { "image": "tom", "alt": "Tom", "before": "Tom is T-O-M.", "verb": "", "after": "", "es": "Tom se escribe T-O-M." }
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "Tom is T-O-M.",
+          "verb": "",
+          "after": "",
+          "es": "Tom se escribe T-O-M."
+        }
       ],
       "rule": {
-        "text": { "es": "Cuando alguien pregunta *How do you spell your name?*, responde con los nombres de las letras, despacio.", "en": "When someone asks *How do you spell your name?*, answer with the letter names, slowly." },
+        "text": {
+          "es": "Cuando alguien pregunta *How do you spell your name?*, responde con los nombres de las letras, despacio.",
+          "en": "When someone asks *How do you spell your name?*, answer with the letter names, slowly."
+        },
         "table": [
-          { "left": "Lina", "right": "L I N A", "klass": "am" },
-          { "left": "Tom", "right": "T O M", "klass": "is" }
+          {
+            "left": "Lina",
+            "right": "L I N A",
+            "klass": "am"
+          },
+          {
+            "left": "Tom",
+            "right": "T O M",
+            "klass": "is"
+          }
         ],
-        "tip": { "es": "Di una letra, pausa, la siguiente. Así te entienden.", "en": "Say one letter, pause, then the next. People will understand you." },
+        "tip": {
+          "es": "Di una letra, pausa, la siguiente. Así te entienden.",
+          "en": "Say one letter, pause, then the next. People will understand you."
+        },
         "bad": "Tom se dice te-o-eme, con nombres en español.",
         "ok": "Tom is T-O-M: /tiː/ /oʊ/ /em/."
       },
       "quiz": {
         "type": "order",
-        "prompt": { "es": "Ordena las letras para escribir TOM.", "en": "Put the letters in order to spell TOM." },
+        "prompt": {
+          "es": "Ordena las letras para escribir TOM.",
+          "en": "Put the letters in order to spell TOM."
+        },
         "options": [
-          { "id": "m", "label": "M" },
-          { "id": "t", "label": "T" },
-          { "id": "o", "label": "O" }
+          {
+            "id": "m",
+            "label": "M"
+          },
+          {
+            "id": "t",
+            "label": "T"
+          },
+          {
+            "id": "o",
+            "label": "O"
+          }
         ],
-        "answer": ["t", "o", "m"]
+        "answer": [
+          "t",
+          "o",
+          "m"
+        ]
       }
     }
   ],
   "exercises": [
-    { "id": "e1", "type": "choice", "prompt": { "es": "El nombre de la letra B es…", "en": "The name of the letter B is…" }, "options": [{ "id": "be", "label": "/be/ como en español" }, { "id": "bi", "label": "/biː/" }, { "id": "ba", "label": "/bɑː/" }], "answer": "bi" },
-    { "id": "e2", "type": "choice", "prompt": { "es": "El nombre de la letra E es…", "en": "The name of the letter E is…" }, "options": [{ "id": "e", "label": "/e/ como en elefante" }, { "id": "i", "label": "/iː/ como en me" }, { "id": "a", "label": "/eɪ/" }], "answer": "i" },
-    { "id": "e3", "type": "choice", "prompt": { "es": "El nombre de la letra I es…", "en": "The name of the letter I is…" }, "options": [{ "id": "i", "label": "/i/ como en sí" }, { "id": "ai", "label": "/aɪ/ como en hi" }, { "id": "e", "label": "/e/" }], "answer": "ai" },
-    { "id": "e4", "type": "choice", "prompt": { "es": "El nombre de la letra G es…", "en": "The name of the letter G is…" }, "options": [{ "id": "ge", "label": "ge, como en español" }, { "id": "ji", "label": "/dʒiː/" }, { "id": "ga", "label": "/ɡɑː/" }], "answer": "ji" },
-    { "id": "e5", "type": "choice", "prompt": { "es": "El nombre de la letra H es…", "en": "The name of the letter H is…" }, "options": [{ "id": "ache", "label": "hache" }, { "id": "aitch", "label": "/eɪtʃ/" }, { "id": "ha", "label": "/xa/" }], "answer": "aitch" },
-    { "id": "e6", "type": "choice", "prompt": { "es": "El nombre de la letra J es…", "en": "The name of the letter J is…" }, "options": [{ "id": "jota", "label": "jota" }, { "id": "jay", "label": "/dʒeɪ/" }, { "id": "ye", "label": "/je/" }], "answer": "jay" },
-    { "id": "e7", "type": "choice", "prompt": { "es": "¿Cómo se llama la letra W?", "en": "What is the name of W?" }, "options": [{ "id": "uve", "label": "uve doble" }, { "id": "double", "label": "double U" }, { "id": "wa", "label": "wa" }], "answer": "double" },
-    { "id": "e8", "type": "choice", "prompt": { "es": "El nombre de la letra Y es…", "en": "The name of the letter Y is…" }, "options": [{ "id": "ye", "label": "ye" }, { "id": "why", "label": "/waɪ/ (why)" }, { "id": "i", "label": "/i/" }], "answer": "why" },
-    { "id": "e9", "type": "choice", "prompt": { "es": "En inglés de Estados Unidos, la Z se llama…", "en": "In US English, Z is called…" }, "options": [{ "id": "zeta", "label": "zeta" }, { "id": "zee", "label": "/ziː/" }, { "id": "seta", "label": "seta" }], "answer": "zee" },
-    { "id": "e10", "type": "choice", "prompt": { "es": "¿Cuál es una vocal?", "en": "Which one is a vowel?" }, "options": [{ "id": "k", "label": "K" }, { "id": "u", "label": "U" }, { "id": "r", "label": "R" }, { "id": "n", "label": "N" }], "answer": "u" },
-    { "id": "e11", "type": "choice", "prompt": { "es": "¿Cuál NO es vocal?", "en": "Which one is NOT a vowel?" }, "options": [{ "id": "a", "label": "A" }, { "id": "e", "label": "E" }, { "id": "r", "label": "R" }, { "id": "u", "label": "U" }], "answer": "r" },
-    { "id": "e12", "type": "order", "prompt": { "es": "Deletrea CAT.", "en": "Spell CAT." }, "options": [{ "id": "t", "label": "T" }, { "id": "c", "label": "C" }, { "id": "a", "label": "A" }], "answer": ["c", "a", "t"] },
-    { "id": "e13", "type": "order", "prompt": { "es": "Deletrea TOM.", "en": "Spell TOM." }, "options": [{ "id": "o", "label": "O" }, { "id": "m", "label": "M" }, { "id": "t", "label": "T" }], "answer": ["t", "o", "m"] },
-    { "id": "e14", "type": "order", "prompt": { "es": "Deletrea LINA.", "en": "Spell LINA." }, "options": [{ "id": "a", "label": "A" }, { "id": "l", "label": "L" }, { "id": "i", "label": "I" }, { "id": "n", "label": "N" }], "answer": ["l", "i", "n", "a"] },
-    { "id": "e15", "type": "choice", "prompt": { "es": "En hello, la H…", "en": "In hello, H…" }, "options": [{ "id": "silent", "label": "no suena" }, { "id": "breath", "label": "es un soplo" }, { "id": "roll", "label": "vibra" }], "answer": "breath" },
-    { "id": "e16", "type": "choice", "prompt": { "es": "La R del inglés…", "en": "The English R…" }, "options": [{ "id": "roll", "label": "se vibra como en español" }, { "id": "noroll", "label": "no se vibra" }, { "id": "silent", "label": "siempre es muda" }], "answer": "noroll" },
-    { "id": "e17", "type": "choice", "prompt": { "es": "Para decir very, la V…", "en": "To say very, V…" }, "options": [{ "id": "lips", "label": "junta los dos labios, igual que B" }, { "id": "teeth", "label": "toca el labio de abajo con los dientes" }, { "id": "nose", "label": "sale por la nariz" }], "answer": "teeth" },
-    { "id": "e18", "type": "fill", "prompt": { "es": "Completa.", "en": "Complete." }, "sentence": "L is for ____.", "options": [{ "id": "laptop", "label": "laptop" }, { "id": "desk", "label": "desk" }, { "id": "sun", "label": "sun" }], "answer": "laptop" },
-    { "id": "e19", "type": "choice", "prompt": { "es": "How do you spell Tom?", "en": "How do you spell Tom?" }, "options": [{ "id": "tom", "label": "T-O-M" }, { "id": "tam", "label": "T-A-M" }, { "id": "dom", "label": "D-O-M" }], "answer": "tom" },
-    { "id": "e20", "type": "order", "prompt": { "es": "Ordena las vocales.", "en": "Order the vowels." }, "options": [{ "id": "o", "label": "O" }, { "id": "a", "label": "A" }, { "id": "u", "label": "U" }, { "id": "e", "label": "E" }, { "id": "i", "label": "I" }], "answer": ["a", "e", "i", "o", "u"] }
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": {
+        "es": "El nombre de la letra B es…",
+        "en": "The name of the letter B is…"
+      },
+      "options": [
+        {
+          "id": "be",
+          "label": "/be/ como en español"
+        },
+        {
+          "id": "bi",
+          "label": "/biː/"
+        },
+        {
+          "id": "ba",
+          "label": "/bɑː/"
+        }
+      ],
+      "answer": "bi"
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": {
+        "es": "El nombre de la letra E es…",
+        "en": "The name of the letter E is…"
+      },
+      "options": [
+        {
+          "id": "e",
+          "label": "/e/ como en elefante"
+        },
+        {
+          "id": "i",
+          "label": "/iː/ como en me"
+        },
+        {
+          "id": "a",
+          "label": "/eɪ/"
+        }
+      ],
+      "answer": "i"
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": {
+        "es": "El nombre de la letra I es…",
+        "en": "The name of the letter I is…"
+      },
+      "options": [
+        {
+          "id": "i",
+          "label": "/i/ como en sí"
+        },
+        {
+          "id": "ai",
+          "label": "/aɪ/ como en hi"
+        },
+        {
+          "id": "e",
+          "label": "/e/"
+        }
+      ],
+      "answer": "ai"
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": {
+        "es": "El nombre de la letra G es…",
+        "en": "The name of the letter G is…"
+      },
+      "options": [
+        {
+          "id": "ge",
+          "label": "ge, como en español"
+        },
+        {
+          "id": "ji",
+          "label": "/dʒiː/"
+        },
+        {
+          "id": "ga",
+          "label": "/ɡɑː/"
+        }
+      ],
+      "answer": "ji"
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": {
+        "es": "El nombre de la letra H es…",
+        "en": "The name of the letter H is…"
+      },
+      "options": [
+        {
+          "id": "ache",
+          "label": "hache"
+        },
+        {
+          "id": "aitch",
+          "label": "/eɪtʃ/"
+        },
+        {
+          "id": "ha",
+          "label": "/xa/"
+        }
+      ],
+      "answer": "aitch"
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": {
+        "es": "El nombre de la letra J es…",
+        "en": "The name of the letter J is…"
+      },
+      "options": [
+        {
+          "id": "jota",
+          "label": "jota"
+        },
+        {
+          "id": "jay",
+          "label": "/dʒeɪ/"
+        },
+        {
+          "id": "ye",
+          "label": "/je/"
+        }
+      ],
+      "answer": "jay"
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cómo se llama la letra W?",
+        "en": "What is the name of W?"
+      },
+      "options": [
+        {
+          "id": "uve",
+          "label": "uve doble"
+        },
+        {
+          "id": "double",
+          "label": "double U"
+        },
+        {
+          "id": "wa",
+          "label": "wa"
+        }
+      ],
+      "answer": "double"
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": {
+        "es": "El nombre de la letra Y es…",
+        "en": "The name of the letter Y is…"
+      },
+      "options": [
+        {
+          "id": "ye",
+          "label": "ye"
+        },
+        {
+          "id": "why",
+          "label": "/waɪ/ (why)"
+        },
+        {
+          "id": "i",
+          "label": "/i/"
+        }
+      ],
+      "answer": "why"
+    },
+    {
+      "id": "e9",
+      "type": "choice",
+      "prompt": {
+        "es": "En inglés de Estados Unidos, la Z se llama…",
+        "en": "In US English, Z is called…"
+      },
+      "options": [
+        {
+          "id": "zeta",
+          "label": "zeta"
+        },
+        {
+          "id": "zee",
+          "label": "/ziː/"
+        },
+        {
+          "id": "seta",
+          "label": "seta"
+        }
+      ],
+      "answer": "zee"
+    },
+    {
+      "id": "e10",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es una vocal?",
+        "en": "Which one is a vowel?"
+      },
+      "options": [
+        {
+          "id": "k",
+          "label": "K"
+        },
+        {
+          "id": "u",
+          "label": "U"
+        },
+        {
+          "id": "r",
+          "label": "R"
+        },
+        {
+          "id": "n",
+          "label": "N"
+        }
+      ],
+      "answer": "u"
+    },
+    {
+      "id": "e11",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál NO es vocal?",
+        "en": "Which one is NOT a vowel?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "A"
+        },
+        {
+          "id": "e",
+          "label": "E"
+        },
+        {
+          "id": "r",
+          "label": "R"
+        },
+        {
+          "id": "u",
+          "label": "U"
+        }
+      ],
+      "answer": "r"
+    },
+    {
+      "id": "e12",
+      "type": "order",
+      "prompt": {
+        "es": "Deletrea CAT.",
+        "en": "Spell CAT."
+      },
+      "options": [
+        {
+          "id": "t",
+          "label": "T"
+        },
+        {
+          "id": "c",
+          "label": "C"
+        },
+        {
+          "id": "a",
+          "label": "A"
+        }
+      ],
+      "answer": [
+        "c",
+        "a",
+        "t"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "order",
+      "prompt": {
+        "es": "Deletrea TOM.",
+        "en": "Spell TOM."
+      },
+      "options": [
+        {
+          "id": "o",
+          "label": "O"
+        },
+        {
+          "id": "m",
+          "label": "M"
+        },
+        {
+          "id": "t",
+          "label": "T"
+        }
+      ],
+      "answer": [
+        "t",
+        "o",
+        "m"
+      ]
+    },
+    {
+      "id": "e14",
+      "type": "order",
+      "prompt": {
+        "es": "Deletrea LINA.",
+        "en": "Spell LINA."
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "A"
+        },
+        {
+          "id": "l",
+          "label": "L"
+        },
+        {
+          "id": "i",
+          "label": "I"
+        },
+        {
+          "id": "n",
+          "label": "N"
+        }
+      ],
+      "answer": [
+        "l",
+        "i",
+        "n",
+        "a"
+      ]
+    },
+    {
+      "id": "e15",
+      "type": "choice",
+      "prompt": {
+        "es": "En hello, la H…",
+        "en": "In hello, H…"
+      },
+      "options": [
+        {
+          "id": "silent",
+          "label": "no suena"
+        },
+        {
+          "id": "breath",
+          "label": "es un soplo"
+        },
+        {
+          "id": "roll",
+          "label": "vibra"
+        }
+      ],
+      "answer": "breath"
+    },
+    {
+      "id": "e16",
+      "type": "choice",
+      "prompt": {
+        "es": "La R del inglés…",
+        "en": "The English R…"
+      },
+      "options": [
+        {
+          "id": "roll",
+          "label": "se vibra como en español"
+        },
+        {
+          "id": "noroll",
+          "label": "no se vibra"
+        },
+        {
+          "id": "silent",
+          "label": "siempre es muda"
+        }
+      ],
+      "answer": "noroll"
+    },
+    {
+      "id": "e17",
+      "type": "choice",
+      "prompt": {
+        "es": "Para decir very, la V…",
+        "en": "To say very, V…"
+      },
+      "options": [
+        {
+          "id": "lips",
+          "label": "junta los dos labios, igual que B"
+        },
+        {
+          "id": "teeth",
+          "label": "toca el labio de abajo con los dientes"
+        },
+        {
+          "id": "nose",
+          "label": "sale por la nariz"
+        }
+      ],
+      "answer": "teeth"
+    },
+    {
+      "id": "e18",
+      "type": "fill",
+      "prompt": {
+        "es": "Completa.",
+        "en": "Complete."
+      },
+      "sentence": "L is for ____.",
+      "options": [
+        {
+          "id": "laptop",
+          "label": "laptop"
+        },
+        {
+          "id": "desk",
+          "label": "desk"
+        },
+        {
+          "id": "sun",
+          "label": "sun"
+        }
+      ],
+      "answer": "laptop"
+    },
+    {
+      "id": "e19",
+      "type": "choice",
+      "prompt": {
+        "es": "How do you spell Tom?",
+        "en": "How do you spell Tom?"
+      },
+      "options": [
+        {
+          "id": "tom",
+          "label": "T-O-M"
+        },
+        {
+          "id": "tam",
+          "label": "T-A-M"
+        },
+        {
+          "id": "dom",
+          "label": "D-O-M"
+        }
+      ],
+      "answer": "tom"
+    },
+    {
+      "id": "e20",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena las vocales.",
+        "en": "Order the vowels."
+      },
+      "options": [
+        {
+          "id": "o",
+          "label": "O"
+        },
+        {
+          "id": "a",
+          "label": "A"
+        },
+        {
+          "id": "u",
+          "label": "U"
+        },
+        {
+          "id": "e",
+          "label": "E"
+        },
+        {
+          "id": "i",
+          "label": "I"
+        }
+      ],
+      "answer": [
+        "a",
+        "e",
+        "i",
+        "o",
+        "u"
+      ]
+    }
   ],
   "readings": [
     {
       "id": "letters-on-the-desk",
-      "title": { "es": "Las letras del escritorio de Lina", "en": "The letters on Lina's desk" },
+      "title": {
+        "es": "Las letras del escritorio de Lina",
+        "en": "The letters on Lina's desk"
+      },
       "paragraphs": [
-        { "image": "laptop-cafe", "alt": "Laptop de Lina", "text": "Lina is new at the office. She has a laptop and a notebook. Today she learns the English alphabet." },
-        { "text": "Her boss smiles. How do you spell your name? Lina says, L, I, N, A. Lina." },
-        { "text": "The letter L has the name el. The letter I has the name eye. The letter N has the name en. The letter A has the name ay, like the word day." },
-        { "image": "tom", "alt": "Tom", "text": "Tom is next to her. His name is short. He spells it: T, O, M. Tom." },
-        { "text": "Lina writes the vowels on a card: A, E, I, O, U. These five letters are special. A says its name in cake. E says its name in me." },
-        { "text": "Some letters are tricky. H is not silent. H has a soft breath in hello. J sounds like the start of job, not like Spanish jota." },
-        { "image": "maletin", "alt": "Bolsa", "text": "She labels her bag, her mug, and her laptop. B is for bag. M is for mug. L is for laptop." },
-        { "text": "W is a long name: double U. Y is the name why. R is not a rolled letter. Lina listens and repeats." },
-        { "image": "amigos", "alt": "Amigos de Lina", "text": "Her friends say the alphabet in parts. A B C D. E F G. They are slow and clear. Lina is grateful." },
-        { "text": "The alphabet is her first key at work. She can spell her name. She can spell Tom. She is ready for the next lesson." }
+        {
+          "image": "laptop-cafe",
+          "alt": "Laptop de Lina",
+          "text": "Lina is new at the office. She has a laptop and a notebook. Today she learns the English alphabet."
+        },
+        {
+          "text": "Her boss smiles. How do you spell your name? Lina says, L, I, N, A. Lina."
+        },
+        {
+          "text": "The letter L has the name el. The letter I has the name eye. The letter N has the name en. The letter A has the name ay, like the word day."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "text": "Tom is next to her. His name is short. He spells it: T, O, M. Tom."
+        },
+        {
+          "text": "Lina writes the vowels on a card: A, E, I, O, U. These five letters are special. A says its name in cake. E says its name in me."
+        },
+        {
+          "text": "Some letters are tricky. H is not silent. H has a soft breath in hello. J sounds like the start of job, not like Spanish jota."
+        },
+        {
+          "image": "maletin",
+          "alt": "Bolsa",
+          "text": "She labels her bag, her mug, and her laptop. B is for bag. M is for mug. L is for laptop."
+        },
+        {
+          "text": "W is a long name: double U. Y is the name why. R is not a rolled letter. Lina listens and repeats."
+        },
+        {
+          "image": "amigos",
+          "alt": "Amigos de Lina",
+          "text": "Her friends say the alphabet in parts. A B C D. E F G. They are slow and clear. Lina is grateful."
+        },
+        {
+          "text": "The alphabet is her first key at work. She can spell her name. She can spell Tom. She is ready for the next lesson."
+        }
       ],
       "glossary": {
-        "lina": { "es": "Lina", "ipa": "/ˈliːnə/" },
-        "office": { "es": "oficina", "ipa": "/ˈɑːfɪs/" },
-        "laptop": { "es": "laptop", "ipa": "/ˈlæptɑːp/" },
-        "notebook": { "es": "cuaderno", "ipa": "/ˈnoʊtbʊk/" },
-        "learns": { "es": "aprende", "ipa": "/lɜːrnz/" },
-        "english": { "es": "inglés", "ipa": "/ˈɪŋɡlɪʃ/" },
-        "alphabet": { "es": "alfabeto", "ipa": "/ˈælfəbet/" },
-        "boss": { "es": "jefe", "ipa": "/bɔːs/" },
-        "smiles": { "es": "sonríe", "ipa": "/smaɪlz/" },
-        "spell": { "es": "deletrear", "ipa": "/spel/" },
-        "spells": { "es": "deletrea", "ipa": "/spelz/" },
-        "says": { "es": "dice", "ipa": "/sez/" },
-        "letter": { "es": "letra", "ipa": "/ˈletər/" },
-        "letters": { "es": "letras", "ipa": "/ˈletərz/" },
-        "eye": { "es": "ojo; también el nombre de la letra I", "ipa": "/aɪ/" },
-        "ay": { "es": "el sonido del nombre de la A", "ipa": "/eɪ/" },
-        "word": { "es": "palabra", "ipa": "/wɜːrd/" },
-        "tom": { "es": "Tom", "ipa": "/tɑːm/" },
-        "short": { "es": "corto", "ipa": "/ʃɔːrt/" },
-        "writes": { "es": "escribe", "ipa": "/raɪts/" },
-        "vowels": { "es": "vocales", "ipa": "/ˈvaʊəlz/" },
-        "card": { "es": "tarjeta", "ipa": "/kɑːrd/" },
-        "five": { "es": "cinco", "ipa": "/faɪv/" },
-        "special": { "es": "especiales", "ipa": "/ˈspeʃəl/" },
-        "cake": { "es": "pastel", "ipa": "/keɪk/" },
-        "tricky": { "es": "difíciles, tramposas", "ipa": "/ˈtrɪki/" },
-        "silent": { "es": "muda, sin sonido", "ipa": "/ˈsaɪlənt/" },
-        "soft": { "es": "suave", "ipa": "/sɔːft/" },
-        "breath": { "es": "soplo", "ipa": "/breθ/" },
-        "hello": { "es": "hola", "ipa": "/həˈloʊ/" },
-        "sounds": { "es": "suena", "ipa": "/saʊndz/" },
-        "start": { "es": "inicio", "ipa": "/stɑːrt/" },
-        "job": { "es": "trabajo", "ipa": "/dʒɑːb/" },
-        "spanish": { "es": "español", "ipa": "/ˈspænɪʃ/" },
-        "jota": { "es": "jota (la letra española)", "ipa": "/ˈhoʊtə/" },
-        "labels": { "es": "etiqueta", "ipa": "/ˈleɪbəlz/" },
-        "bag": { "es": "bolsa", "ipa": "/bæɡ/" },
-        "mug": { "es": "taza", "ipa": "/mʌɡ/" },
-        "long": { "es": "largo", "ipa": "/lɔːŋ/" },
-        "double": { "es": "doble", "ipa": "/ˈdʌbəl/" },
-        "why": { "es": "por qué; nombre de la Y", "ipa": "/waɪ/" },
-        "rolled": { "es": "vibrada", "ipa": "/roʊld/" },
-        "listens": { "es": "escucha", "ipa": "/ˈlɪsənz/" },
-        "repeats": { "es": "repite", "ipa": "/rɪˈpiːts/" },
-        "friends": { "es": "amigos", "ipa": "/frendz/" },
-        "parts": { "es": "partes", "ipa": "/pɑːrts/" },
-        "slow": { "es": "lentos", "ipa": "/sloʊ/" },
-        "clear": { "es": "claros", "ipa": "/klɪr/" },
-        "grateful": { "es": "agradecida", "ipa": "/ˈɡreɪtfəl/" },
-        "key": { "es": "llave; aquí, la clave", "ipa": "/kiː/" },
-        "work": { "es": "trabajo", "ipa": "/wɜːrk/" },
-        "ready": { "es": "lista", "ipa": "/ˈredi/" },
-        "lesson": { "es": "lección", "ipa": "/ˈlesən/" }
+        "lina": {
+          "es": "Lina",
+          "ipa": "/ˈliːnə/"
+        },
+        "office": {
+          "es": "oficina",
+          "ipa": "/ˈɑːfɪs/"
+        },
+        "laptop": {
+          "es": "laptop",
+          "ipa": "/ˈlæptɑːp/"
+        },
+        "notebook": {
+          "es": "cuaderno",
+          "ipa": "/ˈnoʊtbʊk/"
+        },
+        "learns": {
+          "es": "aprende",
+          "ipa": "/lɜːrnz/"
+        },
+        "english": {
+          "es": "inglés",
+          "ipa": "/ˈɪŋɡlɪʃ/"
+        },
+        "alphabet": {
+          "es": "alfabeto",
+          "ipa": "/ˈælfəbet/"
+        },
+        "boss": {
+          "es": "jefe",
+          "ipa": "/bɔːs/"
+        },
+        "smiles": {
+          "es": "sonríe",
+          "ipa": "/smaɪlz/"
+        },
+        "spell": {
+          "es": "deletrear",
+          "ipa": "/spel/"
+        },
+        "spells": {
+          "es": "deletrea",
+          "ipa": "/spelz/"
+        },
+        "says": {
+          "es": "dice",
+          "ipa": "/sez/"
+        },
+        "letter": {
+          "es": "letra",
+          "ipa": "/ˈletər/"
+        },
+        "letters": {
+          "es": "letras",
+          "ipa": "/ˈletərz/"
+        },
+        "eye": {
+          "es": "ojo; también el nombre de la letra I",
+          "ipa": "/aɪ/"
+        },
+        "ay": {
+          "es": "el sonido del nombre de la A",
+          "ipa": "/eɪ/"
+        },
+        "word": {
+          "es": "palabra",
+          "ipa": "/wɜːrd/"
+        },
+        "tom": {
+          "es": "Tom",
+          "ipa": "/tɑːm/"
+        },
+        "short": {
+          "es": "corto",
+          "ipa": "/ʃɔːrt/"
+        },
+        "writes": {
+          "es": "escribe",
+          "ipa": "/raɪts/"
+        },
+        "vowels": {
+          "es": "vocales",
+          "ipa": "/ˈvaʊəlz/"
+        },
+        "card": {
+          "es": "tarjeta",
+          "ipa": "/kɑːrd/"
+        },
+        "five": {
+          "es": "cinco",
+          "ipa": "/faɪv/"
+        },
+        "special": {
+          "es": "especiales",
+          "ipa": "/ˈspeʃəl/"
+        },
+        "cake": {
+          "es": "pastel",
+          "ipa": "/keɪk/"
+        },
+        "tricky": {
+          "es": "difíciles, tramposas",
+          "ipa": "/ˈtrɪki/"
+        },
+        "silent": {
+          "es": "muda, sin sonido",
+          "ipa": "/ˈsaɪlənt/"
+        },
+        "soft": {
+          "es": "suave",
+          "ipa": "/sɔːft/"
+        },
+        "breath": {
+          "es": "soplo",
+          "ipa": "/breθ/"
+        },
+        "hello": {
+          "es": "hola",
+          "ipa": "/həˈloʊ/"
+        },
+        "sounds": {
+          "es": "suena",
+          "ipa": "/saʊndz/"
+        },
+        "start": {
+          "es": "inicio",
+          "ipa": "/stɑːrt/"
+        },
+        "job": {
+          "es": "trabajo",
+          "ipa": "/dʒɑːb/"
+        },
+        "spanish": {
+          "es": "español",
+          "ipa": "/ˈspænɪʃ/"
+        },
+        "jota": {
+          "es": "jota (la letra española)",
+          "ipa": "/ˈhoʊtə/"
+        },
+        "labels": {
+          "es": "etiqueta",
+          "ipa": "/ˈleɪbəlz/"
+        },
+        "bag": {
+          "es": "bolsa",
+          "ipa": "/bæɡ/"
+        },
+        "mug": {
+          "es": "taza",
+          "ipa": "/mʌɡ/"
+        },
+        "long": {
+          "es": "largo",
+          "ipa": "/lɔːŋ/"
+        },
+        "double": {
+          "es": "doble",
+          "ipa": "/ˈdʌbəl/"
+        },
+        "why": {
+          "es": "por qué; nombre de la Y",
+          "ipa": "/waɪ/"
+        },
+        "rolled": {
+          "es": "vibrada",
+          "ipa": "/roʊld/"
+        },
+        "listens": {
+          "es": "escucha",
+          "ipa": "/ˈlɪsənz/"
+        },
+        "repeats": {
+          "es": "repite",
+          "ipa": "/rɪˈpiːts/"
+        },
+        "friends": {
+          "es": "amigos",
+          "ipa": "/frendz/"
+        },
+        "parts": {
+          "es": "partes",
+          "ipa": "/pɑːrts/"
+        },
+        "slow": {
+          "es": "lentos",
+          "ipa": "/sloʊ/"
+        },
+        "clear": {
+          "es": "claros",
+          "ipa": "/klɪr/"
+        },
+        "grateful": {
+          "es": "agradecida",
+          "ipa": "/ˈɡreɪtfəl/"
+        },
+        "key": {
+          "es": "llave; aquí, la clave",
+          "ipa": "/kiː/"
+        },
+        "work": {
+          "es": "trabajo",
+          "ipa": "/wɜːrk/"
+        },
+        "ready": {
+          "es": "lista",
+          "ipa": "/ˈredi/"
+        },
+        "lesson": {
+          "es": "lección",
+          "ipa": "/ˈlesən/"
+        }
       }
     }
   ],
   "listening": {
-    "title": { "es": "Deletrea con Tom", "en": "Spell with Tom" },
-    "sentences": [
-      "Lina is at her desk.",
-      "She spells her name: L, I, N, A.",
-      "Tom spells his name: T, O, M.",
-      "The letter A sounds like the word day.",
-      "The letter E sounds like the word me.",
-      "H is the letter in hello.",
-      "They say the vowels: A, E, I, O, U.",
-      "Lina is happy."
-    ],
-    "questions": [
-      { "id": "q1", "type": "choice", "prompt": { "es": "¿Cómo deletrea Lina su nombre?", "en": "How does Lina spell her name?" }, "options": [{ "id": "lina", "label": "L-I-N-A" }, { "id": "lena", "label": "L-E-N-A" }, { "id": "line", "label": "L-I-N-E" }], "answer": "lina" },
-      { "id": "q2", "type": "choice", "prompt": { "es": "¿Cuántas letras tiene Tom?", "en": "How many letters are in Tom?" }, "options": [{ "id": "3", "label": "3" }, { "id": "4", "label": "4" }, { "id": "5", "label": "5" }], "answer": "3" },
-      { "id": "q3", "type": "choice", "prompt": { "es": "La letra A suena como…", "en": "The letter A sounds like…" }, "options": [{ "id": "day", "label": "day" }, { "id": "dog", "label": "dog" }, { "id": "desk", "label": "desk" }], "answer": "day" },
-      { "id": "q4", "type": "choice", "prompt": { "es": "¿Qué letra está en hello?", "en": "Which letter is in hello?" }, "options": [{ "id": "h", "label": "H" }, { "id": "j", "label": "J" }, { "id": "w", "label": "W" }], "answer": "h" }
+    "title": {
+      "es": "El alfabeto en voz alta",
+      "en": "The alphabet out loud"
+    },
+    "tracks": [
+      {
+        "id": "spell-names",
+        "title": {
+          "es": "Deletrear los nombres",
+          "en": "Spelling the names"
+        },
+        "sentences": [
+          "Today is Monday, and Lina is at her new desk in a bright office full of plants.",
+          "Tom sits next to her with a notebook and says they must spell every name on the team list.",
+          "Lina takes a blue pen and writes her own name in big clear letters on the first page.",
+          "She says the letters slowly, L, I, N, A, and Tom repeats the English name of each letter.",
+          "The letter A sounds like the word day, and the letter I sounds like the word hi.",
+          "Lina laughs a little, because in Spanish those same letters do not have the same names.",
+          "Tom spells his own name next, and it is short and easy: T, O, M.",
+          "The letter O sounds like the word no, and the letter T sounds like the word tea.",
+          "Then they spell three office words for the new white labels on the drawers.",
+          "D is for desk, F is for file, and E is for email, Lina says with a smile.",
+          "She sings the five vowels in a soft voice: A, E, I, O, and U.",
+          "Tom nods and says the little song helps when a password has many vowels inside.",
+          "Ana, the manager, walks in from the kitchen and asks Lina to spell her email out loud.",
+          "Lina says L, I, N, A, then the small word at, then the name of the company.",
+          "The letter H in the word hello is not silent, and Tom asks her to say that letter again.",
+          "They write H, E, L, L, O on a pink card and stick the card on the kitchen door.",
+          "Lina spells the word mug, M, U, G, because her pink mug is sitting on the desk.",
+          "The letter U sounds like the word you, and the letter M sounds like the word me.",
+          "Tom spells the word key, K, E, Y, and puts a small label on the top drawer.",
+          "Lina repeats the harder letters H, J, and W, because those names still feel new in her mouth.",
+          "J sounds like the start of the word job, and W is double U, not a Spanish letter.",
+          "By the end of the list she can spell her name, Tom's name, and five useful office words.",
+          "She closes the notebook, looks at Tom, and says the alphabet is the key to her first week."
+        ],
+        "questions": [
+          {
+            "id": "a1",
+            "type": "choice",
+            "prompt": {
+              "es": "¿Qué deletrea Lina primero?",
+              "en": "What does Lina spell first?"
+            },
+            "options": [
+              {
+                "id": "name",
+                "label": "Su nombre"
+              },
+              {
+                "id": "city",
+                "label": "Su ciudad"
+              },
+              {
+                "id": "password",
+                "label": "Una contraseña"
+              }
+            ],
+            "answer": "name"
+          },
+          {
+            "id": "a2",
+            "type": "choice",
+            "prompt": {
+              "es": "La letra A suena como…",
+              "en": "The letter A sounds like…"
+            },
+            "options": [
+              {
+                "id": "day",
+                "label": "day"
+              },
+              {
+                "id": "cat",
+                "label": "cat"
+              },
+              {
+                "id": "desk",
+                "label": "desk"
+              }
+            ],
+            "answer": "day"
+          },
+          {
+            "id": "a3",
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuántas letras tiene Tom?",
+              "en": "How many letters are in Tom?"
+            },
+            "options": [
+              {
+                "id": "3",
+                "label": "3"
+              },
+              {
+                "id": "4",
+                "label": "4"
+              },
+              {
+                "id": "5",
+                "label": "5"
+              }
+            ],
+            "answer": "3"
+          },
+          {
+            "id": "a4",
+            "type": "choice",
+            "prompt": {
+              "es": "¿Qué palabra pegan en la cocina?",
+              "en": "Which word do they put on the kitchen door?"
+            },
+            "options": [
+              {
+                "id": "hello",
+                "label": "hello"
+              },
+              {
+                "id": "bye",
+                "label": "bye"
+              },
+              {
+                "id": "night",
+                "label": "good night"
+              }
+            ],
+            "answer": "hello"
+          }
+        ]
+      },
+      {
+        "id": "tricky-letters",
+        "title": {
+          "es": "Letras difíciles",
+          "en": "Tricky letters"
+        },
+        "sentences": [
+          "After lunch, Tom and Lina stand by the window and practice the letters that feel tricky.",
+          "Tom says the letter H is called aitch, and you hear it at the start of hello and hi.",
+          "Lina tries the word hello three times, and the H is a soft breath, not a strong Spanish jota.",
+          "Then they practice J, which sounds like the beginning of job, juice, and jump.",
+          "Tom writes J, U, I, C, E on the board, and Lina reads the whole word juice.",
+          "The letter R in English is not a rolled Spanish erre, and Tom says red and read slowly.",
+          "Lina repeats red, read, and right, and she keeps her tongue a little farther back.",
+          "V and B are different letters, so very is not berry, and Tom asks her to hear the buzz.",
+          "She puts her fingers on her throat and feels the vibration when she says very and video.",
+          "W is called double U, and it starts the words we, week, work, and window.",
+          "Lina spells window, W, I, N, D, O, W, and laughs because the letter appears two times.",
+          "Y is called why, and it can start the word yes or end the word my.",
+          "Tom spells the word yes, Y, E, S, and Lina spells the word my, M, Y.",
+          "The letter Z in American English sounds like zee, as in zip, zero, and zoo.",
+          "They make a short list of files: hello, job, red, video, week, yes, and zip.",
+          "Each file name starts with one tricky letter, so the list is also a pronunciation game.",
+          "Ana listens from her desk and repeats the seven words once, very slowly and very clearly.",
+          "Lina writes the letters under each word and checks the vowels A, E, I, O, and U again.",
+          "Tom says the names of the letters and the sounds inside the words are not the same thing.",
+          "You use the letter name to spell, and you use the sound when you read the word aloud.",
+          "Lina says very again, and Tom says the letter V must buzz, while B in bag does not.",
+          "Lina nods, taps the list, and says she can hear H, J, R, V, W, Y, and Z now.",
+          "She is tired, but she is proud, and she puts the list next to her pink mug."
+        ],
+        "questions": [
+          {
+            "id": "b1",
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cómo se llama la letra H?",
+              "en": "What is the name of H?"
+            },
+            "options": [
+              {
+                "id": "aitch",
+                "label": "aitch"
+              },
+              {
+                "id": "jota",
+                "label": "jota"
+              },
+              {
+                "id": "ha",
+                "label": "ha"
+              }
+            ],
+            "answer": "aitch"
+          },
+          {
+            "id": "b2",
+            "type": "choice",
+            "prompt": {
+              "es": "La letra J suena como el inicio de…",
+              "en": "J sounds like the start of…"
+            },
+            "options": [
+              {
+                "id": "job",
+                "label": "job"
+              },
+              {
+                "id": "yes",
+                "label": "yes"
+              },
+              {
+                "id": "red",
+                "label": "red"
+              }
+            ],
+            "answer": "job"
+          },
+          {
+            "id": "b3",
+            "type": "choice",
+            "prompt": {
+              "es": "W se llama…",
+              "en": "W is called…"
+            },
+            "options": [
+              {
+                "id": "double",
+                "label": "double U"
+              },
+              {
+                "id": "vee",
+                "label": "vee"
+              },
+              {
+                "id": "zee",
+                "label": "zee"
+              }
+            ],
+            "answer": "double"
+          },
+          {
+            "id": "b4",
+            "type": "choice",
+            "prompt": {
+              "es": "¿Qué letra practican con zip?",
+              "en": "Which letter do they practice with zip?"
+            },
+            "options": [
+              {
+                "id": "z",
+                "label": "Z"
+              },
+              {
+                "id": "v",
+                "label": "V"
+              },
+              {
+                "id": "y",
+                "label": "Y"
+              }
+            ],
+            "answer": "z"
+          }
+        ]
+      },
+      {
+        "id": "passwords",
+        "title": {
+          "es": "Correos y contraseñas",
+          "en": "Emails and passwords"
+        },
+        "sentences": [
+          "On Wednesday morning the team has a short meeting about emails, passwords, and clear spelling.",
+          "Lina opens her laptop, and the first task is to spell her new email address for Ana.",
+          "She says every letter and every dot, and she does not skip the vowels in the middle.",
+          "A is for apple, E is for email, I is for idea, O is for office, and U is for user.",
+          "Tom writes the address on the board so the whole team can see each letter.",
+          "Then Ana asks them to spell a simple practice password made of office words and numbers.",
+          "The password starts with the word Desk, with a capital D, then the number four, then Mug.",
+          "Lina spells Desk as D, E, S, K, and she says the capital letter has the same name.",
+          "Tom reminds her that capital letters and small letters have the same names when you spell out loud.",
+          "They spell four as the word, not as the digit, so nobody hears the wrong number.",
+          "Next they spell the name of the meeting room, which is Maple, M, A, P, L, E.",
+          "The letter A in the name Maple sounds like the letter name, like the word day.",
+          "Lina compares it with the A in the word cat, which is a short sound, not the letter name.",
+          "Tom says this is why spelling still uses the alphabet names, even when the sound inside changes.",
+          "They practice ten words from the office: bag, cat, desk, email, file, hello, job, key, laptop, and mug.",
+          "For each word, one person says the letters and the other person writes them without looking.",
+          "Ana spells laptop, L, A, P, T, O, P, and Lina writes it correctly on the first try.",
+          "Then Lina spells friend, F, R, I, E, N, D, and Tom smiles because the I is clear.",
+          "At the end, each person spells their first name once more, slowly, for the team directory.",
+          "Lina spells L, I, N, A, Tom spells T, O, M, and Ana spells A, N, A.",
+          "The room is quiet for a moment, and then they say the vowels together one last time.",
+          "Lina checks the board twice, because one wrong letter can send an email to the wrong person.",
+          "Lina closes her laptop and says she can spell her world at work, one letter at a time."
+        ],
+        "questions": [
+          {
+            "id": "c1",
+            "type": "choice",
+            "prompt": {
+              "es": "¿Qué deletrea Lina para Ana?",
+              "en": "What does Lina spell for Ana?"
+            },
+            "options": [
+              {
+                "id": "email",
+                "label": "Su email"
+              },
+              {
+                "id": "city",
+                "label": "Su ciudad"
+              },
+              {
+                "id": "family",
+                "label": "Su familia"
+              }
+            ],
+            "answer": "email"
+          },
+          {
+            "id": "c2",
+            "type": "choice",
+            "prompt": {
+              "es": "La A de Maple suena como…",
+              "en": "The A in Maple sounds like…"
+            },
+            "options": [
+              {
+                "id": "day",
+                "label": "el nombre de la letra"
+              },
+              {
+                "id": "cat",
+                "label": "la a corta de cat"
+              },
+              {
+                "id": "mug",
+                "label": "la u de mug"
+              }
+            ],
+            "answer": "day"
+          },
+          {
+            "id": "c3",
+            "type": "choice",
+            "prompt": {
+              "es": "¿Qué palabra deletrea Ana?",
+              "en": "Which word does Ana spell?"
+            },
+            "options": [
+              {
+                "id": "laptop",
+                "label": "laptop"
+              },
+              {
+                "id": "friend",
+                "label": "friend"
+              },
+              {
+                "id": "window",
+                "label": "window"
+              }
+            ],
+            "answer": "laptop"
+          },
+          {
+            "id": "c4",
+            "type": "choice",
+            "prompt": {
+              "es": "Al final deletrean…",
+              "en": "At the end they spell…"
+            },
+            "options": [
+              {
+                "id": "names",
+                "label": "sus nombres"
+              },
+              {
+                "id": "numbers",
+                "label": "solo números"
+              },
+              {
+                "id": "songs",
+                "label": "una canción"
+              }
+            ],
+            "answer": "names"
+          }
+        ]
+      }
     ]
   },
   "writing": {
@@ -302,17 +1721,118 @@
     },
     "minParagraphs": 2,
     "minWords": 40,
-    "hint": { "es": "Puedes usar: My name is…, I spell it…, B is for…", "en": "You can use: My name is…, I spell it…, B is for…" }
+    "hint": {
+      "es": "Puedes usar: My name is…, I spell it…, B is for…",
+      "en": "You can use: My name is…, I spell it…, B is for…"
+    }
   },
   "speaking": {
     "minutes": 15,
-    "intro": { "es": "Lina te pide el alfabeto y tu nombre. Responde en inglés. El cronómetro de 15 minutos tiene que llegar a cero.", "en": "Lina asks for the alphabet and your name. Answer in English. The 15-minute timer must reach zero." },
+    "intro": {
+      "es": "Hoy deletreas letras y tu nombre.",
+      "en": "Today you spell letters and your name."
+    },
     "prompts": [
-      { "say": "Hi! Please say the vowels: A, E, I, O, U.", "tip": { "es": "Di las cinco vocales con su nombre en inglés.", "en": "Say the five vowels with their English names." }, "keywords": ["a", "e", "i", "o", "u"] },
-      { "say": "How do you spell your name?", "tip": { "es": "Di las letras de tu nombre, despacio.", "en": "Say the letters of your name, slowly." }, "keywords": ["my", "name"] },
-      { "say": "How do you spell the word cat?", "tip": { "es": "C, A, T.", "en": "C, A, T." }, "keywords": ["c", "a", "t"] },
-      { "say": "What is the name of the letter H?", "tip": { "es": "Se llama aitch, /eɪtʃ/.", "en": "It is called aitch, /eɪtʃ/." }, "keywords": ["h", "aitch", "age"] },
-      { "say": "Spell the name Tom for me.", "tip": { "es": "T, O, M.", "en": "T, O, M." }, "keywords": ["t", "o", "m"] }
+      {
+        "say": "Hi! Please say the vowels: A, E, I, O, U.",
+        "tip": {
+          "es": "Di las cinco vocales con su nombre en inglés.",
+          "en": "Say the five vowels with their English names."
+        },
+        "keywords": [
+          "a",
+          "e",
+          "i",
+          "o",
+          "u"
+        ]
+      },
+      {
+        "say": "How do you spell your name?",
+        "tip": {
+          "es": "Di las letras de tu nombre, despacio.",
+          "en": "Say the letters of your name, slowly."
+        },
+        "keywords": [
+          "my",
+          "name"
+        ]
+      },
+      {
+        "say": "How do you spell the word cat?",
+        "tip": {
+          "es": "C, A, T.",
+          "en": "C, A, T."
+        },
+        "keywords": [
+          "c",
+          "a",
+          "t"
+        ]
+      },
+      {
+        "say": "What is the name of the letter H?",
+        "tip": {
+          "es": "Se llama aitch, /eɪtʃ/.",
+          "en": "It is called aitch, /eɪtʃ/."
+        },
+        "keywords": [
+          "h",
+          "aitch",
+          "age"
+        ]
+      },
+      {
+        "say": "Spell the name Tom for me.",
+        "tip": {
+          "es": "T, O, M.",
+          "en": "T, O, M."
+        },
+        "keywords": [
+          "t",
+          "o",
+          "m"
+        ]
+      },
+      {
+        "say": "Spell the word hello.",
+        "tip": {
+          "es": "H, E, L, L, O.",
+          "en": "H, E, L, L, O."
+        },
+        "keywords": [
+          "h",
+          "e",
+          "l",
+          "o"
+        ]
+      },
+      {
+        "say": "Which letters are vowels?",
+        "tip": {
+          "es": "Di A, E, I, O, U.",
+          "en": "Say A, E, I, O, U."
+        },
+        "keywords": [
+          "a",
+          "e",
+          "i",
+          "o",
+          "u"
+        ]
+      },
+      {
+        "say": "Spell the word laptop.",
+        "tip": {
+          "es": "L, A, P, T, O, P.",
+          "en": "L, A, P, T, O, P."
+        },
+        "keywords": [
+          "l",
+          "a",
+          "p"
+        ]
+      }
     ]
   }
 }
