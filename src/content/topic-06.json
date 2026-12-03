@@ -1,0 +1,1849 @@
+{
+  "id": 6,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "countries",
+      "title": {
+        "es": "Países y nacionalidades",
+        "en": "Countries and nationalities"
+      },
+      "highlight": "nacionalidades",
+      "lead": {
+        "es": "El país es el lugar. La nacionalidad dice de dónde es la persona. Las dos llevan mayúscula.",
+        "en": "The country is the place. The nationality says where a person is from. Both take a capital letter."
+      },
+      "lina": {
+        "es": "México es el país. **Mexican** es la nacionalidad. No digas *She is Mexico*.",
+        "en": "Mexico is the country. **Mexican** is the nationality. Do not say *She is Mexico*."
+      },
+      "rule": {
+        "text": {
+          "es": "País + persona: **I am from Mexico. I am Mexican.** La nacionalidad va después de **am / is / are**.",
+          "en": "Country + person: **I am from Mexico. I am Mexican.** The nationality comes after **am / is / are**."
+        },
+        "table": [
+          {
+            "left": "Mexico",
+            "right": "Mexican",
+            "klass": "am"
+          },
+          {
+            "left": "Spain",
+            "right": "Spanish"
+          },
+          {
+            "left": "Canada",
+            "right": "Canadian"
+          },
+          {
+            "left": "Japan",
+            "right": "Japanese"
+          }
+        ],
+        "tip": {
+          "es": "La nacionalidad empieza con mayúscula, como un nombre.",
+          "en": "A nationality starts with a capital letter, like a name."
+        },
+        "bad": "She is Mexico.",
+        "ok": "She is Mexican."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "options": [
+          {
+            "id": "mexican",
+            "label": "Mexican"
+          },
+          {
+            "id": "mexico",
+            "label": "Mexico"
+          },
+          {
+            "id": "canada",
+            "label": "Canada"
+          }
+        ],
+        "answer": "mexican",
+        "sentence": "She is ____."
+      },
+      "pairs": [
+        {
+          "from": "Mexico",
+          "to": "Mexican"
+        },
+        {
+          "from": "Spain",
+          "to": "Spanish"
+        },
+        {
+          "from": "Canada",
+          "to": "Canadian"
+        },
+        {
+          "from": "Brazil",
+          "to": "Brazilian"
+        },
+        {
+          "from": "Japan",
+          "to": "Japanese"
+        }
+      ],
+      "formula": [
+        {
+          "text": "from"
+        },
+        {
+          "text": "Mexico",
+          "klass": "am"
+        },
+        {
+          "text": {
+            "es": "Mexican",
+            "en": "Mexican"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "before": "She is from Mexico. She is",
+          "verb": "Mexican",
+          "klass": "am",
+          "after": ".",
+          "es": "Ella es de México. Es mexicana.",
+          "image": "lina-saludo",
+          "alt": "Lina"
+        },
+        {
+          "before": "He is from Canada. He is",
+          "verb": "Canadian",
+          "klass": "am",
+          "after": ".",
+          "es": "Él es de Canadá. Es canadiense.",
+          "image": "tom",
+          "alt": "Tom"
+        }
+      ]
+    },
+    {
+      "id": "where-from",
+      "title": {
+        "es": "Where are you from?",
+        "en": "Where are you from?"
+      },
+      "highlight": "Where",
+      "lead": {
+        "es": "Para preguntar el país, el verbo **be** va antes de la persona.",
+        "en": "To ask the country, **be** comes before the person."
+      },
+      "lina": {
+        "es": "La respuesta corta es **I'm from…** o **She's from…**.",
+        "en": "The short answer is **I'm from…** or **She's from…**."
+      },
+      "rule": {
+        "text": {
+          "es": "**Where + am / is / are + persona + from?** Where are you from? Where is Ana from?",
+          "en": "**Where + am / is / are + person + from?** Where are you from? Where is Ana from?"
+        },
+        "table": [
+          {
+            "left": "Where are you from?",
+            "right": "I'm from Mexico.",
+            "klass": "am"
+          },
+          {
+            "left": "Where is he from?",
+            "right": "He's from Canada."
+          }
+        ],
+        "tip": {
+          "es": "From va al final de la pregunta.",
+          "en": "From goes at the end of the question."
+        },
+        "bad": "Where you are from?",
+        "ok": "Where are you from?"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "order",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "options": [
+          {
+            "id": "from",
+            "label": "from"
+          },
+          {
+            "id": "you",
+            "label": "you"
+          },
+          {
+            "id": "are",
+            "label": "are"
+          },
+          {
+            "id": "where",
+            "label": "Where"
+          }
+        ],
+        "answer": [
+          "where",
+          "are",
+          "you",
+          "from"
+        ]
+      },
+      "examples": [
+        {
+          "before": "Where are you from?",
+          "verb": "I'm from Mexico",
+          "klass": "am",
+          "after": ".",
+          "es": "¿De dónde eres? Soy de México.",
+          "image": "lina-explica",
+          "alt": "Lina"
+        },
+        {
+          "before": "Where is Ana from?",
+          "verb": "She's from Spain",
+          "klass": "am",
+          "after": ".",
+          "es": "¿De dónde es Ana? Es de España.",
+          "image": "amigos",
+          "alt": "Amigos"
+        }
+      ]
+    },
+    {
+      "id": "age-job",
+      "title": {
+        "es": "Edad y trabajo",
+        "en": "Age and job"
+      },
+      "highlight": "years",
+      "lead": {
+        "es": "La edad usa **am / is / are** + número + **years old**. El trabajo usa **a / an**.",
+        "en": "Age uses **am / is / are** + a number + **years old**. A job uses **a / an**."
+      },
+      "lina": {
+        "es": "En español decimos *tengo 28 años*. En inglés es **I am 28 years old**.",
+        "en": "Spanish says *tengo 28 años*. English says **I am 28 years old**."
+      },
+      "rule": {
+        "text": {
+          "es": "**How old are you?** I am 28 years old. **What is your job?** I am a developer.",
+          "en": "**How old are you?** I am 28 years old. **What is your job?** I am a developer."
+        },
+        "table": [
+          {
+            "left": "How old are you?",
+            "right": "I am 28 years old.",
+            "klass": "am"
+          },
+          {
+            "left": "What is your job?",
+            "right": "I am a developer."
+          }
+        ],
+        "tip": {
+          "es": "No digas *I have 28 years*.",
+          "en": "Do not say *I have 28 years*."
+        },
+        "bad": "I have 28 years.",
+        "ok": "I am 28 years old."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "options": [
+          {
+            "id": "are",
+            "label": "are"
+          },
+          {
+            "id": "is",
+            "label": "is"
+          },
+          {
+            "id": "am",
+            "label": "am"
+          }
+        ],
+        "answer": "are",
+        "sentence": "How old ____ you?"
+      },
+      "examples": [
+        {
+          "before": "I am",
+          "verb": "28 years old",
+          "klass": "am",
+          "after": ".",
+          "es": "Tengo 28 años.",
+          "image": "laptop-cafe",
+          "alt": "Laptop y café"
+        },
+        {
+          "before": "She is",
+          "verb": "a designer",
+          "klass": "am",
+          "after": ".",
+          "es": "Ella es diseñadora.",
+          "image": "lina-celebra",
+          "alt": "Lina"
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "title": {
+        "es": "Teléfono y correo",
+        "en": "Phone and email"
+      },
+      "highlight": "number",
+      "lead": {
+        "es": "El número de teléfono se dice cifra por cifra. En el correo, **at** es la arroba.",
+        "en": "Say a phone number one digit at a time. In an email, **at** is the @ sign."
+      },
+      "lina": {
+        "es": "My phone number is… y luego los números despacio. Para el correo: **lina at work**.",
+        "en": "My phone number is… then the digits slowly. For email: **lina at work**."
+      },
+      "rule": {
+        "text": {
+          "es": "**What is your phone number?** My phone number is 555 0142. **What is your email?** It is lina at work.",
+          "en": "**What is your phone number?** My phone number is 555 0142. **What is your email?** It is lina at work."
+        },
+        "table": [
+          {
+            "left": "phone number",
+            "right": "555 0142",
+            "klass": "am"
+          },
+          {
+            "left": "email",
+            "right": "name at work"
+          }
+        ],
+        "tip": {
+          "es": "No leas el teléfono como un solo número grande.",
+          "en": "Do not read the phone number as one big number."
+        },
+        "bad": "My email is lina in work.",
+        "ok": "My email is lina at work."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "options": [
+          {
+            "id": "at",
+            "label": "at"
+          },
+          {
+            "id": "in",
+            "label": "in"
+          },
+          {
+            "id": "on",
+            "label": "on"
+          }
+        ],
+        "answer": "at",
+        "sentence": "Her email is lina ____ work."
+      },
+      "pairs": [
+        {
+          "from": "555 0142",
+          "to": "five, five, five…"
+        },
+        {
+          "from": "@",
+          "to": "at"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Lina es de México.",
+        "en": "Lina is from Mexico."
+      },
+      "options": [
+        {
+          "id": "mexican",
+          "label": "Mexican"
+        },
+        {
+          "id": "mexico",
+          "label": "Mexico"
+        },
+        {
+          "id": "spanish",
+          "label": "Spanish"
+        }
+      ],
+      "answer": "mexican",
+      "sentence": "She is ____."
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Tom es de Canadá.",
+        "en": "Tom is from Canada."
+      },
+      "options": [
+        {
+          "id": "canadian",
+          "label": "Canadian"
+        },
+        {
+          "id": "canada",
+          "label": "Canada"
+        },
+        {
+          "id": "french",
+          "label": "French"
+        }
+      ],
+      "answer": "canadian",
+      "sentence": "He is ____."
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: to be.",
+        "en": "Review: to be."
+      },
+      "options": [
+        {
+          "id": "am",
+          "label": "am"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "are",
+          "label": "are"
+        }
+      ],
+      "answer": "am",
+      "sentence": "I ____ from Mexico.",
+      "review": 4
+    },
+    {
+      "id": "e4",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena la pregunta.",
+        "en": "Order the question."
+      },
+      "options": [
+        {
+          "id": "from",
+          "label": "from"
+        },
+        {
+          "id": "you",
+          "label": "you"
+        },
+        {
+          "id": "are",
+          "label": "are"
+        },
+        {
+          "id": "where",
+          "label": "Where"
+        }
+      ],
+      "answer": [
+        "where",
+        "are",
+        "you",
+        "from"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál frase es correcta?",
+        "en": "Which sentence is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "She is Spanish."
+        },
+        {
+          "id": "bad",
+          "label": "She is Spain."
+        },
+        {
+          "id": "the",
+          "label": "She is the Spanish."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "Pregunta la edad.",
+        "en": "Ask the age."
+      },
+      "options": [
+        {
+          "id": "are",
+          "label": "are"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "am",
+          "label": "am"
+        }
+      ],
+      "answer": "are",
+      "sentence": "How old ____ you?"
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cómo dices la edad?",
+        "en": "How do you say your age?"
+      },
+      "options": [
+        {
+          "id": "old",
+          "label": "I am 28 years old."
+        },
+        {
+          "id": "have",
+          "label": "I have 28 years."
+        },
+        {
+          "id": "amyears",
+          "label": "I am 28 years."
+        }
+      ],
+      "answer": "old"
+    },
+    {
+      "id": "e8",
+      "type": "fill",
+      "prompt": {
+        "es": "Pregunta el trabajo.",
+        "en": "Ask the job."
+      },
+      "options": [
+        {
+          "id": "job",
+          "label": "job"
+        },
+        {
+          "id": "jobs",
+          "label": "jobs"
+        },
+        {
+          "id": "country",
+          "label": "country"
+        }
+      ],
+      "answer": "job",
+      "sentence": "What is your ____?"
+    },
+    {
+      "id": "e9",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "developer",
+          "label": "developer"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        },
+        {
+          "id": "am",
+          "label": "am"
+        },
+        {
+          "id": "i",
+          "label": "I"
+        }
+      ],
+      "answer": [
+        "i",
+        "am",
+        "a",
+        "developer"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "fill",
+      "prompt": {
+        "es": "Sam es de Brasil.",
+        "en": "Sam is from Brazil."
+      },
+      "options": [
+        {
+          "id": "brazilian",
+          "label": "Brazilian"
+        },
+        {
+          "id": "brazil",
+          "label": "Brazil"
+        },
+        {
+          "id": "japan",
+          "label": "Japan"
+        }
+      ],
+      "answer": "brazilian",
+      "sentence": "He is ____."
+    },
+    {
+      "id": "e11",
+      "type": "fill",
+      "prompt": {
+        "es": "Ellas son de Japón.",
+        "en": "They are from Japan."
+      },
+      "options": [
+        {
+          "id": "japanese",
+          "label": "Japanese"
+        },
+        {
+          "id": "japan",
+          "label": "Japan"
+        },
+        {
+          "id": "mexican",
+          "label": "Mexican"
+        }
+      ],
+      "answer": "japanese",
+      "sentence": "They are ____."
+    },
+    {
+      "id": "e12",
+      "type": "choice",
+      "prompt": {
+        "es": "Es después del almuerzo. ¿Qué dices?",
+        "en": "It is after lunch. What do you say?"
+      },
+      "options": [
+        {
+          "id": "afternoon",
+          "label": "Good afternoon."
+        },
+        {
+          "id": "night",
+          "label": "Good night."
+        },
+        {
+          "id": "bye",
+          "label": "Good night, see you yesterday."
+        }
+      ],
+      "answer": "afternoon",
+      "review": 2
+    },
+    {
+      "id": "e13",
+      "type": "fill",
+      "prompt": {
+        "es": "El correo está listo.",
+        "en": "The email is ready."
+      },
+      "options": [
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "are",
+          "label": "are"
+        },
+        {
+          "id": "am",
+          "label": "am"
+        }
+      ],
+      "answer": "is",
+      "sentence": "My email ____ ready."
+    },
+    {
+      "id": "e14",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "name",
+          "label": "name"
+        },
+        {
+          "id": "your",
+          "label": "your"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "what",
+          "label": "What"
+        }
+      ],
+      "answer": [
+        "what",
+        "is",
+        "your",
+        "name"
+      ]
+    },
+    {
+      "id": "e15",
+      "type": "fill",
+      "prompt": {
+        "es": "Ana tiene familia en Francia. Ella es…",
+        "en": "Ana's friend is from France. She is…"
+      },
+      "options": [
+        {
+          "id": "french",
+          "label": "French"
+        },
+        {
+          "id": "france",
+          "label": "France"
+        },
+        {
+          "id": "italian",
+          "label": "Italian"
+        }
+      ],
+      "answer": "french",
+      "sentence": "She is ____."
+    },
+    {
+      "id": "e16",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: pronombres.",
+        "en": "Review: pronouns."
+      },
+      "options": [
+        {
+          "id": "are",
+          "label": "are"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "am",
+          "label": "am"
+        }
+      ],
+      "answer": "are",
+      "sentence": "We ____ Mexican.",
+      "review": 3
+    },
+    {
+      "id": "e17",
+      "type": "fill",
+      "prompt": {
+        "es": "Él es de Italia.",
+        "en": "He is from Italy."
+      },
+      "options": [
+        {
+          "id": "italian",
+          "label": "Italian"
+        },
+        {
+          "id": "italy",
+          "label": "Italy"
+        },
+        {
+          "id": "spanish",
+          "label": "Spanish"
+        }
+      ],
+      "answer": "italian",
+      "sentence": "He is ____."
+    },
+    {
+      "id": "e18",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: negativo.",
+        "en": "Review: negative."
+      },
+      "options": [
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "are",
+          "label": "are"
+        },
+        {
+          "id": "am",
+          "label": "am"
+        }
+      ],
+      "answer": "is",
+      "sentence": "He ____ not from Spain.",
+      "review": 5
+    },
+    {
+      "id": "e19",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "from",
+          "label": "from"
+        },
+        {
+          "id": "ana",
+          "label": "Ana"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "where",
+          "label": "Where"
+        }
+      ],
+      "answer": [
+        "where",
+        "is",
+        "ana",
+        "from"
+      ]
+    },
+    {
+      "id": "e20",
+      "type": "fill",
+      "prompt": {
+        "es": "Ella es de Estados Unidos.",
+        "en": "She is from the United States."
+      },
+      "options": [
+        {
+          "id": "american",
+          "label": "American"
+        },
+        {
+          "id": "spanish",
+          "label": "Spanish"
+        },
+        {
+          "id": "mexican",
+          "label": "Mexican"
+        }
+      ],
+      "answer": "american",
+      "sentence": "She is ____."
+    }
+  ],
+  "readings": [
+    {
+      "id": "personal-form",
+      "title": {
+        "es": "El formulario de Lina",
+        "en": "Lina's form"
+      },
+      "paragraphs": [
+        {
+          "text": "Lina has a form on her desk. It is for personal information. Her name is Lina, and she is a developer.",
+          "image": "oficina",
+          "alt": "La oficina",
+          "heading": {
+            "es": "La mañana del formulario",
+            "en": "Form morning"
+          }
+        },
+        {
+          "text": "The form asks, Where are you from? Lina writes, I am from Mexico."
+        },
+        {
+          "text": "Mexico is her country. Her nationality is Mexican. The word Mexican starts with a capital letter."
+        },
+        {
+          "text": "Tom is next to her. He is from Canada, and he is Canadian. He is a developer too.",
+          "image": "laptop-cafe",
+          "alt": "Laptop y café"
+        },
+        {
+          "text": "Ana is the manager. She is from Spain, and she is Spanish. She is kind and patient."
+        },
+        {
+          "text": "Sam comes from the kitchen. He is from Brazil. He is Brazilian, and he has a hot mug."
+        },
+        {
+          "text": "Mia is near the window. She is from Japan. She is Japanese, and she is a designer."
+        },
+        {
+          "text": "How old are you? Ana asks. Lina says, I am 28 years old. Tom says, I am 30.",
+          "image": "tom",
+          "alt": "Tom"
+        },
+        {
+          "text": "Sam is 26 years old. Mia is 29. Ana smiles and says, I am 41, and I am the manager."
+        },
+        {
+          "text": "What is your job? Lina says, I am a developer. Mia says, I am a designer."
+        },
+        {
+          "text": "The form also asks for a phone number and an email. Lina says the numbers one by one.",
+          "heading": {
+            "es": "El teléfono y el correo",
+            "en": "Phone and email"
+          }
+        },
+        {
+          "text": "My phone number is 555 0142, she says. Tom checks the numbers. They are clear."
+        },
+        {
+          "text": "What is your email? Lina says, lina at work. Tom listens and repeats the word at.",
+          "image": "amigos",
+          "alt": "Amigos"
+        },
+        {
+          "text": "I live in this city, Lina says. I am Mexican, and I am happy at this office."
+        },
+        {
+          "text": "Where is Sam from? He is from Brazil. Where is Mia from? She is from Japan."
+        },
+        {
+          "text": "Lina puts the form in her bag. The information is personal, and it helps the team.",
+          "image": "maletin",
+          "alt": "Maletín"
+        },
+        {
+          "text": "Ana says, Thank you. Your country, your nationality, your age, and your job are on the form."
+        },
+        {
+          "text": "Lina reads the form again. I am Lina. I am from Mexico. I am Mexican. I am a developer."
+        },
+        {
+          "text": "Tom says, My country is Canada. My nationality is Canadian. His spelling is good."
+        },
+        {
+          "text": "The team is from many countries. They are one team at the office, and Lina is ready."
+        }
+      ],
+      "glossary": {
+        "lina": {
+          "es": "Lina (nombre)",
+          "ipa": "/ˈliːnə/"
+        },
+        "form": {
+          "es": "formulario",
+          "ipa": "/fɔːrm/"
+        },
+        "desk": {
+          "es": "escritorio",
+          "ipa": "/desk/"
+        },
+        "personal": {
+          "es": "personal",
+          "ipa": "/ˈpɜːr.sən.əl/"
+        },
+        "information": {
+          "es": "información",
+          "ipa": "/ˌɪn.fərˈmeɪ.ʃən/"
+        },
+        "developer": {
+          "es": "desarrollador",
+          "ipa": "/dɪˈvel.ə.pər/"
+        },
+        "asks": {
+          "es": "pregunta",
+          "ipa": "/æsks/"
+        },
+        "where": {
+          "es": "dónde",
+          "ipa": "/wer/"
+        },
+        "writes": {
+          "es": "escribe",
+          "ipa": "/raɪts/"
+        },
+        "mexico": {
+          "es": "México",
+          "ipa": "/ˈmek.sɪ.koʊ/"
+        },
+        "country": {
+          "es": "país",
+          "ipa": "/ˈkʌn.tri/"
+        },
+        "nationality": {
+          "es": "nacionalidad",
+          "ipa": "/ˌnæʃ.əˈnæl.ə.ti/"
+        },
+        "mexican": {
+          "es": "mexicano, mexicana",
+          "ipa": "/ˈmek.sɪ.kən/"
+        },
+        "word": {
+          "es": "palabra",
+          "ipa": "/wɜːrd/"
+        },
+        "starts": {
+          "es": "empieza",
+          "ipa": "/stɑːrts/"
+        },
+        "capital": {
+          "es": "mayúscula",
+          "ipa": "/ˈkæp.ɪ.təl/"
+        },
+        "letter": {
+          "es": "carta",
+          "ipa": "/ˈlet.ər/"
+        },
+        "tom": {
+          "es": "Tom (nombre)",
+          "ipa": "/tɑːm/"
+        },
+        "canada": {
+          "es": "Canadá",
+          "ipa": "/ˈkæn.ə.də/"
+        },
+        "canadian": {
+          "es": "canadiense",
+          "ipa": "/kəˈneɪ.di.ən/"
+        },
+        "ana": {
+          "es": "Ana (nombre)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "manager": {
+          "es": "gerente",
+          "ipa": "/ˈmæn.ɪ.dʒər/"
+        },
+        "spain": {
+          "es": "España",
+          "ipa": "/speɪn/"
+        },
+        "spanish": {
+          "es": "español",
+          "ipa": "/ˈspæn.ɪʃ/"
+        },
+        "kind": {
+          "es": "amable",
+          "ipa": "/kaɪnd/"
+        },
+        "patient": {
+          "es": "paciente",
+          "ipa": "/ˈpeɪ.ʃənt/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "comes": {
+          "es": "viene",
+          "ipa": "/kʌmz/"
+        },
+        "kitchen": {
+          "es": "cocina",
+          "ipa": "/ˈkɪtʃ.ən/"
+        },
+        "brazil": {
+          "es": "Brasil",
+          "ipa": "/brəˈzɪl/"
+        },
+        "brazilian": {
+          "es": "brasileño, brasileña",
+          "ipa": "/brəˈzɪl.jən/"
+        },
+        "hot": {
+          "es": "caliente",
+          "ipa": "/hɑːt/"
+        },
+        "mug": {
+          "es": "taza",
+          "ipa": "/mʌɡ/"
+        },
+        "mia": {
+          "es": "Mia",
+          "ipa": "/ˈmiː.ə/"
+        },
+        "window": {
+          "es": "ventana",
+          "ipa": "/ˈwɪn.doʊ/"
+        },
+        "japan": {
+          "es": "Japón",
+          "ipa": "/dʒəˈpæn/"
+        },
+        "japanese": {
+          "es": "japonés, japonesa",
+          "ipa": "/ˌdʒæp.əˈniːz/"
+        },
+        "designer": {
+          "es": "diseñador",
+          "ipa": "/dɪˈzaɪ.nər/"
+        },
+        "old": {
+          "es": "viejo",
+          "ipa": "/oʊld/"
+        },
+        "years": {
+          "es": "años",
+          "ipa": "/jɪrz/"
+        },
+        "smiles": {
+          "es": "sonríe",
+          "ipa": "/smaɪlz/"
+        },
+        "job": {
+          "es": "empleo",
+          "ipa": "/dʒɑːb/"
+        },
+        "also": {
+          "es": "también",
+          "ipa": "/ˈɔːl.soʊ/"
+        },
+        "phone": {
+          "es": "teléfono",
+          "ipa": "/foʊn/"
+        },
+        "number": {
+          "es": "número",
+          "ipa": "/ˈnʌm.bər/"
+        },
+        "email": {
+          "es": "correo",
+          "ipa": "/ˈiː.meɪl/"
+        },
+        "one": {
+          "es": "uno",
+          "ipa": "/wʌn/"
+        },
+        "by": {
+          "es": "por",
+          "ipa": "/baɪ/"
+        },
+        "checks": {
+          "es": "revisa",
+          "ipa": "/tʃeks/"
+        },
+        "clear": {
+          "es": "claro",
+          "ipa": "/klɪr/"
+        },
+        "work": {
+          "es": "trabajo",
+          "ipa": "/wɜːrk/"
+        },
+        "listens": {
+          "es": "escucha",
+          "ipa": "/ˈlɪs.ənz/"
+        },
+        "repeats": {
+          "es": "repite",
+          "ipa": "/rɪˈpiːts/"
+        },
+        "live": {
+          "es": "vivir",
+          "ipa": "/lɪv/"
+        },
+        "city": {
+          "es": "ciudad",
+          "ipa": "/ˈsɪt.i/"
+        },
+        "office": {
+          "es": "oficina",
+          "ipa": "/ˈɑː.fɪs/"
+        },
+        "puts": {
+          "es": "pone",
+          "ipa": "/pʊts/"
+        },
+        "bag": {
+          "es": "bolsa",
+          "ipa": "/bæɡ/"
+        },
+        "helps": {
+          "es": "ayuda",
+          "ipa": "/helps/"
+        },
+        "team": {
+          "es": "equipo",
+          "ipa": "/tiːm/"
+        },
+        "thank": {
+          "es": "agradecer",
+          "ipa": "/θæŋk/"
+        },
+        "age": {
+          "es": "edad",
+          "ipa": "/eɪdʒ/"
+        },
+        "reads": {
+          "es": "lee",
+          "ipa": "/riːdz/"
+        },
+        "again": {
+          "es": "otra vez",
+          "ipa": "/əˈɡen/"
+        },
+        "spelling": {
+          "es": "deletreo",
+          "ipa": "/ˈspel.ɪŋ/"
+        },
+        "many": {
+          "es": "muchos",
+          "ipa": "/ˈmen.i/"
+        },
+        "countries": {
+          "es": "países",
+          "ipa": "/ˈkʌn.triz/"
+        },
+        "ready": {
+          "es": "listo",
+          "ipa": "/ˈred.i/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Tres audios",
+      "en": "Three audios"
+    },
+    "tracks": [
+      {
+        "id": "form",
+        "title": {
+          "es": "El formulario del equipo",
+          "en": "The team form"
+        },
+        "sentences": [
+          "It is Tuesday morning at the office, and the light is bright.",
+          "Ana puts a short form on the table.",
+          "The form is for personal information.",
+          "It asks for a name, a country, a nationality, an age, and a job.",
+          "Ana is the manager.",
+          "She is patient and she is clear.",
+          "Please write in English, she says.",
+          "We are one team, but we are from many countries.",
+          "Lina is new, but she is ready.",
+          "She takes a pen and she reads the first line.",
+          "My name is Lina, she writes.",
+          "I am from Mexico.",
+          "I am Mexican.",
+          "Mexico is the country, and Mexican is the nationality.",
+          "The word Mexican starts with a capital letter.",
+          "Tom sits next to her and smiles.",
+          "He is from Canada.",
+          "He is Canadian.",
+          "He is a developer too.",
+          "Your spelling is good, he says.",
+          "Sam walks in from the kitchen with a hot mug.",
+          "He says hello.",
+          "He is from Brazil.",
+          "He is Brazilian.",
+          "Mia is near the window.",
+          "She is from Japan.",
+          "She is Japanese.",
+          "She is a designer, and she is kind.",
+          "Ana is from Spain.",
+          "She is Spanish.",
+          "She is the manager of this small team.",
+          "Lina looks at the two words again.",
+          "A country is a place.",
+          "A nationality is the person.",
+          "She is not Mexico.",
+          "She is Mexican.",
+          "He is not Canada.",
+          "He is Canadian.",
+          "She is not Spain.",
+          "She is Spanish.",
+          "The team reads the answers out loud.",
+          "They are slow and clear.",
+          "Lina is happy.",
+          "The form is not a wall now.",
+          "It is just personal information, and her notes are ready for the meeting.",
+          "Lina opens her notebook and reads the notes with Tom.",
+          "They speak slowly and clearly.",
+          "Lina is from Mexico.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Lina is Mexican.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Tom is from Canada.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Tom is Canadian.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Ana is from Spain.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Ana is Spanish.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Sam is from Brazil.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Sam is Brazilian.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Mia is from Japan.",
+          "Tom repeats the sentence, and Lina says yes, that is right."
+        ],
+        "questions": [
+          {
+            "id": "a1",
+            "type": "choice",
+            "prompt": {
+              "es": "¿De dónde es Lina?",
+              "en": "Where is Lina from?"
+            },
+            "options": [
+              {
+                "id": "mexico",
+                "label": "Mexico"
+              },
+              {
+                "id": "spain",
+                "label": "Spain"
+              },
+              {
+                "id": "japan",
+                "label": "Japan"
+              }
+            ],
+            "answer": "mexico"
+          },
+          {
+            "id": "a2",
+            "type": "choice",
+            "prompt": {
+              "es": "Tom es…",
+              "en": "Tom is…"
+            },
+            "options": [
+              {
+                "id": "canadian",
+                "label": "Canadian"
+              },
+              {
+                "id": "canada",
+                "label": "Canada"
+              },
+              {
+                "id": "spanish",
+                "label": "Spanish"
+              }
+            ],
+            "answer": "canadian"
+          },
+          {
+            "id": "a3",
+            "type": "fill",
+            "prompt": {
+              "es": "Ana es la…",
+              "en": "Ana is the…"
+            },
+            "options": [
+              {
+                "id": "manager",
+                "label": "manager"
+              },
+              {
+                "id": "designer",
+                "label": "designer"
+              },
+              {
+                "id": "visitor",
+                "label": "visitor"
+              }
+            ],
+            "answer": "manager",
+            "sentence": "She is the ____."
+          },
+          {
+            "id": "a4",
+            "type": "choice",
+            "prompt": {
+              "es": "¿De dónde es Mia?",
+              "en": "Where is Mia from?"
+            },
+            "options": [
+              {
+                "id": "japan",
+                "label": "Japan"
+              },
+              {
+                "id": "brazil",
+                "label": "Brazil"
+              },
+              {
+                "id": "mexico",
+                "label": "Mexico"
+              }
+            ],
+            "answer": "japan"
+          }
+        ]
+      },
+      {
+        "id": "age",
+        "title": {
+          "es": "Edades y trabajos",
+          "en": "Ages and jobs"
+        },
+        "sentences": [
+          "After the form, Ana asks about age and job.",
+          "How old are you?",
+          "she says.",
+          "Lina smiles.",
+          "I am 28 years old.",
+          "I am not I have 28 years.",
+          "Tom says, I am 30 years old.",
+          "I am a developer.",
+          "Sam says, I am 26 years old.",
+          "I am a developer too.",
+          "Mia says, I am 29 years old.",
+          "I am a designer.",
+          "Ana laughs in a kind way.",
+          "I am 41 years old, and I am the manager.",
+          "What is your job?",
+          "is the next line on the form.",
+          "Lina writes, I am a developer.",
+          "The word a is small, but it is necessary before the job.",
+          "Tom writes the same job.",
+          "Mia writes designer.",
+          "Ana does not write a manager.",
+          "She writes the manager, because she is the one manager of the team.",
+          "They practice the questions in pairs.",
+          "How old are you?",
+          "I am 28 years old.",
+          "What is your job?",
+          "I am a developer.",
+          "Where are you from?",
+          "I am from Mexico.",
+          "Lina is careful with years old.",
+          "She does not say I have years.",
+          "Tom checks her sentence and says it is right.",
+          "The office is quiet for a minute.",
+          "Then Sam tells a short story about his first job in Brazil.",
+          "The team there is small, and the people are kind.",
+          "Now he is here, and he is happy.",
+          "Mia says her office in Japan is big and bright.",
+          "Different countries, the same questions.",
+          "Age, job, country, nationality.",
+          "Four lines, and the team knows each other a little more.",
+          "Lina opens her notebook and reads the notes with Tom.",
+          "They speak slowly and clearly.",
+          "Lina is 28 years old.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Tom is 30 years old.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Sam is 26 years old.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Mia is 29 years old.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Ana is 41 years old.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Lina is a developer.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Tom is a developer.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Mia is a designer.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Ana is the manager.",
+          "Tom repeats the sentence, and Lina says yes, that is right."
+        ],
+        "questions": [
+          {
+            "id": "b1",
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuántos años tiene Lina?",
+              "en": "How old is Lina?"
+            },
+            "options": [
+              {
+                "id": "28",
+                "label": "28"
+              },
+              {
+                "id": "30",
+                "label": "30"
+              },
+              {
+                "id": "41",
+                "label": "41"
+              }
+            ],
+            "answer": "28"
+          },
+          {
+            "id": "b2",
+            "type": "choice",
+            "prompt": {
+              "es": "¿Qué es Tom?",
+              "en": "What is Tom?"
+            },
+            "options": [
+              {
+                "id": "developer",
+                "label": "a developer"
+              },
+              {
+                "id": "manager",
+                "label": "the manager"
+              },
+              {
+                "id": "designer",
+                "label": "a designer"
+              }
+            ],
+            "answer": "developer"
+          },
+          {
+            "id": "b3",
+            "type": "fill",
+            "prompt": {
+              "es": "Mia es…",
+              "en": "Mia is…"
+            },
+            "options": [
+              {
+                "id": "designer",
+                "label": "designer"
+              },
+              {
+                "id": "manager",
+                "label": "manager"
+              },
+              {
+                "id": "developer",
+                "label": "developer"
+              }
+            ],
+            "answer": "designer",
+            "sentence": "She is a ____."
+          },
+          {
+            "id": "b4",
+            "type": "choice",
+            "prompt": {
+              "es": "Ana tiene…",
+              "en": "Ana is…"
+            },
+            "options": [
+              {
+                "id": "41",
+                "label": "41 years old"
+              },
+              {
+                "id": "26",
+                "label": "26 years old"
+              },
+              {
+                "id": "29",
+                "label": "29 years old"
+              }
+            ],
+            "answer": "41"
+          }
+        ]
+      },
+      {
+        "id": "phone",
+        "title": {
+          "es": "Teléfono y correo",
+          "en": "Phone and email"
+        },
+        "sentences": [
+          "The last part of the form is contact information.",
+          "Ana says, We need a phone number and an email.",
+          "Say the phone number one digit at a time.",
+          "Do not say it as one big number.",
+          "Lina nods.",
+          "My phone number is 555 0142.",
+          "She says five, five, five, zero, one, four, two.",
+          "Tom repeats the digits.",
+          "They are clear.",
+          "His phone number is 555 0190.",
+          "He says each number slowly.",
+          "Sam and Mia write the numbers in the notebook.",
+          "Then Ana points at the email line.",
+          "In English, the sign in the middle is the word at.",
+          "Lina says, My email is lina at work.",
+          "She does not say lina in work, and she does not say lina on work.",
+          "Tom says, My email is tom at work.",
+          "Mia says, My email is mia at work.",
+          "The word at is small, but it is the right word.",
+          "Tom checks every number on the page.",
+          "One digit is wrong on Sam's line, and they fix it together.",
+          "Ana says thank you.",
+          "The personal information is complete.",
+          "Country, nationality, age, job, phone, and email.",
+          "Lina closes the form and puts it in her bag.",
+          "She can answer the questions now.",
+          "Where are you from?",
+          "How old are you?",
+          "What is your job?",
+          "What is your phone number?",
+          "What is your email?",
+          "Five questions, five clear answers, and the team is ready for the afternoon.",
+          "Lina opens her notebook and reads the notes with Tom.",
+          "They speak slowly and clearly.",
+          "Say each number slowly.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Lina's phone number is 555 0142.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Tom's phone number is 555 0190.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "The email uses the word at.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Lina's email is lina at work.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Tom checks every number.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Ana listens and smiles.",
+          "The notes are clear, and the team is ready.",
+          "They read the same notes one more time, because practice helps at work.",
+          "Say each number slowly.",
+          "Lina's phone number is 555 0142.",
+          "Tom's phone number is 555 0190.",
+          "The email uses the word at.",
+          "Lina's email is lina at work.",
+          "Tom checks every number.",
+          "One more time, they say only the key lines."
+        ],
+        "questions": [
+          {
+            "id": "c1",
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cómo dicen el teléfono?",
+              "en": "How do they say the phone number?"
+            },
+            "options": [
+              {
+                "id": "digits",
+                "label": "One number at a time"
+              },
+              {
+                "id": "year",
+                "label": "As one big year"
+              },
+              {
+                "id": "country",
+                "label": "As a country"
+              }
+            ],
+            "answer": "digits"
+          },
+          {
+            "id": "c2",
+            "type": "choice",
+            "prompt": {
+              "es": "El número de Lina es…",
+              "en": "Lina's number is…"
+            },
+            "options": [
+              {
+                "id": "0142",
+                "label": "555 0142"
+              },
+              {
+                "id": "0190",
+                "label": "555 0190"
+              },
+              {
+                "id": "0000",
+                "label": "555 0000"
+              }
+            ],
+            "answer": "0142"
+          },
+          {
+            "id": "c3",
+            "type": "fill",
+            "prompt": {
+              "es": "En el correo, @ se dice…",
+              "en": "In an email, @ is…"
+            },
+            "options": [
+              {
+                "id": "at",
+                "label": "at"
+              },
+              {
+                "id": "in",
+                "label": "in"
+              },
+              {
+                "id": "on",
+                "label": "on"
+              }
+            ],
+            "answer": "at",
+            "sentence": "The word is ____."
+          },
+          {
+            "id": "c4",
+            "type": "choice",
+            "prompt": {
+              "es": "¿Quién revisa los números?",
+              "en": "Who checks the numbers?"
+            },
+            "options": [
+              {
+                "id": "tom",
+                "label": "Tom"
+              },
+              {
+                "id": "mia",
+                "label": "Mia"
+              },
+              {
+                "id": "sam",
+                "label": "Sam"
+              }
+            ],
+            "answer": "tom"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre ti: país, nacionalidad, edad y trabajo. Incluye Where are you from? y una frase con years old.",
+      "en": "Write 2 or 3 paragraphs about you: country, nationality, age and job. Include Where are you from? and one sentence with years old."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "Puedes decir I am from… I am Mexican. I am 28 years old. I am a developer.",
+      "en": "You can say I am from… I am Mexican. I am 28 years old. I am a developer."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Habla con Lina. Responde en inglés, con frases cortas.",
+      "en": "Talk with Lina. Answer in English, in short sentences."
+    },
+    "prompts": [
+      {
+        "say": "Where are you from? Say the country and the nationality.",
+        "tip": {
+          "es": "I'm from… I'm…",
+          "en": "I'm from… I'm…"
+        },
+        "keywords": [
+          "from",
+          "i'm",
+          "am"
+        ]
+      },
+      {
+        "say": "How old are you? Say a full sentence with years old.",
+        "tip": {
+          "es": "I am … years old.",
+          "en": "I am … years old."
+        },
+        "keywords": [
+          "years",
+          "old",
+          "am"
+        ]
+      },
+      {
+        "say": "What is your job? Say I am a…",
+        "tip": {
+          "es": "I am a…",
+          "en": "I am a…"
+        },
+        "keywords": [
+          "am",
+          "a"
+        ]
+      },
+      {
+        "say": "Ask Lina: Where are you from?",
+        "tip": {
+          "es": "Where are you from?",
+          "en": "Where are you from?"
+        },
+        "keywords": [
+          "where",
+          "from"
+        ]
+      },
+      {
+        "say": "Spell your first name, letter by letter.",
+        "tip": {
+          "es": "My name is…",
+          "en": "My name is…"
+        },
+        "keywords": [
+          "name"
+        ]
+      },
+      {
+        "say": "Say your phone number one digit at a time, or say I don't have it here.",
+        "tip": {
+          "es": "My phone number is…",
+          "en": "My phone number is…"
+        },
+        "keywords": [
+          "number",
+          "phone",
+          "don't"
+        ]
+      }
+    ]
+  }
+}

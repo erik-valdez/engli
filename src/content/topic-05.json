@@ -1031,13 +1031,125 @@
         "afternoon": {
           "es": "tarde",
           "ipa": "/ˌæf.tɚˈnuːn/"
+        },
+        "thursday": {
+          "es": "jueves",
+          "ipa": "/ˈθɜːrz.deɪ/"
+        },
+        "lina": {
+          "es": "Lina (nombre)",
+          "ipa": "/ˈliːnə/"
+        },
+        "late": {
+          "es": "tarde",
+          "ipa": "/leɪt/"
+        },
+        "tom": {
+          "es": "Tom (nombre)",
+          "ipa": "/tɑːm/"
+        },
+        "asks": {
+          "es": "pregunta",
+          "ipa": "/æsks/"
+        },
+        "ana": {
+          "es": "Ana (nombre)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "free": {
+          "es": "libre",
+          "ipa": "/friː/"
+        },
+        "where": {
+          "es": "dónde",
+          "ipa": "/wer/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "mia": {
+          "es": "Mia",
+          "ipa": "/ˈmiː.ə/"
+        },
+        "city": {
+          "es": "ciudad",
+          "ipa": "/ˈsɪt.i/"
+        },
+        "another": {
+          "es": "otro más",
+          "ipa": "/əˈnʌð.ər/"
+        },
+        "country": {
+          "es": "país",
+          "ipa": "/ˈkʌn.tri/"
+        },
+        "cold": {
+          "es": "frío",
+          "ipa": "/koʊld/"
+        },
+        "hot": {
+          "es": "caliente",
+          "ipa": "/hɑːt/"
+        },
+        "clear": {
+          "es": "claro",
+          "ipa": "/klɪr/"
+        },
+        "lost": {
+          "es": "extraviado",
+          "ipa": "/lɔːst/"
+        },
+        "smiles": {
+          "es": "sonríe",
+          "ipa": "/smaɪlz/"
+        },
+        "afraid": {
+          "es": "asustado",
+          "ipa": "/əˈfreɪd/"
+        },
+        "easy": {
+          "es": "fácil",
+          "ipa": "/ˈiː.zi/"
+        },
+        "after": {
+          "es": "después de",
+          "ipa": "/ˈæf.tər/"
+        },
+        "lunch": {
+          "es": "almuerzo",
+          "ipa": "/lʌntʃ/"
+        },
+        "more": {
+          "es": "más",
+          "ipa": "/mɔːr/"
+        },
+        "long": {
+          "es": "largo",
+          "ipa": "/lɔːŋ/"
+        },
+        "short": {
+          "es": "corto",
+          "ipa": "/ʃɔːrt/"
+        },
+        "job": {
+          "es": "empleo",
+          "ipa": "/dʒɑːb/"
+        },
+        "wall": {
+          "es": "pared",
+          "ipa": "/wɔːl/"
         }
       },
       "paragraphs": [
         {
           "text": "It is Thursday, and Lina is not late. She is at the office, and Tom is at his desk.",
           "image": "oficina",
-          "alt": "La oficina"
+          "alt": "La oficina",
+          "heading": {
+            "es": "Preguntas en la oficina",
+            "en": "Questions at the office"
+          }
         },
         {
           "text": "Tom asks, Are you a developer? Lina says, Yes, I am. I'm not the manager."
@@ -1071,6 +1183,42 @@
         },
         {
           "text": "Lina smiles. She isn't afraid of questions now. Where, what, and who are easy friends."
+        },
+        {
+          "text": "After lunch Tom has more questions. Lina is not afraid. She is ready.",
+          "heading": {
+            "es": "Más preguntas",
+            "en": "More questions"
+          }
+        },
+        {
+          "text": "Are you busy? No, I'm not. I am free, and I am at my desk."
+        },
+        {
+          "text": "Is the meeting long? No, it isn't. It is short, and it is clear."
+        },
+        {
+          "text": "Are the developers in the kitchen? No, they aren't. They are near the window."
+        },
+        {
+          "text": "Where is your notebook? It is in the bag. It isn't on the desk."
+        },
+        {
+          "text": "What is your job? I am a developer. I'm not the manager."
+        },
+        {
+          "text": "Who is free? Ana is free. Sam isn't busy, and Mia isn't late."
+        },
+        {
+          "text": "Am I clear? Yes, you are. You aren't lost, and your answers are good.",
+          "image": "tom",
+          "alt": "Tom"
+        },
+        {
+          "text": "Where are the mugs? They are in the kitchen. They aren't cold. The coffee is hot."
+        },
+        {
+          "text": "Lina smiles. Questions are not a wall now. What, where, and who are easy, and she is happy."
         }
       ]
     }

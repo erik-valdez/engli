@@ -1,0 +1,1832 @@
+{
+  "id": 10,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "my-your",
+      "title": {
+        "es": "My, your, his, her…",
+        "en": "My, your, his, her…"
+      },
+      "highlight": "my",
+      "lead": {
+        "es": "El adjetivo posesivo va antes del sustantivo. Dice de quién es la cosa.",
+        "en": "The possessive adjective comes before the noun. It says whose thing it is."
+      },
+      "lina": {
+        "es": "I → **my**, you → **your**, he → **his**, she → **her**, it → **its**, we → **our**, they → **their**.",
+        "en": "I → **my**, you → **your**, he → **his**, she → **her**, it → **its**, we → **our**, they → **their**."
+      },
+      "rule": {
+        "text": {
+          "es": "No usa el género de la cosa. Usa la persona dueña. Her bag = la bolsa de ella. His bag = la bolsa de él.",
+          "en": "It does not follow the thing. It follows the owner. Her bag = the woman's bag. His bag = the man's bag."
+        },
+        "table": [
+          {
+            "left": "I",
+            "right": "my",
+            "klass": "am"
+          },
+          {
+            "left": "you",
+            "right": "your"
+          },
+          {
+            "left": "he",
+            "right": "his"
+          },
+          {
+            "left": "she",
+            "right": "her"
+          },
+          {
+            "left": "we",
+            "right": "our"
+          },
+          {
+            "left": "they",
+            "right": "their"
+          }
+        ],
+        "tip": {
+          "es": "Its es para cosas: the laptop and its screen. No es lo mismo que it's (it is).",
+          "en": "Its is for things: the laptop and its screen. It is not the same as it's (it is)."
+        },
+        "bad": "I laptop",
+        "ok": "my laptop"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "options": [
+          {
+            "id": "my",
+            "label": "my"
+          },
+          {
+            "id": "me",
+            "label": "me"
+          },
+          {
+            "id": "I",
+            "label": "I"
+          }
+        ],
+        "answer": "my",
+        "sentence": "I have a laptop. It is ____ laptop."
+      },
+      "interactive": {
+        "type": "subjects",
+        "start": "I",
+        "items": [
+          {
+            "subject": "I",
+            "verb": "am",
+            "label": "my"
+          },
+          {
+            "subject": "You",
+            "verb": "am",
+            "label": "your"
+          },
+          {
+            "subject": "He",
+            "verb": "am",
+            "label": "his"
+          },
+          {
+            "subject": "She",
+            "verb": "am",
+            "label": "her"
+          },
+          {
+            "subject": "It",
+            "verb": "am",
+            "label": "its"
+          },
+          {
+            "subject": "We",
+            "verb": "am",
+            "label": "our"
+          },
+          {
+            "subject": "They",
+            "verb": "am",
+            "label": "their"
+          }
+        ]
+      },
+      "formula": [
+        {
+          "text": "I"
+        },
+        {
+          "text": "my",
+          "klass": "am"
+        },
+        {
+          "text": {
+            "es": "laptop",
+            "en": "laptop"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "before": "I have",
+          "verb": "my",
+          "klass": "am",
+          "after": "laptop.",
+          "es": "Yo tengo mi laptop.",
+          "image": "laptop-cafe",
+          "alt": "Laptop y café"
+        },
+        {
+          "before": "She has",
+          "verb": "her",
+          "klass": "am",
+          "after": "bag.",
+          "es": "Ella tiene su bolsa.",
+          "image": "maletin",
+          "alt": "Maletín"
+        }
+      ]
+    },
+    {
+      "id": "apostrophe",
+      "title": {
+        "es": "El 's de las personas",
+        "en": "The 's for people"
+      },
+      "highlight": "'s",
+      "lead": {
+        "es": "Para decir la cosa de Tom, usa **Tom's** antes del sustantivo.",
+        "en": "To say Tom's thing, use **Tom's** before the noun."
+      },
+      "lina": {
+        "es": "**Tom's desk**, **Lina's notebook**, **Ana's plan**. La persona + 's + la cosa.",
+        "en": "**Tom's desk**, **Lina's notebook**, **Ana's plan**. The person + 's + the thing."
+      },
+      "rule": {
+        "text": {
+          "es": "Una persona: nombre + 's + sustantivo. Es lo mismo que the desk of Tom, pero más natural.",
+          "en": "One person: name + 's + noun. It is the same as the desk of Tom, but more natural."
+        },
+        "table": [
+          {
+            "left": "Tom's desk",
+            "right": "el escritorio de Tom",
+            "klass": "am"
+          },
+          {
+            "left": "Lina's notebook",
+            "right": "el cuaderno de Lina"
+          },
+          {
+            "left": "Ana's plan",
+            "right": "el plan de Ana"
+          }
+        ],
+        "tip": {
+          "es": "El apóstrofo va antes de la s cuando el dueño es uno.",
+          "en": "The apostrophe comes before the s when there is one owner."
+        },
+        "bad": "the desk of Tom's",
+        "ok": "Tom's desk"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "options": [
+          {
+            "id": "toms",
+            "label": "Tom's"
+          },
+          {
+            "id": "tom",
+            "label": "Tom"
+          },
+          {
+            "id": "toms2",
+            "label": "Toms"
+          }
+        ],
+        "answer": "toms",
+        "sentence": "The desk of Tom is ____ desk."
+      },
+      "pairs": [
+        {
+          "from": "Tom",
+          "to": "Tom's desk"
+        },
+        {
+          "from": "Lina",
+          "to": "Lina's notebook"
+        },
+        {
+          "from": "Ana",
+          "to": "Ana's plan"
+        }
+      ]
+    },
+    {
+      "id": "one-owner",
+      "title": {
+        "es": "Un dueño",
+        "en": "One owner"
+      },
+      "highlight": "developer's",
+      "lead": {
+        "es": "Si el dueño es una persona pero no dices el nombre, también puedes usar 's.",
+        "en": "If the owner is one person but you do not say the name, you can still use 's."
+      },
+      "lina": {
+        "es": "The **developer's** laptop = la laptop de un desarrollador. His laptop = la laptop de él.",
+        "en": "The **developer's** laptop = one developer's laptop. His laptop = his laptop."
+      },
+      "rule": {
+        "text": {
+          "es": "El 's con un sustantivo singular: the developer's laptop, the manager's plan. Con pronombre: his laptop, her plan.",
+          "en": "'s with a singular noun: the developer's laptop, the manager's plan. With a pronoun: his laptop, her plan."
+        },
+        "table": [
+          {
+            "left": "the developer's laptop",
+            "right": "de un desarrollador",
+            "klass": "am"
+          },
+          {
+            "left": "his laptop",
+            "right": "de él"
+          },
+          {
+            "left": "her plan",
+            "right": "de ella"
+          }
+        ],
+        "tip": {
+          "es": "Hoy practicamos un solo dueño. El plural con apóstrofo puede esperar.",
+          "en": "Today we practice one owner. The plural apostrophe can wait."
+        },
+        "bad": "the developer laptop",
+        "ok": "the developer's laptop"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "options": [
+          {
+            "id": "developers",
+            "label": "developer's"
+          },
+          {
+            "id": "developer",
+            "label": "developer"
+          },
+          {
+            "id": "developerss",
+            "label": "developers"
+          }
+        ],
+        "answer": "developers",
+        "sentence": "It is the ____ laptop."
+      }
+    },
+    {
+      "id": "whose",
+      "title": {
+        "es": "Whose",
+        "en": "Whose"
+      },
+      "highlight": "Whose",
+      "lead": {
+        "es": "Whose pregunta de quién es. La respuesta puede ser nombre + 's o un posesivo.",
+        "en": "Whose asks who the owner is. The answer can be a name + 's or a possessive."
+      },
+      "lina": {
+        "es": "**Whose bag is this?** It is Ana's bag. It is her bag.",
+        "en": "**Whose bag is this?** It is Ana's bag. It is her bag."
+      },
+      "rule": {
+        "text": {
+          "es": "**Whose + sustantivo + is this?** Whose bag is this? Whose laptop is this?",
+          "en": "**Whose + noun + is this?** Whose bag is this? Whose laptop is this?"
+        },
+        "table": [
+          {
+            "left": "Whose bag is this?",
+            "right": "It is Tom's.",
+            "klass": "am"
+          },
+          {
+            "left": "Whose laptop is this?",
+            "right": "It is her laptop."
+          }
+        ],
+        "tip": {
+          "es": "Whose no es who's. Who's = who is. Whose = de quién.",
+          "en": "Whose is not who's. Who's = who is. Whose = of whom."
+        },
+        "bad": "Who's bag is this?",
+        "ok": "Whose bag is this?"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "order",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "options": [
+          {
+            "id": "this",
+            "label": "this"
+          },
+          {
+            "id": "is",
+            "label": "is"
+          },
+          {
+            "id": "bag",
+            "label": "bag"
+          },
+          {
+            "id": "whose",
+            "label": "Whose"
+          }
+        ],
+        "answer": [
+          "whose",
+          "bag",
+          "is",
+          "this"
+        ]
+      },
+      "examples": [
+        {
+          "before": "Whose bag is this? It is",
+          "verb": "Ana's",
+          "klass": "am",
+          "after": ".",
+          "es": "¿De quién es esta bolsa? Es de Ana.",
+          "image": "maletin",
+          "alt": "Maletín"
+        },
+        {
+          "before": "Whose mug is this? It is",
+          "verb": "his",
+          "klass": "am",
+          "after": ".",
+          "es": "¿De quién es esta taza? Es de él.",
+          "image": "tom",
+          "alt": "Tom"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Yo tengo una laptop.",
+        "en": "I have a laptop."
+      },
+      "options": [
+        {
+          "id": "my",
+          "label": "my"
+        },
+        {
+          "id": "me",
+          "label": "me"
+        },
+        {
+          "id": "I",
+          "label": "I"
+        }
+      ],
+      "answer": "my",
+      "sentence": "It is ____ laptop."
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Tú tienes un escritorio.",
+        "en": "You have a desk."
+      },
+      "options": [
+        {
+          "id": "your",
+          "label": "your"
+        },
+        {
+          "id": "you",
+          "label": "you"
+        },
+        {
+          "id": "yours",
+          "label": "you's"
+        }
+      ],
+      "answer": "your",
+      "sentence": "It is ____ desk."
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "Él tiene una taza.",
+        "en": "He has a mug."
+      },
+      "options": [
+        {
+          "id": "his",
+          "label": "his"
+        },
+        {
+          "id": "he",
+          "label": "he"
+        },
+        {
+          "id": "her",
+          "label": "her"
+        }
+      ],
+      "answer": "his",
+      "sentence": "It is ____ mug."
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "Ella tiene una bolsa.",
+        "en": "She has a bag."
+      },
+      "options": [
+        {
+          "id": "her",
+          "label": "her"
+        },
+        {
+          "id": "she",
+          "label": "she"
+        },
+        {
+          "id": "his",
+          "label": "his"
+        }
+      ],
+      "answer": "her",
+      "sentence": "It is ____ bag."
+    },
+    {
+      "id": "e5",
+      "type": "fill",
+      "prompt": {
+        "es": "Nosotros tenemos un equipo.",
+        "en": "We have a team."
+      },
+      "options": [
+        {
+          "id": "our",
+          "label": "our"
+        },
+        {
+          "id": "we",
+          "label": "we"
+        },
+        {
+          "id": "their",
+          "label": "their"
+        }
+      ],
+      "answer": "our",
+      "sentence": "It is ____ team."
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "Ellos tienen una oficina.",
+        "en": "They have an office."
+      },
+      "options": [
+        {
+          "id": "their",
+          "label": "their"
+        },
+        {
+          "id": "they",
+          "label": "they"
+        },
+        {
+          "id": "her",
+          "label": "her"
+        }
+      ],
+      "answer": "their",
+      "sentence": "It is ____ office."
+    },
+    {
+      "id": "e7",
+      "type": "fill",
+      "prompt": {
+        "es": "La laptop de Tom.",
+        "en": "Tom's laptop."
+      },
+      "options": [
+        {
+          "id": "toms",
+          "label": "Tom's"
+        },
+        {
+          "id": "tom",
+          "label": "Tom"
+        },
+        {
+          "id": "his",
+          "label": "Toms"
+        }
+      ],
+      "answer": "toms",
+      "sentence": "It is ____ laptop."
+    },
+    {
+      "id": "e8",
+      "type": "fill",
+      "prompt": {
+        "es": "El cuaderno de Lina.",
+        "en": "Lina's notebook."
+      },
+      "options": [
+        {
+          "id": "linas",
+          "label": "Lina's"
+        },
+        {
+          "id": "lina",
+          "label": "Lina"
+        },
+        {
+          "id": "her",
+          "label": "Linas"
+        }
+      ],
+      "answer": "linas",
+      "sentence": "It is ____ notebook."
+    },
+    {
+      "id": "e9",
+      "type": "choice",
+      "prompt": {
+        "es": "¿De quién es la bolsa? Es de Ana.",
+        "en": "Whose bag is it? It is Ana's."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "It is Ana's bag."
+        },
+        {
+          "id": "bad",
+          "label": "It is Ana bag."
+        },
+        {
+          "id": "bad2",
+          "label": "It is Anas' of bag."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e10",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "desk",
+          "label": "desk"
+        },
+        {
+          "id": "tom's",
+          "label": "Tom's"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "this",
+          "label": "This"
+        }
+      ],
+      "answer": [
+        "this",
+        "is",
+        "tom's",
+        "desk"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "fill",
+      "prompt": {
+        "es": "La laptop de un desarrollador.",
+        "en": "One developer's laptop."
+      },
+      "options": [
+        {
+          "id": "developers",
+          "label": "developer's"
+        },
+        {
+          "id": "developer",
+          "label": "developer"
+        },
+        {
+          "id": "developers2",
+          "label": "developers"
+        }
+      ],
+      "answer": "developers",
+      "sentence": "the ____ laptop"
+    },
+    {
+      "id": "e12",
+      "type": "fill",
+      "prompt": {
+        "es": "La pantalla de la laptop.",
+        "en": "The laptop's screen."
+      },
+      "options": [
+        {
+          "id": "its",
+          "label": "its"
+        },
+        {
+          "id": "it's",
+          "label": "it's"
+        },
+        {
+          "id": "it",
+          "label": "it"
+        }
+      ],
+      "answer": "its",
+      "sentence": "The laptop and ____ screen."
+    },
+    {
+      "id": "e13",
+      "type": "choice",
+      "prompt": {
+        "es": "Repaso: adjetivo.",
+        "en": "Review: adjective."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "a big desk"
+        },
+        {
+          "id": "bad",
+          "label": "a desk big"
+        },
+        {
+          "id": "bad2",
+          "label": "big desk a"
+        }
+      ],
+      "answer": "ok",
+      "review": 9
+    },
+    {
+      "id": "e14",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: an email.",
+        "en": "Review: an email."
+      },
+      "options": [
+        {
+          "id": "an",
+          "label": "an"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        },
+        {
+          "id": "the",
+          "label": "the"
+        }
+      ],
+      "answer": "an",
+      "sentence": "I have ____ email.",
+      "review": 8
+    },
+    {
+      "id": "e15",
+      "type": "fill",
+      "prompt": {
+        "es": "Nuestra jefa es Ana.",
+        "en": "Our manager is Ana."
+      },
+      "options": [
+        {
+          "id": "our",
+          "label": "Our"
+        },
+        {
+          "id": "their",
+          "label": "Their"
+        },
+        {
+          "id": "my",
+          "label": "My"
+        }
+      ],
+      "answer": "our",
+      "sentence": "____ manager is Ana."
+    },
+    {
+      "id": "e16",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "mug",
+          "label": "mug"
+        },
+        {
+          "id": "her",
+          "label": "her"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "where",
+          "label": "Where"
+        }
+      ],
+      "answer": [
+        "where",
+        "is",
+        "her",
+        "mug"
+      ]
+    },
+    {
+      "id": "e17",
+      "type": "choice",
+      "prompt": {
+        "es": "Los amigos de Lina.",
+        "en": "Lina's friends."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Lina's friends are kind."
+        },
+        {
+          "id": "bad",
+          "label": "Lina friends are kind."
+        },
+        {
+          "id": "bad2",
+          "label": "Linas friends are kind."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e18",
+      "type": "fill",
+      "prompt": {
+        "es": "El nombre de él es Tom.",
+        "en": "His name is Tom."
+      },
+      "options": [
+        {
+          "id": "his",
+          "label": "His"
+        },
+        {
+          "id": "her",
+          "label": "Her"
+        },
+        {
+          "id": "their",
+          "label": "Their"
+        }
+      ],
+      "answer": "his",
+      "sentence": "____ name is Tom."
+    },
+    {
+      "id": "e19",
+      "type": "choice",
+      "prompt": {
+        "es": "Whose no es who is.",
+        "en": "Whose is not who is."
+      },
+      "options": [
+        {
+          "id": "whose",
+          "label": "Whose bag is this?"
+        },
+        {
+          "id": "whos",
+          "label": "Who's bag is this?"
+        },
+        {
+          "id": "who",
+          "label": "Who bag is this?"
+        }
+      ],
+      "answer": "whose"
+    },
+    {
+      "id": "e20",
+      "type": "fill",
+      "prompt": {
+        "es": "La oficina de ellos.",
+        "en": "Their office."
+      },
+      "options": [
+        {
+          "id": "their",
+          "label": "their"
+        },
+        {
+          "id": "they",
+          "label": "they"
+        },
+        {
+          "id": "his",
+          "label": "his"
+        }
+      ],
+      "answer": "their",
+      "sentence": "It is ____ office."
+    }
+  ],
+  "readings": [
+    {
+      "id": "whose-bag",
+      "title": {
+        "es": "¿De quién es la bolsa?",
+        "en": "Whose bag is this?"
+      },
+      "paragraphs": [
+        {
+          "text": "Monday is label day. Every bag, mug, and laptop needs a name. My laptop, your desk, his mug, her bag.",
+          "image": "oficina",
+          "alt": "La oficina",
+          "heading": {
+            "es": "De quién es",
+            "en": "Whose it is"
+          }
+        },
+        {
+          "text": "Lina writes my name on her notebook. It is my notebook, she says. The possessive is my, not I."
+        },
+        {
+          "text": "Tom points at his desk. It is his desk. Your desk is next to my desk, he tells Lina."
+        },
+        {
+          "text": "Her bag is brown. Her is for Ana, because the bag is Ana's bag. His bag is Tom's bag.",
+          "image": "maletin",
+          "alt": "Maletín"
+        },
+        {
+          "text": "The laptop is new, and its screen is big. Its is for the laptop. It's means it is. They are different."
+        },
+        {
+          "text": "We are one team. Our manager is Ana. Our office is small and bright."
+        },
+        {
+          "text": "They are Sam and Mia. Their mugs are on the table. Their, because the mugs belong to them."
+        },
+        {
+          "text": "Tom's desk is near the window. The 's says the desk belongs to Tom.",
+          "image": "tom",
+          "alt": "Tom"
+        },
+        {
+          "text": "Lina's notebook is pink. Ana's plan is on the table. One owner, then 's, then the thing."
+        },
+        {
+          "text": "The developer's laptop is open. We do not know the name, but there is one developer, so we use 's."
+        },
+        {
+          "text": "Whose bag is this? Lina asks. It is Ana's bag. It is her bag.",
+          "heading": {
+            "es": "Whose",
+            "en": "Whose"
+          }
+        },
+        {
+          "text": "Whose mug is this? It is Tom's mug. It is his mug. Whose is the question word."
+        },
+        {
+          "text": "Who's is different. Who's the manager? means Who is the manager? Ana is the manager."
+        },
+        {
+          "text": "Whose laptop is this? It is my laptop. I am the owner, so the word is my.",
+          "image": "laptop-cafe",
+          "alt": "Laptop y café"
+        },
+        {
+          "text": "Our friends are kind. Their country is not the same, but their team is one team.",
+          "image": "amigos",
+          "alt": "Amigos"
+        },
+        {
+          "text": "Lina's friends help with the labels. His label, her label, their labels. The words are small and useful."
+        },
+        {
+          "text": "The manager's plan is clear. The developer's notes are clear too. One owner each time."
+        },
+        {
+          "text": "Lina reads a line: This is Tom's desk. This is her bag. This is our office. This is their project."
+        },
+        {
+          "text": "Tom says, Whose notebook is this? Lina says, It is my notebook. It is Lina's notebook."
+        },
+        {
+          "text": "The labels are ready. My, your, his, her, its, our, their, and 's. Now every thing has an owner."
+        }
+      ],
+      "glossary": {
+        "monday": {
+          "es": "lunes",
+          "ipa": "/ˈmʌn.deɪ/"
+        },
+        "label": {
+          "es": "etiqueta",
+          "ipa": "/ˈleɪ.bəl/"
+        },
+        "every": {
+          "es": "cada",
+          "ipa": "/ˈev.ri/"
+        },
+        "bag": {
+          "es": "bolsa",
+          "ipa": "/bæɡ/"
+        },
+        "mug": {
+          "es": "taza",
+          "ipa": "/mʌɡ/"
+        },
+        "laptop": {
+          "es": "portátil",
+          "ipa": "/ˈlæp.tɑːp/"
+        },
+        "needs": {
+          "es": "necesita",
+          "ipa": "/niːdz/"
+        },
+        "desk": {
+          "es": "escritorio",
+          "ipa": "/desk/"
+        },
+        "lina": {
+          "es": "Lina (nombre)",
+          "ipa": "/ˈliːnə/"
+        },
+        "writes": {
+          "es": "escribe",
+          "ipa": "/raɪts/"
+        },
+        "notebook": {
+          "es": "cuaderno",
+          "ipa": "/ˈnoʊt.bʊk/"
+        },
+        "possessive": {
+          "es": "posesivo",
+          "ipa": "/pəˈzes.ɪv/"
+        },
+        "tom": {
+          "es": "Tom (nombre)",
+          "ipa": "/tɑːm/"
+        },
+        "point": {
+          "es": "punto",
+          "ipa": "/pɔɪnt/"
+        },
+        "tells": {
+          "es": "dice",
+          "ipa": "/telz/"
+        },
+        "brown": {
+          "es": "café",
+          "ipa": "/braʊn/"
+        },
+        "ana": {
+          "es": "Ana (nombre)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "screen": {
+          "es": "pantalla",
+          "ipa": "/skriːn/"
+        },
+        "big": {
+          "es": "grande",
+          "ipa": "/bɪɡ/"
+        },
+        "means": {
+          "es": "significa",
+          "ipa": "/miːnz/"
+        },
+        "different": {
+          "es": "diferente",
+          "ipa": "/ˈdɪf.ər.ənt/"
+        },
+        "one": {
+          "es": "uno",
+          "ipa": "/wʌn/"
+        },
+        "team": {
+          "es": "equipo",
+          "ipa": "/tiːm/"
+        },
+        "manager": {
+          "es": "gerente",
+          "ipa": "/ˈmæn.ɪ.dʒər/"
+        },
+        "office": {
+          "es": "oficina",
+          "ipa": "/ˈɑː.fɪs/"
+        },
+        "small": {
+          "es": "pequeño",
+          "ipa": "/smɔːl/"
+        },
+        "bright": {
+          "es": "luminoso",
+          "ipa": "/braɪt/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "mia": {
+          "es": "Mia",
+          "ipa": "/ˈmiː.ə/"
+        },
+        "table": {
+          "es": "tabla",
+          "ipa": "/ˈteɪ.bəl/"
+        },
+        "belong": {
+          "es": "pertenecer",
+          "ipa": "/bɪˈlɔːŋ/"
+        },
+        "them": {
+          "es": "los, les",
+          "ipa": "/ðem/"
+        },
+        "window": {
+          "es": "ventana",
+          "ipa": "/ˈwɪn.doʊ/"
+        },
+        "s": {
+          "es": "s",
+          "ipa": "/es/"
+        },
+        "pink": {
+          "es": "rosa",
+          "ipa": "/pɪŋk/"
+        },
+        "plan": {
+          "es": "plan",
+          "ipa": "/plæn/"
+        },
+        "owner": {
+          "es": "dueño",
+          "ipa": "/ˈoʊ.nər/"
+        },
+        "then": {
+          "es": "entonces",
+          "ipa": "/ðen/"
+        },
+        "thing": {
+          "es": "cosa",
+          "ipa": "/θɪŋ/"
+        },
+        "developer": {
+          "es": "desarrollador",
+          "ipa": "/dɪˈvel.ə.pər/"
+        },
+        "open": {
+          "es": "abierto",
+          "ipa": "/ˈoʊ.pən/"
+        },
+        "know": {
+          "es": "saber",
+          "ipa": "/noʊ/"
+        },
+        "so": {
+          "es": "así que",
+          "ipa": "/soʊ/"
+        },
+        "use": {
+          "es": "usar",
+          "ipa": "/juːz/"
+        },
+        "whose": {
+          "es": "de quién",
+          "ipa": "/huːz/"
+        },
+        "asks": {
+          "es": "pregunta",
+          "ipa": "/æsks/"
+        },
+        "question": {
+          "es": "pregunta",
+          "ipa": "/ˈkwes.tʃən/"
+        },
+        "word": {
+          "es": "palabra",
+          "ipa": "/wɜːrd/"
+        },
+        "friends": {
+          "es": "amigos",
+          "ipa": "/frendz/"
+        },
+        "kind": {
+          "es": "amable",
+          "ipa": "/kaɪnd/"
+        },
+        "country": {
+          "es": "país",
+          "ipa": "/ˈkʌn.tri/"
+        },
+        "help": {
+          "es": "ayudar",
+          "ipa": "/help/"
+        },
+        "useful": {
+          "es": "útil",
+          "ipa": "/ˈjuːs.fəl/"
+        },
+        "clear": {
+          "es": "claro",
+          "ipa": "/klɪr/"
+        },
+        "notes": {
+          "es": "notas",
+          "ipa": "/noʊts/"
+        },
+        "each": {
+          "es": "cada",
+          "ipa": "/iːtʃ/"
+        },
+        "time": {
+          "es": "tiempo",
+          "ipa": "/taɪm/"
+        },
+        "reads": {
+          "es": "lee",
+          "ipa": "/riːdz/"
+        },
+        "line": {
+          "es": "línea",
+          "ipa": "/laɪn/"
+        },
+        "project": {
+          "es": "proyecto",
+          "ipa": "/ˈprɑː.dʒekt/"
+        },
+        "ready": {
+          "es": "listo",
+          "ipa": "/ˈred.i/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Tres audios",
+      "en": "Three audios"
+    },
+    "tracks": [
+      {
+        "id": "owners",
+        "title": {
+          "es": "My, your, his, her",
+          "en": "My, your, his, her"
+        },
+        "sentences": [
+          "It is label day at the office.",
+          "Ana wants every bag, mug, and laptop to show an owner.",
+          "Possessive adjectives come before the noun.",
+          "Lina puts a label on the computer in front of her.",
+          "It is my laptop.",
+          "She does not say I laptop.",
+          "The word is my.",
+          "Tom points across the small space.",
+          "Your desk is next to my desk.",
+          "Your is for you.",
+          "His mug is the white mug.",
+          "His is for Tom, because Tom is he.",
+          "Her bag is the brown bag.",
+          "Her is for Ana, because Ana is she.",
+          "The possessive follows the owner, not the thing.",
+          "A bag can be his bag or her bag.",
+          "The bag does not choose.",
+          "The person chooses.",
+          "The laptop is new, and its screen is big.",
+          "Its is for a thing.",
+          "The laptop does not have a gender.",
+          "Its screen means the screen of the laptop.",
+          "It is not it's.",
+          "It's means it is.",
+          "Lina says both.",
+          "It's a new laptop.",
+          "Its screen is big.",
+          "We are one team, and our manager is Ana.",
+          "Sam and Mia are at the table.",
+          "Their mugs are there.",
+          "Their is for they.",
+          "My, your, his, her, its, our, their.",
+          "Seven small words, and the labels start to make sense.",
+          "Lina opens her notebook and reads the notes with Tom.",
+          "They speak slowly and clearly.",
+          "My laptop is Lina's.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Your desk is the other desk.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "His mug is Tom's.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Her bag is Ana's.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Its screen is the laptop screen.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Our manager is Ana.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Their mugs are Sam and Mia's.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Ana listens and smiles.",
+          "The notes are clear, and the team is ready.",
+          "They read the same notes one more time, because practice helps at work.",
+          "My laptop is Lina's.",
+          "Your desk is the other desk.",
+          "His mug is Tom's.",
+          "Her bag is Ana's.",
+          "Its screen is the laptop screen.",
+          "Our manager is Ana.",
+          "Their mugs are Sam and Mia's.",
+          "One more time, they say only the key lines.",
+          "Lina speaks, Tom repeats, and Ana listens with a calm smile."
+        ],
+        "questions": [
+          {
+            "id": "a1",
+            "type": "fill",
+            "prompt": {
+              "es": "La laptop de Lina es…",
+              "en": "Lina's laptop is…"
+            },
+            "options": [
+              {
+                "id": "my",
+                "label": "my"
+              },
+              {
+                "id": "I",
+                "label": "I"
+              },
+              {
+                "id": "me",
+                "label": "me"
+              }
+            ],
+            "answer": "my",
+            "sentence": "It is ____ laptop."
+          },
+          {
+            "id": "a2",
+            "type": "choice",
+            "prompt": {
+              "es": "La taza de Tom es…",
+              "en": "Tom's mug is…"
+            },
+            "options": [
+              {
+                "id": "his",
+                "label": "his mug"
+              },
+              {
+                "id": "her",
+                "label": "her mug"
+              },
+              {
+                "id": "their",
+                "label": "their mug"
+              }
+            ],
+            "answer": "his"
+          },
+          {
+            "id": "a3",
+            "type": "choice",
+            "prompt": {
+              "es": "Its se usa para…",
+              "en": "Its is for…"
+            },
+            "options": [
+              {
+                "id": "thing",
+                "label": "a thing, like the laptop"
+              },
+              {
+                "id": "ana",
+                "label": "Ana"
+              },
+              {
+                "id": "who",
+                "label": "the question whose"
+              }
+            ],
+            "answer": "thing"
+          },
+          {
+            "id": "a4",
+            "type": "choice",
+            "prompt": {
+              "es": "Our manager es…",
+              "en": "Our manager is…"
+            },
+            "options": [
+              {
+                "id": "ana",
+                "label": "Ana"
+              },
+              {
+                "id": "tom",
+                "label": "Tom"
+              },
+              {
+                "id": "sam",
+                "label": "Sam"
+              }
+            ],
+            "answer": "ana"
+          }
+        ]
+      },
+      {
+        "id": "names",
+        "title": {
+          "es": "Tom's desk",
+          "en": "Tom's desk"
+        },
+        "sentences": [
+          "Names need a different mark.",
+          "Tom's desk is near the window.",
+          "The apostrophe and the s come after Tom, before desk.",
+          "It means the desk of Tom, but English prefers Tom's desk.",
+          "Lina's notebook is pink.",
+          "She writes Lina's notebook on the cover.",
+          "Ana's plan is on the table.",
+          "Three people, three things, three times 's.",
+          "When we do not say the person's name, a singular noun can take the same mark.",
+          "The developer's laptop is open.",
+          "We know it belongs to one developer.",
+          "The manager's plan is clear.",
+          "It belongs to one manager.",
+          "Today the lesson is one owner only.",
+          "The apostrophe stays before the s.",
+          "Lina makes a short list.",
+          "Tom's desk.",
+          "Lina's notebook.",
+          "Ana's plan.",
+          "The developer's laptop.",
+          "The manager's mug.",
+          "Tom reads the list and nods.",
+          "The pattern is the same every time.",
+          "Owner, apostrophe, s, thing.",
+          "It is short, it is clear, and it is more natural than the desk of Tom.",
+          "Lina says that long form once, then she returns to Tom's desk, because that is the sentence people really use.",
+          "Lina opens her notebook and reads the notes with Tom.",
+          "They speak slowly and clearly.",
+          "Tom's desk is near the window.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Lina's notebook is pink.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Ana's plan is on the table.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "The developer's laptop is open.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "One owner takes 's.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "The apostrophe is before the s.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Ana listens and smiles.",
+          "The notes are clear, and the team is ready.",
+          "They read the same notes one more time, because practice helps at work.",
+          "Tom's desk is near the window.",
+          "Lina's notebook is pink.",
+          "Ana's plan is on the table.",
+          "The developer's laptop is open.",
+          "One owner takes 's.",
+          "The apostrophe is before the s.",
+          "One more time, they say only the key lines.",
+          "Lina speaks, Tom repeats, and Ana listens with a calm smile.",
+          "Tom's desk is near the window.",
+          "Yes, says Ana.",
+          "That line is correct, and the team can use it.",
+          "Lina's notebook is pink.",
+          "Yes, says Ana.",
+          "That line is correct, and the team can use it.",
+          "Ana's plan is on the table."
+        ],
+        "questions": [
+          {
+            "id": "b1",
+            "type": "choice",
+            "prompt": {
+              "es": "El escritorio cerca de la ventana es…",
+              "en": "The desk near the window is…"
+            },
+            "options": [
+              {
+                "id": "tom",
+                "label": "Tom's"
+              },
+              {
+                "id": "lina",
+                "label": "Lina's"
+              },
+              {
+                "id": "mia",
+                "label": "Mia's"
+              }
+            ],
+            "answer": "tom"
+          },
+          {
+            "id": "b2",
+            "type": "fill",
+            "prompt": {
+              "es": "El cuaderno rosa es…",
+              "en": "The pink notebook is…"
+            },
+            "options": [
+              {
+                "id": "linas",
+                "label": "Lina's"
+              },
+              {
+                "id": "toms",
+                "label": "Tom's"
+              },
+              {
+                "id": "anas",
+                "label": "Ana's"
+              }
+            ],
+            "answer": "linas",
+            "sentence": "It is ____ notebook."
+          },
+          {
+            "id": "b3",
+            "type": "choice",
+            "prompt": {
+              "es": "El apóstrofo de un dueño va…",
+              "en": "The apostrophe for one owner goes…"
+            },
+            "options": [
+              {
+                "id": "before",
+                "label": "before the s"
+              },
+              {
+                "id": "after",
+                "label": "after a plural s"
+              },
+              {
+                "id": "never",
+                "label": "nowhere"
+              }
+            ],
+            "answer": "before"
+          },
+          {
+            "id": "b4",
+            "type": "choice",
+            "prompt": {
+              "es": "The developer's laptop tiene…",
+              "en": "The developer's laptop has…"
+            },
+            "options": [
+              {
+                "id": "one",
+                "label": "one owner"
+              },
+              {
+                "id": "many",
+                "label": "many owners"
+              },
+              {
+                "id": "no",
+                "label": "no owner"
+              }
+            ],
+            "answer": "one"
+          }
+        ]
+      },
+      {
+        "id": "whose",
+        "title": {
+          "es": "Whose bag is this?",
+          "en": "Whose bag is this?"
+        },
+        "sentences": [
+          "Questions need the word whose.",
+          "Whose bag is this?",
+          "Lina holds the brown bag.",
+          "It is Ana's bag.",
+          "It is her bag.",
+          "Both answers are correct.",
+          "Whose mug is this?",
+          "It is Tom's mug.",
+          "It is his mug.",
+          "Whose laptop is this?",
+          "Lina smiles.",
+          "It is my laptop.",
+          "It is Lina's laptop.",
+          "Ana writes a warning on the board.",
+          "Whose is not who's.",
+          "Whose asks about an owner.",
+          "Who's means who is.",
+          "Who's the manager?",
+          "Ana is the manager.",
+          "Whose manager?",
+          "That question is different, and it is not the one they need today.",
+          "Whose bag, whose mug, whose notebook.",
+          "The team plays a one-minute game.",
+          "Tom hides a notebook.",
+          "Whose notebook is this?",
+          "Lina says, It is my notebook.",
+          "Sam holds a mug.",
+          "Whose mug is this?",
+          "Mia says, It is his mug.",
+          "It is Tom's mug.",
+          "Ana holds the plan.",
+          "Whose plan is this?",
+          "The team says, It is your plan.",
+          "It is our manager's plan.",
+          "The words are small, but now every object in the story has a person.",
+          "That is possession, and Lina can ask and answer.",
+          "Lina opens her notebook and reads the notes with Tom.",
+          "They speak slowly and clearly.",
+          "Whose bag is this.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "It is Ana's bag.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "It is her bag.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Whose is not who's.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Who's the manager means who is.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Whose notebook is this.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "It is my notebook.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Ana listens and smiles.",
+          "The notes are clear, and the team is ready.",
+          "They read the same notes one more time, because practice helps at work.",
+          "Whose bag is this.",
+          "It is Ana's bag.",
+          "It is her bag.",
+          "Whose is not who's.",
+          "Who's the manager means who is.",
+          "Whose notebook is this.",
+          "It is my notebook.",
+          "One more time, they say only the key lines.",
+          "Lina speaks, Tom repeats, and Ana listens with a calm smile.",
+          "Whose bag is this.",
+          "Yes, says Ana.",
+          "That line is correct, and the team can use it.",
+          "It is Ana's bag.",
+          "Yes, says Ana.",
+          "That line is correct, and the team can use it."
+        ],
+        "questions": [
+          {
+            "id": "c1",
+            "type": "choice",
+            "prompt": {
+              "es": "¿De quién es la bolsa?",
+              "en": "Whose bag is it?"
+            },
+            "options": [
+              {
+                "id": "ana",
+                "label": "Ana's"
+              },
+              {
+                "id": "tom",
+                "label": "Tom's"
+              },
+              {
+                "id": "sam",
+                "label": "Sam's"
+              }
+            ],
+            "answer": "ana"
+          },
+          {
+            "id": "c2",
+            "type": "choice",
+            "prompt": {
+              "es": "Who's the manager significa…",
+              "en": "Who's the manager means…"
+            },
+            "options": [
+              {
+                "id": "whois",
+                "label": "Who is the manager?"
+              },
+              {
+                "id": "whose",
+                "label": "Whose manager?"
+              },
+              {
+                "id": "name",
+                "label": "What is her email?"
+              }
+            ],
+            "answer": "whois"
+          },
+          {
+            "id": "c3",
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "this",
+                "label": "this"
+              },
+              {
+                "id": "is",
+                "label": "is"
+              },
+              {
+                "id": "bag",
+                "label": "bag"
+              },
+              {
+                "id": "whose",
+                "label": "Whose"
+              }
+            ],
+            "answer": [
+              "whose",
+              "bag",
+              "is",
+              "this"
+            ]
+          },
+          {
+            "id": "c4",
+            "type": "fill",
+            "prompt": {
+              "es": "El cuaderno de Lina, dicho por ella.",
+              "en": "Lina's notebook, said by her."
+            },
+            "options": [
+              {
+                "id": "my",
+                "label": "my"
+              },
+              {
+                "id": "their",
+                "label": "their"
+              },
+              {
+                "id": "its",
+                "label": "its"
+              }
+            ],
+            "answer": "my",
+            "sentence": "It is ____ notebook."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre las cosas de tu familia o de tu equipo. Usa my, your, his o her, our o their, y dos nombres con 's. Incluye una pregunta con Whose.",
+      "en": "Write 2 or 3 paragraphs about your family's things or your team's things. Use my, your, his or her, our or their, and two names with 's. Include a Whose question."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "This is my notebook. It is Tom's desk. Whose bag is this? It is her bag.",
+      "en": "This is my notebook. It is Tom's desk. Whose bag is this? It is her bag."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Habla con Lina. Responde en inglés, con frases cortas.",
+      "en": "Talk with Lina. Answer in English, in short sentences."
+    },
+    "prompts": [
+      {
+        "say": "Point to three things and say my, your, and his or her.",
+        "tip": {
+          "es": "This is my…",
+          "en": "This is my…"
+        },
+        "keywords": [
+          "my"
+        ]
+      },
+      {
+        "say": "Say two sentences with 's. Tom's desk. Lina's notebook.",
+        "tip": {
+          "es": "…'s …",
+          "en": "…'s …"
+        },
+        "keywords": [
+          "'s"
+        ]
+      },
+      {
+        "say": "Ask Whose bag is this? and answer.",
+        "tip": {
+          "es": "Whose… It is…",
+          "en": "Whose… It is…"
+        },
+        "keywords": [
+          "whose"
+        ]
+      },
+      {
+        "say": "Explain the difference between its and it's.",
+        "tip": {
+          "es": "Its is… It's is…",
+          "en": "Its is… It's is…"
+        },
+        "keywords": [
+          "its",
+          "it's"
+        ]
+      },
+      {
+        "say": "Review: a big desk or a desk big?",
+        "tip": {
+          "es": "a big desk",
+          "en": "a big desk"
+        },
+        "keywords": [
+          "big",
+          "desk"
+        ]
+      },
+      {
+        "say": "Whose team is Ana the manager of? Say our team.",
+        "tip": {
+          "es": "She is our manager.",
+          "en": "She is our manager."
+        },
+        "keywords": [
+          "our"
+        ]
+      }
+    ]
+  }
+}
