@@ -1,0 +1,1830 @@
+{
+  "id": 8,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "a-an",
+      "title": {
+        "es": "A o an",
+        "en": "A or an"
+      },
+      "highlight": "an",
+      "lead": {
+        "es": "A y an significan uno. Eliges por el sonido que sigue, no por la letra que ves.",
+        "en": "A and an mean one. You choose by the next sound, not by the letter you see."
+      },
+      "lina": {
+        "es": "An **email**, porque email empieza con vocal. A **desk**, porque desk empieza con consonante. A **university**, porque suena /ju/.",
+        "en": "An **email**, because email starts with a vowel sound. A **desk**, because desk starts with a consonant sound. A **university**, because it sounds like /ju/."
+      },
+      "rule": {
+        "text": {
+          "es": "**An** + sonido de vocal: an email, an office, an idea, an hour. **A** + sonido de consonante: a desk, a laptop, a user, a university.",
+          "en": "**An** + vowel sound: an email, an office, an idea, an hour. **A** + consonant sound: a desk, a laptop, a user, a university."
+        },
+        "table": [
+          {
+            "left": "an email",
+            "right": "vocal",
+            "klass": "am"
+          },
+          {
+            "left": "a desk",
+            "right": "consonante"
+          },
+          {
+            "left": "a university",
+            "right": "/ju/"
+          },
+          {
+            "left": "an hour",
+            "right": "h muda"
+          }
+        ],
+        "tip": {
+          "es": "Hour se escribe con h, pero suena con vocal. Por eso es an hour.",
+          "en": "Hour starts with h, but the sound is a vowel. That is why it is an hour."
+        },
+        "bad": "a email",
+        "ok": "an email"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "options": [
+          {
+            "id": "an",
+            "label": "an"
+          },
+          {
+            "id": "a",
+            "label": "a"
+          },
+          {
+            "id": "the",
+            "label": "the"
+          }
+        ],
+        "answer": "an",
+        "sentence": "I have ____ email."
+      },
+      "pairs": [
+        {
+          "from": "email",
+          "to": "an email"
+        },
+        {
+          "from": "desk",
+          "to": "a desk"
+        },
+        {
+          "from": "hour",
+          "to": "an hour"
+        },
+        {
+          "from": "university",
+          "to": "a university"
+        }
+      ],
+      "examples": [
+        {
+          "before": "She reads",
+          "verb": "an email",
+          "klass": "am",
+          "after": ".",
+          "es": "Ella lee un correo.",
+          "image": "laptop-cafe",
+          "alt": "Laptop y café"
+        },
+        {
+          "before": "He needs",
+          "verb": "a desk",
+          "klass": "am",
+          "after": ".",
+          "es": "Él necesita un escritorio.",
+          "image": "tom",
+          "alt": "Tom"
+        }
+      ]
+    },
+    {
+      "id": "first",
+      "title": {
+        "es": "La primera vez",
+        "en": "The first time"
+      },
+      "highlight": "a",
+      "lead": {
+        "es": "A y an presentan algo por primera vez. Todavía no sabemos cuál.",
+        "en": "A and an introduce something for the first time. We do not know which one yet."
+      },
+      "lina": {
+        "es": "I need **a** laptop. No decimos the laptop si hay muchas y no elegimos una.",
+        "en": "I need **a** laptop. We do not say the laptop if there are many and we do not choose one."
+      },
+      "rule": {
+        "text": {
+          "es": "Primera mención, una cosa no específica: **a / an**. I need a mug. She has an idea.",
+          "en": "First mention, one non-specific thing: **a / an**. I need a mug. She has an idea."
+        },
+        "table": [
+          {
+            "left": "I need a mug.",
+            "right": "una, cualquiera",
+            "klass": "am"
+          },
+          {
+            "left": "She has an idea.",
+            "right": "una idea"
+          }
+        ],
+        "tip": {
+          "es": "Si puedes decir uno / una cualquiera, usa a o an.",
+          "en": "If you can say any one, use a or an."
+        },
+        "bad": "I need the a mug.",
+        "ok": "I need a mug."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "options": [
+          {
+            "id": "an",
+            "label": "an"
+          },
+          {
+            "id": "a",
+            "label": "a"
+          },
+          {
+            "id": "the",
+            "label": "the"
+          }
+        ],
+        "answer": "an",
+        "sentence": "She has ____ idea."
+      }
+    },
+    {
+      "id": "the",
+      "title": {
+        "es": "The, cuando ya sabemos",
+        "en": "The, when we know"
+      },
+      "highlight": "the",
+      "lead": {
+        "es": "The señala una cosa concreta. Los dos sabemos cuál.",
+        "en": "The points to one specific thing. We both know which one."
+      },
+      "lina": {
+        "es": "I have a laptop. **The** laptop is on my desk. La segunda vez ya es the.",
+        "en": "I have a laptop. **The** laptop is on my desk. The second time, it is the."
+      },
+      "rule": {
+        "text": {
+          "es": "Segunda mención, o solo hay una: **the**. The manager is Ana. The laptop on my desk is new.",
+          "en": "Second mention, or there is only one: **the**. The manager is Ana. The laptop on my desk is new."
+        },
+        "table": [
+          {
+            "left": "a laptop",
+            "right": "primera vez"
+          },
+          {
+            "left": "the laptop",
+            "right": "ya sabemos cuál",
+            "klass": "am"
+          },
+          {
+            "left": "the manager",
+            "right": "Ana"
+          }
+        ],
+        "tip": {
+          "es": "The no significa uno. Significa este, el que ya conoces.",
+          "en": "The does not mean one. It means this one, the one you already know."
+        },
+        "bad": "A manager is Ana.",
+        "ok": "The manager is Ana."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "options": [
+          {
+            "id": "the",
+            "label": "The"
+          },
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "an",
+            "label": "An"
+          }
+        ],
+        "answer": "the",
+        "sentence": "I have a laptop. ____ laptop is new."
+      },
+      "examples": [
+        {
+          "before": "The manager is",
+          "verb": "Ana",
+          "klass": "am",
+          "after": ".",
+          "es": "La jefa es Ana.",
+          "image": "amigos",
+          "alt": "Amigos"
+        },
+        {
+          "before": "The coffee is",
+          "verb": "hot",
+          "klass": "am",
+          "after": ".",
+          "es": "El café está caliente.",
+          "image": "laptop-cafe",
+          "alt": "Laptop y café"
+        }
+      ]
+    },
+    {
+      "id": "zero",
+      "title": {
+        "es": "Sin artículo",
+        "en": "No article"
+      },
+      "highlight": "Lina",
+      "lead": {
+        "es": "Los nombres de personas no llevan the. El plural general tampoco.",
+        "en": "People's names do not take the. A general plural does not either."
+      },
+      "lina": {
+        "es": "Decimos **Lina is kind**, no *The Lina*. Y **Developers write code** cuando hablamos de desarrolladores en general.",
+        "en": "We say **Lina is kind**, not *The Lina*. And **Developers write code** when we mean developers in general."
+      },
+      "rule": {
+        "text": {
+          "es": "Sin artículo: nombres (Lina, Tom, Mexico) y plural general (Developers write code. Mugs are useful).",
+          "en": "No article: names (Lina, Tom, Mexico) and general plurals (Developers write code)."
+        },
+        "table": [
+          {
+            "left": "Lina",
+            "right": "sin the",
+            "klass": "am"
+          },
+          {
+            "left": "Developers write code.",
+            "right": "general"
+          },
+          {
+            "left": "The developers in this room",
+            "right": "específicos"
+          }
+        ],
+        "tip": {
+          "es": "Si hablas de ESTOS desarrolladores, sí puedes usar the.",
+          "en": "If you mean THESE developers, you can use the."
+        },
+        "bad": "The Lina is kind.",
+        "ok": "Lina is kind."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "Lina is kind."
+          },
+          {
+            "id": "the",
+            "label": "The Lina is kind."
+          },
+          {
+            "id": "a",
+            "label": "A Lina is kind."
+          }
+        ],
+        "answer": "ok"
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Un correo.",
+        "en": "An email."
+      },
+      "options": [
+        {
+          "id": "an",
+          "label": "an"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        },
+        {
+          "id": "the",
+          "label": "the"
+        }
+      ],
+      "answer": "an",
+      "sentence": "I have ____ email."
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Un escritorio.",
+        "en": "A desk."
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "a"
+        },
+        {
+          "id": "an",
+          "label": "an"
+        },
+        {
+          "id": "the",
+          "label": "the"
+        }
+      ],
+      "answer": "a",
+      "sentence": "I need ____ desk."
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "University suena /ju/.",
+        "en": "University sounds like /ju/."
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "a"
+        },
+        {
+          "id": "an",
+          "label": "an"
+        },
+        {
+          "id": "the",
+          "label": "the"
+        }
+      ],
+      "answer": "a",
+      "sentence": "She studies at ____ university."
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "Hour tiene h muda.",
+        "en": "Hour has a silent h."
+      },
+      "options": [
+        {
+          "id": "an",
+          "label": "an"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        },
+        {
+          "id": "the",
+          "label": "the"
+        }
+      ],
+      "answer": "an",
+      "sentence": "Wait ____ hour."
+    },
+    {
+      "id": "e5",
+      "type": "fill",
+      "prompt": {
+        "es": "Segunda mención.",
+        "en": "Second mention."
+      },
+      "options": [
+        {
+          "id": "the",
+          "label": "The"
+        },
+        {
+          "id": "a",
+          "label": "A"
+        },
+        {
+          "id": "an",
+          "label": "An"
+        }
+      ],
+      "answer": "the",
+      "sentence": "I see a cat on the desk. ____ cat is small."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Lina is kind."
+        },
+        {
+          "id": "the",
+          "label": "The Lina is kind."
+        },
+        {
+          "id": "an",
+          "label": "An Lina is kind."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e7",
+      "type": "fill",
+      "prompt": {
+        "es": "Una oficina.",
+        "en": "An office."
+      },
+      "options": [
+        {
+          "id": "an",
+          "label": "an"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        },
+        {
+          "id": "the",
+          "label": "the"
+        }
+      ],
+      "answer": "an",
+      "sentence": "This is ____ office."
+    },
+    {
+      "id": "e8",
+      "type": "fill",
+      "prompt": {
+        "es": "Una taza, la primera vez.",
+        "en": "A mug, the first time."
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "a"
+        },
+        {
+          "id": "an",
+          "label": "an"
+        },
+        {
+          "id": "the",
+          "label": "the"
+        }
+      ],
+      "answer": "a",
+      "sentence": "Please bring ____ mug."
+    },
+    {
+      "id": "e9",
+      "type": "choice",
+      "prompt": {
+        "es": "Solo hay una jefa, Ana.",
+        "en": "There is one manager, Ana."
+      },
+      "options": [
+        {
+          "id": "the",
+          "label": "The manager is Ana."
+        },
+        {
+          "id": "a",
+          "label": "A manager is Ana, the only one."
+        },
+        {
+          "id": "an",
+          "label": "An manager is Ana."
+        }
+      ],
+      "answer": "the"
+    },
+    {
+      "id": "e10",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "laptop",
+          "label": "laptop"
+        },
+        {
+          "id": "old",
+          "label": "old"
+        },
+        {
+          "id": "an",
+          "label": "an"
+        }
+      ],
+      "answer": [
+        "an",
+        "old",
+        "laptop"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "fill",
+      "prompt": {
+        "es": "Una idea.",
+        "en": "An idea."
+      },
+      "options": [
+        {
+          "id": "an",
+          "label": "an"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        },
+        {
+          "id": "the",
+          "label": "the"
+        }
+      ],
+      "answer": "an",
+      "sentence": "She has ____ idea."
+    },
+    {
+      "id": "e12",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: plural -es.",
+        "en": "Review: plural -es."
+      },
+      "options": [
+        {
+          "id": "boxes",
+          "label": "boxes"
+        },
+        {
+          "id": "box",
+          "label": "box"
+        },
+        {
+          "id": "boxs",
+          "label": "boxs"
+        }
+      ],
+      "answer": "boxes",
+      "sentence": "two ____",
+      "review": 7
+    },
+    {
+      "id": "e13",
+      "type": "fill",
+      "prompt": {
+        "es": "Una app.",
+        "en": "An app."
+      },
+      "options": [
+        {
+          "id": "an",
+          "label": "an"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        },
+        {
+          "id": "the",
+          "label": "the"
+        }
+      ],
+      "answer": "an",
+      "sentence": "We need ____ app."
+    },
+    {
+      "id": "e14",
+      "type": "fill",
+      "prompt": {
+        "es": "User suena /ju/.",
+        "en": "User sounds like /ju/."
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "a"
+        },
+        {
+          "id": "an",
+          "label": "an"
+        },
+        {
+          "id": "the",
+          "label": "the"
+        }
+      ],
+      "answer": "a",
+      "sentence": "I am ____ user."
+    },
+    {
+      "id": "e15",
+      "type": "fill",
+      "prompt": {
+        "es": "La ventana que ya vemos.",
+        "en": "The window we already see."
+      },
+      "options": [
+        {
+          "id": "the",
+          "label": "The"
+        },
+        {
+          "id": "a",
+          "label": "A"
+        },
+        {
+          "id": "an",
+          "label": "An"
+        }
+      ],
+      "answer": "the",
+      "sentence": "____ window is open."
+    },
+    {
+      "id": "e16",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "hot",
+          "label": "hot"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "coffee",
+          "label": "coffee"
+        },
+        {
+          "id": "the",
+          "label": "The"
+        }
+      ],
+      "answer": [
+        "the",
+        "coffee",
+        "is",
+        "hot"
+      ]
+    },
+    {
+      "id": "e17",
+      "type": "choice",
+      "prompt": {
+        "es": "Desarrolladores en general.",
+        "en": "Developers in general."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Developers write code."
+        },
+        {
+          "id": "the",
+          "label": "The developers write code, all of them in the world."
+        },
+        {
+          "id": "a",
+          "label": "A developers write code."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e18",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: nacionalidad.",
+        "en": "Review: nationality."
+      },
+      "options": [
+        {
+          "id": "canadian",
+          "label": "Canadian"
+        },
+        {
+          "id": "canada",
+          "label": "Canada"
+        },
+        {
+          "id": "canadians",
+          "label": "Canadas"
+        }
+      ],
+      "answer": "canadian",
+      "sentence": "He is ____.",
+      "review": 6
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Ella es desarrolladora.",
+        "en": "She is a developer."
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "a"
+        },
+        {
+          "id": "an",
+          "label": "an"
+        },
+        {
+          "id": "the",
+          "label": "the"
+        }
+      ],
+      "answer": "a",
+      "sentence": "She is ____ developer."
+    },
+    {
+      "id": "e20",
+      "type": "fill",
+      "prompt": {
+        "es": "Esta oficina, la nuestra.",
+        "en": "This office, ours."
+      },
+      "options": [
+        {
+          "id": "the",
+          "label": "The"
+        },
+        {
+          "id": "a",
+          "label": "A"
+        },
+        {
+          "id": "an",
+          "label": "An"
+        }
+      ],
+      "answer": "the",
+      "sentence": "____ office is bright."
+    }
+  ],
+  "readings": [
+    {
+      "id": "a-an-the",
+      "title": {
+        "es": "Una laptop y la laptop",
+        "en": "A laptop and the laptop"
+      },
+      "paragraphs": [
+        {
+          "text": "Lina needs a laptop for the new project. She does not say the laptop yet, because any laptop is fine.",
+          "image": "laptop-cafe",
+          "alt": "Laptop y café",
+          "heading": {
+            "es": "A, an o the",
+            "en": "A, an, or the"
+          }
+        },
+        {
+          "text": "Tom gives her a laptop from the shelf. Now the laptop is on her desk. The second time, it is the laptop."
+        },
+        {
+          "text": "She opens an email. Email starts with a vowel sound, so it is an email, not a email."
+        },
+        {
+          "text": "The email is from Ana. The email is short. They both know which email."
+        },
+        {
+          "text": "Lina has an idea. An idea, because idea starts with a vowel sound. The idea is simple."
+        },
+        {
+          "text": "They need an app for the team. App also takes an. A user can open the app."
+        },
+        {
+          "text": "User starts with a /ju/ sound, so we say a user, not an user.",
+          "image": "tom",
+          "alt": "Tom"
+        },
+        {
+          "text": "Mia studies at a university. University also starts with /ju/. It is a university, not an university."
+        },
+        {
+          "text": "Please wait an hour, Ana says. Hour looks like h, but the h is silent. The sound is a vowel, so it is an hour."
+        },
+        {
+          "text": "The manager is Ana. There is one manager, so the manager is clear."
+        },
+        {
+          "text": "Lina is kind. We do not say The Lina. A name does not take the.",
+          "heading": {
+            "es": "Nombres y plurales",
+            "en": "Names and plurals"
+          }
+        },
+        {
+          "text": "Tom is patient. Mexico is her country. Names of people and places stay without an article."
+        },
+        {
+          "text": "Developers write code. That sentence is general. It is not the developers in this one room."
+        },
+        {
+          "text": "But the developers in this room are her team. Now the is right, because we know which developers.",
+          "image": "amigos",
+          "alt": "Amigos"
+        },
+        {
+          "text": "Mugs are useful. The mugs on this table are pink. General plural, then a specific plural."
+        },
+        {
+          "text": "She needs a mug of coffee. The mug is hot. First a, then the."
+        },
+        {
+          "text": "An old laptop is in a box. The box is by the door. An old laptop, the box.",
+          "image": "maletin",
+          "alt": "Maletín"
+        },
+        {
+          "text": "The office is bright. The window is open. We can see the window, so the is natural."
+        },
+        {
+          "text": "Lina reads her note: a laptop, an email, an idea, an hour, a user, a university, the manager."
+        },
+        {
+          "text": "Tom says the note is clear. A and an mean one. The means we know which. Names stay clean."
+        }
+      ],
+      "glossary": {
+        "lina": {
+          "es": "Lina (nombre)",
+          "ipa": "/ˈliːnə/"
+        },
+        "needs": {
+          "es": "necesita",
+          "ipa": "/niːdz/"
+        },
+        "laptop": {
+          "es": "portátil",
+          "ipa": "/ˈlæp.tɑːp/"
+        },
+        "project": {
+          "es": "proyecto",
+          "ipa": "/ˈprɑː.dʒekt/"
+        },
+        "yet": {
+          "es": "aún",
+          "ipa": "/jet/"
+        },
+        "any": {
+          "es": "algún",
+          "ipa": "/ˈen.i/"
+        },
+        "fine": {
+          "es": "bien",
+          "ipa": "/faɪn/"
+        },
+        "tom": {
+          "es": "Tom (nombre)",
+          "ipa": "/tɑːm/"
+        },
+        "gives": {
+          "es": "da",
+          "ipa": "/ɡɪvz/"
+        },
+        "shelf": {
+          "es": "estante",
+          "ipa": "/ʃelf/"
+        },
+        "desk": {
+          "es": "escritorio",
+          "ipa": "/desk/"
+        },
+        "second": {
+          "es": "segundo",
+          "ipa": "/ˈsek.ənd/"
+        },
+        "time": {
+          "es": "tiempo",
+          "ipa": "/taɪm/"
+        },
+        "opens": {
+          "es": "abre",
+          "ipa": "/ˈoʊ.pənz/"
+        },
+        "email": {
+          "es": "correo",
+          "ipa": "/ˈiː.meɪl/"
+        },
+        "starts": {
+          "es": "empieza",
+          "ipa": "/stɑːrts/"
+        },
+        "vowel": {
+          "es": "vocal",
+          "ipa": "/ˈvaʊ.əl/"
+        },
+        "sound": {
+          "es": "sonido",
+          "ipa": "/saʊnd/"
+        },
+        "so": {
+          "es": "así que",
+          "ipa": "/soʊ/"
+        },
+        "ana": {
+          "es": "Ana (nombre)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "short": {
+          "es": "corto",
+          "ipa": "/ʃɔːrt/"
+        },
+        "both": {
+          "es": "ambos",
+          "ipa": "/boʊθ/"
+        },
+        "know": {
+          "es": "saber",
+          "ipa": "/noʊ/"
+        },
+        "which": {
+          "es": "cuál",
+          "ipa": "/wɪtʃ/"
+        },
+        "idea": {
+          "es": "idea",
+          "ipa": "/aɪˈdiː.ə/"
+        },
+        "simple": {
+          "es": "simple",
+          "ipa": "/ˈsɪm.pəl/"
+        },
+        "need": {
+          "es": "necesitar",
+          "ipa": "/niːd/"
+        },
+        "app": {
+          "es": "aplicación",
+          "ipa": "/æp/"
+        },
+        "team": {
+          "es": "equipo",
+          "ipa": "/tiːm/"
+        },
+        "also": {
+          "es": "también",
+          "ipa": "/ˈɔːl.soʊ/"
+        },
+        "takes": {
+          "es": "toma",
+          "ipa": "/teɪks/"
+        },
+        "user": {
+          "es": "usuario",
+          "ipa": "/ˈjuː.zər/"
+        },
+        "open": {
+          "es": "abierto",
+          "ipa": "/ˈoʊ.pən/"
+        },
+        "ju": {
+          "es": "el sonido /ju/, como you",
+          "ipa": "/juː/"
+        },
+        "mia": {
+          "es": "Mia",
+          "ipa": "/ˈmiː.ə/"
+        },
+        "studies": {
+          "es": "estudia",
+          "ipa": "/ˈstʌd.iz/"
+        },
+        "university": {
+          "es": "universidad",
+          "ipa": "/ˌjuː.nɪˈvɜːr.sə.ti/"
+        },
+        "please": {
+          "es": "por favor",
+          "ipa": "/pliːz/"
+        },
+        "wait": {
+          "es": "esperar",
+          "ipa": "/weɪt/"
+        },
+        "hour": {
+          "es": "hora",
+          "ipa": "/aʊr/"
+        },
+        "looks": {
+          "es": "mira",
+          "ipa": "/lʊks/"
+        },
+        "h": {
+          "es": "h",
+          "ipa": "/eɪtʃ/"
+        },
+        "silent": {
+          "es": "silencioso",
+          "ipa": "/ˈsaɪ.lənt/"
+        },
+        "manager": {
+          "es": "gerente",
+          "ipa": "/ˈmæn.ɪ.dʒər/"
+        },
+        "one": {
+          "es": "uno",
+          "ipa": "/wʌn/"
+        },
+        "clear": {
+          "es": "claro",
+          "ipa": "/klɪr/"
+        },
+        "kind": {
+          "es": "amable",
+          "ipa": "/kaɪnd/"
+        },
+        "take": {
+          "es": "tomar",
+          "ipa": "/teɪk/"
+        },
+        "patient": {
+          "es": "paciente",
+          "ipa": "/ˈpeɪ.ʃənt/"
+        },
+        "mexico": {
+          "es": "México",
+          "ipa": "/ˈmek.sɪ.koʊ/"
+        },
+        "country": {
+          "es": "país",
+          "ipa": "/ˈkʌn.tri/"
+        },
+        "people": {
+          "es": "gente",
+          "ipa": "/ˈpiː.pəl/"
+        },
+        "place": {
+          "es": "lugar",
+          "ipa": "/pleɪs/"
+        },
+        "stay": {
+          "es": "quedarse",
+          "ipa": "/steɪ/"
+        },
+        "without": {
+          "es": "sin",
+          "ipa": "/wɪˈðaʊt/"
+        },
+        "article": {
+          "es": "artículo",
+          "ipa": "/ˈɑːr.tɪ.kəl/"
+        },
+        "developers": {
+          "es": "desarrolladores",
+          "ipa": "/dɪˈvel.ə.pərz/"
+        },
+        "write": {
+          "es": "escribir",
+          "ipa": "/raɪt/"
+        },
+        "code": {
+          "es": "código",
+          "ipa": "/koʊd/"
+        },
+        "sentence": {
+          "es": "oración",
+          "ipa": "/ˈsen.təns/"
+        },
+        "general": {
+          "es": "general",
+          "ipa": "/ˈdʒen.ər.əl/"
+        },
+        "room": {
+          "es": "habitación",
+          "ipa": "/ruːm/"
+        },
+        "right": {
+          "es": "bien",
+          "ipa": "/raɪt/"
+        },
+        "mugs": {
+          "es": "tazas",
+          "ipa": "/mʌɡz/"
+        },
+        "useful": {
+          "es": "útil",
+          "ipa": "/ˈjuːs.fəl/"
+        },
+        "table": {
+          "es": "tabla",
+          "ipa": "/ˈteɪ.bəl/"
+        },
+        "pink": {
+          "es": "rosa",
+          "ipa": "/pɪŋk/"
+        },
+        "plural": {
+          "es": "plural",
+          "ipa": "/ˈplʊr.əl/"
+        },
+        "then": {
+          "es": "entonces",
+          "ipa": "/ðen/"
+        },
+        "specific": {
+          "es": "específico",
+          "ipa": "/spəˈsɪf.ɪk/"
+        },
+        "mug": {
+          "es": "taza",
+          "ipa": "/mʌɡ/"
+        },
+        "coffee": {
+          "es": "café",
+          "ipa": "/ˈkɑː.fi/"
+        },
+        "hot": {
+          "es": "caliente",
+          "ipa": "/hɑːt/"
+        },
+        "old": {
+          "es": "viejo",
+          "ipa": "/oʊld/"
+        },
+        "box": {
+          "es": "caja",
+          "ipa": "/bɑːks/"
+        },
+        "by": {
+          "es": "por",
+          "ipa": "/baɪ/"
+        },
+        "door": {
+          "es": "puerta",
+          "ipa": "/dɔːr/"
+        },
+        "office": {
+          "es": "oficina",
+          "ipa": "/ˈɑː.fɪs/"
+        },
+        "bright": {
+          "es": "luminoso",
+          "ipa": "/braɪt/"
+        },
+        "window": {
+          "es": "ventana",
+          "ipa": "/ˈwɪn.doʊ/"
+        },
+        "see": {
+          "es": "ver",
+          "ipa": "/siː/"
+        },
+        "natural": {
+          "es": "natural",
+          "ipa": "/ˈnætʃ.ər.əl/"
+        },
+        "reads": {
+          "es": "lee",
+          "ipa": "/riːdz/"
+        },
+        "note": {
+          "es": "nota",
+          "ipa": "/noʊt/"
+        },
+        "mean": {
+          "es": "significar",
+          "ipa": "/miːn/"
+        },
+        "clean": {
+          "es": "limpio",
+          "ipa": "/kliːn/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Tres audios",
+      "en": "Three audios"
+    },
+    "tracks": [
+      {
+        "id": "sounds",
+        "title": {
+          "es": "El sonido que sigue",
+          "en": "The next sound"
+        },
+        "sentences": [
+          "Thursday starts with a small board in the kitchen.",
+          "Ana writes two words: a and an.",
+          "They both mean one, she says, but the next sound chooses.",
+          "Lina reads an email on her phone.",
+          "Email starts with a vowel sound, so she says an email.",
+          "She does not say a email.",
+          "Tom points at a desk.",
+          "Desk starts with a consonant sound, so it is a desk.",
+          "Then Ana writes two tricky lines.",
+          "Mia studies at a university.",
+          "The letter u looks like a vowel, but the word starts with a yu sound, like you.",
+          "A yu sound is a consonant sound here, so it is a university, not an university.",
+          "A user is the same.",
+          "We say a user.",
+          "Hour is the opposite trick.",
+          "Hour starts with the letter h, but the h is silent.",
+          "The first sound is a vowel, like our.",
+          "So we wait an hour, not a hour.",
+          "Lina writes four examples in her notebook: an email, a desk, a university, an hour.",
+          "She says them slowly.",
+          "Tom repeats them.",
+          "The rule is not about the letter you see.",
+          "It is about the sound you hear.",
+          "When the sound is clear, a and an are clear too.",
+          "Lina opens her notebook and reads the notes with Tom.",
+          "They speak slowly and clearly.",
+          "An email starts with a vowel sound.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "A desk starts with a consonant sound.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "A university sounds like yu.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "An hour has a silent h.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "A user sounds like yu.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Lina writes four examples.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Ana listens and smiles.",
+          "The notes are clear, and the team is ready.",
+          "They read the same notes one more time, because practice helps at work.",
+          "An email starts with a vowel sound.",
+          "A desk starts with a consonant sound.",
+          "A university sounds like yu.",
+          "An hour has a silent h.",
+          "A user sounds like yu.",
+          "Lina writes four examples.",
+          "One more time, they say only the key lines.",
+          "Lina speaks, Tom repeats, and Ana listens with a calm smile.",
+          "An email starts with a vowel sound.",
+          "Yes, says Ana.",
+          "That line is correct, and the team can use it."
+        ],
+        "questions": [
+          {
+            "id": "a1",
+            "type": "fill",
+            "prompt": {
+              "es": "I have ____ email.",
+              "en": "I have ____ email."
+            },
+            "options": [
+              {
+                "id": "an",
+                "label": "an"
+              },
+              {
+                "id": "a",
+                "label": "a"
+              },
+              {
+                "id": "the",
+                "label": "the"
+              }
+            ],
+            "answer": "an",
+            "sentence": "I have ____ email."
+          },
+          {
+            "id": "a2",
+            "type": "choice",
+            "prompt": {
+              "es": "University lleva…",
+              "en": "University takes…"
+            },
+            "options": [
+              {
+                "id": "a",
+                "label": "a"
+              },
+              {
+                "id": "an",
+                "label": "an"
+              },
+              {
+                "id": "the",
+                "label": "the"
+              }
+            ],
+            "answer": "a"
+          },
+          {
+            "id": "a3",
+            "type": "choice",
+            "prompt": {
+              "es": "Hour lleva…",
+              "en": "Hour takes…"
+            },
+            "options": [
+              {
+                "id": "an",
+                "label": "an"
+              },
+              {
+                "id": "a",
+                "label": "a"
+              },
+              {
+                "id": "no",
+                "label": "no article"
+              }
+            ],
+            "answer": "an"
+          },
+          {
+            "id": "a4",
+            "type": "choice",
+            "prompt": {
+              "es": "Desk lleva…",
+              "en": "Desk takes…"
+            },
+            "options": [
+              {
+                "id": "a",
+                "label": "a"
+              },
+              {
+                "id": "an",
+                "label": "an"
+              },
+              {
+                "id": "the only",
+                "label": "only the"
+              }
+            ],
+            "answer": "a"
+          }
+        ]
+      },
+      {
+        "id": "specific",
+        "title": {
+          "es": "Cuál de todas",
+          "en": "Which one"
+        },
+        "sentences": [
+          "After the sounds, Ana talks about which one.",
+          "A and an introduce one thing for the first time.",
+          "Lina says, I need a laptop.",
+          "She does not choose a special laptop yet.",
+          "Any laptop is fine.",
+          "Tom takes a laptop from the shelf and puts it on her desk.",
+          "Now they both see it.",
+          "She says, The laptop is on my desk.",
+          "The laptop is new.",
+          "The second time, the is right, because we know which laptop.",
+          "The manager is Ana.",
+          "There is one manager of this team, so the manager is specific.",
+          "The email from Ana is also specific.",
+          "They know which email.",
+          "A mug can be any mug.",
+          "The mug on the table is the pink one.",
+          "First a, then the.",
+          "Lina tells a tiny story.",
+          "I have an idea.",
+          "The idea is simple.",
+          "I need a mug.",
+          "The mug is hot.",
+          "I open an old laptop.",
+          "The old laptop is slow, but it is the laptop from the shelf.",
+          "Ana says the story is correct.",
+          "A and an mean one, not a special one yet.",
+          "The means we know which.",
+          "Lina can hear the difference now, and she can use it in a real office note.",
+          "Lina opens her notebook and reads the notes with Tom.",
+          "They speak slowly and clearly.",
+          "First she needs a laptop.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Then the laptop is on her desk.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "The manager is Ana.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "The email is from Ana.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "A mug is any mug.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "The mug on the table is pink.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Ana listens and smiles.",
+          "The notes are clear, and the team is ready.",
+          "They read the same notes one more time, because practice helps at work.",
+          "First she needs a laptop.",
+          "Then the laptop is on her desk.",
+          "The manager is Ana.",
+          "The email is from Ana.",
+          "A mug is any mug.",
+          "The mug on the table is pink.",
+          "One more time, they say only the key lines.",
+          "Lina speaks, Tom repeats, and Ana listens with a calm smile.",
+          "First she needs a laptop.",
+          "Yes, says Ana.",
+          "That line is correct, and the team can use it."
+        ],
+        "questions": [
+          {
+            "id": "b1",
+            "type": "choice",
+            "prompt": {
+              "es": "La primera vez Lina necesita…",
+              "en": "The first time Lina needs…"
+            },
+            "options": [
+              {
+                "id": "a",
+                "label": "a laptop"
+              },
+              {
+                "id": "the",
+                "label": "the only laptop in the world"
+              },
+              {
+                "id": "an",
+                "label": "an desk"
+              }
+            ],
+            "answer": "a"
+          },
+          {
+            "id": "b2",
+            "type": "fill",
+            "prompt": {
+              "es": "Después, sobre el escritorio, es…",
+              "en": "Later, on the desk, it is…"
+            },
+            "options": [
+              {
+                "id": "the",
+                "label": "the"
+              },
+              {
+                "id": "a",
+                "label": "a"
+              },
+              {
+                "id": "an",
+                "label": "an"
+              }
+            ],
+            "answer": "the",
+            "sentence": "____ laptop is on her desk."
+          },
+          {
+            "id": "b3",
+            "type": "choice",
+            "prompt": {
+              "es": "La jefa es…",
+              "en": "The manager is…"
+            },
+            "options": [
+              {
+                "id": "ana",
+                "label": "Ana"
+              },
+              {
+                "id": "tom",
+                "label": "Tom"
+              },
+              {
+                "id": "sam",
+                "label": "Sam"
+              }
+            ],
+            "answer": "ana"
+          },
+          {
+            "id": "b4",
+            "type": "choice",
+            "prompt": {
+              "es": "The mug es…",
+              "en": "The mug is…"
+            },
+            "options": [
+              {
+                "id": "pink",
+                "label": "the pink one on the table"
+              },
+              {
+                "id": "any",
+                "label": "any mug in the city"
+              },
+              {
+                "id": "an",
+                "label": "an vowel sound"
+              }
+            ],
+            "answer": "pink"
+          }
+        ]
+      },
+      {
+        "id": "names",
+        "title": {
+          "es": "Sin artículo",
+          "en": "No article"
+        },
+        "sentences": [
+          "The last rule is about words with no article.",
+          "Lina is kind.",
+          "Tom is patient.",
+          "We do not say The Lina or The Tom.",
+          "A person's name does not take the in these sentences.",
+          "Mexico is a country.",
+          "In Lina's sentence, I am from Mexico, the name Mexico does not need the.",
+          "Plurals can be general.",
+          "Developers write code.",
+          "That means developers in general, not one special group.",
+          "Mugs are useful.",
+          "That means mugs in general.",
+          "But if we mean this group, the comes back.",
+          "The developers in this room are the team.",
+          "The mugs on this table are pink.",
+          "Ana writes two good lines and one bad line.",
+          "Good: Lina is kind.",
+          "Good: Developers write code.",
+          "Bad: The Lina is kind.",
+          "Lina crosses out the bad line.",
+          "Tom says names stay clean.",
+          "She reads a short note for the team.",
+          "Lina is a developer.",
+          "She has a laptop.",
+          "The laptop is on the desk.",
+          "She reads an email from the manager.",
+          "Developers write code, and the developers in this room help her.",
+          "A, an, the, and sometimes nothing.",
+          "Four choices, and now she can pick.",
+          "Lina opens her notebook and reads the notes with Tom.",
+          "They speak slowly and clearly.",
+          "Lina is kind.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "We do not say The Lina.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Developers write code in general.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "The developers in this room are the team.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Mexico needs no the in her sentence.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Tom says names stay clean.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Ana listens and smiles.",
+          "The notes are clear, and the team is ready.",
+          "They read the same notes one more time, because practice helps at work.",
+          "Lina is kind.",
+          "We do not say The Lina.",
+          "Developers write code in general.",
+          "The developers in this room are the team.",
+          "Mexico needs no the in her sentence.",
+          "Tom says names stay clean.",
+          "One more time, they say only the key lines.",
+          "Lina speaks, Tom repeats, and Ana listens with a calm smile.",
+          "Lina is kind.",
+          "Yes, says Ana.",
+          "That line is correct, and the team can use it.",
+          "We do not say The Lina.",
+          "Yes, says Ana.",
+          "That line is correct, and the team can use it."
+        ],
+        "questions": [
+          {
+            "id": "c1",
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "Lina is kind."
+              },
+              {
+                "id": "the",
+                "label": "The Lina is kind."
+              },
+              {
+                "id": "an",
+                "label": "An Lina is kind."
+              }
+            ],
+            "answer": "ok"
+          },
+          {
+            "id": "c2",
+            "type": "choice",
+            "prompt": {
+              "es": "Developers write code habla de…",
+              "en": "Developers write code talks about…"
+            },
+            "options": [
+              {
+                "id": "general",
+                "label": "developers in general"
+              },
+              {
+                "id": "one",
+                "label": "one developer"
+              },
+              {
+                "id": "ana",
+                "label": "only Ana"
+              }
+            ],
+            "answer": "general"
+          },
+          {
+            "id": "c3",
+            "type": "fill",
+            "prompt": {
+              "es": "Estos de este cuarto sí llevan…",
+              "en": "These ones in this room do take…"
+            },
+            "options": [
+              {
+                "id": "the",
+                "label": "the"
+              },
+              {
+                "id": "a",
+                "label": "a"
+              },
+              {
+                "id": "an",
+                "label": "an"
+              }
+            ],
+            "answer": "the",
+            "sentence": "____ developers in this room"
+          },
+          {
+            "id": "c4",
+            "type": "choice",
+            "prompt": {
+              "es": "Mexico en su frase…",
+              "en": "Mexico in her sentence…"
+            },
+            "options": [
+              {
+                "id": "no",
+                "label": "has no the"
+              },
+              {
+                "id": "the",
+                "label": "needs the"
+              },
+              {
+                "id": "an",
+                "label": "needs an"
+              }
+            ],
+            "answer": "no"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre tu día en el trabajo o en casa. Usa a, an y the al menos dos veces cada uno, y un nombre de persona sin artículo.",
+      "en": "Write 2 or 3 paragraphs about your day at work or at home. Use a, an and the at least twice each, and one person's name with no article."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "I need a mug. The mug is hot. I wait an hour. Lina is kind.",
+      "en": "I need a mug. The mug is hot. I wait an hour. Lina is kind."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Habla con Lina. Responde en inglés, con frases cortas.",
+      "en": "Talk with Lina. Answer in English, in short sentences."
+    },
+    "prompts": [
+      {
+        "say": "Say three phrases: an email, a desk, an hour.",
+        "tip": {
+          "es": "an email, a desk, an hour",
+          "en": "an email, a desk, an hour"
+        },
+        "keywords": [
+          "an",
+          "a"
+        ]
+      },
+      {
+        "say": "Why is it a university and not an university?",
+        "tip": {
+          "es": "Because the sound is…",
+          "en": "Because the sound is…"
+        },
+        "keywords": [
+          "university",
+          "sound"
+        ]
+      },
+      {
+        "say": "Tell a mini story: first a laptop, then the laptop.",
+        "tip": {
+          "es": "I have a laptop. The laptop…",
+          "en": "I have a laptop. The laptop…"
+        },
+        "keywords": [
+          "a",
+          "the",
+          "laptop"
+        ]
+      },
+      {
+        "say": "Say a sentence with your name and no article.",
+        "tip": {
+          "es": "I am…",
+          "en": "I am…"
+        },
+        "keywords": [
+          "am"
+        ]
+      },
+      {
+        "say": "Review: two boxes or two box? Say the plural sentence.",
+        "tip": {
+          "es": "two boxes",
+          "en": "two boxes"
+        },
+        "keywords": [
+          "boxes"
+        ]
+      },
+      {
+        "say": "Is the manager a specific person? Who is the manager in the story?",
+        "tip": {
+          "es": "The manager is Ana.",
+          "en": "The manager is Ana."
+        },
+        "keywords": [
+          "manager",
+          "ana"
+        ]
+      }
+    ]
+  }
+}

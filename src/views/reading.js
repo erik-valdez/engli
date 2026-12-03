@@ -1,10 +1,10 @@
 import { bi } from "../i18n.js";
 import { lookupWord } from "../glossary.js";
 import { completeReading, getState } from "../store.js";
-import { esc, scene, tokenize, tx } from "../util.js";
+import { esc, scene, tokenize, tx, txf } from "../util.js";
 import { speak } from "../speech.js";
 
-function paragraphHtml(paragraph) {
+function paragraphHtml(paragraph, index) {
   const parts = tokenize(paragraph.text || "");
   const words = parts.map((part) => {
     if (part.type !== "word") return esc(part.text);
@@ -13,7 +13,8 @@ function paragraphHtml(paragraph) {
   const image = paragraph.image
     ? `<img class="scene" src="${scene(paragraph.image)}" alt="${esc(paragraph.alt || "")}">`
     : "";
-  return `${image}<p class="text" lang="en">${words}</p>`;
+  const heading = paragraph.heading ? `<h3 class="read-part">${tx(paragraph.heading)}</h3>` : "";
+  return `<article class="read-block" id="read-p${index + 1}" data-i="${index}">${heading}${image}<p class="text" lang="en">${words}</p></article>`;
 }
 
 export function renderReading(content, topicId) {
@@ -22,10 +23,15 @@ export function renderReading(content, topicId) {
   const active = readings[0];
   if (!active) return "";
   const done = Boolean(topic?.reading?.done?.[active.id]);
+  const total = active.paragraphs.length;
   return `
     <div class="card reading">
       <h2>${tx(active.title)}</h2>
-      ${active.paragraphs.map((paragraph) => paragraphHtml(paragraph)).join("")}
+      <div class="read-progress">
+        <div class="read-meta"><span id="readLabel">${txf(`Párrafo 1 de ${total}`, `Paragraph 1 of ${total}`)}</span></div>
+        <div class="read-meter" aria-hidden="true"><span id="readFill"></span></div>
+      </div>
+      ${active.paragraphs.map((paragraph, index) => paragraphHtml(paragraph, index)).join("")}
       <button class="btn btn-primary" type="button" id="markRead" ${done ? "disabled" : ""}>${done ? bi("readingDone") : bi("markRead")}</button>
     </div>
     <div class="word-pop float" id="wordPop" hidden>
@@ -100,11 +106,27 @@ export function bindReading(root, content, topicId) {
   const onKey = (event) => {
     if (event.key === "Escape") hide();
   };
+  const blocks = [...root.querySelectorAll(".read-block")];
+  const fill = root.querySelector("#readFill");
+  const label = root.querySelector("#readLabel");
+  const total = blocks.length || 1;
+  const paintProgress = () => {
+    let seen = 1;
+    const line = Math.min(window.innerHeight * 0.46, 420);
+    blocks.forEach((block, index) => {
+      if (block.getBoundingClientRect().top < line) seen = index + 1;
+    });
+    if (label) label.innerHTML = txf(`Párrafo ${seen} de ${total}`, `Paragraph ${seen} of ${total}`);
+    if (fill) fill.style.width = `${Math.round((seen / total) * 100)}%`;
+  };
+  paintProgress();
+  document.addEventListener("scroll", paintProgress, { passive: true });
   document.addEventListener("pointerdown", onPointer);
   document.addEventListener("keydown", onKey);
   window.addEventListener("hashchange", () => {
     document.removeEventListener("pointerdown", onPointer);
     document.removeEventListener("keydown", onKey);
+    document.removeEventListener("scroll", paintProgress);
     hide();
   }, { once: true });
 

@@ -396,6 +396,42 @@ body.lang-en .listen-track .lang-en { display: inline !important; }
 .exam-part h2 { font-size: 20px; display: flex; justify-content: space-between; gap: 8px; }
 .exam-part ol { margin: 8px 0 8px 18px; }
 .exam-part li { margin: 6px 0; font-weight: 700; }
+.read-progress {
+  position: sticky;
+  top: 64px;
+  z-index: 5;
+  background: rgba(255, 255, 255, 0.96);
+  padding: 8px 0 12px;
+  margin-bottom: 6px;
+  box-shadow: 0 10px 16px rgba(255, 255, 255, 0.95);
+}
+.read-meta {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--pink-dark);
+}
+.read-meter {
+  height: 8px;
+  border-radius: 99px;
+  background: #ffe4ec;
+  overflow: hidden;
+}
+.read-meter span {
+  display: block;
+  height: 100%;
+  width: 5%;
+  background: linear-gradient(90deg, #f7a1b8, var(--pink));
+}
+.read-part {
+  margin: 18px 0 8px;
+  font-size: 18px;
+  color: var(--pink-dark);
+}
+.read-block + .read-block { margin-top: 12px; }
+.reading p.text { max-width: 68ch; font-weight: 700; line-height: 1.75; }
 :focus-visible { outline: 3px solid var(--pink); outline-offset: 2px; }
 
 @media (max-width: 900px) {

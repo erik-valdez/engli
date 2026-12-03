@@ -66,6 +66,22 @@ export const CORE = {
   because: { es: "porque", ipa: "/bɪˈkɔːz/" },
   yes: { es: "sí", ipa: "/jes/" },
   no: { es: "no", ipa: "/noʊ/" },
+  its: { es: "su (de una cosa)", ipa: "/ɪts/" },
+  "i'm": { es: "yo soy / yo estoy", ipa: "/aɪm/" },
+  "you're": { es: "tú eres / usted es", ipa: "/jʊr/" },
+  "he's": { es: "él es / él está", ipa: "/hiːz/" },
+  "she's": { es: "ella es / ella está", ipa: "/ʃiːz/" },
+  "it's": { es: "es / está (cosa)", ipa: "/ɪts/" },
+  "we're": { es: "nosotros somos / estamos", ipa: "/wɪr/" },
+  "they're": { es: "ellos son / están", ipa: "/ðer/" },
+  "isn't": { es: "no es / no está", ipa: "/ˈɪzənt/" },
+  "aren't": { es: "no son / no están", ipa: "/ɑːrnt/" },
+  "don't": { es: "no (auxiliar)", ipa: "/doʊnt/" },
+  "what's": { es: "qué es / cuál es", ipa: "/wʌts/" },
+  "where's": { es: "dónde está", ipa: "/werz/" },
+  "who's": { es: "quién es", ipa: "/huːz/" },
+  "that's": { es: "eso es", ipa: "/ðæts/" },
+  "let's": { es: "vamos a", ipa: "/lets/" },
 };
 
 export function lookupWord(raw, glossary) {

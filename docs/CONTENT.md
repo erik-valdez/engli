@@ -4,7 +4,7 @@ Cada tema listo es un archivo `src/content/topic-NN.json`. `NN` es el número de
 
 Si el tema no tiene archivo, en el camino dice **Próximamente** y no se puede abrir.
 
-El tema 58 usa `"status": "exam"` y solo describe las partes del examen. Los temas 1, 2, 3, 4 y 5 usan `"status": "ready"`. Si un tema no tiene archivo, el camino dice **Próximamente**.
+El tema 58 usa `"status": "exam"` y solo describe las partes del examen. Los temas 1 a 10 usan `"status": "ready"`. Si un tema no tiene archivo, el camino dice **Próximamente**.
 
 ## Esquema
 
@@ -115,7 +115,13 @@ Cada párrafo:
 
 Cada palabra del texto es un botón. Si está en el glosario del tema, o en la lista común de `src/glossary.js`, el recuadro muestra el significado y la pronunciación. Si no está, solo se escucha. La voz es `speechSynthesis` en `en-US`.
 
-Apunta a unos 10 párrafos, de vida diaria o de una oficina de desarrollo, con el grammar del tema.
+Apunta a unos **20 párrafos**, de vida diaria o de una oficina de desarrollo, con el grammar del tema. Puedes partir la historia con `heading` (`{ "es", "en" }`) en un párrafo. La pantalla muestra una barra de progreso (párrafo actual de N) mientras se lee.
+
+Un párrafo con título:
+
+```json
+{ "heading": { "es": "Por la tarde", "en": "In the afternoon" }, "text": "Lina is at her desk." }
+```
 
 ### Listening
 
@@ -153,4 +159,4 @@ npm run check
 npm run build
 ```
 
-`scripts/check-content.mjs` revisa que el sílabo tenga 58 temas y que los temas 1, 2, 3, 4, 5 y 58 cumplan el mínimo, incluidos 3 audios de 380 a 450 palabras.
+`scripts/check-content.mjs` revisa que el sílabo tenga 58 temas y que los temas 1 a 10 y el 58 cumplan el mínimo: lectura de 20 párrafos, 3 audios de 380 a 450 palabras, y que cada respuesta exista entre las opciones.

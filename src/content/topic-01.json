@@ -1076,7 +1076,11 @@
         {
           "image": "laptop-cafe",
           "alt": "Laptop de Lina",
-          "text": "Lina is new at the office. She has a laptop and a notebook. Today she learns the English alphabet."
+          "text": "Lina is new at the office. She has a laptop and a notebook. Today she learns the English alphabet.",
+          "heading": {
+            "es": "En la mañana",
+            "en": "In the morning"
+          }
         },
         {
           "text": "Her boss smiles. How do you spell your name? Lina says, L, I, N, A. Lina."
@@ -1110,6 +1114,44 @@
         },
         {
           "text": "The alphabet is her first key at work. She can spell her name. She can spell Tom. She is ready for the next lesson."
+        },
+        {
+          "text": "After lunch Tom brings a small card. Spell these words, he says. Lina looks at the card and smiles.",
+          "heading": {
+            "es": "Después del almuerzo",
+            "en": "After lunch"
+          }
+        },
+        {
+          "text": "The first word is desk. D, E, S, K. Desk. The letter D has the name dee. The letter E has the name ee."
+        },
+        {
+          "text": "The next word is code. C, O, D, E. Code. C has the name see. O has the name oh, like the start of open."
+        },
+        {
+          "text": "Lina spells email. E, M, A, I, L. Email. M has the name em. I has the name eye, like the word I."
+        },
+        {
+          "text": "Tom writes bug on a card. B, U, G. Bug. U has the name you. G sounds like job, not like Spanish jota.",
+          "image": "laptop-cafe",
+          "alt": "Laptop y café"
+        },
+        {
+          "text": "They spell team together. T, E, A, M. Team. A says its name, like the word day."
+        },
+        {
+          "text": "Lina spells city slowly. C, I, T, Y. City. She listens to each letter and she does not rush."
+        },
+        {
+          "text": "The vowels are still on her card: A, E, I, O, U. She can say every name. She repeats them with Tom."
+        },
+        {
+          "text": "Her friends clap in a soft way. Clear, says Ana. Your letters are clear, and your spelling is good.",
+          "image": "amigos",
+          "alt": "Amigos"
+        },
+        {
+          "text": "Lina closes the notebook. The alphabet is not a wall now. It is a key, and she can use it at work."
         }
       ],
       "glossary": {
@@ -1324,6 +1366,222 @@
         "lesson": {
           "es": "lección",
           "ipa": "/ˈlesən/"
+        },
+        "l": {
+          "es": "l",
+          "ipa": "/el/"
+        },
+        "n": {
+          "es": "n",
+          "ipa": "/en/"
+        },
+        "t": {
+          "es": "t",
+          "ipa": "/tiː/"
+        },
+        "o": {
+          "es": "o",
+          "ipa": "/oʊ/"
+        },
+        "m": {
+          "es": "m",
+          "ipa": "/em/"
+        },
+        "e": {
+          "es": "e",
+          "ipa": "/iː/"
+        },
+        "u": {
+          "es": "u",
+          "ipa": "/juː/"
+        },
+        "me": {
+          "es": "me, mí",
+          "ipa": "/miː/"
+        },
+        "some": {
+          "es": "algo",
+          "ipa": "/sʌm/"
+        },
+        "h": {
+          "es": "h",
+          "ipa": "/eɪtʃ/"
+        },
+        "j": {
+          "es": "j",
+          "ipa": "/dʒeɪ/"
+        },
+        "b": {
+          "es": "b",
+          "ipa": "/biː/"
+        },
+        "w": {
+          "es": "w",
+          "ipa": "/ˈdʌb.əl.juː/"
+        },
+        "y": {
+          "es": "y",
+          "ipa": "/waɪ/"
+        },
+        "r": {
+          "es": "r",
+          "ipa": "/ɑːr/"
+        },
+        "c": {
+          "es": "c",
+          "ipa": "/siː/"
+        },
+        "d": {
+          "es": "d",
+          "ipa": "/diː/"
+        },
+        "f": {
+          "es": "f",
+          "ipa": "/ef/"
+        },
+        "g": {
+          "es": "g",
+          "ipa": "/dʒiː/"
+        },
+        "after": {
+          "es": "después de",
+          "ipa": "/ˈæf.tər/"
+        },
+        "lunch": {
+          "es": "almuerzo",
+          "ipa": "/lʌntʃ/"
+        },
+        "brings": {
+          "es": "trae",
+          "ipa": "/brɪŋz/"
+        },
+        "small": {
+          "es": "pequeño",
+          "ipa": "/smɔːl/"
+        },
+        "looks": {
+          "es": "mira",
+          "ipa": "/lʊks/"
+        },
+        "desk": {
+          "es": "escritorio",
+          "ipa": "/desk/"
+        },
+        "s": {
+          "es": "s",
+          "ipa": "/es/"
+        },
+        "k": {
+          "es": "k",
+          "ipa": "/keɪ/"
+        },
+        "dee": {
+          "es": "el nombre de la letra D",
+          "ipa": "/diː/"
+        },
+        "ee": {
+          "es": "el nombre de la letra E",
+          "ipa": "/iː/"
+        },
+        "code": {
+          "es": "código",
+          "ipa": "/koʊd/"
+        },
+        "see": {
+          "es": "ver",
+          "ipa": "/siː/"
+        },
+        "oh": {
+          "es": "oh; el nombre de la O",
+          "ipa": "/oʊ/"
+        },
+        "open": {
+          "es": "abierto",
+          "ipa": "/ˈoʊ.pən/"
+        },
+        "email": {
+          "es": "correo",
+          "ipa": "/ˈiː.meɪl/"
+        },
+        "em": {
+          "es": "el nombre de la letra M",
+          "ipa": "/em/"
+        },
+        "bug": {
+          "es": "error",
+          "ipa": "/bʌɡ/"
+        },
+        "team": {
+          "es": "equipo",
+          "ipa": "/tiːm/"
+        },
+        "together": {
+          "es": "juntos",
+          "ipa": "/təˈɡeð.ər/"
+        },
+        "city": {
+          "es": "ciudad",
+          "ipa": "/ˈsɪt.i/"
+        },
+        "slowly": {
+          "es": "lentamente",
+          "ipa": "/ˈsloʊ.li/"
+        },
+        "each": {
+          "es": "cada",
+          "ipa": "/iːtʃ/"
+        },
+        "rush": {
+          "es": "apurarse",
+          "ipa": "/rʌʃ/"
+        },
+        "still": {
+          "es": "aun así",
+          "ipa": "/stɪl/"
+        },
+        "every": {
+          "es": "cada",
+          "ipa": "/ˈev.ri/"
+        },
+        "them": {
+          "es": "los, les",
+          "ipa": "/ðem/"
+        },
+        "clap": {
+          "es": "aplaudir",
+          "ipa": "/klæp/"
+        },
+        "way": {
+          "es": "camino",
+          "ipa": "/weɪ/"
+        },
+        "ana": {
+          "es": "Ana (nombre)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "spelling": {
+          "es": "deletreo",
+          "ipa": "/ˈspel.ɪŋ/"
+        },
+        "closes": {
+          "es": "cierra",
+          "ipa": "/ˈkloʊ.zɪz/"
+        },
+        "wall": {
+          "es": "pared",
+          "ipa": "/wɔːl/"
+        },
+        "use": {
+          "es": "usar",
+          "ipa": "/juːz/"
+        },
+        "el": {
+          "es": "el nombre de la letra L",
+          "ipa": "/el/"
+        },
+        "en": {
+          "es": "el nombre de la letra N",
+          "ipa": "/en/"
         }
       }
     }

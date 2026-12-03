@@ -1019,13 +1019,161 @@
         "afternoon": {
           "es": "tarde",
           "ipa": "/ˌæf.tɚˈnuːn/"
+        },
+        "monday": {
+          "es": "lunes",
+          "ipa": "/ˈmʌn.deɪ/"
+        },
+        "lina": {
+          "es": "Lina (nombre)",
+          "ipa": "/ˈliːnə/"
+        },
+        "opens": {
+          "es": "abre",
+          "ipa": "/ˈoʊ.pənz/"
+        },
+        "door": {
+          "es": "puerta",
+          "ipa": "/dɔːr/"
+        },
+        "pink": {
+          "es": "rosa",
+          "ipa": "/pɪŋk/"
+        },
+        "tom": {
+          "es": "Tom (nombre)",
+          "ipa": "/tɑːm/"
+        },
+        "smiles": {
+          "es": "sonríe",
+          "ipa": "/smaɪlz/"
+        },
+        "fine": {
+          "es": "bien",
+          "ipa": "/faɪn/"
+        },
+        "thanks": {
+          "es": "gracias",
+          "ipa": "/θæŋks/"
+        },
+        "ana": {
+          "es": "Ana (nombre)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "walks": {
+          "es": "camina",
+          "ipa": "/wɔːks/"
+        },
+        "nice": {
+          "es": "agradable",
+          "ipa": "/naɪs/"
+        },
+        "meet": {
+          "es": "conocer",
+          "ipa": "/miːt/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "mia": {
+          "es": "Mia",
+          "ipa": "/ˈmiː.ə/"
+        },
+        "hi": {
+          "es": "hola",
+          "ipa": "/haɪ/"
+        },
+        "l": {
+          "es": "l",
+          "ipa": "/el/"
+        },
+        "n": {
+          "es": "n",
+          "ipa": "/en/"
+        },
+        "noon": {
+          "es": "mediodía",
+          "ipa": "/nuːn/"
+        },
+        "bright": {
+          "es": "luminoso",
+          "ipa": "/braɪt/"
+        },
+        "end": {
+          "es": "acabar",
+          "ipa": "/end/"
+        },
+        "bye": {
+          "es": "adiós",
+          "ipa": "/baɪ/"
+        },
+        "see": {
+          "es": "ver",
+          "ipa": "/siː/"
+        },
+        "after": {
+          "es": "después de",
+          "ipa": "/ˈæf.tər/"
+        },
+        "lunch": {
+          "es": "almuerzo",
+          "ipa": "/lʌntʃ/"
+        },
+        "short": {
+          "es": "corto",
+          "ipa": "/ʃɔːrt/"
+        },
+        "please": {
+          "es": "por favor",
+          "ipa": "/pliːz/"
+        },
+        "stands": {
+          "es": "se pone de pie",
+          "ipa": "/stændz/"
+        },
+        "again": {
+          "es": "otra vez",
+          "ipa": "/əˈɡen/"
+        },
+        "slowly": {
+          "es": "lentamente",
+          "ipa": "/ˈsloʊ.li/"
+        },
+        "listens": {
+          "es": "escucha",
+          "ipa": "/ˈlɪs.ənz/"
+        },
+        "repeats": {
+          "es": "repite",
+          "ipa": "/rɪˈpiːts/"
+        },
+        "spelling": {
+          "es": "deletreo",
+          "ipa": "/ˈspel.ɪŋ/"
+        },
+        "clear": {
+          "es": "claro",
+          "ipa": "/klɪr/"
+        },
+        "thank": {
+          "es": "agradecer",
+          "ipa": "/θæŋk/"
+        },
+        "be": {
+          "es": "ser",
+          "ipa": "/biː/"
         }
       },
       "paragraphs": [
         {
           "text": "It is Monday morning, and Lina opens the office door with her bag and her pink mug.",
           "image": "oficina",
-          "alt": "La oficina"
+          "alt": "La oficina",
+          "heading": {
+            "es": "El primer hola",
+            "en": "The first hello"
+          }
         },
         {
           "text": "Tom is at his desk near the window. Lina smiles and says, Good morning, Tom."
@@ -1059,6 +1207,44 @@
         },
         {
           "text": "Lina says, Good night, Tom. Good night, Ana. I'm fine, and I'm happy. See you tomorrow."
+        },
+        {
+          "text": "After lunch the team has a short meeting. Ana says, Please say hello and say your name.",
+          "image": "oficina",
+          "alt": "La oficina",
+          "heading": {
+            "es": "En la reunión",
+            "en": "At the meeting"
+          }
+        },
+        {
+          "text": "Lina stands and says, Good afternoon. My name is Lina. I am a developer. Nice to meet you."
+        },
+        {
+          "text": "Tom says, This is Lina. She is new, and she is kind. Lina, this is the team."
+        },
+        {
+          "text": "Sam says, Hi, I am Sam. Nice to meet you. Lina says, Nice to meet you too, Sam."
+        },
+        {
+          "text": "Mia says, Hello, I am Mia. How are you? Lina says, I'm fine, thanks. And you?"
+        },
+        {
+          "text": "Ana says, Welcome again. How do you spell your name? Lina says, L, I, N, A."
+        },
+        {
+          "text": "They say the letters slowly. Lina listens and repeats. Her spelling is clear."
+        },
+        {
+          "text": "At the end of the meeting Lina says, Thank you. I am happy to be here."
+        },
+        {
+          "text": "Tom says, See you tomorrow, Lina. Have a good evening.",
+          "image": "tom",
+          "alt": "Tom"
+        },
+        {
+          "text": "Lina says, Bye, Tom. Bye, Ana. Good night, and see you tomorrow. She is ready for the next day."
         }
       ]
     }
