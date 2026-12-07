@@ -517,7 +517,7 @@ export function gradeSpeaking(topicId, { score, feedback }) {
 export function setUnlock(topicId, on) {
   commit((draft) => {
     const id = Number(topicId);
-    const set = new Set(draft.unlocks || []);
+    const set = new Set((draft.unlocks || []).map(Number));
     if (on) set.add(id);
     else set.delete(id);
     draft.unlocks = [...set].sort((a, b) => a - b);

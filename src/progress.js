@@ -1,20 +1,11 @@
+import { canStudyState } from "./access.js";
 import { getContent } from "./content/index.js";
 import { getState } from "./store.js";
 import { TOPICS } from "./syllabus.js";
 
-export function canStudy(id, profile) {
+export function canStudy(id) {
   const content = getContent(id);
-  if (!content) return false;
-  const playable = content.status === "ready" || content.status === "exam";
-  if (!playable) return false;
-  if (profile === "erik") return true;
-  if (id === 1 && content.status === "ready") return true;
-  const state = getState();
-  if ((state.unlocks || []).includes(Number(id))) return true;
-  for (let prev = 1; prev < Number(id); prev += 1) {
-    if (!state.topics[String(prev)]?.completed) return false;
-  }
-  return true;
+  return canStudyState(id, content?.status, getState());
 }
 
 export function currentTopicId(profile) {

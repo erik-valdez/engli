@@ -2,7 +2,7 @@
 
 Cada tema listo es un archivo `src/content/topic-NN.json`. `NN` es el número del tema, con cero a la izquierda si quieres (`topic-05.json` o `topic-5.json`: el id de adentro manda). Al arrancar, la app carga sola todos los `topic-*.json`. No hay que registrarlos en otro índice.
 
-Si el tema no tiene archivo, en el camino dice **Próximamente** y no se puede abrir.
+Si el tema no tiene archivo, en el camino dice **Próximamente** y no se puede abrir. Un archivo `"ready"` no abre el tema por sí solo: en el camino solo está disponible el primer tema sin terminar, más los que Erik desbloqueó en Admin. Desbloquear da acceso; no marca el tema como terminado. Al completar un tema, el siguiente queda disponible.
 
 El tema 58 usa `"status": "exam"` y solo describe las partes del examen. Los temas 1 a 10 usan `"status": "ready"`. Si un tema no tiene archivo, el camino dice **Próximamente**.
 

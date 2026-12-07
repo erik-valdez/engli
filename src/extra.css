@@ -129,6 +129,28 @@ button.start-bubble { border: 0; }
 .block-banner h2 { font-size: 22px; letter-spacing: -0.02em; }
 .soon-tag { display: block; margin-top: 2px; font-size: 11px; color: var(--muted); }
 .topic-list li.open { color: var(--pink-dark); }
+.state-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 800;
+}
+.state-legend .lg { display: inline-flex; align-items: center; gap: 6px; }
+.state-legend .lg::before {
+  content: "";
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+}
+.state-legend .done { color: var(--ok); }
+.state-legend .done::before { background: var(--ok); }
+.state-legend .open { color: var(--pink-dark); }
+.state-legend .open::before { background: #fff; box-shadow: 0 0 0 2px var(--pink); }
+.state-legend .lock { color: #b89aa3; }
+.state-legend .lock::before { background: #f4e4e8; box-shadow: inset 0 0 0 1px #e3c5ce; }
 .soon-pill, .review-tag, .status, .chip, .note {
   display: inline-flex;
   align-items: center;

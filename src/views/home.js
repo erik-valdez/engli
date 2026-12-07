@@ -56,10 +56,15 @@ function sidePanel(profile) {
           <div class="meta">${done} ${bi("ofTopics")} ${topics.length} ${bi("topicsWord")}</div>
         </div>
         ${start}
+        <p class="state-legend">
+          <span class="lg done">${bi("stateDone")}</span>
+          <span class="lg open">${bi("stateOpen")}</span>
+          <span class="lg lock">${bi("stateLocked")}</span>
+        </p>
         <ul class="topic-list">
           ${topics.map((topic) => {
             const visual = visualFor(topic.id, profile);
-            const mark = visual === "done" ? "✓" : visual === "current" ? "●" : visual === "open" ? "●" : "○";
+            const mark = visual === "done" ? "✓" : visual === "current" || visual === "open" ? "●" : "○";
             return `<li class="${listClass(visual)}"><span>${mark}</span><span>${topic.id}. ${tx(topic.short)}</span></li>`;
           }).join("")}
         </ul>
@@ -138,7 +143,7 @@ function blockPath(block, profile) {
           const go = row.kind === "topic" || row.kind === "trophy" ? `data-go="${row.topic.id}"` : `data-chest="${row.blockId}"`;
           return `
             <div class="node-row ${row.side} ${row.hot ? "hot" : ""}" style="height:${row.h}px;margin-bottom:${row.mb}px">
-              <div class="node ${row.visual || ""} ${row.kind}">
+              <div class="node ${row.visual || ""} ${row.kind}" data-visual="${row.visual || ""}">
                 ${guide}
                 <button class="node-hit" type="button" ${go}>
                   ${orb(row)}

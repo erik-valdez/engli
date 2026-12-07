@@ -1,5 +1,6 @@
 import { bi } from "../i18n.js";
 import { getContent, listeningQuestions } from "../content/index.js";
+import { canStudy } from "../progress.js";
 import { BLOCKS, TOPICS, topicsInBlock } from "../syllabus.js";
 import { getState, gradeSpeaking, gradeWriting, setUnlock } from "../store.js";
 import { getSyncStatus, syncNow } from "../sync.js";
@@ -29,7 +30,7 @@ function topicRow(topic) {
       <td>${listenScore}</td>
       <td>${writing?.status === "graded" ? `${writing.score}` : writing?.status === "pending" ? "…" : "·"}</td>
       <td>${speaking?.status === "graded" ? `${speaking.score}` : speaking?.completed ? "…" : speaking?.status === "in_progress" ? "…" : "·"}</td>
-      <td>${content ? `<a href="#/tema/${topic.id}">${bi("openLesson")}</a>` : bi("soon")}</td>
+      <td>${!content ? bi("soon") : canStudy(topic.id) ? `<a href="#/tema/${topic.id}">${bi("openLesson")}</a>` : bi("stateLocked")}</td>
     </tr>`;
 }
 
