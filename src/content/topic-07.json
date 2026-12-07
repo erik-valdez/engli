@@ -1,0 +1,1915 @@
+{
+  "id": 7,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "add-s",
+      "title": {
+        "es": "Plural con -s",
+        "en": "Plural with -s"
+      },
+      "highlight": "-s",
+      "lead": {
+        "es": "Un objeto es singular. Dos o más, plural. La mayoría solo suma -s.",
+        "en": "One thing is singular. Two or more is plural. Most nouns just add -s."
+      },
+      "lina": {
+        "es": "One **laptop**, two **laptops**. El número y el plural van juntos.",
+        "en": "One **laptop**, two **laptops**. The number and the plural go together."
+      },
+      "rule": {
+        "text": {
+          "es": "Si el sustantivo termina en sonido normal, suma **-s**: desk → desks, mug → mugs, laptop → laptops.",
+          "en": "If the noun ends in a normal sound, add **-s**: desk → desks, mug → mugs, laptop → laptops."
+        },
+        "table": [
+          {
+            "left": "1 laptop",
+            "right": "2 laptops",
+            "klass": "am"
+          },
+          {
+            "left": "1 desk",
+            "right": "2 desks"
+          },
+          {
+            "left": "1 mug",
+            "right": "2 mugs"
+          }
+        ],
+        "tip": {
+          "es": "No digas *two laptop*. El número 2 pide plural.",
+          "en": "Do not say *two laptop*. The number 2 needs a plural."
+        },
+        "bad": "two laptop",
+        "ok": "two laptops"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "options": [
+          {
+            "id": "laptops",
+            "label": "laptops"
+          },
+          {
+            "id": "laptop",
+            "label": "laptop"
+          },
+          {
+            "id": "laptopes",
+            "label": "laptopes"
+          }
+        ],
+        "answer": "laptops",
+        "sentence": "I see two ____."
+      },
+      "pairs": [
+        {
+          "from": "laptop",
+          "to": "laptops"
+        },
+        {
+          "from": "desk",
+          "to": "desks"
+        },
+        {
+          "from": "mug",
+          "to": "mugs"
+        },
+        {
+          "from": "friend",
+          "to": "friends"
+        }
+      ],
+      "formula": [
+        {
+          "text": "two"
+        },
+        {
+          "text": "laptops",
+          "klass": "am"
+        },
+        {
+          "text": {
+            "es": "plural",
+            "en": "plural"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "before": "one laptop / two",
+          "verb": "laptops",
+          "klass": "am",
+          "after": "",
+          "es": "una laptop / dos laptops",
+          "image": "laptop-cafe",
+          "alt": "Laptop y café"
+        },
+        {
+          "before": "one desk / two",
+          "verb": "desks",
+          "klass": "am",
+          "after": "",
+          "es": "un escritorio / dos escritorios",
+          "image": "maletin",
+          "alt": "Maletín"
+        }
+      ]
+    },
+    {
+      "id": "add-es",
+      "title": {
+        "es": "Plural con -es",
+        "en": "Plural with -es"
+      },
+      "highlight": "-es",
+      "lead": {
+        "es": "Si la palabra termina en s, x, ch o sh, suma -es. Se oye una sílaba extra.",
+        "en": "If the word ends in s, x, ch or sh, add -es. You hear an extra syllable."
+      },
+      "lina": {
+        "es": "**Box** termina en x. No es *boxs*. Es **boxes**.",
+        "en": "**Box** ends in x. It is not *boxs*. It is **boxes**."
+      },
+      "rule": {
+        "text": {
+          "es": "box → boxes, bus → buses, class → classes, watch → watches.",
+          "en": "box → boxes, bus → buses, class → classes, watch → watches."
+        },
+        "table": [
+          {
+            "left": "box",
+            "right": "boxes",
+            "klass": "am"
+          },
+          {
+            "left": "bus",
+            "right": "buses"
+          },
+          {
+            "left": "class",
+            "right": "classes"
+          },
+          {
+            "left": "watch",
+            "right": "watches"
+          }
+        ],
+        "tip": {
+          "es": "Si al decir el plural agregas un sonido /ɪz/, casi siempre es -es.",
+          "en": "If the plural adds an /ɪz/ sound, it is usually -es."
+        },
+        "bad": "two boxs",
+        "ok": "two boxes"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "options": [
+          {
+            "id": "boxes",
+            "label": "boxes"
+          },
+          {
+            "id": "box",
+            "label": "box"
+          },
+          {
+            "id": "boxs",
+            "label": "boxs"
+          }
+        ],
+        "answer": "boxes",
+        "sentence": "There are two ____ on the desk."
+      },
+      "pairs": [
+        {
+          "from": "box",
+          "to": "boxes"
+        },
+        {
+          "from": "bus",
+          "to": "buses"
+        },
+        {
+          "from": "class",
+          "to": "classes"
+        },
+        {
+          "from": "watch",
+          "to": "watches"
+        }
+      ]
+    },
+    {
+      "id": "irregular",
+      "title": {
+        "es": "Cambios y irregulares",
+        "en": "Changes and irregulars"
+      },
+      "highlight": "people",
+      "lead": {
+        "es": "Si termina en consonante + y, la y cambia a -ies. Algunos plurales son especiales.",
+        "en": "Consonant + y changes to -ies. Some plurals are special."
+      },
+      "lina": {
+        "es": "**City** → **cities**. Pero **man** no es *mans*. Es **men**. Y **people** ya es plural.",
+        "en": "**City** → **cities**. But **man** is not *mans*. It is **men**. And **people** is already plural."
+      },
+      "rule": {
+        "text": {
+          "es": "city → cities, country → countries, story → stories. man → men, woman → women, child → children, person → people.",
+          "en": "city → cities, country → countries, story → stories. man → men, woman → women, child → children, person → people."
+        },
+        "table": [
+          {
+            "left": "city",
+            "right": "cities",
+            "klass": "am"
+          },
+          {
+            "left": "man",
+            "right": "men"
+          },
+          {
+            "left": "child",
+            "right": "children"
+          },
+          {
+            "left": "person",
+            "right": "people"
+          }
+        ],
+        "tip": {
+          "es": "People no lleva -s. Ya significa varias personas.",
+          "en": "People does not take -s. It already means more than one person."
+        },
+        "bad": "two childs",
+        "ok": "two children"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "options": [
+          {
+            "id": "cities",
+            "label": "cities"
+          },
+          {
+            "id": "citys",
+            "label": "citys"
+          },
+          {
+            "id": "city",
+            "label": "city"
+          }
+        ],
+        "answer": "cities",
+        "sentence": "Mexico City and Tokyo are two ____."
+      },
+      "pairs": [
+        {
+          "from": "city",
+          "to": "cities"
+        },
+        {
+          "from": "country",
+          "to": "countries"
+        },
+        {
+          "from": "man",
+          "to": "men"
+        },
+        {
+          "from": "person",
+          "to": "people"
+        }
+      ]
+    },
+    {
+      "id": "numbers",
+      "title": {
+        "es": "Uno y muchos",
+        "en": "One and many"
+      },
+      "highlight": "one",
+      "lead": {
+        "es": "A y an van con singular. Los números desde 2 van con plural.",
+        "en": "A and an go with a singular noun. Numbers from 2 go with a plural."
+      },
+      "lina": {
+        "es": "One **developer**, three **developers**. No mezcles a con un plural.",
+        "en": "One **developer**, three **developers**. Do not mix a with a plural."
+      },
+      "rule": {
+        "text": {
+          "es": "**a / an + singular**. **two, three… + plural**. People es plural: three people, not three persons in this lesson.",
+          "en": "**a / an + singular**. **two, three… + plural**. People is plural: three people."
+        },
+        "table": [
+          {
+            "left": "a laptop",
+            "right": "singular",
+            "klass": "am"
+          },
+          {
+            "left": "three laptops",
+            "right": "plural"
+          },
+          {
+            "left": "three people",
+            "right": "plural"
+          }
+        ],
+        "tip": {
+          "es": "Repasa el país: one country, many countries.",
+          "en": "Review the country word: one country, many countries."
+        },
+        "bad": "a laptops",
+        "ok": "a laptop"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "options": [
+          {
+            "id": "people",
+            "label": "The people are ready."
+          },
+          {
+            "id": "peoples",
+            "label": "The peoples is ready."
+          },
+          {
+            "id": "person",
+            "label": "The person are ready."
+          }
+        ],
+        "answer": "people"
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Hay dos laptops.",
+        "en": "There are two laptops."
+      },
+      "options": [
+        {
+          "id": "laptops",
+          "label": "laptops"
+        },
+        {
+          "id": "laptop",
+          "label": "laptop"
+        },
+        {
+          "id": "laptopes",
+          "label": "laptopes"
+        }
+      ],
+      "answer": "laptops",
+      "sentence": "two ____"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Dos cajas.",
+        "en": "Two boxes."
+      },
+      "options": [
+        {
+          "id": "boxes",
+          "label": "boxes"
+        },
+        {
+          "id": "box",
+          "label": "box"
+        },
+        {
+          "id": "boxs",
+          "label": "boxs"
+        }
+      ],
+      "answer": "boxes",
+      "sentence": "two ____"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "Dos ciudades.",
+        "en": "Two cities."
+      },
+      "options": [
+        {
+          "id": "cities",
+          "label": "cities"
+        },
+        {
+          "id": "city",
+          "label": "city"
+        },
+        {
+          "id": "citys",
+          "label": "citys"
+        }
+      ],
+      "answer": "cities",
+      "sentence": "two ____"
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": {
+        "es": "El plural de man es…",
+        "en": "The plural of man is…"
+      },
+      "options": [
+        {
+          "id": "men",
+          "label": "men"
+        },
+        {
+          "id": "mans",
+          "label": "mans"
+        },
+        {
+          "id": "man",
+          "label": "man"
+        }
+      ],
+      "answer": "men"
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": {
+        "es": "El plural de child es…",
+        "en": "The plural of child is…"
+      },
+      "options": [
+        {
+          "id": "children",
+          "label": "children"
+        },
+        {
+          "id": "childs",
+          "label": "childs"
+        },
+        {
+          "id": "childrens",
+          "label": "childrens"
+        }
+      ],
+      "answer": "children"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "Tres personas.",
+        "en": "Three people."
+      },
+      "options": [
+        {
+          "id": "people",
+          "label": "people"
+        },
+        {
+          "id": "persons",
+          "label": "persons"
+        },
+        {
+          "id": "peoples",
+          "label": "peoples"
+        }
+      ],
+      "answer": "people",
+      "sentence": "three ____"
+    },
+    {
+      "id": "e7",
+      "type": "fill",
+      "prompt": {
+        "es": "Dos autobuses.",
+        "en": "Two buses."
+      },
+      "options": [
+        {
+          "id": "buses",
+          "label": "buses"
+        },
+        {
+          "id": "bus",
+          "label": "bus"
+        },
+        {
+          "id": "buss",
+          "label": "buss"
+        }
+      ],
+      "answer": "buses",
+      "sentence": "two ____"
+    },
+    {
+      "id": "e8",
+      "type": "fill",
+      "prompt": {
+        "es": "Dos clases.",
+        "en": "Two classes."
+      },
+      "options": [
+        {
+          "id": "classes",
+          "label": "classes"
+        },
+        {
+          "id": "class",
+          "label": "class"
+        },
+        {
+          "id": "classs",
+          "label": "classs"
+        }
+      ],
+      "answer": "classes",
+      "sentence": "two ____"
+    },
+    {
+      "id": "e9",
+      "type": "choice",
+      "prompt": {
+        "es": "El plural de watch es…",
+        "en": "The plural of watch is…"
+      },
+      "options": [
+        {
+          "id": "watches",
+          "label": "watches"
+        },
+        {
+          "id": "watchs",
+          "label": "watchs"
+        },
+        {
+          "id": "watch",
+          "label": "watch"
+        }
+      ],
+      "answer": "watches"
+    },
+    {
+      "id": "e10",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "laptops",
+          "label": "laptops"
+        },
+        {
+          "id": "new",
+          "label": "new"
+        },
+        {
+          "id": "two",
+          "label": "two"
+        }
+      ],
+      "answer": [
+        "two",
+        "new",
+        "laptops"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "fill",
+      "prompt": {
+        "es": "Un desarrollador, tres…",
+        "en": "One developer, three…"
+      },
+      "options": [
+        {
+          "id": "developers",
+          "label": "developers"
+        },
+        {
+          "id": "developer",
+          "label": "developer"
+        },
+        {
+          "id": "developeres",
+          "label": "developeres"
+        }
+      ],
+      "answer": "developers",
+      "sentence": "three ____"
+    },
+    {
+      "id": "e12",
+      "type": "choice",
+      "prompt": {
+        "es": "El plural de woman es…",
+        "en": "The plural of woman is…"
+      },
+      "options": [
+        {
+          "id": "women",
+          "label": "women"
+        },
+        {
+          "id": "womans",
+          "label": "womans"
+        },
+        {
+          "id": "woman",
+          "label": "woman"
+        }
+      ],
+      "answer": "women"
+    },
+    {
+      "id": "e13",
+      "type": "fill",
+      "prompt": {
+        "es": "México y Canadá son dos…",
+        "en": "Mexico and Canada are two…"
+      },
+      "options": [
+        {
+          "id": "countries",
+          "label": "countries"
+        },
+        {
+          "id": "country",
+          "label": "country"
+        },
+        {
+          "id": "countrys",
+          "label": "countrys"
+        }
+      ],
+      "answer": "countries",
+      "sentence": "two ____",
+      "review": 6
+    },
+    {
+      "id": "e14",
+      "type": "fill",
+      "prompt": {
+        "es": "Dos escritorios.",
+        "en": "Two desks."
+      },
+      "options": [
+        {
+          "id": "desks",
+          "label": "desks"
+        },
+        {
+          "id": "desk",
+          "label": "desk"
+        },
+        {
+          "id": "deskes",
+          "label": "deskes"
+        }
+      ],
+      "answer": "desks",
+      "sentence": "two ____"
+    },
+    {
+      "id": "e15",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: nacionalidad.",
+        "en": "Review: nationality."
+      },
+      "options": [
+        {
+          "id": "mexican",
+          "label": "Mexican"
+        },
+        {
+          "id": "mexico",
+          "label": "Mexico"
+        },
+        {
+          "id": "mexicans",
+          "label": "Mexicos"
+        }
+      ],
+      "answer": "mexican",
+      "sentence": "She is ____.",
+      "review": 6
+    },
+    {
+      "id": "e16",
+      "type": "fill",
+      "prompt": {
+        "es": "Las tazas están en la mesa.",
+        "en": "The mugs are on the table."
+      },
+      "options": [
+        {
+          "id": "mugs",
+          "label": "mugs"
+        },
+        {
+          "id": "mug",
+          "label": "mug"
+        },
+        {
+          "id": "muges",
+          "label": "muges"
+        }
+      ],
+      "answer": "mugs",
+      "sentence": "The ____ are on the table."
+    },
+    {
+      "id": "e17",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es plural?",
+        "en": "Which one is plural?"
+      },
+      "options": [
+        {
+          "id": "emails",
+          "label": "emails"
+        },
+        {
+          "id": "email",
+          "label": "email"
+        },
+        {
+          "id": "an email",
+          "label": "an email"
+        }
+      ],
+      "answer": "emails"
+    },
+    {
+      "id": "e18",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál frase es correcta?",
+        "en": "Which sentence is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "The men are in the office."
+        },
+        {
+          "id": "bad",
+          "label": "The mans are in the office."
+        },
+        {
+          "id": "bad2",
+          "label": "The men is in the office."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e19",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "plants",
+          "label": "plants"
+        },
+        {
+          "id": "green",
+          "label": "green"
+        },
+        {
+          "id": "three",
+          "label": "three"
+        }
+      ],
+      "answer": [
+        "three",
+        "green",
+        "plants"
+      ]
+    },
+    {
+      "id": "e20",
+      "type": "fill",
+      "prompt": {
+        "es": "Dos historias.",
+        "en": "Two stories."
+      },
+      "options": [
+        {
+          "id": "stories",
+          "label": "stories"
+        },
+        {
+          "id": "story",
+          "label": "story"
+        },
+        {
+          "id": "storys",
+          "label": "storys"
+        }
+      ],
+      "answer": "stories",
+      "sentence": "two ____"
+    }
+  ],
+  "readings": [
+    {
+      "id": "counting-office",
+      "title": {
+        "es": "Contar la oficina",
+        "en": "Counting the office"
+      },
+      "paragraphs": [
+        {
+          "text": "Today the team counts things in the office. One laptop is not enough. There are many laptops.",
+          "image": "oficina",
+          "alt": "La oficina",
+          "heading": {
+            "es": "Contar la oficina",
+            "en": "Counting the office"
+          }
+        },
+        {
+          "text": "Lina has one desk. Tom has one desk. Together they see two desks near the window."
+        },
+        {
+          "text": "One mug is pink. Two mugs are on the table. The mugs are hot."
+        },
+        {
+          "text": "Ana brings one box, then another box. Now there are two boxes by the door.",
+          "image": "maletin",
+          "alt": "Maletín"
+        },
+        {
+          "text": "The class is small, but today there are two classes in the big room. The word is classes, not classs."
+        },
+        {
+          "text": "Sam looks at his watch. Mia looks at her watch. Two watches, and both say the same time."
+        },
+        {
+          "text": "A bus stops outside. Then another bus stops. Lina sees two buses from the window."
+        },
+        {
+          "text": "One city is not the whole story. Mexico and Tokyo are two cities. Canada and Japan are two countries.",
+          "image": "laptop-cafe",
+          "alt": "Laptop y café"
+        },
+        {
+          "text": "One man is at the door. Two men are in the kitchen. We do not say two mans."
+        },
+        {
+          "text": "One woman is Ana. The other women are in a meeting. The plural is women."
+        },
+        {
+          "text": "A child is not in the office today, but Tom talks about his two children at home.",
+          "heading": {
+            "es": "Personas",
+            "en": "People"
+          }
+        },
+        {
+          "text": "One person is new. Many people are on the team. People is already plural."
+        },
+        {
+          "text": "Lina writes a list: one laptop, three laptops, one developer, four developers."
+        },
+        {
+          "text": "She does not write a laptops. A is for one thing. Three is for the plural.",
+          "image": "tom",
+          "alt": "Tom"
+        },
+        {
+          "text": "The plants are green. One plant is small. The other plants are tall. We say plants."
+        },
+        {
+          "text": "Two stories are in her notebook. One story is about Mexico. One story is about the office."
+        },
+        {
+          "text": "Emails come in all morning. One email is from Ana. The other emails are from the team.",
+          "image": "amigos",
+          "alt": "Amigos"
+        },
+        {
+          "text": "Friends from many countries sit together. One friend, many friends. The -s is clear."
+        },
+        {
+          "text": "Lina reads the list slowly. Boxes, buses, classes, watches, cities, men, women, children, people."
+        },
+        {
+          "text": "Tom says the list is right. Singular for one. Plural for two or more. The office is full of both."
+        }
+      ],
+      "glossary": {
+        "team": {
+          "es": "equipo",
+          "ipa": "/tiːm/"
+        },
+        "counts": {
+          "es": "cuenta",
+          "ipa": "/kaʊnts/"
+        },
+        "things": {
+          "es": "cosas",
+          "ipa": "/θɪŋz/"
+        },
+        "office": {
+          "es": "oficina",
+          "ipa": "/ˈɑː.fɪs/"
+        },
+        "one": {
+          "es": "uno",
+          "ipa": "/wʌn/"
+        },
+        "laptop": {
+          "es": "portátil",
+          "ipa": "/ˈlæp.tɑːp/"
+        },
+        "enough": {
+          "es": "suficiente",
+          "ipa": "/ɪˈnʌf/"
+        },
+        "many": {
+          "es": "muchos",
+          "ipa": "/ˈmen.i/"
+        },
+        "lina": {
+          "es": "Lina (nombre)",
+          "ipa": "/ˈliːnə/"
+        },
+        "desk": {
+          "es": "escritorio",
+          "ipa": "/desk/"
+        },
+        "tom": {
+          "es": "Tom (nombre)",
+          "ipa": "/tɑːm/"
+        },
+        "together": {
+          "es": "juntos",
+          "ipa": "/təˈɡeð.ər/"
+        },
+        "see": {
+          "es": "ver",
+          "ipa": "/siː/"
+        },
+        "two": {
+          "es": "dos",
+          "ipa": "/tuː/"
+        },
+        "window": {
+          "es": "ventana",
+          "ipa": "/ˈwɪn.doʊ/"
+        },
+        "mug": {
+          "es": "taza",
+          "ipa": "/mʌɡ/"
+        },
+        "pink": {
+          "es": "rosa",
+          "ipa": "/pɪŋk/"
+        },
+        "table": {
+          "es": "tabla",
+          "ipa": "/ˈteɪ.bəl/"
+        },
+        "hot": {
+          "es": "caliente",
+          "ipa": "/hɑːt/"
+        },
+        "ana": {
+          "es": "Ana (nombre)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "brings": {
+          "es": "trae",
+          "ipa": "/brɪŋz/"
+        },
+        "box": {
+          "es": "caja",
+          "ipa": "/bɑːks/"
+        },
+        "then": {
+          "es": "entonces",
+          "ipa": "/ðen/"
+        },
+        "another": {
+          "es": "otro más",
+          "ipa": "/əˈnʌð.ər/"
+        },
+        "boxes": {
+          "es": "cajas",
+          "ipa": "/ˈbɑːk.sɪz/"
+        },
+        "by": {
+          "es": "por",
+          "ipa": "/baɪ/"
+        },
+        "door": {
+          "es": "puerta",
+          "ipa": "/dɔːr/"
+        },
+        "class": {
+          "es": "clase",
+          "ipa": "/klæs/"
+        },
+        "small": {
+          "es": "pequeño",
+          "ipa": "/smɔːl/"
+        },
+        "classes": {
+          "es": "clases",
+          "ipa": "/ˈklæs.ɪz/"
+        },
+        "big": {
+          "es": "grande",
+          "ipa": "/bɪɡ/"
+        },
+        "room": {
+          "es": "habitación",
+          "ipa": "/ruːm/"
+        },
+        "word": {
+          "es": "palabra",
+          "ipa": "/wɜːrd/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "looks": {
+          "es": "mira",
+          "ipa": "/lʊks/"
+        },
+        "watch": {
+          "es": "reloj",
+          "ipa": "/wɑːtʃ/"
+        },
+        "mia": {
+          "es": "Mia",
+          "ipa": "/ˈmiː.ə/"
+        },
+        "watches": {
+          "es": "relojes",
+          "ipa": "/ˈwɑːtʃ.ɪz/"
+        },
+        "both": {
+          "es": "ambos",
+          "ipa": "/boʊθ/"
+        },
+        "time": {
+          "es": "tiempo",
+          "ipa": "/taɪm/"
+        },
+        "bus": {
+          "es": "autobús",
+          "ipa": "/bʌs/"
+        },
+        "stops": {
+          "es": "para",
+          "ipa": "/stɑːps/"
+        },
+        "outside": {
+          "es": "fuera de",
+          "ipa": "/aʊtˈsaɪd/"
+        },
+        "buses": {
+          "es": "autobuses",
+          "ipa": "/ˈbʌs.ɪz/"
+        },
+        "city": {
+          "es": "ciudad",
+          "ipa": "/ˈsɪt.i/"
+        },
+        "whole": {
+          "es": "entero",
+          "ipa": "/hoʊl/"
+        },
+        "story": {
+          "es": "historia",
+          "ipa": "/ˈstɔːr.i/"
+        },
+        "mexico": {
+          "es": "México",
+          "ipa": "/ˈmek.sɪ.koʊ/"
+        },
+        "tokyo": {
+          "es": "Tokio",
+          "ipa": "/ˈtoʊ.ki.oʊ/"
+        },
+        "cities": {
+          "es": "ciudades",
+          "ipa": "/ˈsɪt.iz/"
+        },
+        "canada": {
+          "es": "Canadá",
+          "ipa": "/ˈkæn.ə.də/"
+        },
+        "japan": {
+          "es": "Japón",
+          "ipa": "/dʒəˈpæn/"
+        },
+        "countries": {
+          "es": "países",
+          "ipa": "/ˈkʌn.triz/"
+        },
+        "man": {
+          "es": "hombre",
+          "ipa": "/mæn/"
+        },
+        "men": {
+          "es": "hombres",
+          "ipa": "/men/"
+        },
+        "kitchen": {
+          "es": "cocina",
+          "ipa": "/ˈkɪtʃ.ən/"
+        },
+        "woman": {
+          "es": "mujer",
+          "ipa": "/ˈwʊm.ən/"
+        },
+        "other": {
+          "es": "otro",
+          "ipa": "/ˈʌð.ər/"
+        },
+        "women": {
+          "es": "mujeres",
+          "ipa": "/ˈwɪm.ɪn/"
+        },
+        "meeting": {
+          "es": "reunión",
+          "ipa": "/ˈmiː.tɪŋ/"
+        },
+        "plural": {
+          "es": "plural",
+          "ipa": "/ˈplʊr.əl/"
+        },
+        "child": {
+          "es": "hijo",
+          "ipa": "/tʃaɪld/"
+        },
+        "talks": {
+          "es": "habla",
+          "ipa": "/tɔːks/"
+        },
+        "about": {
+          "es": "aproximadamente",
+          "ipa": "/əˈbaʊt/"
+        },
+        "children": {
+          "es": "hijos",
+          "ipa": "/ˈtʃɪl.drən/"
+        },
+        "home": {
+          "es": "casa",
+          "ipa": "/hoʊm/"
+        },
+        "person": {
+          "es": "persona",
+          "ipa": "/ˈpɜːr.sən/"
+        },
+        "people": {
+          "es": "gente",
+          "ipa": "/ˈpiː.pəl/"
+        },
+        "already": {
+          "es": "ya",
+          "ipa": "/ɔːlˈred.i/"
+        },
+        "writes": {
+          "es": "escribe",
+          "ipa": "/raɪts/"
+        },
+        "list": {
+          "es": "lista",
+          "ipa": "/lɪst/"
+        },
+        "three": {
+          "es": "tres",
+          "ipa": "/θriː/"
+        },
+        "developer": {
+          "es": "desarrollador",
+          "ipa": "/dɪˈvel.ə.pər/"
+        },
+        "four": {
+          "es": "cuatro",
+          "ipa": "/fɔːr/"
+        },
+        "write": {
+          "es": "escribir",
+          "ipa": "/raɪt/"
+        },
+        "thing": {
+          "es": "cosa",
+          "ipa": "/θɪŋ/"
+        },
+        "plants": {
+          "es": "plantas",
+          "ipa": "/plænts/"
+        },
+        "green": {
+          "es": "verde",
+          "ipa": "/ɡriːn/"
+        },
+        "plant": {
+          "es": "planta",
+          "ipa": "/plænt/"
+        },
+        "tall": {
+          "es": "alto",
+          "ipa": "/tɔːl/"
+        },
+        "stories": {
+          "es": "historias",
+          "ipa": "/ˈstɔːr.iz/"
+        },
+        "notebook": {
+          "es": "cuaderno",
+          "ipa": "/ˈnoʊt.bʊk/"
+        },
+        "emails": {
+          "es": "correos",
+          "ipa": "/ˈiː.meɪlz/"
+        },
+        "come": {
+          "es": "venir",
+          "ipa": "/kʌm/"
+        },
+        "all": {
+          "es": "todo",
+          "ipa": "/ɔːl/"
+        },
+        "morning": {
+          "es": "por la mañana",
+          "ipa": "/ˈmɔːr.nɪŋ/"
+        },
+        "email": {
+          "es": "correo",
+          "ipa": "/ˈiː.meɪl/"
+        },
+        "friends": {
+          "es": "amigos",
+          "ipa": "/frendz/"
+        },
+        "sit": {
+          "es": "sentar",
+          "ipa": "/sɪt/"
+        },
+        "friend": {
+          "es": "amigo",
+          "ipa": "/frend/"
+        },
+        "s": {
+          "es": "s",
+          "ipa": "/es/"
+        },
+        "clear": {
+          "es": "claro",
+          "ipa": "/klɪr/"
+        },
+        "reads": {
+          "es": "lee",
+          "ipa": "/riːdz/"
+        },
+        "slowly": {
+          "es": "lentamente",
+          "ipa": "/ˈsloʊ.li/"
+        },
+        "right": {
+          "es": "bien",
+          "ipa": "/raɪt/"
+        },
+        "singular": {
+          "es": "singular",
+          "ipa": "/ˈsɪŋ.ɡjə.lər/"
+        },
+        "more": {
+          "es": "más",
+          "ipa": "/mɔːr/"
+        },
+        "full": {
+          "es": "lleno",
+          "ipa": "/fʊl/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Tres audios",
+      "en": "Three audios"
+    },
+    "tracks": [
+      {
+        "id": "count",
+        "title": {
+          "es": "Uno y muchos",
+          "en": "One and many"
+        },
+        "sentences": [
+          "It is Wednesday, and the office needs a list.",
+          "Ana asks Lina and Tom to count the things on the team floor.",
+          "Not a story, just numbers and nouns.",
+          "Lina takes her notebook and starts at the window.",
+          "There are four laptops on the desks.",
+          "One laptop is new and pink on the lid.",
+          "The other three laptops are black.",
+          "Four is a plural, so she writes laptops, not laptop.",
+          "There are three desks in this corner.",
+          "One desk is Lina's, one desk is Tom's, and one desk is empty.",
+          "She writes three desks.",
+          "On the table there are two mugs.",
+          "One mug is pink and one mug is white.",
+          "Two mugs.",
+          "She does not write two mug.",
+          "A developer is one person.",
+          "Lina is a developer.",
+          "Tom is a developer.",
+          "Sam is a developer.",
+          "That is three developers.",
+          "The word a stays with one.",
+          "The number three needs the plural.",
+          "Ana listens and says, Say it again, slowly.",
+          "One laptop, four laptops.",
+          "One desk, three desks.",
+          "One mug, two mugs.",
+          "One developer, three developers.",
+          "Tom says the list is right.",
+          "He repeats the lines, and Lina smiles.",
+          "The first part of the count is easy because these words only add s.",
+          "The next part of the office is a little more tricky, but this page is clear, and the team can read it.",
+          "Lina opens her notebook and reads the notes with Tom.",
+          "They speak slowly and clearly.",
+          "There are four laptops.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "There are three desks.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "There are two mugs.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "One developer is not a plural.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Three developers are a plural.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Lina writes the list.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Tom says the list is right.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Ana listens and smiles.",
+          "The notes are clear, and the team is ready.",
+          "They read the same notes one more time, because practice helps at work.",
+          "There are four laptops.",
+          "There are three desks.",
+          "There are two mugs.",
+          "One developer is not a plural.",
+          "Three developers are a plural.",
+          "Lina writes the list.",
+          "Tom says the list is right."
+        ],
+        "questions": [
+          {
+            "id": "a1",
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuántas laptops hay?",
+              "en": "How many laptops are there?"
+            },
+            "options": [
+              {
+                "id": "4",
+                "label": "four"
+              },
+              {
+                "id": "1",
+                "label": "one"
+              },
+              {
+                "id": "2",
+                "label": "two"
+              }
+            ],
+            "answer": "4"
+          },
+          {
+            "id": "a2",
+            "type": "fill",
+            "prompt": {
+              "es": "El plural de desk es…",
+              "en": "The plural of desk is…"
+            },
+            "options": [
+              {
+                "id": "desks",
+                "label": "desks"
+              },
+              {
+                "id": "desk",
+                "label": "desk"
+              },
+              {
+                "id": "deskes",
+                "label": "deskes"
+              }
+            ],
+            "answer": "desks",
+            "sentence": "three ____"
+          },
+          {
+            "id": "a3",
+            "type": "choice",
+            "prompt": {
+              "es": "¿Qué va con a?",
+              "en": "What goes with a?"
+            },
+            "options": [
+              {
+                "id": "one",
+                "label": "one laptop"
+              },
+              {
+                "id": "three",
+                "label": "three laptops"
+              },
+              {
+                "id": "many",
+                "label": "many desks"
+              }
+            ],
+            "answer": "one"
+          },
+          {
+            "id": "a4",
+            "type": "choice",
+            "prompt": {
+              "es": "¿Quién dice que la lista está bien?",
+              "en": "Who says the list is right?"
+            },
+            "options": [
+              {
+                "id": "tom",
+                "label": "Tom"
+              },
+              {
+                "id": "sam",
+                "label": "Sam"
+              },
+              {
+                "id": "mia",
+                "label": "Mia"
+              }
+            ],
+            "answer": "tom"
+          }
+        ]
+      },
+      {
+        "id": "es",
+        "title": {
+          "es": "Cajas y relojes",
+          "en": "Boxes and watches"
+        },
+        "sentences": [
+          "Lina turns the page.",
+          "Some nouns do not want a simple s.",
+          "Ana puts two boxes by the door.",
+          "The boxes are brown and not very heavy.",
+          "Lina wants to write boxs, but Tom stops her.",
+          "Box ends in x, so the plural is boxes.",
+          "She says the extra syllable: box-es.",
+          "Outside the window, a bus stops.",
+          "Then another bus stops behind it.",
+          "Lina sees two buses.",
+          "Not two bus, and not two buss.",
+          "Buses.",
+          "In the big room there are two classes today.",
+          "One class is for new developers.",
+          "One class is for a short meeting.",
+          "Two classes.",
+          "The word class already ends in s, so we add es.",
+          "Sam looks at his watch.",
+          "Mia looks at her watch.",
+          "Two watches.",
+          "Watch ends in ch, so the plural is watches.",
+          "Ana checks the four words on the board: boxes, buses, classes, watches.",
+          "She says, If you hear an extra iz sound, write es.",
+          "Lina repeats the four plurals until they feel normal.",
+          "The boxes stay by the door.",
+          "The buses leave.",
+          "The classes start.",
+          "The watches say it is almost time for coffee.",
+          "The rule is small, but the spelling is different, and now Lina can see it.",
+          "Lina opens her notebook and reads the notes with Tom.",
+          "They speak slowly and clearly.",
+          "Two boxes are by the door.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Two buses are outside.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Two classes are in the big room.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Sam and Mia have two watches.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "The plural adds es.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Ana checks the words.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Ana listens and smiles.",
+          "The notes are clear, and the team is ready.",
+          "They read the same notes one more time, because practice helps at work.",
+          "Two boxes are by the door.",
+          "Two buses are outside.",
+          "Two classes are in the big room.",
+          "Sam and Mia have two watches.",
+          "The plural adds es.",
+          "Ana checks the words.",
+          "One more time, they say only the key lines.",
+          "Lina speaks, Tom repeats, and Ana listens with a calm smile.",
+          "Two boxes are by the door.",
+          "Yes, says Ana.",
+          "That line is correct, and the team can use it.",
+          "Two buses are outside."
+        ],
+        "questions": [
+          {
+            "id": "b1",
+            "type": "choice",
+            "prompt": {
+              "es": "¿Dónde están las cajas?",
+              "en": "Where are the boxes?"
+            },
+            "options": [
+              {
+                "id": "door",
+                "label": "by the door"
+              },
+              {
+                "id": "bus",
+                "label": "on the bus"
+              },
+              {
+                "id": "city",
+                "label": "in the city"
+              }
+            ],
+            "answer": "door"
+          },
+          {
+            "id": "b2",
+            "type": "fill",
+            "prompt": {
+              "es": "El plural de bus es…",
+              "en": "The plural of bus is…"
+            },
+            "options": [
+              {
+                "id": "buses",
+                "label": "buses"
+              },
+              {
+                "id": "bus",
+                "label": "bus"
+              },
+              {
+                "id": "buss",
+                "label": "buss"
+              }
+            ],
+            "answer": "buses",
+            "sentence": "two ____"
+          },
+          {
+            "id": "b3",
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuántos relojes miran?",
+              "en": "How many watches do they look at?"
+            },
+            "options": [
+              {
+                "id": "2",
+                "label": "two"
+              },
+              {
+                "id": "1",
+                "label": "one"
+              },
+              {
+                "id": "4",
+                "label": "four"
+              }
+            ],
+            "answer": "2"
+          },
+          {
+            "id": "b4",
+            "type": "choice",
+            "prompt": {
+              "es": "Esas palabras suman…",
+              "en": "Those words add…"
+            },
+            "options": [
+              {
+                "id": "es",
+                "label": "-es"
+              },
+              {
+                "id": "onlys",
+                "label": "only -s"
+              },
+              {
+                "id": "nothing",
+                "label": "nothing"
+              }
+            ],
+            "answer": "es"
+          }
+        ]
+      },
+      {
+        "id": "people",
+        "title": {
+          "es": "Ciudades y personas",
+          "en": "Cities and people"
+        },
+        "sentences": [
+          "The last page is for special plurals.",
+          "Lina writes the places of the team.",
+          "She is from Mexico.",
+          "Mia talks about Tokyo.",
+          "Mexico and Tokyo are two cities, not two citys.",
+          "City ends in y, and the letter before y is not a vowel, so y becomes ies: cities.",
+          "Canada and Japan are two countries.",
+          "Same change: country becomes countries.",
+          "People are different.",
+          "One man is at the door, and two men are in the kitchen.",
+          "Man becomes men.",
+          "We do not say mans.",
+          "Ana is one woman.",
+          "The other women are in a meeting.",
+          "Woman becomes women.",
+          "Tom is a parent.",
+          "He has two children at home.",
+          "Child becomes children, not childs.",
+          "Then Ana writes one person on the board and smiles.",
+          "For a group we usually say people.",
+          "Three people are at the table.",
+          "People is already plural, so we do not add s, and we do not say the people is.",
+          "We say the people are.",
+          "Lina reads the full line: cities, countries, men, women, children, people.",
+          "Tom says it is a good page.",
+          "The office has one team and many people, from many cities and many countries, and the plurals tell that story.",
+          "Lina opens her notebook and reads the notes with Tom.",
+          "They speak slowly and clearly.",
+          "Mexico and Tokyo are cities.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Canada and Japan are countries.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Two men are in the kitchen.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "The women are in a meeting.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "People is already plural.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Tom has two children.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Ana listens and smiles.",
+          "The notes are clear, and the team is ready.",
+          "They read the same notes one more time, because practice helps at work.",
+          "Mexico and Tokyo are cities.",
+          "Canada and Japan are countries.",
+          "Two men are in the kitchen.",
+          "The women are in a meeting.",
+          "People is already plural.",
+          "Tom has two children.",
+          "One more time, they say only the key lines.",
+          "Lina speaks, Tom repeats, and Ana listens with a calm smile.",
+          "Mexico and Tokyo are cities.",
+          "Yes, says Ana.",
+          "That line is correct, and the team can use it.",
+          "Canada and Japan are countries.",
+          "Yes, says Ana."
+        ],
+        "questions": [
+          {
+            "id": "c1",
+            "type": "fill",
+            "prompt": {
+              "es": "Mexico y Tokyo son dos…",
+              "en": "Mexico and Tokyo are two…"
+            },
+            "options": [
+              {
+                "id": "cities",
+                "label": "cities"
+              },
+              {
+                "id": "city",
+                "label": "city"
+              },
+              {
+                "id": "country",
+                "label": "country"
+              }
+            ],
+            "answer": "cities",
+            "sentence": "two ____"
+          },
+          {
+            "id": "c2",
+            "type": "choice",
+            "prompt": {
+              "es": "El plural de man es…",
+              "en": "The plural of man is…"
+            },
+            "options": [
+              {
+                "id": "men",
+                "label": "men"
+              },
+              {
+                "id": "mans",
+                "label": "mans"
+              },
+              {
+                "id": "man",
+                "label": "man"
+              }
+            ],
+            "answer": "men"
+          },
+          {
+            "id": "c3",
+            "type": "choice",
+            "prompt": {
+              "es": "People…",
+              "en": "People…"
+            },
+            "options": [
+              {
+                "id": "plural",
+                "label": "is already plural"
+              },
+              {
+                "id": "singular",
+                "label": "means one person"
+              },
+              {
+                "id": "s",
+                "label": "needs one more -s"
+              }
+            ],
+            "answer": "plural"
+          },
+          {
+            "id": "c4",
+            "type": "choice",
+            "prompt": {
+              "es": "Tom habla de…",
+              "en": "Tom talks about…"
+            },
+            "options": [
+              {
+                "id": "children",
+                "label": "his two children"
+              },
+              {
+                "id": "buses",
+                "label": "two buses"
+              },
+              {
+                "id": "boxes",
+                "label": "two boxes"
+              }
+            ],
+            "answer": "children"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre tu escritorio o tu casa. Usa 6 plurales (normales, -es o irregulares) y di cuántos hay.",
+      "en": "Write 2 or 3 paragraphs about your desk or your home. Use 6 plurals (regular, -es, or irregular) and say how many."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "One notebook, two mugs, three books. The men are… / The people are…",
+      "en": "One notebook, two mugs, three books. The men are… / The people are…"
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Habla con Lina. Responde en inglés, con frases cortas.",
+      "en": "Talk with Lina. Answer in English, in short sentences."
+    },
+    "prompts": [
+      {
+        "say": "Name four things you see. Use numbers and plurals.",
+        "tip": {
+          "es": "two…, three…",
+          "en": "two…, three…"
+        },
+        "keywords": [
+          "two",
+          "three"
+        ]
+      },
+      {
+        "say": "Say the plural of box, bus, and watch.",
+        "tip": {
+          "es": "boxes, buses, watches",
+          "en": "boxes, buses, watches"
+        },
+        "keywords": [
+          "boxes",
+          "buses",
+          "watches"
+        ]
+      },
+      {
+        "say": "Say the plural of city, man, and child.",
+        "tip": {
+          "es": "cities, men, children",
+          "en": "cities, men, children"
+        },
+        "keywords": [
+          "cities",
+          "men",
+          "children"
+        ]
+      },
+      {
+        "say": "How many people are in your family? Use people.",
+        "tip": {
+          "es": "There are … people.",
+          "en": "There are … people."
+        },
+        "keywords": [
+          "people"
+        ]
+      },
+      {
+        "say": "Review: where are you from, and what is your nationality?",
+        "tip": {
+          "es": "I am from… I am…",
+          "en": "I am from… I am…"
+        },
+        "keywords": [
+          "from",
+          "am"
+        ]
+      },
+      {
+        "say": "Is one laptop enough for a team? Say a short answer with plural laptops.",
+        "tip": {
+          "es": "No. We need … laptops.",
+          "en": "No. We need … laptops."
+        },
+        "keywords": [
+          "laptops"
+        ]
+      }
+    ]
+  }
+}

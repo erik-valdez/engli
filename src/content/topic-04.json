@@ -934,7 +934,11 @@
         {
           "image": "oficina",
           "alt": "Lina en su primer día en la oficina",
-          "text": "Today is Lina's first day at the office. She is a new developer. She is happy, and she is a little nervous."
+          "text": "Today is Lina's first day at the office. She is a new developer. She is happy, and she is a little nervous.",
+          "heading": {
+            "es": "La mañana",
+            "en": "The morning"
+          }
         },
         {
           "image": "laptop-cafe",
@@ -970,6 +974,44 @@
         },
         {
           "text": "It is a good first day. Lina is proud. Her friends are kind. Tom is helpful. She is a developer at the office."
+        },
+        {
+          "text": "In the afternoon Lina is at her desk. She is calm now. The office is quiet and bright.",
+          "image": "oficina",
+          "alt": "La oficina",
+          "heading": {
+            "es": "La tarde",
+            "en": "The afternoon"
+          }
+        },
+        {
+          "text": "Her screen is big. Her notebook is open. Her coffee is still hot. She is ready to work."
+        },
+        {
+          "text": "Tom is at the next desk. He is a developer. He is helpful, and he is patient."
+        },
+        {
+          "text": "The plants are green. The chairs are comfortable. The bags are under the desks."
+        },
+        {
+          "text": "Ana is the manager. She is clear. The plan is simple, and the meeting is short."
+        },
+        {
+          "text": "I am Lina, she says again. I am a developer. I am happy. I am at the office."
+        },
+        {
+          "text": "Her friends are in the kitchen. They are friendly. They are developers on the same team."
+        },
+        {
+          "text": "The password is new. The laptop is new. The first day is good."
+        },
+        {
+          "text": "Lina is proud. Tom is kind. Ana is patient. The team is small, and the team is kind.",
+          "image": "amigos",
+          "alt": "Amigos"
+        },
+        {
+          "text": "It is the end of the day. Lina is grateful. She is a developer, and she is ready for tomorrow."
         }
       ],
       "glossary": {
@@ -1172,6 +1214,46 @@
         "helpful": {
           "es": "útil, servicial",
           "ipa": "/ˈhelpfəl/"
+        },
+        "afternoon": {
+          "es": "tarde",
+          "ipa": "/ˌæf.tərˈnuːn/"
+        },
+        "quiet": {
+          "es": "tranquilo",
+          "ipa": "/ˈkwaɪ.ət/"
+        },
+        "open": {
+          "es": "abierto",
+          "ipa": "/ˈoʊ.pən/"
+        },
+        "still": {
+          "es": "aun así",
+          "ipa": "/stɪl/"
+        },
+        "work": {
+          "es": "trabajo",
+          "ipa": "/wɜːrk/"
+        },
+        "under": {
+          "es": "debajo de",
+          "ipa": "/ˈʌn.dər/"
+        },
+        "again": {
+          "es": "otra vez",
+          "ipa": "/əˈɡen/"
+        },
+        "end": {
+          "es": "acabar",
+          "ipa": "/end/"
+        },
+        "grateful": {
+          "es": "agradecido",
+          "ipa": "/ˈɡreɪt.fəl/"
+        },
+        "tomorrow": {
+          "es": "mañana",
+          "ipa": "/təˈmɑː.roʊ/"
         }
       }
     }

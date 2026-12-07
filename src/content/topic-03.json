@@ -1105,13 +1105,125 @@
         "afternoon": {
           "es": "tarde",
           "ipa": "/ˌæf.tɚˈnuːn/"
+        },
+        "lina": {
+          "es": "Lina (nombre)",
+          "ipa": "/ˈliːnə/"
+        },
+        "tom": {
+          "es": "Tom (nombre)",
+          "ipa": "/tɑːm/"
+        },
+        "sit": {
+          "es": "sentar",
+          "ipa": "/sɪt/"
+        },
+        "me": {
+          "es": "me, mí",
+          "ipa": "/miː/"
+        },
+        "helps": {
+          "es": "ayuda",
+          "ipa": "/helps/"
+        },
+        "words": {
+          "es": "palabras",
+          "ipa": "/wɜːrdz/"
+        },
+        "ana": {
+          "es": "Ana (nombre)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "open": {
+          "es": "abierto",
+          "ipa": "/ˈoʊ.pən/"
+        },
+        "pink": {
+          "es": "rosa",
+          "ipa": "/pɪŋk/"
+        },
+        "early": {
+          "es": "temprano",
+          "ipa": "/ˈɜːr.li/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "mia": {
+          "es": "Mia",
+          "ipa": "/ˈmiː.ə/"
+        },
+        "two": {
+          "es": "dos",
+          "ipa": "/tuː/"
+        },
+        "table": {
+          "es": "tabla",
+          "ipa": "/ˈteɪ.bəl/"
+        },
+        "hot": {
+          "es": "caliente",
+          "ipa": "/hɑːt/"
+        },
+        "write": {
+          "es": "escribir",
+          "ipa": "/raɪt/"
+        },
+        "reads": {
+          "es": "lee",
+          "ipa": "/riːdz/"
+        },
+        "note": {
+          "es": "nota",
+          "ipa": "/noʊt/"
+        },
+        "n": {
+          "es": "n",
+          "ipa": "/en/"
+        },
+        "after": {
+          "es": "después de",
+          "ipa": "/ˈæf.tər/"
+        },
+        "short": {
+          "es": "corto",
+          "ipa": "/ʃɔːrt/"
+        },
+        "helpful": {
+          "es": "servicial",
+          "ipa": "/ˈhelp.fəl/"
+        },
+        "listen": {
+          "es": "escuchar",
+          "ipa": "/ˈlɪs.ən/"
+        },
+        "repeat": {
+          "es": "repetir",
+          "ipa": "/rɪˈpiːt/"
+        },
+        "smile": {
+          "es": "sonrisa",
+          "ipa": "/smaɪl/"
+        },
+        "help": {
+          "es": "ayudar",
+          "ipa": "/help/"
+        },
+        "patient": {
+          "es": "paciente",
+          "ipa": "/ˈpeɪ.ʃənt/"
         }
       },
       "paragraphs": [
         {
           "text": "I am Lina, and I am new. You are Tom, and you sit next to me.",
           "image": "oficina",
-          "alt": "La oficina"
+          "alt": "La oficina",
+          "heading": {
+            "es": "Yo, tú, él y ella",
+            "en": "I, you, he and she"
+          }
         },
         {
           "text": "He is Tom. He is kind, and he helps me with new words."
@@ -1145,6 +1257,42 @@
         },
         {
           "text": "We are happy. It is a good office, and they are my team."
+        },
+        {
+          "text": "After the meeting I am at my desk. You are Tom, and you are next to me.",
+          "heading": {
+            "es": "Después de la reunión",
+            "en": "After the meeting"
+          }
+        },
+        {
+          "text": "He is Sam. He is in the kitchen, and he has a mug. She is Mia. She is near the window."
+        },
+        {
+          "text": "It is a new laptop. It is open, and it is ready. It is not a bag."
+        },
+        {
+          "text": "We are the team. We are developers, and we are in a short meeting."
+        },
+        {
+          "text": "You are my friends. You are kind, and you say hello."
+        },
+        {
+          "text": "They are Ana and Tom. They are busy, but they are helpful."
+        },
+        {
+          "text": "I write an email. He reads the subject. She spells her name for me."
+        },
+        {
+          "text": "We listen, and we repeat. They smile, and they help."
+        },
+        {
+          "text": "It is a good afternoon. I am happy. You are patient. We are a team.",
+          "image": "amigos",
+          "alt": "Amigos"
+        },
+        {
+          "text": "I am Lina. You are Tom. He is Sam. She is Mia. It is our office. We are ready, and they are ready too."
         }
       ]
     }

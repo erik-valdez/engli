@@ -1,0 +1,1895 @@
+{
+  "id": 9,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "before",
+      "title": {
+        "es": "Antes del sustantivo",
+        "en": "Before the noun"
+      },
+      "highlight": "before",
+      "lead": {
+        "es": "El adjetivo va delante del sustantivo, no detrás.",
+        "en": "The adjective goes before the noun, not after it."
+      },
+      "lina": {
+        "es": "A **big desk**, no *a desk big*. En español el adjetivo suele ir después. En inglés, antes.",
+        "en": "A **big desk**, not *a desk big*. In Spanish the adjective often comes after. In English, it comes before."
+      },
+      "rule": {
+        "text": {
+          "es": "**adjetivo + sustantivo**: a big desk, a small mug, a new laptop, a hot coffee.",
+          "en": "**adjective + noun**: a big desk, a small mug, a new laptop, a hot coffee."
+        },
+        "table": [
+          {
+            "left": "a big desk",
+            "right": "grande + escritorio",
+            "klass": "am"
+          },
+          {
+            "left": "a small mug",
+            "right": "pequeña + taza"
+          },
+          {
+            "left": "a new laptop",
+            "right": "nueva + laptop"
+          }
+        ],
+        "tip": {
+          "es": "Si hay a o an, el adjetivo va en medio: a + big + desk.",
+          "en": "If there is a or an, the adjective goes in the middle: a + big + desk."
+        },
+        "bad": "a desk big",
+        "ok": "a big desk"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "a big desk"
+          },
+          {
+            "id": "bad",
+            "label": "a desk big"
+          },
+          {
+            "id": "bad2",
+            "label": "big a desk"
+          }
+        ],
+        "answer": "ok"
+      },
+      "pairs": [
+        {
+          "from": "big + desk",
+          "to": "a big desk"
+        },
+        {
+          "from": "small + mug",
+          "to": "a small mug"
+        },
+        {
+          "from": "new + laptop",
+          "to": "a new laptop"
+        }
+      ],
+      "examples": [
+        {
+          "before": "She has a",
+          "verb": "big",
+          "klass": "am",
+          "after": "desk.",
+          "es": "Ella tiene un escritorio grande.",
+          "image": "laptop-cafe",
+          "alt": "Laptop y café"
+        },
+        {
+          "before": "He wants a",
+          "verb": "small",
+          "klass": "am",
+          "after": "mug.",
+          "es": "Él quiere una taza pequeña.",
+          "image": "tom",
+          "alt": "Tom"
+        }
+      ]
+    },
+    {
+      "id": "after-be",
+      "title": {
+        "es": "Después de be",
+        "en": "After be"
+      },
+      "highlight": "is",
+      "lead": {
+        "es": "También puedes poner el adjetivo después de am, is o are.",
+        "en": "You can also put the adjective after am, is or are."
+      },
+      "lina": {
+        "es": "The coffee **is hot**. She **is kind**. Aquí no hay sustantivo justo después.",
+        "en": "The coffee **is hot**. She **is kind**. Here there is no noun right after the adjective."
+      },
+      "rule": {
+        "text": {
+          "es": "**sujeto + be + adjetivo**. The office is bright. The meeting is short. I am happy.",
+          "en": "**subject + be + adjective**. The office is bright. The meeting is short. I am happy."
+        },
+        "table": [
+          {
+            "left": "The coffee is hot.",
+            "right": "be + adjetivo",
+            "klass": "am"
+          },
+          {
+            "left": "She is kind.",
+            "right": "be + adjetivo"
+          },
+          {
+            "left": "I am ready.",
+            "right": "be + adjetivo"
+          }
+        ],
+        "tip": {
+          "es": "No digas *The coffee hot is*. El be va en medio.",
+          "en": "Do not say *The coffee hot is*. Be goes in the middle."
+        },
+        "bad": "The coffee hot.",
+        "ok": "The coffee is hot."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "options": [
+          {
+            "id": "is",
+            "label": "is"
+          },
+          {
+            "id": "are",
+            "label": "are"
+          },
+          {
+            "id": "am",
+            "label": "am"
+          }
+        ],
+        "answer": "is",
+        "sentence": "The coffee ____ hot."
+      }
+    },
+    {
+      "id": "two",
+      "title": {
+        "es": "Dos adjetivos",
+        "en": "Two adjectives"
+      },
+      "highlight": "and",
+      "lead": {
+        "es": "Puedes unir dos con and, o poner tamaño y luego color: a small pink mug.",
+        "en": "You can join two with and, or put size then color: a small pink mug."
+      },
+      "lina": {
+        "es": "The office is **bright and clean**. A **small pink** mug. Tamaño antes del color.",
+        "en": "The office is **bright and clean**. A **small pink** mug. Size before color."
+      },
+      "rule": {
+        "text": {
+          "es": "Con be: adjetivo and adjetivo. Delante del sustantivo: tamaño + color + sustantivo.",
+          "en": "With be: adjective and adjective. Before a noun: size + color + noun."
+        },
+        "table": [
+          {
+            "left": "bright and clean",
+            "right": "con and",
+            "klass": "am"
+          },
+          {
+            "left": "a small pink mug",
+            "right": "tamaño + color"
+          }
+        ],
+        "tip": {
+          "es": "No digas *a pink small mug* en esta lección. Primero el tamaño.",
+          "en": "Do not say *a pink small mug* in this lesson. Size comes first."
+        },
+        "bad": "a pink small mug",
+        "ok": "a small pink mug"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "order",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "options": [
+          {
+            "id": "mug",
+            "label": "mug"
+          },
+          {
+            "id": "pink",
+            "label": "pink"
+          },
+          {
+            "id": "small",
+            "label": "small"
+          },
+          {
+            "id": "a",
+            "label": "a"
+          }
+        ],
+        "answer": [
+          "a",
+          "small",
+          "pink",
+          "mug"
+        ]
+      },
+      "examples": [
+        {
+          "before": "The office is",
+          "verb": "bright and clean",
+          "klass": "am",
+          "after": ".",
+          "es": "La oficina está iluminada y limpia.",
+          "image": "laptop-cafe",
+          "alt": "Laptop y café"
+        },
+        {
+          "before": "She has a",
+          "verb": "small pink",
+          "klass": "am",
+          "after": "mug.",
+          "es": "Ella tiene una taza pequeña y rosa.",
+          "image": "lina-saludo",
+          "alt": "Lina"
+        }
+      ]
+    },
+    {
+      "id": "opposites",
+      "title": {
+        "es": "Opuestos",
+        "en": "Opposites"
+      },
+      "highlight": "opposites",
+      "lead": {
+        "es": "Aprende los adjetivos en parejas. El opuesto te ayuda a recordar.",
+        "en": "Learn the adjectives in pairs. The opposite helps you remember."
+      },
+      "lina": {
+        "es": "Big / small, new / old, hot / cold, early / late, busy / free, happy / sad, easy / difficult.",
+        "en": "Big / small, new / old, hot / cold, early / late, busy / free, happy / sad, easy / difficult."
+      },
+      "rule": {
+        "text": {
+          "es": "Si no es big, a menudo es small. Si no es hot, es cold. Elige el opuesto que sí es verdad.",
+          "en": "If it is not big, it is often small. If it is not hot, it is cold. Pick the opposite that is true."
+        },
+        "table": [
+          {
+            "left": "big",
+            "right": "small",
+            "klass": "am"
+          },
+          {
+            "left": "hot",
+            "right": "cold"
+          },
+          {
+            "left": "early",
+            "right": "late"
+          },
+          {
+            "left": "busy",
+            "right": "free"
+          },
+          {
+            "left": "happy",
+            "right": "sad"
+          }
+        ],
+        "tip": {
+          "es": "Late no es lo mismo que the afternoon. Late significa que no llegas a tiempo.",
+          "en": "Late is not the same as the afternoon. Late means you are not on time."
+        },
+        "bad": "The coffee is hot. It is also cold.",
+        "ok": "The coffee is hot. It is not cold."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "options": [
+          {
+            "id": "cold",
+            "label": "cold"
+          },
+          {
+            "id": "big",
+            "label": "big"
+          },
+          {
+            "id": "early",
+            "label": "early"
+          }
+        ],
+        "answer": "cold",
+        "sentence": "The coffee is not hot. It is ____."
+      },
+      "pairs": [
+        {
+          "from": "big",
+          "to": "small"
+        },
+        {
+          "from": "new",
+          "to": "old"
+        },
+        {
+          "from": "hot",
+          "to": "cold"
+        },
+        {
+          "from": "early",
+          "to": "late"
+        },
+        {
+          "from": "happy",
+          "to": "sad"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es el orden correcto?",
+        "en": "Which order is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "a big desk"
+        },
+        {
+          "id": "bad",
+          "label": "a desk big"
+        },
+        {
+          "id": "bad2",
+          "label": "desk a big"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "El café está caliente.",
+        "en": "The coffee is hot."
+      },
+      "options": [
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "are",
+          "label": "are"
+        },
+        {
+          "id": "am",
+          "label": "am"
+        }
+      ],
+      "answer": "is",
+      "sentence": "The coffee ____ hot."
+    },
+    {
+      "id": "e3",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "mug",
+          "label": "mug"
+        },
+        {
+          "id": "pink",
+          "label": "pink"
+        },
+        {
+          "id": "small",
+          "label": "small"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        }
+      ],
+      "answer": [
+        "a",
+        "small",
+        "pink",
+        "mug"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "Lo opuesto de hot.",
+        "en": "The opposite of hot."
+      },
+      "options": [
+        {
+          "id": "cold",
+          "label": "cold"
+        },
+        {
+          "id": "big",
+          "label": "big"
+        },
+        {
+          "id": "new",
+          "label": "new"
+        }
+      ],
+      "answer": "cold",
+      "sentence": "not hot = ____"
+    },
+    {
+      "id": "e5",
+      "type": "fill",
+      "prompt": {
+        "es": "Lo opuesto de big.",
+        "en": "The opposite of big."
+      },
+      "options": [
+        {
+          "id": "small",
+          "label": "small"
+        },
+        {
+          "id": "late",
+          "label": "late"
+        },
+        {
+          "id": "sad",
+          "label": "sad"
+        }
+      ],
+      "answer": "small",
+      "sentence": "not big = ____"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "Lo opuesto de new.",
+        "en": "The opposite of new."
+      },
+      "options": [
+        {
+          "id": "old",
+          "label": "old"
+        },
+        {
+          "id": "hot",
+          "label": "hot"
+        },
+        {
+          "id": "easy",
+          "label": "easy"
+        }
+      ],
+      "answer": "old",
+      "sentence": "not new = ____"
+    },
+    {
+      "id": "e7",
+      "type": "fill",
+      "prompt": {
+        "es": "Lo opuesto de early.",
+        "en": "The opposite of early."
+      },
+      "options": [
+        {
+          "id": "late",
+          "label": "late"
+        },
+        {
+          "id": "cold",
+          "label": "cold"
+        },
+        {
+          "id": "free",
+          "label": "free"
+        }
+      ],
+      "answer": "late",
+      "sentence": "not early = ____"
+    },
+    {
+      "id": "e8",
+      "type": "fill",
+      "prompt": {
+        "es": "Ella es amable.",
+        "en": "She is kind."
+      },
+      "options": [
+        {
+          "id": "kind",
+          "label": "kind"
+        },
+        {
+          "id": "desk",
+          "label": "desk"
+        },
+        {
+          "id": "mug",
+          "label": "mug"
+        }
+      ],
+      "answer": "kind",
+      "sentence": "She is ____."
+    },
+    {
+      "id": "e9",
+      "type": "choice",
+      "prompt": {
+        "es": "Dos adjetivos con and.",
+        "en": "Two adjectives with and."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "The office is bright and clean."
+        },
+        {
+          "id": "bad",
+          "label": "The office is bright clean."
+        },
+        {
+          "id": "bad2",
+          "label": "The office bright and clean is."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e10",
+      "type": "fill",
+      "prompt": {
+        "es": "Una laptop nueva.",
+        "en": "A new laptop."
+      },
+      "options": [
+        {
+          "id": "new",
+          "label": "new"
+        },
+        {
+          "id": "laptop",
+          "label": "laptop"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        }
+      ],
+      "answer": "new",
+      "sentence": "a ____ laptop"
+    },
+    {
+      "id": "e11",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: an + vocal.",
+        "en": "Review: an + vowel sound."
+      },
+      "options": [
+        {
+          "id": "an",
+          "label": "an"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        },
+        {
+          "id": "the",
+          "label": "the"
+        }
+      ],
+      "answer": "an",
+      "sentence": "____ easy test",
+      "review": 8
+    },
+    {
+      "id": "e12",
+      "type": "fill",
+      "prompt": {
+        "es": "Lo opuesto de happy.",
+        "en": "The opposite of happy."
+      },
+      "options": [
+        {
+          "id": "sad",
+          "label": "sad"
+        },
+        {
+          "id": "big",
+          "label": "big"
+        },
+        {
+          "id": "hot",
+          "label": "hot"
+        }
+      ],
+      "answer": "sad",
+      "sentence": "not happy = ____"
+    },
+    {
+      "id": "e13",
+      "type": "fill",
+      "prompt": {
+        "es": "Lo opuesto de busy.",
+        "en": "The opposite of busy."
+      },
+      "options": [
+        {
+          "id": "free",
+          "label": "free"
+        },
+        {
+          "id": "late",
+          "label": "late"
+        },
+        {
+          "id": "old",
+          "label": "old"
+        }
+      ],
+      "answer": "free",
+      "sentence": "not busy = ____"
+    },
+    {
+      "id": "e14",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "short",
+          "label": "short"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "meeting",
+          "label": "meeting"
+        },
+        {
+          "id": "the",
+          "label": "The"
+        }
+      ],
+      "answer": [
+        "the",
+        "meeting",
+        "is",
+        "short"
+      ]
+    },
+    {
+      "id": "e15",
+      "type": "choice",
+      "prompt": {
+        "es": "La bolsa es café y pesada.",
+        "en": "The bag is brown and heavy."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "The bag is brown and heavy."
+        },
+        {
+          "id": "bad",
+          "label": "The bag is brown heavy."
+        },
+        {
+          "id": "bad2",
+          "label": "The heavy and brown bag is a bag big."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e16",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: cities.",
+        "en": "Review: cities."
+      },
+      "options": [
+        {
+          "id": "cities",
+          "label": "cities"
+        },
+        {
+          "id": "city",
+          "label": "city"
+        },
+        {
+          "id": "citys",
+          "label": "citys"
+        }
+      ],
+      "answer": "cities",
+      "sentence": "two ____",
+      "review": 7
+    },
+    {
+      "id": "e17",
+      "type": "fill",
+      "prompt": {
+        "es": "Un buen día.",
+        "en": "A good day."
+      },
+      "options": [
+        {
+          "id": "good",
+          "label": "good"
+        },
+        {
+          "id": "day",
+          "label": "day"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        }
+      ],
+      "answer": "good",
+      "sentence": "It is a ____ day."
+    },
+    {
+      "id": "e18",
+      "type": "choice",
+      "prompt": {
+        "es": "El adjetivo va…",
+        "en": "The adjective goes…"
+      },
+      "options": [
+        {
+          "id": "before",
+          "label": "before the noun: a small mug"
+        },
+        {
+          "id": "after",
+          "label": "after the noun: a mug small"
+        },
+        {
+          "id": "never",
+          "label": "never with a"
+        }
+      ],
+      "answer": "before"
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: they are.",
+        "en": "Review: they are."
+      },
+      "options": [
+        {
+          "id": "are",
+          "label": "are"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "am",
+          "label": "am"
+        }
+      ],
+      "answer": "are",
+      "sentence": "They ____ friendly.",
+      "review": 4
+    },
+    {
+      "id": "e20",
+      "type": "fill",
+      "prompt": {
+        "es": "Lo opuesto de easy.",
+        "en": "The opposite of easy."
+      },
+      "options": [
+        {
+          "id": "difficult",
+          "label": "difficult"
+        },
+        {
+          "id": "early",
+          "label": "early"
+        },
+        {
+          "id": "new",
+          "label": "new"
+        }
+      ],
+      "answer": "difficult",
+      "sentence": "not easy = ____"
+    }
+  ],
+  "readings": [
+    {
+      "id": "bright-office",
+      "title": {
+        "es": "Una oficina luminosa",
+        "en": "A bright office"
+      },
+      "paragraphs": [
+        {
+          "text": "The office is bright. The team is small. Lina likes this quiet morning.",
+          "image": "oficina",
+          "alt": "La oficina",
+          "heading": {
+            "es": "Cómo es la oficina",
+            "en": "What the office is like"
+          }
+        },
+        {
+          "text": "She has a big desk and a small mug. Not a desk big. The adjective comes first."
+        },
+        {
+          "text": "The mug is pink. It is a small pink mug. Size, then color, then the noun.",
+          "image": "laptop-cafe",
+          "alt": "Laptop y café"
+        },
+        {
+          "text": "Her laptop is new. Tom's laptop is old, but it is still good. New and old are opposites."
+        },
+        {
+          "text": "The coffee is hot. It is not cold. Hot and cold are opposites too."
+        },
+        {
+          "text": "Ana is kind and patient. The meeting is short. A short meeting is a good meeting."
+        },
+        {
+          "text": "The bag is brown and heavy. Lina puts it under the desk. The chair is comfortable."
+        },
+        {
+          "text": "Sam is early today. Mia is not late. Early and late are opposites.",
+          "image": "tom",
+          "alt": "Tom"
+        },
+        {
+          "text": "Tom is busy. Lina is free for ten minutes. Busy and free are opposites."
+        },
+        {
+          "text": "The plants are green. The window is clean. The office is bright and clean."
+        },
+        {
+          "text": "Lina is happy. She is not sad. It is a good day, and the work is not difficult.",
+          "heading": {
+            "es": "Opuestos",
+            "en": "Opposites"
+          }
+        },
+        {
+          "text": "One task is easy. The next task is difficult. She starts with the easy task."
+        },
+        {
+          "text": "The screen is big. The notebook is small. Big and small help her describe the desk."
+        },
+        {
+          "text": "A new developer can feel nervous. Lina is calm now. Nervous and calm are different.",
+          "image": "amigos",
+          "alt": "Amigos"
+        },
+        {
+          "text": "The friends are friendly. The manager is clear. Kind, friendly, clear: three useful adjectives."
+        },
+        {
+          "text": "The password is new. The plan is simple. Simple is the opposite of difficult."
+        },
+        {
+          "text": "This note is about today. She is proud and grateful. The team is kind."
+        },
+        {
+          "text": "She does not put the adjective after the noun. A big desk is right. A desk big is wrong.",
+          "image": "lina-celebra",
+          "alt": "Lina"
+        },
+        {
+          "text": "She writes: a big desk, a small pink mug, a new laptop. The office is bright and clean."
+        },
+        {
+          "text": "Tom reads it and says, The adjectives are in the right place. Before the noun, or after be."
+        }
+      ],
+      "glossary": {
+        "office": {
+          "es": "oficina",
+          "ipa": "/ˈɑː.fɪs/"
+        },
+        "bright": {
+          "es": "luminoso",
+          "ipa": "/braɪt/"
+        },
+        "team": {
+          "es": "equipo",
+          "ipa": "/tiːm/"
+        },
+        "small": {
+          "es": "pequeño",
+          "ipa": "/smɔːl/"
+        },
+        "lina": {
+          "es": "Lina (nombre)",
+          "ipa": "/ˈliːnə/"
+        },
+        "quiet": {
+          "es": "tranquilo",
+          "ipa": "/ˈkwaɪ.ət/"
+        },
+        "morning": {
+          "es": "por la mañana",
+          "ipa": "/ˈmɔːr.nɪŋ/"
+        },
+        "big": {
+          "es": "grande",
+          "ipa": "/bɪɡ/"
+        },
+        "desk": {
+          "es": "escritorio",
+          "ipa": "/desk/"
+        },
+        "mug": {
+          "es": "taza",
+          "ipa": "/mʌɡ/"
+        },
+        "adjective": {
+          "es": "adjetivo",
+          "ipa": "/ˈædʒ.ɪk.tɪv/"
+        },
+        "comes": {
+          "es": "viene",
+          "ipa": "/kʌmz/"
+        },
+        "pink": {
+          "es": "rosa",
+          "ipa": "/pɪŋk/"
+        },
+        "size": {
+          "es": "talla",
+          "ipa": "/saɪz/"
+        },
+        "then": {
+          "es": "entonces",
+          "ipa": "/ðen/"
+        },
+        "color": {
+          "es": "color",
+          "ipa": "/ˈkʌl.ər/"
+        },
+        "noun": {
+          "es": "sustantivo",
+          "ipa": "/naʊn/"
+        },
+        "laptop": {
+          "es": "portátil",
+          "ipa": "/ˈlæp.tɑːp/"
+        },
+        "tom": {
+          "es": "Tom (nombre)",
+          "ipa": "/tɑːm/"
+        },
+        "old": {
+          "es": "viejo",
+          "ipa": "/oʊld/"
+        },
+        "still": {
+          "es": "aun así",
+          "ipa": "/stɪl/"
+        },
+        "opposite": {
+          "es": "opuesto",
+          "ipa": "/ˈɑː.pə.zɪt/"
+        },
+        "coffee": {
+          "es": "café",
+          "ipa": "/ˈkɑː.fi/"
+        },
+        "hot": {
+          "es": "caliente",
+          "ipa": "/hɑːt/"
+        },
+        "cold": {
+          "es": "frío",
+          "ipa": "/koʊld/"
+        },
+        "ana": {
+          "es": "Ana (nombre)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "kind": {
+          "es": "amable",
+          "ipa": "/kaɪnd/"
+        },
+        "patient": {
+          "es": "paciente",
+          "ipa": "/ˈpeɪ.ʃənt/"
+        },
+        "meeting": {
+          "es": "reunión",
+          "ipa": "/ˈmiː.tɪŋ/"
+        },
+        "short": {
+          "es": "corto",
+          "ipa": "/ʃɔːrt/"
+        },
+        "bag": {
+          "es": "bolsa",
+          "ipa": "/bæɡ/"
+        },
+        "brown": {
+          "es": "café",
+          "ipa": "/braʊn/"
+        },
+        "heavy": {
+          "es": "pesado",
+          "ipa": "/ˈhev.i/"
+        },
+        "puts": {
+          "es": "pone",
+          "ipa": "/pʊts/"
+        },
+        "under": {
+          "es": "debajo de",
+          "ipa": "/ˈʌn.dər/"
+        },
+        "chair": {
+          "es": "silla",
+          "ipa": "/tʃer/"
+        },
+        "comfortable": {
+          "es": "cómodo",
+          "ipa": "/ˈkʌmf.tə.bəl/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "early": {
+          "es": "temprano",
+          "ipa": "/ˈɜːr.li/"
+        },
+        "mia": {
+          "es": "Mia",
+          "ipa": "/ˈmiː.ə/"
+        },
+        "late": {
+          "es": "tarde",
+          "ipa": "/leɪt/"
+        },
+        "busy": {
+          "es": "ocupado",
+          "ipa": "/ˈbɪz.i/"
+        },
+        "free": {
+          "es": "libre",
+          "ipa": "/friː/"
+        },
+        "ten": {
+          "es": "diez",
+          "ipa": "/ten/"
+        },
+        "minutes": {
+          "es": "minutos",
+          "ipa": "/ˈmɪn.ɪts/"
+        },
+        "plants": {
+          "es": "plantas",
+          "ipa": "/plænts/"
+        },
+        "green": {
+          "es": "verde",
+          "ipa": "/ɡriːn/"
+        },
+        "window": {
+          "es": "ventana",
+          "ipa": "/ˈwɪn.doʊ/"
+        },
+        "clean": {
+          "es": "limpio",
+          "ipa": "/kliːn/"
+        },
+        "sad": {
+          "es": "triste",
+          "ipa": "/sæd/"
+        },
+        "work": {
+          "es": "trabajo",
+          "ipa": "/wɜːrk/"
+        },
+        "difficult": {
+          "es": "difícil",
+          "ipa": "/ˈdɪf.ɪ.kəlt/"
+        },
+        "one": {
+          "es": "uno",
+          "ipa": "/wʌn/"
+        },
+        "task": {
+          "es": "tarea",
+          "ipa": "/tæsk/"
+        },
+        "easy": {
+          "es": "fácil",
+          "ipa": "/ˈiː.zi/"
+        },
+        "starts": {
+          "es": "empieza",
+          "ipa": "/stɑːrts/"
+        },
+        "screen": {
+          "es": "pantalla",
+          "ipa": "/skriːn/"
+        },
+        "notebook": {
+          "es": "cuaderno",
+          "ipa": "/ˈnoʊt.bʊk/"
+        },
+        "help": {
+          "es": "ayudar",
+          "ipa": "/help/"
+        },
+        "describe": {
+          "es": "describir",
+          "ipa": "/dɪˈskraɪb/"
+        },
+        "developer": {
+          "es": "desarrollador",
+          "ipa": "/dɪˈvel.ə.pər/"
+        },
+        "feel": {
+          "es": "sentir",
+          "ipa": "/fiːl/"
+        },
+        "nervous": {
+          "es": "nervioso",
+          "ipa": "/ˈnɜːr.vəs/"
+        },
+        "calm": {
+          "es": "calmado",
+          "ipa": "/kɑːm/"
+        },
+        "different": {
+          "es": "diferente",
+          "ipa": "/ˈdɪf.ər.ənt/"
+        },
+        "friends": {
+          "es": "amigos",
+          "ipa": "/frendz/"
+        },
+        "friendly": {
+          "es": "amigable",
+          "ipa": "/ˈfrend.li/"
+        },
+        "manager": {
+          "es": "gerente",
+          "ipa": "/ˈmæn.ɪ.dʒər/"
+        },
+        "clear": {
+          "es": "claro",
+          "ipa": "/klɪr/"
+        },
+        "three": {
+          "es": "tres",
+          "ipa": "/θriː/"
+        },
+        "useful": {
+          "es": "útil",
+          "ipa": "/ˈjuːs.fəl/"
+        },
+        "password": {
+          "es": "contraseña",
+          "ipa": "/ˈpæs.wɜːrd/"
+        },
+        "plan": {
+          "es": "plan",
+          "ipa": "/plæn/"
+        },
+        "simple": {
+          "es": "simple",
+          "ipa": "/ˈsɪm.pəl/"
+        },
+        "note": {
+          "es": "nota",
+          "ipa": "/noʊt/"
+        },
+        "about": {
+          "es": "aproximadamente",
+          "ipa": "/əˈbaʊt/"
+        },
+        "proud": {
+          "es": "orgulloso",
+          "ipa": "/praʊd/"
+        },
+        "grateful": {
+          "es": "agradecido",
+          "ipa": "/ˈɡreɪt.fəl/"
+        },
+        "put": {
+          "es": "puesto",
+          "ipa": "/pʊt/"
+        },
+        "after": {
+          "es": "después de",
+          "ipa": "/ˈæf.tər/"
+        },
+        "right": {
+          "es": "bien",
+          "ipa": "/raɪt/"
+        },
+        "wrong": {
+          "es": "mal",
+          "ipa": "/rɔːŋ/"
+        },
+        "writes": {
+          "es": "escribe",
+          "ipa": "/raɪts/"
+        },
+        "reads": {
+          "es": "lee",
+          "ipa": "/riːdz/"
+        },
+        "place": {
+          "es": "lugar",
+          "ipa": "/pleɪs/"
+        },
+        "before": {
+          "es": "antes de",
+          "ipa": "/bɪˈfɔːr/"
+        },
+        "be": {
+          "es": "ser",
+          "ipa": "/biː/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Tres audios",
+      "en": "Three audios"
+    },
+    "tracks": [
+      {
+        "id": "place",
+        "title": {
+          "es": "El lugar del adjetivo",
+          "en": "Where the adjective goes"
+        },
+        "sentences": [
+          "Friday morning is a good time for adjectives, because the office is easy to describe.",
+          "Ana stands by the board and writes a big desk.",
+          "She says the adjective comes before the noun.",
+          "Lina looks at her own desk.",
+          "It is a big desk.",
+          "She does not say a desk big.",
+          "That order is Spanish, not English.",
+          "Tom holds a small mug.",
+          "It is a small mug.",
+          "The adjective is in the middle, after a and before the noun.",
+          "Color can come too, but size comes first.",
+          "Lina's mug is a small pink mug.",
+          "Not a pink small mug.",
+          "Small is the size.",
+          "Pink is the color.",
+          "Size, then color, then the noun.",
+          "The office is bright and clean.",
+          "Here the adjectives come after is, and and joins them.",
+          "Two correct patterns.",
+          "Before the noun: a big desk, a new laptop, a small pink mug.",
+          "After be: The coffee is hot.",
+          "The office is bright and clean.",
+          "The meeting is short.",
+          "Lina writes both patterns in the notebook.",
+          "Tom reads them back.",
+          "A desk big is the mistake.",
+          "A big desk is the fix.",
+          "The coffee hot is not a sentence.",
+          "The coffee is hot is a sentence.",
+          "The place of the adjective is the whole lesson, and the examples are on the table in front of them.",
+          "Lina opens her notebook and reads the notes with Tom.",
+          "They speak slowly and clearly.",
+          "A big desk is correct.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "A desk big is wrong.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "The coffee is hot.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "A small pink mug.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Size comes before color.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "The office is bright and clean.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Ana listens and smiles.",
+          "The notes are clear, and the team is ready.",
+          "They read the same notes one more time, because practice helps at work.",
+          "A big desk is correct.",
+          "A desk big is wrong.",
+          "The coffee is hot.",
+          "A small pink mug.",
+          "Size comes before color.",
+          "The office is bright and clean.",
+          "One more time, they say only the key lines.",
+          "Lina speaks, Tom repeats, and Ana listens with a calm smile.",
+          "A big desk is correct.",
+          "Yes, says Ana."
+        ],
+        "questions": [
+          {
+            "id": "a1",
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "a big desk"
+              },
+              {
+                "id": "bad",
+                "label": "a desk big"
+              },
+              {
+                "id": "bad2",
+                "label": "desk big a"
+              }
+            ],
+            "answer": "ok"
+          },
+          {
+            "id": "a2",
+            "type": "fill",
+            "prompt": {
+              "es": "El café…",
+              "en": "The coffee…"
+            },
+            "options": [
+              {
+                "id": "is",
+                "label": "is"
+              },
+              {
+                "id": "are",
+                "label": "are"
+              },
+              {
+                "id": "am",
+                "label": "am"
+              }
+            ],
+            "answer": "is",
+            "sentence": "The coffee ____ hot."
+          },
+          {
+            "id": "a3",
+            "type": "order",
+            "prompt": {
+              "es": "Ordena la taza.",
+              "en": "Order the mug."
+            },
+            "options": [
+              {
+                "id": "mug",
+                "label": "mug"
+              },
+              {
+                "id": "pink",
+                "label": "pink"
+              },
+              {
+                "id": "small",
+                "label": "small"
+              },
+              {
+                "id": "a",
+                "label": "a"
+              }
+            ],
+            "answer": [
+              "a",
+              "small",
+              "pink",
+              "mug"
+            ]
+          },
+          {
+            "id": "a4",
+            "type": "choice",
+            "prompt": {
+              "es": "La oficina está…",
+              "en": "The office is…"
+            },
+            "options": [
+              {
+                "id": "bright",
+                "label": "bright and clean"
+              },
+              {
+                "id": "bigdesk",
+                "label": "a desk big"
+              },
+              {
+                "id": "cold",
+                "label": "cold and late"
+              }
+            ],
+            "answer": "bright"
+          }
+        ]
+      },
+      {
+        "id": "people",
+        "title": {
+          "es": "Cómo es el equipo",
+          "en": "What the team is like"
+        },
+        "sentences": [
+          "Now they describe people, not only things.",
+          "Ana is kind and patient.",
+          "She is the manager, and she is clear.",
+          "The meeting is short, and a short meeting makes the team happy.",
+          "Sam is early today.",
+          "He is at his desk before the others.",
+          "Mia is not late.",
+          "She is on time, with a calm face.",
+          "Early and late are opposites, and today both friends are early.",
+          "Tom is busy with a long list, but he is not angry.",
+          "Lina is free for ten minutes.",
+          "Busy and free are opposites.",
+          "She uses the free minutes to write.",
+          "Lina is happy.",
+          "She is not sad.",
+          "The work is not difficult this morning.",
+          "One task is easy.",
+          "She starts with the easy task and leaves the difficult task for later.",
+          "The plants are green.",
+          "The window is clean.",
+          "The bag is brown and heavy.",
+          "The chair is comfortable.",
+          "The friends are friendly.",
+          "Lina reads a line to the team.",
+          "The office is bright, the people are kind, and I am ready.",
+          "Ana says the line is simple and true.",
+          "Adjectives after be are perfect for people and places.",
+          "Kind, patient, early, busy, free, happy, easy.",
+          "The team can hear the picture.",
+          "Lina opens her notebook and reads the notes with Tom.",
+          "They speak slowly and clearly.",
+          "Ana is kind and patient.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "The meeting is short.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Sam is early.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Mia is not late.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Tom is busy.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Lina is free for ten minutes.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Lina is happy.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Ana listens and smiles.",
+          "The notes are clear, and the team is ready.",
+          "They read the same notes one more time, because practice helps at work.",
+          "Ana is kind and patient.",
+          "The meeting is short.",
+          "Sam is early.",
+          "Mia is not late.",
+          "Tom is busy.",
+          "Lina is free for ten minutes.",
+          "Lina is happy.",
+          "One more time, they say only the key lines.",
+          "Lina speaks, Tom repeats, and Ana listens with a calm smile.",
+          "Ana is kind and patient.",
+          "Yes, says Ana.",
+          "That line is correct, and the team can use it."
+        ],
+        "questions": [
+          {
+            "id": "b1",
+            "type": "choice",
+            "prompt": {
+              "es": "Ana es…",
+              "en": "Ana is…"
+            },
+            "options": [
+              {
+                "id": "kind",
+                "label": "kind and patient"
+              },
+              {
+                "id": "late",
+                "label": "late and cold"
+              },
+              {
+                "id": "sad",
+                "label": "sad and difficult"
+              }
+            ],
+            "answer": "kind"
+          },
+          {
+            "id": "b2",
+            "type": "choice",
+            "prompt": {
+              "es": "La reunión es…",
+              "en": "The meeting is…"
+            },
+            "options": [
+              {
+                "id": "short",
+                "label": "short"
+              },
+              {
+                "id": "long",
+                "label": "very long"
+              },
+              {
+                "id": "cold",
+                "label": "cold"
+              }
+            ],
+            "answer": "short"
+          },
+          {
+            "id": "b3",
+            "type": "choice",
+            "prompt": {
+              "es": "Sam llega…",
+              "en": "Sam is…"
+            },
+            "options": [
+              {
+                "id": "early",
+                "label": "early"
+              },
+              {
+                "id": "late",
+                "label": "late"
+              },
+              {
+                "id": "sad",
+                "label": "sad"
+              }
+            ],
+            "answer": "early"
+          },
+          {
+            "id": "b4",
+            "type": "fill",
+            "prompt": {
+              "es": "Lina está…",
+              "en": "Lina is…"
+            },
+            "options": [
+              {
+                "id": "happy",
+                "label": "happy"
+              },
+              {
+                "id": "desk",
+                "label": "desk"
+              },
+              {
+                "id": "mug",
+                "label": "mug"
+              }
+            ],
+            "answer": "happy",
+            "sentence": "She is ____."
+          }
+        ]
+      },
+      {
+        "id": "opposites",
+        "title": {
+          "es": "Pares de opuestos",
+          "en": "Pairs of opposites"
+        },
+        "sentences": [
+          "The last board is a list of opposites.",
+          "Ana says, Learn them in pairs.",
+          "Big and small.",
+          "The screen is big.",
+          "The notebook is small.",
+          "New and old.",
+          "Lina's laptop is new.",
+          "Tom's laptop is old, but it is still good.",
+          "Hot and cold.",
+          "The coffee is hot.",
+          "It is not cold.",
+          "Do not say the coffee is hot and cold.",
+          "Pick the true one.",
+          "Early and late.",
+          "Sam is early.",
+          "A person who is not on time is late.",
+          "Late is not the same word as the afternoon.",
+          "Busy and free.",
+          "Tom is busy.",
+          "Lina is free for ten minutes.",
+          "Happy and sad.",
+          "Lina is happy.",
+          "She is not sad.",
+          "Easy and difficult.",
+          "The first task is easy.",
+          "The next task is difficult.",
+          "Lina covers the right column and says the opposite.",
+          "Tom checks.",
+          "Small, old, cold, late, free, sad, difficult.",
+          "Then she covers the left column.",
+          "Big, new, hot, early, busy, happy, easy.",
+          "The pairs are short, but they make description fast.",
+          "She can talk about the office, the coffee, the team, and her own day with these few adjectives.",
+          "That is enough for a clear A2 picture.",
+          "Lina opens her notebook and reads the notes with Tom.",
+          "They speak slowly and clearly.",
+          "Big and small.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "New and old.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Hot and cold.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Early and late.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Busy and free.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Happy and sad.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Easy and difficult.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "The coffee is hot not cold.",
+          "Tom repeats the sentence, and Lina says yes, that is right.",
+          "Ana listens and smiles.",
+          "The notes are clear, and the team is ready.",
+          "They read the same notes one more time, because practice helps at work.",
+          "Big and small.",
+          "New and old.",
+          "Hot and cold.",
+          "Early and late.",
+          "Busy and free.",
+          "Happy and sad.",
+          "Easy and difficult.",
+          "The coffee is hot not cold.",
+          "One more time, they say only the key lines.",
+          "Lina speaks, Tom repeats, and Ana listens with a calm smile.",
+          "Big and small.",
+          "Yes, says Ana.",
+          "That line is correct, and the team can use it."
+        ],
+        "questions": [
+          {
+            "id": "c1",
+            "type": "fill",
+            "prompt": {
+              "es": "Lo opuesto de big.",
+              "en": "The opposite of big."
+            },
+            "options": [
+              {
+                "id": "small",
+                "label": "small"
+              },
+              {
+                "id": "hot",
+                "label": "hot"
+              },
+              {
+                "id": "early",
+                "label": "early"
+              }
+            ],
+            "answer": "small",
+            "sentence": "____"
+          },
+          {
+            "id": "c2",
+            "type": "fill",
+            "prompt": {
+              "es": "Lo opuesto de hot.",
+              "en": "The opposite of hot."
+            },
+            "options": [
+              {
+                "id": "cold",
+                "label": "cold"
+              },
+              {
+                "id": "new",
+                "label": "new"
+              },
+              {
+                "id": "kind",
+                "label": "kind"
+              }
+            ],
+            "answer": "cold",
+            "sentence": "____"
+          },
+          {
+            "id": "c3",
+            "type": "choice",
+            "prompt": {
+              "es": "El café de la historia está…",
+              "en": "The coffee in the story is…"
+            },
+            "options": [
+              {
+                "id": "hot",
+                "label": "hot, not cold"
+              },
+              {
+                "id": "cold",
+                "label": "cold, not hot"
+              },
+              {
+                "id": "sad",
+                "label": "sad"
+              }
+            ],
+            "answer": "hot"
+          },
+          {
+            "id": "c4",
+            "type": "choice",
+            "prompt": {
+              "es": "Easy y …",
+              "en": "Easy and …"
+            },
+            "options": [
+              {
+                "id": "difficult",
+                "label": "difficult"
+              },
+              {
+                "id": "pink",
+                "label": "pink"
+              },
+              {
+                "id": "desk",
+                "label": "desk"
+              }
+            ],
+            "answer": "difficult"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre tu cuarto o tu oficina. Usa adjetivos antes del sustantivo y después de be. Incluye 4 opuestos (big/small, hot/cold, early/late, happy/sad…).",
+      "en": "Write 2 or 3 paragraphs about your room or your office. Use adjectives before a noun and after be. Include 4 opposites (big/small, hot/cold, early/late, happy/sad…)."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "I have a small desk. The room is quiet. I am not late. The coffee is hot.",
+      "en": "I have a small desk. The room is quiet. I am not late. The coffee is hot."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Habla con Lina. Responde en inglés, con frases cortas.",
+      "en": "Talk with Lina. Answer in English, in short sentences."
+    },
+    "prompts": [
+      {
+        "say": "Describe your desk with two adjectives before the noun.",
+        "tip": {
+          "es": "a … desk",
+          "en": "a … desk"
+        },
+        "keywords": [
+          "a"
+        ]
+      },
+      {
+        "say": "Say a sentence with is and an adjective.",
+        "tip": {
+          "es": "It is…",
+          "en": "It is…"
+        },
+        "keywords": [
+          "is"
+        ]
+      },
+      {
+        "say": "Give three pairs of opposites.",
+        "tip": {
+          "es": "big small, hot cold…",
+          "en": "big small, hot cold…"
+        },
+        "keywords": [
+          "small",
+          "cold"
+        ]
+      },
+      {
+        "say": "Are you busy or free today? Say a full sentence.",
+        "tip": {
+          "es": "I am…",
+          "en": "I am…"
+        },
+        "keywords": [
+          "am"
+        ]
+      },
+      {
+        "say": "Review: an email or a email?",
+        "tip": {
+          "es": "an email",
+          "en": "an email"
+        },
+        "keywords": [
+          "an",
+          "email"
+        ]
+      },
+      {
+        "say": "Describe a person on your team or in your family. Kind, calm, friendly…",
+        "tip": {
+          "es": "She is… / He is…",
+          "en": "She is… / He is…"
+        },
+        "keywords": [
+          "is"
+        ]
+      }
+    ]
+  }
+}

@@ -24,7 +24,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; overflow-x: hidden; }
+html { scroll-behavior: smooth; overflow-x: clip; }
 body {
   font-family: var(--font);
   color: var(--plum);
@@ -33,7 +33,7 @@ body {
     linear-gradient(180deg, #fff6f8 0%, var(--blush) 30%, #fce6ec 100%);
   min-height: 100vh;
   line-height: 1.45;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 .lang-en { display: none !important; }
