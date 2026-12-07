@@ -86,5 +86,5 @@ Si la hoja no responde, Deni sigue estudiando. Lo nuevo se queda en el navegador
 
 - Deni entra con su PIN y sigue el camino. Empieza en el tema 1.
 - Los temas sin archivo se ven como **Próximamente**.
-- Erik entra con su PIN, abre **Admin**, revisa writing y speaking, y puede desbloquear cualquier tema (por ejemplo el 4) aunque el 2 y el 3 todavía no existan.
+- Erik entra con su PIN, abre **Admin**, revisa writing y speaking, y puede dar acceso a cualquier tema (por ejemplo el 4) aunque el anterior no esté terminado. Ese acceso no marca el tema como hecho ni rellena respuestas. En el camino solo está abierto el primer tema sin terminar, más los que Erik haya desbloqueado. Al completar un tema, el siguiente queda disponible.
 - El botón **Ver en inglés** cambia los letreros de la interfaz mientras se mantiene presionado. El inglés de la lección no se traduce.
