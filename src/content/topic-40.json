@@ -1,0 +1,1977 @@
+{
+  "id": 40,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "go-see-have",
+      "title": {
+        "es": "Go, see, have",
+        "en": "Go, see, have"
+      },
+      "highlight": "went",
+      "lead": {
+        "es": "Estos verbos no usan ed. Cambian la palabra.",
+        "en": "These verbs do not use ed. They change the word."
+      },
+      "lina": {
+        "es": "Go → **went**. See → **saw**. Have → **had**. I went, she went, they went.",
+        "en": "Go → **went**. See → **saw**. Have → **had**. I went, she went, they went."
+      },
+      "rule": {
+        "text": {
+          "es": "**went, saw, had**. Igual para todas las personas. No goed, no seed.",
+          "en": "**went, saw, had**. The same for every person. Not goed, not seed."
+        },
+        "table": [
+          {
+            "left": "go",
+            "right": "went",
+            "klass": "am"
+          },
+          {
+            "left": "see",
+            "right": "saw",
+            "klass": "am"
+          },
+          {
+            "left": "have",
+            "right": "had",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "El pasado irregular no lleva ed.",
+          "en": "The irregular past does not take ed."
+        },
+        "bad": "She goed to work.",
+        "ok": "She went to work."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "She ____ to the office.",
+        "options": [
+          {
+            "id": "went",
+            "label": "went"
+          },
+          {
+            "id": "goed",
+            "label": "goed"
+          },
+          {
+            "id": "goes",
+            "label": "goes"
+          }
+        ],
+        "answer": "went"
+      },
+      "formula": [
+        {
+          "text": "go"
+        },
+        {
+          "text": "went",
+          "klass": "am"
+        },
+        {
+          "text": "saw"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "She",
+          "verb": "went",
+          "klass": "am",
+          "after": "to the office.",
+          "es": "Ella fue a la oficina."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "He",
+          "verb": "saw",
+          "klass": "am",
+          "after": "the bug.",
+          "es": "Él vio el error."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "go",
+          "to": "went"
+        },
+        {
+          "from": "see",
+          "to": "saw"
+        },
+        {
+          "from": "have",
+          "to": "had"
+        }
+      ]
+    },
+    {
+      "id": "write-take-come",
+      "title": {
+        "es": "Write, take, come",
+        "en": "Write, take, come"
+      },
+      "highlight": "wrote",
+      "lead": {
+        "es": "Otros tres: wrote, took, came.",
+        "en": "Three more: wrote, took, came."
+      },
+      "lina": {
+        "es": "Write → **wrote**. Take → **took**. Come → **came**. She wrote a note. He took the bus. The client came.",
+        "en": "Write → **wrote**. Take → **took**. Come → **came**. She wrote a note. He took the bus. The client came."
+      },
+      "rule": {
+        "text": {
+          "es": "**wrote, took, came**. Otra vez, la misma forma para I y para she.",
+          "en": "**wrote, took, came**. Again, the same form for I and for she."
+        },
+        "table": [
+          {
+            "left": "write",
+            "right": "wrote",
+            "klass": "am"
+          },
+          {
+            "left": "take",
+            "right": "took",
+            "klass": "am"
+          },
+          {
+            "left": "come",
+            "right": "came",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas writed, taked o comed.",
+          "en": "Do not say writed, taked, or comed."
+        },
+        "bad": "She writed a note.",
+        "ok": "She wrote a note."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "He ____ the bus.",
+        "options": [
+          {
+            "id": "took",
+            "label": "took"
+          },
+          {
+            "id": "taked",
+            "label": "taked"
+          },
+          {
+            "id": "takes",
+            "label": "takes"
+          }
+        ],
+        "answer": "took"
+      },
+      "formula": [
+        {
+          "text": "write"
+        },
+        {
+          "text": "wrote",
+          "klass": "am"
+        },
+        {
+          "text": "took"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Lina",
+          "verb": "wrote",
+          "klass": "am",
+          "after": "a short note.",
+          "es": "Lina escribió una nota corta."
+        },
+        {
+          "image": "amigos",
+          "alt": "Cliente",
+          "before": "The client",
+          "verb": "came",
+          "klass": "am",
+          "after": "at three.",
+          "es": "El cliente vino a las tres."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "write",
+          "to": "wrote"
+        },
+        {
+          "from": "take",
+          "to": "took"
+        },
+        {
+          "from": "come",
+          "to": "came"
+        }
+      ]
+    },
+    {
+      "id": "get-make",
+      "title": {
+        "es": "Get y make",
+        "en": "Get and make"
+      },
+      "highlight": "got",
+      "lead": {
+        "es": "Get y make también cambian: got y made.",
+        "en": "Get and make also change: got and made."
+      },
+      "lina": {
+        "es": "Get → **got**. Make → **made**. She got an email. Tom made coffee.",
+        "en": "Get → **got**. Make → **made**. She got an email. Tom made coffee."
+      },
+      "rule": {
+        "text": {
+          "es": "**got** y **made**. Made parece regular porque termina en e, pero make no solo agrega d a la misma vocal.",
+          "en": "**got** and **made**. Made looks regular because it ends in e, but make does not only add d to the same vowel."
+        },
+        "table": [
+          {
+            "left": "get",
+            "right": "got",
+            "klass": "am"
+          },
+          {
+            "left": "make",
+            "right": "made",
+            "klass": "am"
+          },
+          {
+            "left": "not getted",
+            "right": "wrong",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas getted o maked.",
+          "en": "Do not say getted or maked."
+        },
+        "bad": "She getted an email.",
+        "ok": "She got an email."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "Tom ____ coffee.",
+        "options": [
+          {
+            "id": "made",
+            "label": "made"
+          },
+          {
+            "id": "maked",
+            "label": "maked"
+          },
+          {
+            "id": "makes",
+            "label": "makes"
+          }
+        ],
+        "answer": "made"
+      },
+      "formula": [
+        {
+          "text": "get"
+        },
+        {
+          "text": "got",
+          "klass": "am"
+        },
+        {
+          "text": "made"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Correo",
+          "before": "She",
+          "verb": "got",
+          "klass": "am",
+          "after": "an email.",
+          "es": "Ella recibió un correo."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "Tom",
+          "verb": "made",
+          "klass": "am",
+          "after": "coffee.",
+          "es": "Tom hizo café."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "get",
+          "to": "got"
+        },
+        {
+          "from": "make",
+          "to": "made"
+        }
+      ]
+    },
+    {
+      "id": "same",
+      "title": {
+        "es": "Una forma para todos",
+        "en": "One form for everyone"
+      },
+      "highlight": "went",
+      "lead": {
+        "es": "Igual que worked, el irregular no cambia con she.",
+        "en": "Like worked, the irregular form does not change with she."
+      },
+      "lina": {
+        "es": "I **went**, she **went**, they **went**. I **saw**, she **saw**. El pasado ya no lleva s.",
+        "en": "I **went**, she **went**, they **went**. I **saw**, she **saw**. The past no longer takes s."
+      },
+      "rule": {
+        "text": {
+          "es": "Regular = **ed**. Irregular = palabra nueva. Los dos son iguales para todas las personas.",
+          "en": "Regular = **ed**. Irregular = a new word. Both are the same for every person."
+        },
+        "table": [
+          {
+            "left": "worked",
+            "right": "regular",
+            "klass": "am"
+          },
+          {
+            "left": "went",
+            "right": "irregular",
+            "klass": "am"
+          },
+          {
+            "left": "she went",
+            "right": "no s",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No mezcles: no she wented y no she goed.",
+          "en": "Do not mix them: not she wented and not she goed."
+        },
+        "bad": "She wented to the office.",
+        "ok": "She went to the office."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "¿Cuál es irregular?",
+          "en": "Which one is irregular?"
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "went"
+          },
+          {
+            "id": "bad",
+            "label": "worked"
+          },
+          {
+            "id": "bad2",
+            "label": "played"
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "I went"
+        },
+        {
+          "text": "she went",
+          "klass": "am"
+        },
+        {
+          "text": "they went"
+        }
+      ],
+      "examples": [
+        {
+          "image": "amigos",
+          "alt": "Reunión",
+          "before": "They",
+          "verb": "had",
+          "klass": "am",
+          "after": "a meeting.",
+          "es": "Tuvieron una reunión."
+        },
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "I",
+          "verb": "saw",
+          "klass": "am",
+          "after": "the same bug.",
+          "es": "Vi el mismo error."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "regular",
+          "to": "worked"
+        },
+        {
+          "from": "irregular",
+          "to": "went"
+        },
+        {
+          "from": "no s",
+          "to": "she went"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Fue.",
+        "en": "She went."
+      },
+      "sentence": "She ____ to the office.",
+      "options": [
+        {
+          "id": "went",
+          "label": "went"
+        },
+        {
+          "id": "goed",
+          "label": "goed"
+        },
+        {
+          "id": "goes",
+          "label": "goes"
+        }
+      ],
+      "answer": "went"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Vio.",
+        "en": "He saw."
+      },
+      "sentence": "He ____ the bug.",
+      "options": [
+        {
+          "id": "saw",
+          "label": "saw"
+        },
+        {
+          "id": "seed",
+          "label": "seed"
+        },
+        {
+          "id": "sees",
+          "label": "sees"
+        }
+      ],
+      "answer": "saw"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "Tuvieron.",
+        "en": "They had."
+      },
+      "sentence": "They ____ a meeting.",
+      "options": [
+        {
+          "id": "had",
+          "label": "had"
+        },
+        {
+          "id": "haved",
+          "label": "haved"
+        },
+        {
+          "id": "has",
+          "label": "has"
+        }
+      ],
+      "answer": "had"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "Escribió.",
+        "en": "She wrote."
+      },
+      "sentence": "She ____ a note.",
+      "options": [
+        {
+          "id": "wrote",
+          "label": "wrote"
+        },
+        {
+          "id": "writed",
+          "label": "writed"
+        },
+        {
+          "id": "writes",
+          "label": "writes"
+        }
+      ],
+      "answer": "wrote"
+    },
+    {
+      "id": "e5",
+      "type": "fill",
+      "prompt": {
+        "es": "Tomó el bus.",
+        "en": "He took the bus."
+      },
+      "sentence": "He ____ the bus.",
+      "options": [
+        {
+          "id": "took",
+          "label": "took"
+        },
+        {
+          "id": "taked",
+          "label": "taked"
+        },
+        {
+          "id": "takes",
+          "label": "takes"
+        }
+      ],
+      "answer": "took"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "Vino.",
+        "en": "The client came."
+      },
+      "sentence": "The client ____ at three.",
+      "options": [
+        {
+          "id": "came",
+          "label": "came"
+        },
+        {
+          "id": "comed",
+          "label": "comed"
+        },
+        {
+          "id": "comes",
+          "label": "comes"
+        }
+      ],
+      "answer": "came"
+    },
+    {
+      "id": "e7",
+      "type": "fill",
+      "prompt": {
+        "es": "Recibió.",
+        "en": "She got."
+      },
+      "sentence": "She ____ an email.",
+      "options": [
+        {
+          "id": "got",
+          "label": "got"
+        },
+        {
+          "id": "getted",
+          "label": "getted"
+        },
+        {
+          "id": "gets",
+          "label": "gets"
+        }
+      ],
+      "answer": "got"
+    },
+    {
+      "id": "e8",
+      "type": "fill",
+      "prompt": {
+        "es": "Hizo café.",
+        "en": "He made coffee."
+      },
+      "sentence": "Tom ____ coffee.",
+      "options": [
+        {
+          "id": "made",
+          "label": "made"
+        },
+        {
+          "id": "maked",
+          "label": "maked"
+        },
+        {
+          "id": "makes",
+          "label": "makes"
+        }
+      ],
+      "answer": "made"
+    },
+    {
+      "id": "e9",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "She went."
+        },
+        {
+          "id": "bad",
+          "label": "She goed."
+        },
+        {
+          "id": "bad2",
+          "label": "She wented."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e10",
+      "type": "choice",
+      "prompt": {
+        "es": "Todas las personas.",
+        "en": "Every person."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "I saw it and she saw it."
+        },
+        {
+          "id": "bad",
+          "label": "I saw it and she saws it."
+        },
+        {
+          "id": "bad2",
+          "label": "I seed it."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e11",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "She"
+        },
+        {
+          "id": "w1",
+          "label": "went"
+        },
+        {
+          "id": "w2",
+          "label": "to"
+        },
+        {
+          "id": "w3",
+          "label": "the"
+        },
+        {
+          "id": "w4",
+          "label": "office"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "They"
+        },
+        {
+          "id": "w1",
+          "label": "had"
+        },
+        {
+          "id": "w2",
+          "label": "a"
+        },
+        {
+          "id": "w3",
+          "label": "meeting"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "fill",
+      "prompt": {
+        "es": "Ayer fui.",
+        "en": "I went yesterday."
+      },
+      "sentence": "Yesterday I ____ home at six.",
+      "options": [
+        {
+          "id": "went",
+          "label": "went"
+        },
+        {
+          "id": "goed",
+          "label": "goed"
+        },
+        {
+          "id": "go",
+          "label": "go"
+        }
+      ],
+      "answer": "went"
+    },
+    {
+      "id": "e14",
+      "type": "fill",
+      "prompt": {
+        "es": "Escribí y ella escribió.",
+        "en": "I wrote and she wrote."
+      },
+      "sentence": "I wrote a note and she ____ a note.",
+      "options": [
+        {
+          "id": "wrote",
+          "label": "wrote"
+        },
+        {
+          "id": "writed",
+          "label": "writed"
+        },
+        {
+          "id": "writes",
+          "label": "writes"
+        }
+      ],
+      "answer": "wrote"
+    },
+    {
+      "id": "e15",
+      "type": "choice",
+      "prompt": {
+        "es": "Regular o irregular.",
+        "en": "Regular or irregular."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "worked is regular, went is irregular"
+        },
+        {
+          "id": "bad",
+          "label": "worked is irregular, went is regular"
+        },
+        {
+          "id": "bad2",
+          "label": "both take ed"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e16",
+      "type": "fill",
+      "prompt": {
+        "es": "Vimos.",
+        "en": "We saw."
+      },
+      "sentence": "We ____ the same email.",
+      "options": [
+        {
+          "id": "saw",
+          "label": "saw"
+        },
+        {
+          "id": "seed",
+          "label": "seed"
+        },
+        {
+          "id": "see",
+          "label": "see"
+        }
+      ],
+      "answer": "saw"
+    },
+    {
+      "id": "e17",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Tom"
+        },
+        {
+          "id": "w1",
+          "label": "made"
+        },
+        {
+          "id": "w2",
+          "label": "coffee"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e18",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "got an email"
+        },
+        {
+          "id": "bad",
+          "label": "getted an email"
+        },
+        {
+          "id": "bad2",
+          "label": "gets an email yesterday"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: worked.",
+        "en": "Review: worked."
+      },
+      "sentence": "She ____ yesterday, and she went home at six.",
+      "options": [
+        {
+          "id": "worked",
+          "label": "worked"
+        },
+        {
+          "id": "went",
+          "label": "went"
+        },
+        {
+          "id": "works",
+          "label": "works"
+        }
+      ],
+      "answer": "worked",
+      "review": 39
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "Ocho formas.",
+        "en": "Eight forms."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "went, saw, had, wrote, took, came, got, made"
+        },
+        {
+          "id": "bad",
+          "label": "goed, seed, haved, writed, taked, comed, getted, maked"
+        },
+        {
+          "id": "bad2",
+          "label": "goes, sees, has, writes, takes, comes, gets, makes"
+        }
+      ],
+      "answer": "ok"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "Un día irregular",
+        "en": "An irregular day"
+      },
+      "paragraphs": [
+        {
+          "text": "Not every verb takes ed. Some verbs changed completely.",
+          "heading": {
+            "es": "Went, saw, had",
+            "en": "Went, saw, had"
+          },
+          "image": "amigos",
+          "alt": "El equipo"
+        },
+        {
+          "text": "Lina went to the office at eight. Tom went at nine because the bus was slow."
+        },
+        {
+          "text": "She saw a red bug on the home page. Sam saw it too."
+        },
+        {
+          "text": "They had a short meeting. Ana had the notes, and Lina had the laptop."
+        },
+        {
+          "text": "Lina wrote a short note. Tom wrote the steps on the board."
+        },
+        {
+          "text": "Tom took the bus. Mia took the train. Lina took a walk at lunch."
+        },
+        {
+          "text": "The client came at three. She came with two questions."
+        },
+        {
+          "text": "Lina got an email before the call. She got the file at the same time."
+        },
+        {
+          "text": "Tom made coffee after the meeting. He made it strong."
+        },
+        {
+          "text": "Go becomes went. See becomes saw. Have becomes had."
+        },
+        {
+          "text": "Write becomes wrote. Take becomes took. Come becomes came.",
+          "heading": {
+            "es": "Wrote, took, got",
+            "en": "Wrote, took, got"
+          }
+        },
+        {
+          "text": "Get becomes got. Make becomes made."
+        },
+        {
+          "text": "Nobody says goed, seed, haved, or writed."
+        },
+        {
+          "text": "I went and she went. The past does not add s."
+        },
+        {
+          "text": "She worked is regular. She went is irregular. Both are past, and both stay the same for every person."
+        },
+        {
+          "text": "Yesterday she saw the bug, wrote the note, and went home at six."
+        },
+        {
+          "text": "We had time, we had coffee, and we had a clear plan."
+        },
+        {
+          "text": "The client came, saw the button, and got the answer."
+        },
+        {
+          "text": "Made, got, came, took, wrote, had, saw, went. Eight new words for one day."
+        },
+        {
+          "text": "The irregular past is a list. Learn the pair, not an ending."
+        }
+      ],
+      "glossary": {
+        "every": {
+          "es": "cada",
+          "ipa": "/ˈevri/"
+        },
+        "verb": {
+          "es": "verbo",
+          "ipa": "/vɜːrb/"
+        },
+        "takes": {
+          "es": "toma",
+          "ipa": "/teɪks/"
+        },
+        "ed": {
+          "es": "terminación de pasado regular",
+          "ipa": "/ed/"
+        },
+        "some": {
+          "es": "algunos",
+          "ipa": "/sʌm/"
+        },
+        "changed": {
+          "es": "cambió",
+          "ipa": "/tʃeɪndʒd/"
+        },
+        "completely": {
+          "es": "por completo",
+          "ipa": "/kəmˈpliːtli/"
+        },
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "went": {
+          "es": "fue (pasado de go)",
+          "ipa": "/went/"
+        },
+        "office": {
+          "es": "oficina",
+          "ipa": "/ˈɒfɪs/"
+        },
+        "eight": {
+          "es": "ocho",
+          "ipa": "/eɪt/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "nine": {
+          "es": "nueve",
+          "ipa": "/naɪn/"
+        },
+        "bus": {
+          "es": "autobús",
+          "ipa": "/bʌs/"
+        },
+        "was": {
+          "es": "era, estaba",
+          "ipa": "/wʌz/"
+        },
+        "slow": {
+          "es": "lento",
+          "ipa": "/sloʊ/"
+        },
+        "saw": {
+          "es": "vio",
+          "ipa": "/sɔː/"
+        },
+        "red": {
+          "es": "rojo",
+          "ipa": "/red/"
+        },
+        "bug": {
+          "es": "fallo",
+          "ipa": "/bʌɡ/"
+        },
+        "home": {
+          "es": "casa",
+          "ipa": "/hoʊm/"
+        },
+        "page": {
+          "es": "página",
+          "ipa": "/peɪdʒ/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "had": {
+          "es": "tuvo, tenía",
+          "ipa": "/hæd/"
+        },
+        "short": {
+          "es": "corta",
+          "ipa": "/ʃɔːrt/"
+        },
+        "meeting": {
+          "es": "reunión",
+          "ipa": "/ˈmiːtɪŋ/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "notes": {
+          "es": "notas",
+          "ipa": "/noʊts/"
+        },
+        "laptop": {
+          "es": "laptop, portátil",
+          "ipa": "/ˈlæptɑːp/"
+        },
+        "wrote": {
+          "es": "escribió",
+          "ipa": "/roʊt/"
+        },
+        "note": {
+          "es": "nota",
+          "ipa": "/noʊt/"
+        },
+        "steps": {
+          "es": "pasos",
+          "ipa": "/steps/"
+        },
+        "board": {
+          "es": "pizarra",
+          "ipa": "/bɔːrd/"
+        },
+        "took": {
+          "es": "tomó",
+          "ipa": "/tʊk/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "train": {
+          "es": "tren",
+          "ipa": "/treɪn/"
+        },
+        "walk": {
+          "es": "caminar",
+          "ipa": "/wɔːk/"
+        },
+        "lunch": {
+          "es": "almuerzo",
+          "ipa": "/lʌntʃ/"
+        },
+        "client": {
+          "es": "cliente",
+          "ipa": "/ˈklaɪənt/"
+        },
+        "came": {
+          "es": "vino",
+          "ipa": "/keɪm/"
+        },
+        "three": {
+          "es": "tres",
+          "ipa": "/θriː/"
+        },
+        "two": {
+          "es": "dos",
+          "ipa": "/tuː/"
+        },
+        "questions": {
+          "es": "preguntas",
+          "ipa": "/ˈkwestʃənz/"
+        },
+        "got": {
+          "es": "recibió",
+          "ipa": "/ɡɑːt/"
+        },
+        "email": {
+          "es": "correo",
+          "ipa": "/ˈiːmeɪl/"
+        },
+        "before": {
+          "es": "antes",
+          "ipa": "/bɪˈfɔːr/"
+        },
+        "call": {
+          "es": "llamada",
+          "ipa": "/kɔːl/"
+        },
+        "file": {
+          "es": "archivo",
+          "ipa": "/faɪl/"
+        },
+        "time": {
+          "es": "vez",
+          "ipa": "/taɪm/"
+        },
+        "made": {
+          "es": "hizo",
+          "ipa": "/meɪd/"
+        },
+        "coffee": {
+          "es": "café",
+          "ipa": "/ˈkɒfi/"
+        },
+        "after": {
+          "es": "después",
+          "ipa": "/ˈæftər/"
+        },
+        "strong": {
+          "es": "fuerte",
+          "ipa": "/strɔːŋ/"
+        },
+        "go": {
+          "es": "ir",
+          "ipa": "/ɡoʊ/"
+        },
+        "becomes": {
+          "es": "se convierte en",
+          "ipa": "/bɪˈkʌmz/"
+        },
+        "see": {
+          "es": "ver",
+          "ipa": "/siː/"
+        },
+        "write": {
+          "es": "escribir",
+          "ipa": "/raɪt/"
+        },
+        "take": {
+          "es": "tomar",
+          "ipa": "/teɪk/"
+        },
+        "come": {
+          "es": "venir",
+          "ipa": "/kʌm/"
+        },
+        "get": {
+          "es": "conseguir",
+          "ipa": "/ɡet/"
+        },
+        "make": {
+          "es": "hacer",
+          "ipa": "/meɪk/"
+        },
+        "nobody": {
+          "es": "nadie",
+          "ipa": "/ˈnoʊbɑːdi/"
+        },
+        "goed": {
+          "es": "incorrecto; se dice went",
+          "ipa": "/ɡoʊd/"
+        },
+        "seed": {
+          "es": "incorrecto; se dice saw",
+          "ipa": "/siːd/"
+        },
+        "haved": {
+          "es": "incorrecto; se dice had",
+          "ipa": "/hævd/"
+        },
+        "writed": {
+          "es": "incorrecto; se dice wrote",
+          "ipa": "/ˈraɪtɪd/"
+        },
+        "past": {
+          "es": "y cuarto, y media",
+          "ipa": "/pæst/"
+        },
+        "add": {
+          "es": "sumar",
+          "ipa": "/æd/"
+        },
+        "s": {
+          "es": "ese de plural",
+          "ipa": "/es/"
+        },
+        "worked": {
+          "es": "trabajó",
+          "ipa": "/wɜːrkt/"
+        },
+        "regular": {
+          "es": "regular",
+          "ipa": "/ˈreɡjələr/"
+        },
+        "irregular": {
+          "es": "irregular",
+          "ipa": "/ɪˈreɡjələr/"
+        },
+        "both": {
+          "es": "ambos",
+          "ipa": "/boʊθ/"
+        },
+        "stay": {
+          "es": "quedarse",
+          "ipa": "/steɪ/"
+        },
+        "person": {
+          "es": "persona",
+          "ipa": "/ˈpɜːrsən/"
+        },
+        "yesterday": {
+          "es": "ayer",
+          "ipa": "/ˈjestərdeɪ/"
+        },
+        "six": {
+          "es": "seis",
+          "ipa": "/sɪks/"
+        },
+        "clear": {
+          "es": "claro, clara",
+          "ipa": "/klɪr/"
+        },
+        "plan": {
+          "es": "plan",
+          "ipa": "/plæn/"
+        },
+        "button": {
+          "es": "botón",
+          "ipa": "/ˈbʌtən/"
+        },
+        "answer": {
+          "es": "respuesta",
+          "ipa": "/ˈænsər/"
+        },
+        "words": {
+          "es": "palabras",
+          "ipa": "/wɜːrdz/"
+        },
+        "one": {
+          "es": "una",
+          "ipa": "/wʌn/"
+        },
+        "list": {
+          "es": "lista",
+          "ipa": "/lɪst/"
+        },
+        "learn": {
+          "es": "aprender",
+          "ipa": "/lɜːrn/"
+        },
+        "pair": {
+          "es": "par",
+          "ipa": "/per/"
+        },
+        "ending": {
+          "es": "terminación",
+          "ipa": "/ˈendɪŋ/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Pasado irregular",
+      "en": "Irregular past"
+    },
+    "tracks": [
+      {
+        "id": "three",
+        "title": {
+          "es": "Went, saw, had",
+          "en": "Went, saw, had"
+        },
+        "sentences": [
+          "Three common verbs change.",
+          "Go becomes went. Lina went to the office at eight.",
+          "Tom went at nine.",
+          "See becomes saw. She saw a red bug.",
+          "Sam saw it too.",
+          "Have becomes had. They had a short meeting.",
+          "Ana had the notes. Lina had the laptop.",
+          "Do not say goed, seed, or haved.",
+          "I went, she went, they went.",
+          "The form is the same for every person.",
+          "We had time and we had a plan.",
+          "Yesterday she saw the bug.",
+          "These three open the irregular list.",
+          "Went, saw, had.",
+          "One more time. Three common verbs change.",
+          "One more time. Go becomes went. Lina went to the office at eight.",
+          "One more time. Tom went at nine.",
+          "One more time. See becomes saw. She saw a red bug.",
+          "One more time. Sam saw it too.",
+          "One more time. Have becomes had. They had a short meeting.",
+          "One more time. Ana had the notes. Lina had the laptop.",
+          "One more time. Do not say goed, seed, or haved.",
+          "One more time. I went, she went, they went.",
+          "One more time. The form is the same for every person.",
+          "One more time. We had time and we had a plan.",
+          "One more time. Yesterday she saw the bug.",
+          "One more time. These three open the irregular list.",
+          "One more time. Went, saw, had.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Fue.",
+              "en": "She went."
+            },
+            "sentence": "She ____ to the office.",
+            "options": [
+              {
+                "id": "went",
+                "label": "went"
+              },
+              {
+                "id": "goed",
+                "label": "goed"
+              },
+              {
+                "id": "goes",
+                "label": "goes"
+              }
+            ],
+            "answer": "went",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Vio.",
+              "en": "She saw."
+            },
+            "sentence": "She ____ a red bug.",
+            "options": [
+              {
+                "id": "saw",
+                "label": "saw"
+              },
+              {
+                "id": "seed",
+                "label": "seed"
+              },
+              {
+                "id": "sees",
+                "label": "sees"
+              }
+            ],
+            "answer": "saw",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "They had a meeting."
+              },
+              {
+                "id": "bad",
+                "label": "They haved a meeting."
+              },
+              {
+                "id": "bad2",
+                "label": "They has a meeting yesterday."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "She"
+              },
+              {
+                "id": "w1",
+                "label": "went"
+              },
+              {
+                "id": "w2",
+                "label": "to"
+              },
+              {
+                "id": "w3",
+                "label": "the"
+              },
+              {
+                "id": "w4",
+                "label": "office"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "more",
+        "title": {
+          "es": "Wrote, took, came",
+          "en": "Wrote, took, came"
+        },
+        "sentences": [
+          "Three more verbs change.",
+          "Write becomes wrote. Lina wrote a short note.",
+          "Tom wrote the steps on the board.",
+          "Take becomes took. Tom took the bus.",
+          "Mia took the train. Lina took a walk.",
+          "Come becomes came. The client came at three.",
+          "She came with two questions.",
+          "Do not say writed, taked, or comed.",
+          "I wrote and she wrote.",
+          "The client came, and the team was ready.",
+          "He took the same bus as yesterday.",
+          "Wrote, took, came.",
+          "Still no ed, and still no s.",
+          "Ana repeats the three pairs.",
+          "One more time. Three more verbs change.",
+          "One more time. Write becomes wrote. Lina wrote a short note.",
+          "One more time. Tom wrote the steps on the board.",
+          "One more time. Take becomes took. Tom took the bus.",
+          "One more time. Mia took the train. Lina took a walk.",
+          "One more time. Come becomes came. The client came at three.",
+          "One more time. She came with two questions.",
+          "One more time. Do not say writed, taked, or comed.",
+          "One more time. I wrote and she wrote.",
+          "One more time. The client came, and the team was ready.",
+          "One more time. He took the same bus as yesterday.",
+          "One more time. Wrote, took, came.",
+          "One more time. Still no ed, and still no s.",
+          "One more time. Ana repeats the three pairs.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Escribió.",
+              "en": "She wrote."
+            },
+            "sentence": "She ____ a note.",
+            "options": [
+              {
+                "id": "wrote",
+                "label": "wrote"
+              },
+              {
+                "id": "writed",
+                "label": "writed"
+              },
+              {
+                "id": "writes",
+                "label": "writes"
+              }
+            ],
+            "answer": "wrote",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Tomó el bus.",
+              "en": "He took the bus."
+            },
+            "sentence": "He ____ the bus.",
+            "options": [
+              {
+                "id": "took",
+                "label": "took"
+              },
+              {
+                "id": "taked",
+                "label": "taked"
+              },
+              {
+                "id": "takes",
+                "label": "takes"
+              }
+            ],
+            "answer": "took",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "The client came."
+              },
+              {
+                "id": "bad",
+                "label": "The client comed."
+              },
+              {
+                "id": "bad2",
+                "label": "The client camed."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "Tom"
+              },
+              {
+                "id": "w1",
+                "label": "took"
+              },
+              {
+                "id": "w2",
+                "label": "the"
+              },
+              {
+                "id": "w3",
+                "label": "bus"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "got-made",
+        "title": {
+          "es": "Got y made",
+          "en": "Got and made"
+        },
+        "sentences": [
+          "Get becomes got. Make becomes made.",
+          "Lina got an email before the call.",
+          "She got the file at the same time.",
+          "Tom made coffee after the meeting.",
+          "He made it strong.",
+          "Do not say getted or maked.",
+          "Made is irregular even if it ends in e.",
+          "The client got the answer.",
+          "Regular past adds ed, like worked.",
+          "Irregular past changes the word, like went and got.",
+          "She worked and she went. Both are yesterday.",
+          "Eight forms: went, saw, had, wrote, took, came, got, made.",
+          "Learn the pair. Go and went. Make and made.",
+          "The list is the lesson.",
+          "One more time. Get becomes got. Make becomes made.",
+          "One more time. Lina got an email before the call.",
+          "One more time. She got the file at the same time.",
+          "One more time. Tom made coffee after the meeting.",
+          "One more time. He made it strong.",
+          "One more time. Do not say getted or maked.",
+          "One more time. Made is irregular even if it ends in e.",
+          "One more time. The client got the answer.",
+          "One more time. Regular past adds ed, like worked.",
+          "One more time. Irregular past changes the word, like went and got.",
+          "One more time. She worked and she went. Both are yesterday.",
+          "One more time. Eight forms: went, saw, had, wrote, took, came, got, made.",
+          "One more time. Learn the pair. Go and went. Make and made.",
+          "One more time. The list is the lesson.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Recibió.",
+              "en": "She got."
+            },
+            "sentence": "She ____ an email.",
+            "options": [
+              {
+                "id": "got",
+                "label": "got"
+              },
+              {
+                "id": "getted",
+                "label": "getted"
+              },
+              {
+                "id": "gets",
+                "label": "gets"
+              }
+            ],
+            "answer": "got",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Hizo.",
+              "en": "He made."
+            },
+            "sentence": "Tom ____ coffee.",
+            "options": [
+              {
+                "id": "made",
+                "label": "made"
+              },
+              {
+                "id": "maked",
+                "label": "maked"
+              },
+              {
+                "id": "makes",
+                "label": "makes"
+              }
+            ],
+            "answer": "made",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Irregular.",
+              "en": "Irregular."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "went"
+              },
+              {
+                "id": "bad",
+                "label": "worked"
+              },
+              {
+                "id": "bad2",
+                "label": "played"
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "went"
+              },
+              {
+                "id": "w1",
+                "label": "saw"
+              },
+              {
+                "id": "w2",
+                "label": "had"
+              },
+              {
+                "id": "w3",
+                "label": "wrote"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre ayer. Usa al menos cuatro pasados irregulares: went, saw, had, wrote, took, came, got o made.",
+      "en": "Write 2 or 3 paragraphs about yesterday. Use at least four irregular past forms: went, saw, had, wrote, took, came, got, or made."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "I went to the office. I saw a bug. We had a meeting. She wrote a note.",
+      "en": "I went to the office. I saw a bug. We had a meeting. She wrote a note."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Cuenta ayer con went, saw, had y wrote. No agregues ed a esos verbos.",
+      "en": "Tell yesterday with went, saw, had, and wrote. Do not add ed to those verbs."
+    },
+    "prompts": [
+      {
+        "say": "Say went.",
+        "tip": {
+          "es": "I went to the office.",
+          "en": "I went to the office."
+        },
+        "keywords": [
+          "went"
+        ]
+      },
+      {
+        "say": "Say saw.",
+        "tip": {
+          "es": "She saw the bug.",
+          "en": "She saw the bug."
+        },
+        "keywords": [
+          "saw"
+        ]
+      },
+      {
+        "say": "Say had.",
+        "tip": {
+          "es": "We had a meeting.",
+          "en": "We had a meeting."
+        },
+        "keywords": [
+          "had"
+        ]
+      },
+      {
+        "say": "Say wrote.",
+        "tip": {
+          "es": "I wrote a note.",
+          "en": "I wrote a note."
+        },
+        "keywords": [
+          "wrote"
+        ]
+      },
+      {
+        "say": "Say took or came.",
+        "tip": {
+          "es": "He took the bus. The client came at three.",
+          "en": "He took the bus."
+        },
+        "keywords": [
+          "took"
+        ]
+      },
+      {
+        "say": "Say got or made.",
+        "tip": {
+          "es": "She got an email. Tom made coffee.",
+          "en": "She got an email."
+        },
+        "keywords": [
+          "got"
+        ]
+      }
+    ]
+  }
+}

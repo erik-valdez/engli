@@ -1,0 +1,1910 @@
+{
+  "id": 32,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "ly",
+      "title": {
+        "es": "Adjetivo + ly",
+        "en": "Adjective + ly"
+      },
+      "highlight": "quietly",
+      "lead": {
+        "es": "Muchos adverbios salen del adjetivo más ly.",
+        "en": "Many adverbs come from the adjective plus ly."
+      },
+      "lina": {
+        "es": "Quiet se vuelve **quietly**. Slow se vuelve **slowly**. Careful se vuelve **carefully**.",
+        "en": "Quiet becomes **quietly**. Slow becomes **slowly**. Careful becomes **carefully**."
+      },
+      "rule": {
+        "text": {
+          "es": "Adjetivo + **ly** = adverbio: **quietly, slowly, carefully, clearly**.",
+          "en": "Adjective + **ly** = adverb: **quietly, slowly, carefully, clearly**."
+        },
+        "table": [
+          {
+            "left": "quiet",
+            "right": "quietly",
+            "klass": "am"
+          },
+          {
+            "left": "careful",
+            "right": "carefully",
+            "klass": "am"
+          },
+          {
+            "left": "clear",
+            "right": "clearly",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "El adverbio dice cómo, no cómo es la persona.",
+          "en": "The adverb says how, not what the person is like."
+        },
+        "bad": "She is quietly.",
+        "ok": "She speaks quietly."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "She speaks ____.",
+        "options": [
+          {
+            "id": "quietly",
+            "label": "quietly"
+          },
+          {
+            "id": "quiet",
+            "label": "quiet"
+          },
+          {
+            "id": "quiet ly",
+            "label": "quiet ly"
+          }
+        ],
+        "answer": "quietly"
+      },
+      "formula": [
+        {
+          "text": "quiet"
+        },
+        {
+          "text": "ly",
+          "klass": "am"
+        },
+        {
+          "text": "quietly"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "She speaks",
+          "verb": "quietly",
+          "klass": "am",
+          "after": ".",
+          "es": "Ella habla en voz baja."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "He reads",
+          "verb": "slowly",
+          "klass": "am",
+          "after": ".",
+          "es": "Él lee despacio."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "quiet",
+          "to": "quietly"
+        },
+        {
+          "from": "slow",
+          "to": "slowly"
+        },
+        {
+          "from": "careful",
+          "to": "carefully"
+        }
+      ]
+    },
+    {
+      "id": "y",
+      "title": {
+        "es": "Y cambia a i",
+        "en": "Y changes to i"
+      },
+      "highlight": "happily",
+      "lead": {
+        "es": "Si el adjetivo termina en y, la y pasa a i antes de ly.",
+        "en": "If the adjective ends in y, y becomes i before ly."
+      },
+      "lina": {
+        "es": "Happy → **happily**. Easy → **easily**. Angry → **angrily**.",
+        "en": "Happy → **happily**. Easy → **easily**. Angry → **angrily**."
+      },
+      "rule": {
+        "text": {
+          "es": "Consonante + **y** → **ily**: **happy → happily, easy → easily**.",
+          "en": "Consonant + **y** → **ily**: **happy → happily, easy → easily**."
+        },
+        "table": [
+          {
+            "left": "happy",
+            "right": "happily",
+            "klass": "am"
+          },
+          {
+            "left": "easy",
+            "right": "easily",
+            "klass": "am"
+          },
+          {
+            "left": "angry",
+            "right": "angrily",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No dejes la y: happly está mal.",
+          "en": "Do not keep the y: happly is wrong."
+        },
+        "bad": "She smiles happly.",
+        "ok": "She smiles happily."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "¿Cuál es correcta?",
+          "en": "Which one is correct?"
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "easily"
+          },
+          {
+            "id": "bad",
+            "label": "easyly"
+          },
+          {
+            "id": "bad2",
+            "label": "easilyly"
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "happy"
+        },
+        {
+          "text": "happily",
+          "klass": "am"
+        },
+        {
+          "text": "easily"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "She smiles",
+          "verb": "happily",
+          "klass": "am",
+          "after": ".",
+          "es": "Ella sonríe feliz."
+        },
+        {
+          "image": "laptop-cafe",
+          "alt": "Laptop",
+          "before": "He opens it",
+          "verb": "easily",
+          "klass": "am",
+          "after": ".",
+          "es": "Él lo abre con facilidad."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "happy",
+          "to": "happily"
+        },
+        {
+          "from": "easy",
+          "to": "easily"
+        }
+      ]
+    },
+    {
+      "id": "irregular",
+      "title": {
+        "es": "Well, fast, hard",
+        "en": "Well, fast, hard"
+      },
+      "highlight": "well",
+      "lead": {
+        "es": "Tres adverbios no usan ly. Good se vuelve well. Fast y hard no cambian.",
+        "en": "Three adverbs do not use ly. Good becomes well. Fast and hard do not change."
+      },
+      "lina": {
+        "es": "She speaks English **well**. He types **fast**. They work **hard**. No goodly, no fastly.",
+        "en": "She speaks English **well**. He types **fast**. They work **hard**. No goodly, no fastly."
+      },
+      "rule": {
+        "text": {
+          "es": "**good → well**. **Fast** y **hard** no cambian. No digas fastly.",
+          "en": "**good → well**. **Fast** and **hard** do not change. Do not say fastly."
+        },
+        "table": [
+          {
+            "left": "good",
+            "right": "well",
+            "klass": "am"
+          },
+          {
+            "left": "fast",
+            "right": "fast",
+            "klass": "am"
+          },
+          {
+            "left": "hard",
+            "right": "hard",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Well es el adverbio. Good es el adjetivo.",
+          "en": "Well is the adverb. Good is the adjective."
+        },
+        "bad": "She speaks English good.",
+        "ok": "She speaks English well."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "She speaks English ____.",
+        "options": [
+          {
+            "id": "well",
+            "label": "well"
+          },
+          {
+            "id": "good",
+            "label": "good"
+          },
+          {
+            "id": "goodly",
+            "label": "goodly"
+          }
+        ],
+        "answer": "well"
+      },
+      "formula": [
+        {
+          "text": "good"
+        },
+        {
+          "text": "well",
+          "klass": "am"
+        },
+        {
+          "text": "fast"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "She speaks English",
+          "verb": "well",
+          "klass": "am",
+          "after": ".",
+          "es": "Ella habla inglés bien."
+        },
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "They work",
+          "verb": "hard",
+          "klass": "am",
+          "after": ".",
+          "es": "Ellos trabajan duro."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "good",
+          "to": "well"
+        },
+        {
+          "from": "fast",
+          "to": "fast"
+        },
+        {
+          "from": "hard",
+          "to": "hard"
+        }
+      ]
+    },
+    {
+      "id": "place",
+      "title": {
+        "es": "Después del verbo",
+        "en": "After the verb"
+      },
+      "highlight": "carefully",
+      "lead": {
+        "es": "El adverbio de modo va después del verbo, o después del objeto.",
+        "en": "The adverb of manner goes after the verb, or after the object."
+      },
+      "lina": {
+        "es": "She **listens carefully**. She **speaks English well**. No carefully she listens, en esta lección.",
+        "en": "She **listens carefully**. She **speaks English well**. Not carefully she listens, in this lesson."
+      },
+      "rule": {
+        "text": {
+          "es": "Después del verbo o del objeto: **reads slowly, speaks English well**.",
+          "en": "After the verb or the object: **reads slowly, speaks English well**."
+        },
+        "table": [
+          {
+            "left": "listens carefully",
+            "right": "after verb",
+            "klass": "am"
+          },
+          {
+            "left": "speaks English well",
+            "right": "after object",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No pongas el adverbio entre el verbo y el objeto.",
+          "en": "Do not put the adverb between the verb and the object."
+        },
+        "bad": "She speaks well English.",
+        "ok": "She speaks English well."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "¿Cuál es correcta?",
+          "en": "Which one is correct?"
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "She speaks English well."
+          },
+          {
+            "id": "bad",
+            "label": "She speaks well English."
+          },
+          {
+            "id": "bad2",
+            "label": "She well speaks English."
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "listens"
+        },
+        {
+          "text": "carefully",
+          "klass": "am"
+        },
+        {
+          "text": "speaks well"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "She listens",
+          "verb": "carefully",
+          "klass": "am",
+          "after": ".",
+          "es": "Ella escucha con cuidado."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "He fixes bugs",
+          "verb": "quickly",
+          "klass": "am",
+          "after": ".",
+          "es": "Él arregla errores rápido."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "verb + adverb",
+          "to": "listens carefully"
+        },
+        {
+          "from": "verb + object + adverb",
+          "to": "speaks English well"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Habla en voz baja.",
+        "en": "She speaks quietly."
+      },
+      "sentence": "She speaks ____.",
+      "options": [
+        {
+          "id": "quietly",
+          "label": "quietly"
+        },
+        {
+          "id": "quiet",
+          "label": "quiet"
+        },
+        {
+          "id": "quiet ly",
+          "label": "quiet ly"
+        }
+      ],
+      "answer": "quietly"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Lee despacio.",
+        "en": "He reads slowly."
+      },
+      "sentence": "He reads ____.",
+      "options": [
+        {
+          "id": "slowly",
+          "label": "slowly"
+        },
+        {
+          "id": "slow",
+          "label": "slow"
+        },
+        {
+          "id": "slow ly",
+          "label": "slow ly"
+        }
+      ],
+      "answer": "slowly"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "Escucha con cuidado.",
+        "en": "She listens carefully."
+      },
+      "sentence": "She listens ____.",
+      "options": [
+        {
+          "id": "carefully",
+          "label": "carefully"
+        },
+        {
+          "id": "careful",
+          "label": "careful"
+        },
+        {
+          "id": "carefuly",
+          "label": "carefuly"
+        }
+      ],
+      "answer": "carefully"
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": {
+        "es": "Easy.",
+        "en": "Easy."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "easily"
+        },
+        {
+          "id": "bad",
+          "label": "easyly"
+        },
+        {
+          "id": "bad2",
+          "label": "easilly"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": {
+        "es": "Happy.",
+        "en": "Happy."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "happily"
+        },
+        {
+          "id": "bad",
+          "label": "happyly"
+        },
+        {
+          "id": "bad2",
+          "label": "happly"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "Habla bien.",
+        "en": "She speaks well."
+      },
+      "sentence": "She speaks English ____.",
+      "options": [
+        {
+          "id": "well",
+          "label": "well"
+        },
+        {
+          "id": "good",
+          "label": "good"
+        },
+        {
+          "id": "goodly",
+          "label": "goodly"
+        }
+      ],
+      "answer": "well"
+    },
+    {
+      "id": "e7",
+      "type": "fill",
+      "prompt": {
+        "es": "Escribe rápido.",
+        "en": "He types fast."
+      },
+      "sentence": "He types ____.",
+      "options": [
+        {
+          "id": "fast",
+          "label": "fast"
+        },
+        {
+          "id": "fastly",
+          "label": "fastly"
+        },
+        {
+          "id": "fastily",
+          "label": "fastily"
+        }
+      ],
+      "answer": "fast"
+    },
+    {
+      "id": "e8",
+      "type": "fill",
+      "prompt": {
+        "es": "Trabajan duro.",
+        "en": "They work hard."
+      },
+      "sentence": "They work ____.",
+      "options": [
+        {
+          "id": "hard",
+          "label": "hard"
+        },
+        {
+          "id": "hardly",
+          "label": "hardly"
+        },
+        {
+          "id": "hardly not",
+          "label": "hardly not"
+        }
+      ],
+      "answer": "hard"
+    },
+    {
+      "id": "e9",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "She speaks English well."
+        },
+        {
+          "id": "bad",
+          "label": "She speaks well English."
+        },
+        {
+          "id": "bad2",
+          "label": "She speaks English good."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e10",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "She"
+        },
+        {
+          "id": "w1",
+          "label": "listens"
+        },
+        {
+          "id": "w2",
+          "label": "carefully"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "He"
+        },
+        {
+          "id": "w1",
+          "label": "reads"
+        },
+        {
+          "id": "w2",
+          "label": "slowly"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "fill",
+      "prompt": {
+        "es": "Explica claro.",
+        "en": "She explains clearly."
+      },
+      "sentence": "She explains the bug ____.",
+      "options": [
+        {
+          "id": "clearly",
+          "label": "clearly"
+        },
+        {
+          "id": "clear",
+          "label": "clear"
+        },
+        {
+          "id": "clearlyly",
+          "label": "clearlyly"
+        }
+      ],
+      "answer": "clearly"
+    },
+    {
+      "id": "e13",
+      "type": "fill",
+      "prompt": {
+        "es": "Sonríe feliz.",
+        "en": "She smiles happily."
+      },
+      "sentence": "She smiles ____.",
+      "options": [
+        {
+          "id": "happily",
+          "label": "happily"
+        },
+        {
+          "id": "happy",
+          "label": "happy"
+        },
+        {
+          "id": "happyly",
+          "label": "happyly"
+        }
+      ],
+      "answer": "happily"
+    },
+    {
+      "id": "e14",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "He works hard."
+        },
+        {
+          "id": "bad",
+          "label": "He works hardly."
+        },
+        {
+          "id": "bad2",
+          "label": "He hard works."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e15",
+      "type": "fill",
+      "prompt": {
+        "es": "Abre fácil.",
+        "en": "He opens it easily."
+      },
+      "sentence": "He opens the file ____.",
+      "options": [
+        {
+          "id": "easily",
+          "label": "easily"
+        },
+        {
+          "id": "easy",
+          "label": "easy"
+        },
+        {
+          "id": "easyly",
+          "label": "easyly"
+        }
+      ],
+      "answer": "easily"
+    },
+    {
+      "id": "e16",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "They"
+        },
+        {
+          "id": "w1",
+          "label": "work"
+        },
+        {
+          "id": "w2",
+          "label": "hard"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e17",
+      "type": "choice",
+      "prompt": {
+        "es": "Adjetivo o adverbio.",
+        "en": "Adjective or adverb."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "She is quiet, and she speaks quietly."
+        },
+        {
+          "id": "bad",
+          "label": "She is quietly, and she speaks quiet."
+        },
+        {
+          "id": "bad2",
+          "label": "She speaks quiet."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e18",
+      "type": "fill",
+      "prompt": {
+        "es": "Rápido, sin ly.",
+        "en": "Fast, with no ly."
+      },
+      "sentence": "Mia designs ____.",
+      "options": [
+        {
+          "id": "fast",
+          "label": "fast"
+        },
+        {
+          "id": "fastly",
+          "label": "fastly"
+        },
+        {
+          "id": "fastily",
+          "label": "fastily"
+        }
+      ],
+      "answer": "fast"
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: looks.",
+        "en": "Review: looks."
+      },
+      "sentence": "She ____ tired, but she works well.",
+      "options": [
+        {
+          "id": "looks",
+          "label": "looks"
+        },
+        {
+          "id": "look",
+          "label": "look"
+        },
+        {
+          "id": "is look",
+          "label": "is look"
+        }
+      ],
+      "answer": "looks",
+      "review": 31
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "Good.",
+        "en": "Good."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "well"
+        },
+        {
+          "id": "bad",
+          "label": "goodly"
+        },
+        {
+          "id": "bad2",
+          "label": "good as an adverb"
+        }
+      ],
+      "answer": "ok"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "Cómo trabaja el equipo",
+        "en": "How the team works"
+      },
+      "paragraphs": [
+        {
+          "text": "The office is quiet, and people work in different ways.",
+          "heading": {
+            "es": "Con -ly",
+            "en": "With -ly"
+          },
+          "image": "laptop-cafe",
+          "alt": "Laptop y café"
+        },
+        {
+          "text": "Lina speaks quietly. She does not like a loud room."
+        },
+        {
+          "text": "Tom reads the ticket slowly, then he fixes the bug quickly."
+        },
+        {
+          "text": "Mia listens carefully. She designs fast, but she checks slowly."
+        },
+        {
+          "text": "Ana explains the plan clearly. Every person hears the same words."
+        },
+        {
+          "text": "Sam smiles happily when the test passes."
+        },
+        {
+          "text": "He opens the big file easily. The name is clear."
+        },
+        {
+          "text": "Lina speaks English well. She also writes notes well."
+        },
+        {
+          "text": "Do not say she speaks English good. Good is the adjective. Well is the adverb."
+        },
+        {
+          "text": "Tom types fast. Fast does not take ly. Fastly is not the word."
+        },
+        {
+          "text": "They work hard on Monday. Hard here means with effort.",
+          "heading": {
+            "es": "Well, fast, hard",
+            "en": "Well, fast, hard"
+          }
+        },
+        {
+          "text": "Hardly is a different word. In this lesson, use hard."
+        },
+        {
+          "text": "Happy becomes happily. Easy becomes easily. The y changes to i."
+        },
+        {
+          "text": "She is quiet, and she speaks quietly. The adjective and the adverb are a pair."
+        },
+        {
+          "text": "The adverb comes after the verb: she listens carefully."
+        },
+        {
+          "text": "Or it comes after the object: she speaks English well."
+        },
+        {
+          "text": "Do not say she speaks well English."
+        },
+        {
+          "text": "The client listens carefully and answers slowly."
+        },
+        {
+          "text": "At the end of the day they work hard, and they still speak kindly."
+        },
+        {
+          "text": "Quietly, slowly, carefully, clearly, well, fast, and hard are enough for today."
+        }
+      ],
+      "glossary": {
+        "office": {
+          "es": "oficina",
+          "ipa": "/ˈɒfɪs/"
+        },
+        "quiet": {
+          "es": "tranquilo",
+          "ipa": "/ˈkwaɪət/"
+        },
+        "people": {
+          "es": "gente",
+          "ipa": "/ˈpiːpəl/"
+        },
+        "work": {
+          "es": "trabajo",
+          "ipa": "/wɜːrk/"
+        },
+        "different": {
+          "es": "diferente",
+          "ipa": "/ˈdɪfrənt/"
+        },
+        "way": {
+          "es": "manera",
+          "ipa": "/weɪ/"
+        },
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "speaks": {
+          "es": "habla",
+          "ipa": "/spiːks/"
+        },
+        "quietly": {
+          "es": "en voz baja",
+          "ipa": "/ˈkwaɪətli/"
+        },
+        "loud": {
+          "es": "fuerte",
+          "ipa": "/laʊd/"
+        },
+        "room": {
+          "es": "cuarto",
+          "ipa": "/ruːm/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "reads": {
+          "es": "lee",
+          "ipa": "/riːdz/"
+        },
+        "ticket": {
+          "es": "ticket",
+          "ipa": "/ˈtɪkɪt/"
+        },
+        "slowly": {
+          "es": "despacio",
+          "ipa": "/ˈsloʊli/"
+        },
+        "then": {
+          "es": "entonces",
+          "ipa": "/ðen/"
+        },
+        "fixes": {
+          "es": "corrige",
+          "ipa": "/ˈfɪksɪz/"
+        },
+        "bug": {
+          "es": "fallo",
+          "ipa": "/bʌɡ/"
+        },
+        "quickly": {
+          "es": "rápidamente",
+          "ipa": "/ˈkwɪkli/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "listen": {
+          "es": "escucha",
+          "ipa": "/ˈlɪsən/"
+        },
+        "carefully": {
+          "es": "con cuidado",
+          "ipa": "/ˈkerfəli/"
+        },
+        "designs": {
+          "es": "diseña",
+          "ipa": "/dɪˈzaɪnz/"
+        },
+        "fast": {
+          "es": "rápido",
+          "ipa": "/fæst/"
+        },
+        "checks": {
+          "es": "revisa",
+          "ipa": "/tʃeks/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "explains": {
+          "es": "explica",
+          "ipa": "/ɪkˈspleɪnz/"
+        },
+        "plan": {
+          "es": "plan",
+          "ipa": "/plæn/"
+        },
+        "clearly": {
+          "es": "claro",
+          "ipa": "/ˈklɪrli/"
+        },
+        "every": {
+          "es": "cada",
+          "ipa": "/ˈevri/"
+        },
+        "person": {
+          "es": "persona",
+          "ipa": "/ˈpɜːrsən/"
+        },
+        "hears": {
+          "es": "oye",
+          "ipa": "/hɪrz/"
+        },
+        "words": {
+          "es": "palabras",
+          "ipa": "/wɜːrdz/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "smiles": {
+          "es": "sonríe",
+          "ipa": "/smaɪlz/"
+        },
+        "happily": {
+          "es": "felizmente",
+          "ipa": "/ˈhæpɪli/"
+        },
+        "when": {
+          "es": "cuando",
+          "ipa": "/wen/"
+        },
+        "test": {
+          "es": "prueba",
+          "ipa": "/test/"
+        },
+        "passes": {
+          "es": "aprueba",
+          "ipa": "/ˈpæsɪz/"
+        },
+        "opens": {
+          "es": "abre",
+          "ipa": "/ˈoʊpənz/"
+        },
+        "big": {
+          "es": "grande",
+          "ipa": "/bɪɡ/"
+        },
+        "file": {
+          "es": "archivo",
+          "ipa": "/faɪl/"
+        },
+        "easily": {
+          "es": "fácilmente",
+          "ipa": "/ˈiːzəli/"
+        },
+        "clear": {
+          "es": "claro, clara",
+          "ipa": "/klɪr/"
+        },
+        "english": {
+          "es": "inglés",
+          "ipa": "/ˈɪŋɡlɪʃ/"
+        },
+        "well": {
+          "es": "bien",
+          "ipa": "/wel/"
+        },
+        "also": {
+          "es": "también",
+          "ipa": "/ˈɔːlsoʊ/"
+        },
+        "writes": {
+          "es": "escribe",
+          "ipa": "/raɪts/"
+        },
+        "notes": {
+          "es": "notas",
+          "ipa": "/noʊts/"
+        },
+        "adjective": {
+          "es": "adjetivo",
+          "ipa": "/ˈædʒɪktɪv/"
+        },
+        "adverb": {
+          "es": "adverbio",
+          "ipa": "/ˈædvɜːrb/"
+        },
+        "types": {
+          "es": "teclea",
+          "ipa": "/taɪps/"
+        },
+        "take": {
+          "es": "tomar",
+          "ipa": "/teɪk/"
+        },
+        "ly": {
+          "es": "terminación de adverbio",
+          "ipa": "/li/"
+        },
+        "fastly": {
+          "es": "incorrecto; se dice fast",
+          "ipa": "/ˈfæstli/"
+        },
+        "word": {
+          "es": "palabra",
+          "ipa": "/wɜːrd/"
+        },
+        "hard": {
+          "es": "duro",
+          "ipa": "/hɑːrd/"
+        },
+        "monday": {
+          "es": "lunes",
+          "ipa": "/ˈmʌndeɪ/"
+        },
+        "means": {
+          "es": "significa",
+          "ipa": "/miːnz/"
+        },
+        "effort": {
+          "es": "esfuerzo",
+          "ipa": "/ˈefərt/"
+        },
+        "hardly": {
+          "es": "casi no (no es hard + ly)",
+          "ipa": "/ˈhɑːrdli/"
+        },
+        "lesson": {
+          "es": "lección",
+          "ipa": "/ˈlesən/"
+        },
+        "use": {
+          "es": "usar",
+          "ipa": "/juːz/"
+        },
+        "becomes": {
+          "es": "se convierte en",
+          "ipa": "/bɪˈkʌmz/"
+        },
+        "easy": {
+          "es": "fácil",
+          "ipa": "/ˈiːzi/"
+        },
+        "y": {
+          "es": "letra y",
+          "ipa": "/waɪ/"
+        },
+        "changes": {
+          "es": "cambia",
+          "ipa": "/ˈtʃeɪndʒɪz/"
+        },
+        "pair": {
+          "es": "par",
+          "ipa": "/per/"
+        },
+        "comes": {
+          "es": "viene",
+          "ipa": "/kʌmz/"
+        },
+        "after": {
+          "es": "después",
+          "ipa": "/ˈæftər/"
+        },
+        "verb": {
+          "es": "verbo",
+          "ipa": "/vɜːrb/"
+        },
+        "object": {
+          "es": "objeto",
+          "ipa": "/ˈɑːbdʒekt/"
+        },
+        "client": {
+          "es": "cliente",
+          "ipa": "/ˈklaɪənt/"
+        },
+        "answers": {
+          "es": "responde",
+          "ipa": "/ˈænsərz/"
+        },
+        "end": {
+          "es": "fin",
+          "ipa": "/end/"
+        },
+        "still": {
+          "es": "todavía",
+          "ipa": "/stɪl/"
+        },
+        "speak": {
+          "es": "hablar",
+          "ipa": "/spiːk/"
+        },
+        "kindly": {
+          "es": "amablemente",
+          "ipa": "/ˈkaɪndli/"
+        },
+        "enough": {
+          "es": "bastante",
+          "ipa": "/ɪˈnʌf/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Adverbios de modo",
+      "en": "Adverbs of manner"
+    },
+    "tracks": [
+      {
+        "id": "ly-t",
+        "title": {
+          "es": "Con ly",
+          "en": "With ly"
+        },
+        "sentences": [
+          "Most manner adverbs add ly.",
+          "Lina speaks quietly.",
+          "Tom reads slowly, then he fixes the bug quickly.",
+          "Mia listens carefully.",
+          "Ana explains the plan clearly.",
+          "Quiet, slow, careful, and clear are adjectives.",
+          "Quietly, slowly, carefully, and clearly are adverbs.",
+          "The adverb says how they do the action.",
+          "She is quiet is the person. She speaks quietly is the action.",
+          "Do not say she is quietly for this idea.",
+          "The client listens carefully.",
+          "The client answers slowly.",
+          "Add ly, and the adjective becomes an adverb.",
+          "Ana repeats quietly, slowly, carefully, and clearly.",
+          "One more time. Most manner adverbs add ly.",
+          "One more time. Lina speaks quietly.",
+          "One more time. Tom reads slowly, then he fixes the bug quickly.",
+          "One more time. Mia listens carefully.",
+          "One more time. Ana explains the plan clearly.",
+          "One more time. Quiet, slow, careful, and clear are adjectives.",
+          "One more time. Quietly, slowly, carefully, and clearly are adverbs.",
+          "One more time. The adverb says how they do the action.",
+          "One more time. She is quiet is the person. She speaks quietly is the action.",
+          "One more time. Do not say she is quietly for this idea.",
+          "One more time. The client listens carefully.",
+          "One more time. The client answers slowly.",
+          "One more time. Add ly, and the adjective becomes an adverb.",
+          "One more time. Ana repeats quietly, slowly, carefully, and clearly.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "En voz baja.",
+              "en": "Quietly."
+            },
+            "sentence": "She speaks ____.",
+            "options": [
+              {
+                "id": "quietly",
+                "label": "quietly"
+              },
+              {
+                "id": "quiet",
+                "label": "quiet"
+              },
+              {
+                "id": "quiet ly",
+                "label": "quiet ly"
+              }
+            ],
+            "answer": "quietly",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Con cuidado.",
+              "en": "Carefully."
+            },
+            "sentence": "She listens ____.",
+            "options": [
+              {
+                "id": "carefully",
+                "label": "carefully"
+              },
+              {
+                "id": "careful",
+                "label": "careful"
+              },
+              {
+                "id": "carefuly",
+                "label": "carefuly"
+              }
+            ],
+            "answer": "carefully",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "She speaks quietly."
+              },
+              {
+                "id": "bad",
+                "label": "She is quietly."
+              },
+              {
+                "id": "bad2",
+                "label": "She speaks quiet."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "He"
+              },
+              {
+                "id": "w1",
+                "label": "reads"
+              },
+              {
+                "id": "w2",
+                "label": "slowly"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "spelling-t",
+        "title": {
+          "es": "La y",
+          "en": "The y"
+        },
+        "sentences": [
+          "Some adjectives end in y.",
+          "Happy becomes happily.",
+          "Sam smiles happily when the test passes.",
+          "Easy becomes easily.",
+          "He opens the file easily.",
+          "Angry becomes angrily, but nobody is angry today.",
+          "Change y to i, then add ly.",
+          "Do not write happyly or easyly.",
+          "Happly is also wrong.",
+          "The pair is easy and easily.",
+          "The pair is happy and happily.",
+          "Mia checks the page easily.",
+          "Lina smiles happily at the end.",
+          "Remember the i.",
+          "One more time. Some adjectives end in y.",
+          "One more time. Happy becomes happily.",
+          "One more time. Sam smiles happily when the test passes.",
+          "One more time. Easy becomes easily.",
+          "One more time. He opens the file easily.",
+          "One more time. Angry becomes angrily, but nobody is angry today.",
+          "One more time. Change y to i, then add ly.",
+          "One more time. Do not write happyly or easyly.",
+          "One more time. Happly is also wrong.",
+          "One more time. The pair is easy and easily.",
+          "One more time. The pair is happy and happily.",
+          "One more time. Mia checks the page easily.",
+          "One more time. Lina smiles happily at the end.",
+          "One more time. Remember the i.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same."
+        ],
+        "questions": [
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Easy.",
+              "en": "Easy."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "easily"
+              },
+              {
+                "id": "bad",
+                "label": "easyly"
+              },
+              {
+                "id": "bad2",
+                "label": "easilly"
+              }
+            ],
+            "answer": "ok",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Happy.",
+              "en": "Happy."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "happily"
+              },
+              {
+                "id": "bad",
+                "label": "happyly"
+              },
+              {
+                "id": "bad2",
+                "label": "happly"
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Con facilidad.",
+              "en": "Easily."
+            },
+            "sentence": "He opens the file ____.",
+            "options": [
+              {
+                "id": "easily",
+                "label": "easily"
+              },
+              {
+                "id": "easy",
+                "label": "easy"
+              },
+              {
+                "id": "easyly",
+                "label": "easyly"
+              }
+            ],
+            "answer": "easily",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "She"
+              },
+              {
+                "id": "w1",
+                "label": "smiles"
+              },
+              {
+                "id": "w2",
+                "label": "happily"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "special-t",
+        "title": {
+          "es": "Well, fast, hard",
+          "en": "Well, fast, hard"
+        },
+        "sentences": [
+          "Three adverbs are special.",
+          "Good becomes well, not goodly.",
+          "Lina speaks English well.",
+          "She writes notes well.",
+          "Do not say she speaks English good.",
+          "Fast does not change. Tom types fast.",
+          "Do not say fastly.",
+          "Hard does not change. They work hard.",
+          "In this lesson, hard means with effort.",
+          "The adverb goes after the verb or after the object.",
+          "She listens carefully.",
+          "She speaks English well, not she speaks well English.",
+          "Mia designs fast and checks slowly.",
+          "Well, fast, and hard finish the lesson.",
+          "One more time. Three adverbs are special.",
+          "One more time. Good becomes well, not goodly.",
+          "One more time. Lina speaks English well.",
+          "One more time. She writes notes well.",
+          "One more time. Do not say she speaks English good.",
+          "One more time. Fast does not change. Tom types fast.",
+          "One more time. Do not say fastly.",
+          "One more time. Hard does not change. They work hard.",
+          "One more time. In this lesson, hard means with effort.",
+          "One more time. The adverb goes after the verb or after the object.",
+          "One more time. She listens carefully.",
+          "One more time. She speaks English well, not she speaks well English.",
+          "One more time. Mia designs fast and checks slowly.",
+          "One more time. Well, fast, and hard finish the lesson.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Bien.",
+              "en": "Well."
+            },
+            "sentence": "She speaks English ____.",
+            "options": [
+              {
+                "id": "well",
+                "label": "well"
+              },
+              {
+                "id": "good",
+                "label": "good"
+              },
+              {
+                "id": "goodly",
+                "label": "goodly"
+              }
+            ],
+            "answer": "well",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Rápido.",
+              "en": "Fast."
+            },
+            "sentence": "He types ____.",
+            "options": [
+              {
+                "id": "fast",
+                "label": "fast"
+              },
+              {
+                "id": "fastly",
+                "label": "fastly"
+              },
+              {
+                "id": "fastily",
+                "label": "fastily"
+              }
+            ],
+            "answer": "fast",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "She speaks English well."
+              },
+              {
+                "id": "bad",
+                "label": "She speaks well English."
+              },
+              {
+                "id": "bad2",
+                "label": "She speaks English good."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "They"
+              },
+              {
+                "id": "w1",
+                "label": "work"
+              },
+              {
+                "id": "w2",
+                "label": "hard"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre cómo trabajas o estudias. Usa tres adverbios, y uno debe ser well, fast o hard.",
+      "en": "Write 2 or 3 paragraphs about how you work or study. Use three adverbs, and one must be well, fast, or hard."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "I read slowly. She speaks English well. He works hard.",
+      "en": "I read slowly. She speaks English well. He works hard."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Di cómo haces tres cosas: quietly, well o fast.",
+      "en": "Say how you do three things: quietly, well, or fast."
+    },
+    "prompts": [
+      {
+        "say": "Use an -ly adverb.",
+        "tip": {
+          "es": "She speaks quietly.",
+          "en": "She speaks quietly."
+        },
+        "keywords": [
+          "quietly"
+        ]
+      },
+      {
+        "say": "Use slowly or quickly.",
+        "tip": {
+          "es": "I read slowly.",
+          "en": "I read slowly."
+        },
+        "keywords": [
+          "slowly"
+        ]
+      },
+      {
+        "say": "Use well.",
+        "tip": {
+          "es": "She speaks English well.",
+          "en": "She speaks English well."
+        },
+        "keywords": [
+          "well"
+        ]
+      },
+      {
+        "say": "Use fast.",
+        "tip": {
+          "es": "He types fast.",
+          "en": "He types fast."
+        },
+        "keywords": [
+          "fast"
+        ]
+      },
+      {
+        "say": "Use hard.",
+        "tip": {
+          "es": "They work hard.",
+          "en": "They work hard."
+        },
+        "keywords": [
+          "hard"
+        ]
+      },
+      {
+        "say": "Put the adverb after the verb.",
+        "tip": {
+          "es": "She listens carefully.",
+          "en": "She listens carefully."
+        },
+        "keywords": [
+          "carefully"
+        ]
+      }
+    ]
+  }
+}

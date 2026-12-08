@@ -1,0 +1,1892 @@
+{
+  "id": 36,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "form",
+      "title": {
+        "es": "Am, is, are + ing",
+        "en": "Am, is, are + ing"
+      },
+      "highlight": "is",
+      "lead": {
+        "es": "El presente continuo es be más el verbo con ing. Habla de ahora.",
+        "en": "The present continuous is be plus the verb with ing. It talks about now."
+      },
+      "lina": {
+        "es": "I **am writing**. She **is reading**. They **are waiting**. Ahora, no todos los días.",
+        "en": "I **am writing**. She **is reading**. They **are waiting**. Now, not every day."
+      },
+      "rule": {
+        "text": {
+          "es": "**am / is / are** + verbo **-ing**. **I am working. She is working. They are working.**",
+          "en": "**am / is / are** + verb **-ing**. **I am working. She is working. They are working.**"
+        },
+        "table": [
+          {
+            "left": "I am",
+            "right": "am",
+            "klass": "am"
+          },
+          {
+            "left": "she is",
+            "right": "is",
+            "klass": "am"
+          },
+          {
+            "left": "they are",
+            "right": "are",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas she working. Falta is.",
+          "en": "Do not say she working. Is is missing."
+        },
+        "bad": "She working now.",
+        "ok": "She is working now."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "She ____ reading now.",
+        "options": [
+          {
+            "id": "is",
+            "label": "is"
+          },
+          {
+            "id": "are",
+            "label": "are"
+          },
+          {
+            "id": "am",
+            "label": "am"
+          }
+        ],
+        "answer": "is"
+      },
+      "formula": [
+        {
+          "text": "She"
+        },
+        {
+          "text": "is",
+          "klass": "am"
+        },
+        {
+          "text": "reading"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Lina",
+          "verb": "is",
+          "klass": "am",
+          "after": "coding now.",
+          "es": "Lina está programando ahora."
+        },
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "They",
+          "verb": "are",
+          "klass": "am",
+          "after": "talking.",
+          "es": "Ellos están hablando."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "I",
+          "to": "am"
+        },
+        {
+          "from": "he / she / it",
+          "to": "is"
+        },
+        {
+          "from": "you / we / they",
+          "to": "are"
+        }
+      ],
+      "interactive": {
+        "type": "subjects",
+        "start": "I",
+        "items": [
+          {
+            "subject": "I",
+            "verb": "am",
+            "label": "am"
+          },
+          {
+            "subject": "She",
+            "verb": "am",
+            "label": "is"
+          },
+          {
+            "subject": "They",
+            "verb": "am",
+            "label": "are"
+          }
+        ]
+      }
+    },
+    {
+      "id": "spell",
+      "title": {
+        "es": "La e y la consonante",
+        "en": "The e and the consonant"
+      },
+      "highlight": "writing",
+      "lead": {
+        "es": "Algunos verbos cambian antes de ing.",
+        "en": "Some verbs change before ing."
+      },
+      "lina": {
+        "es": "Make → **making**. Write → **writing**. Sit → **sitting**. La e se va, o la consonante se dobla.",
+        "en": "Make → **making**. Write → **writing**. Sit → **sitting**. The e goes, or the consonant doubles."
+      },
+      "rule": {
+        "text": {
+          "es": "Quita la e: **making, writing**. Dobra una consonante corta: **sitting, stopping**.",
+          "en": "Drop the e: **making, writing**. Double a short consonant: **sitting, stopping**."
+        },
+        "table": [
+          {
+            "left": "make",
+            "right": "making",
+            "klass": "am"
+          },
+          {
+            "left": "write",
+            "right": "writing",
+            "klass": "am"
+          },
+          {
+            "left": "sit",
+            "right": "sitting",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No escribas makeing ni siting.",
+          "en": "Do not write makeing or siting."
+        },
+        "bad": "She is makeing coffee.",
+        "ok": "She is making coffee."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "¿Cuál es correcta?",
+          "en": "Which one is correct?"
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "writing"
+          },
+          {
+            "id": "bad",
+            "label": "writeing"
+          },
+          {
+            "id": "bad2",
+            "label": "writting"
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "write"
+        },
+        {
+          "text": "writing",
+          "klass": "am"
+        },
+        {
+          "text": "sitting"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "She is",
+          "verb": "writing",
+          "klass": "am",
+          "after": "a note.",
+          "es": "Ella está escribiendo una nota."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "He is",
+          "verb": "sitting",
+          "klass": "am",
+          "after": "near the window.",
+          "es": "Él está sentado cerca de la ventana."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "make",
+          "to": "making"
+        },
+        {
+          "from": "write",
+          "to": "writing"
+        },
+        {
+          "from": "sit",
+          "to": "sitting"
+        }
+      ]
+    },
+    {
+      "id": "not",
+      "title": {
+        "es": "La negativa",
+        "en": "The negative"
+      },
+      "highlight": "not",
+      "lead": {
+        "es": "Not va después de am, is o are.",
+        "en": "Not goes after am, is, or are."
+      },
+      "lina": {
+        "es": "I **am not sleeping**. She **is not waiting**. They **are not eating**.",
+        "en": "I **am not sleeping**. She **is not waiting**. They **are not eating**."
+      },
+      "rule": {
+        "text": {
+          "es": "**am not, isn't, aren't** + **-ing**. No uses don't antes del continuo.",
+          "en": "**am not, isn't, aren't** + **-ing**. Do not use don't before the continuous."
+        },
+        "table": [
+          {
+            "left": "isn't working",
+            "right": "negative",
+            "klass": "am"
+          },
+          {
+            "left": "aren't waiting",
+            "right": "negative",
+            "klass": "am"
+          },
+          {
+            "left": "don't working",
+            "right": "wrong",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "El not va con be, no con do.",
+          "en": "Not goes with be, not with do."
+        },
+        "bad": "She doesn't working.",
+        "ok": "She isn't working."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "They ____ not waiting.",
+        "options": [
+          {
+            "id": "are",
+            "label": "are"
+          },
+          {
+            "id": "is",
+            "label": "is"
+          },
+          {
+            "id": "do",
+            "label": "do"
+          }
+        ],
+        "answer": "are"
+      },
+      "formula": [
+        {
+          "text": "is"
+        },
+        {
+          "text": "not",
+          "klass": "am"
+        },
+        {
+          "text": "waiting"
+        }
+      ],
+      "examples": [
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "He",
+          "verb": "is not",
+          "klass": "am",
+          "after": "driving.",
+          "es": "Él no está manejando."
+        },
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "We",
+          "verb": "are not",
+          "klass": "am",
+          "after": "playing.",
+          "es": "No estamos jugando."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "isn't / is not",
+          "to": "she"
+        },
+        {
+          "from": "aren't / are not",
+          "to": "they"
+        },
+        {
+          "from": "am not",
+          "to": "I"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "title": {
+        "es": "La pregunta",
+        "en": "The question"
+      },
+      "highlight": "Are",
+      "lead": {
+        "es": "La pregunta pone am, is o are al inicio.",
+        "en": "The question puts am, is, or are at the start."
+      },
+      "lina": {
+        "es": "**Are you listening?** **Is she coding?** **Yes, I am. No, she isn't.**",
+        "en": "**Are you listening?** **Is she coding?** **Yes, I am. No, she isn't.**"
+      },
+      "rule": {
+        "text": {
+          "es": "**Are you working? Is she reading?** La respuesta corta usa be: **Yes, I am. No, he isn't.**",
+          "en": "**Are you working? Is she reading?** The short answer uses be: **Yes, I am. No, he isn't.**"
+        },
+        "table": [
+          {
+            "left": "Are you listening?",
+            "right": "question",
+            "klass": "am"
+          },
+          {
+            "left": "Yes, I am.",
+            "right": "short",
+            "klass": "am"
+          },
+          {
+            "left": "Do you working",
+            "right": "wrong",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No uses do en el presente continuo.",
+          "en": "Do not use do in the present continuous."
+        },
+        "bad": "Do you working?",
+        "ok": "Are you working?"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "____ she coding now?",
+        "options": [
+          {
+            "id": "Is",
+            "label": "Is"
+          },
+          {
+            "id": "Does",
+            "label": "Does"
+          },
+          {
+            "id": "Are",
+            "label": "Are"
+          }
+        ],
+        "answer": "Is"
+      },
+      "formula": [
+        {
+          "text": "Are"
+        },
+        {
+          "text": "you",
+          "klass": "am"
+        },
+        {
+          "text": "listening?"
+        }
+      ],
+      "examples": [
+        {
+          "image": "amigos",
+          "alt": "Ana",
+          "before": "Are",
+          "verb": "you",
+          "klass": "am",
+          "after": "working now?",
+          "es": "¿Estás trabajando ahora?"
+        },
+        {
+          "image": "laptop-cafe",
+          "alt": "Laptop",
+          "before": "Is",
+          "verb": "he",
+          "klass": "am",
+          "after": "fixing the bug?",
+          "es": "¿Está arreglando el error?"
+        }
+      ],
+      "pairs": [
+        {
+          "from": "Are you...?",
+          "to": "start"
+        },
+        {
+          "from": "Is she...?",
+          "to": "start"
+        },
+        {
+          "from": "Yes, I am.",
+          "to": "short"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Estoy escribiendo.",
+        "en": "I am writing."
+      },
+      "sentence": "I ____ writing.",
+      "options": [
+        {
+          "id": "am",
+          "label": "am"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "are",
+          "label": "are"
+        }
+      ],
+      "answer": "am"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Ella está leyendo.",
+        "en": "She is reading."
+      },
+      "sentence": "She ____ reading.",
+      "options": [
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "are",
+          "label": "are"
+        },
+        {
+          "id": "am",
+          "label": "am"
+        }
+      ],
+      "answer": "is"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "Ellos están esperando.",
+        "en": "They are waiting."
+      },
+      "sentence": "They ____ waiting.",
+      "options": [
+        {
+          "id": "are",
+          "label": "are"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "am",
+          "label": "am"
+        }
+      ],
+      "answer": "are"
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": {
+        "es": "Write.",
+        "en": "Write."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "writing"
+        },
+        {
+          "id": "bad",
+          "label": "writeing"
+        },
+        {
+          "id": "bad2",
+          "label": "writting"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": {
+        "es": "Sit.",
+        "en": "Sit."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "sitting"
+        },
+        {
+          "id": "bad",
+          "label": "siting"
+        },
+        {
+          "id": "bad2",
+          "label": "sittin"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "Está haciendo café.",
+        "en": "She is making coffee."
+      },
+      "sentence": "She is ____ coffee.",
+      "options": [
+        {
+          "id": "making",
+          "label": "making"
+        },
+        {
+          "id": "makeing",
+          "label": "makeing"
+        },
+        {
+          "id": "make",
+          "label": "make"
+        }
+      ],
+      "answer": "making"
+    },
+    {
+      "id": "e7",
+      "type": "fill",
+      "prompt": {
+        "es": "No estoy durmiendo.",
+        "en": "I am not sleeping."
+      },
+      "sentence": "I am ____ sleeping.",
+      "options": [
+        {
+          "id": "not",
+          "label": "not"
+        },
+        {
+          "id": "don't",
+          "label": "don't"
+        },
+        {
+          "id": "no",
+          "label": "no"
+        }
+      ],
+      "answer": "not"
+    },
+    {
+      "id": "e8",
+      "type": "fill",
+      "prompt": {
+        "es": "Ella no está esperando.",
+        "en": "She is not waiting."
+      },
+      "sentence": "She ____ not waiting.",
+      "options": [
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "are",
+          "label": "are"
+        },
+        {
+          "id": "does",
+          "label": "does"
+        }
+      ],
+      "answer": "is"
+    },
+    {
+      "id": "e9",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "She isn't working."
+        },
+        {
+          "id": "bad",
+          "label": "She doesn't working."
+        },
+        {
+          "id": "bad2",
+          "label": "She not working."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e10",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Estás escuchando?",
+        "en": "Are you listening?"
+      },
+      "sentence": "____ you listening?",
+      "options": [
+        {
+          "id": "Are",
+          "label": "Are"
+        },
+        {
+          "id": "Do",
+          "label": "Do"
+        },
+        {
+          "id": "Is",
+          "label": "Is"
+        }
+      ],
+      "answer": "Are"
+    },
+    {
+      "id": "e11",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Está programando?",
+        "en": "Is she coding?"
+      },
+      "sentence": "____ she coding?",
+      "options": [
+        {
+          "id": "Is",
+          "label": "Is"
+        },
+        {
+          "id": "Does",
+          "label": "Does"
+        },
+        {
+          "id": "Are",
+          "label": "Are"
+        }
+      ],
+      "answer": "Is"
+    },
+    {
+      "id": "e12",
+      "type": "choice",
+      "prompt": {
+        "es": "Respuesta corta.",
+        "en": "A short answer."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Yes, I am."
+        },
+        {
+          "id": "bad",
+          "label": "Yes, I do."
+        },
+        {
+          "id": "bad2",
+          "label": "Yes, I working."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e13",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "She"
+        },
+        {
+          "id": "w1",
+          "label": "is"
+        },
+        {
+          "id": "w2",
+          "label": "reading"
+        },
+        {
+          "id": "w3",
+          "label": "now"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e14",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Are"
+        },
+        {
+          "id": "w1",
+          "label": "you"
+        },
+        {
+          "id": "w2",
+          "label": "listening"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e15",
+      "type": "fill",
+      "prompt": {
+        "es": "Ahora.",
+        "en": "Now."
+      },
+      "sentence": "I am working ____.",
+      "options": [
+        {
+          "id": "now",
+          "label": "now"
+        },
+        {
+          "id": "every day",
+          "label": "every day"
+        },
+        {
+          "id": "always",
+          "label": "always"
+        }
+      ],
+      "answer": "now"
+    },
+    {
+      "id": "e16",
+      "type": "fill",
+      "prompt": {
+        "es": "Se está sentando.",
+        "en": "He is sitting."
+      },
+      "sentence": "He is ____ near the window.",
+      "options": [
+        {
+          "id": "sitting",
+          "label": "sitting"
+        },
+        {
+          "id": "siting",
+          "label": "siting"
+        },
+        {
+          "id": "sit",
+          "label": "sit"
+        }
+      ],
+      "answer": "sitting"
+    },
+    {
+      "id": "e17",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "They are talking."
+        },
+        {
+          "id": "bad",
+          "label": "They are talk."
+        },
+        {
+          "id": "bad2",
+          "label": "They talking."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e18",
+      "type": "fill",
+      "prompt": {
+        "es": "No están comiendo.",
+        "en": "They are not eating."
+      },
+      "sentence": "They are not ____.",
+      "options": [
+        {
+          "id": "eating",
+          "label": "eating"
+        },
+        {
+          "id": "eat",
+          "label": "eat"
+        },
+        {
+          "id": "eatting",
+          "label": "eatting"
+        }
+      ],
+      "answer": "eating"
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: too.",
+        "en": "Review: too."
+      },
+      "sentence": "The coffee is ____ hot, so she is waiting.",
+      "options": [
+        {
+          "id": "too",
+          "label": "too"
+        },
+        {
+          "id": "enough",
+          "label": "enough"
+        },
+        {
+          "id": "very to",
+          "label": "very to"
+        }
+      ],
+      "answer": "too",
+      "review": 35
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "Ahora.",
+        "en": "Now."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "She is coding at the moment."
+        },
+        {
+          "id": "bad",
+          "label": "She codes at the moment."
+        },
+        {
+          "id": "bad2",
+          "label": "She coding at the moment."
+        }
+      ],
+      "answer": "ok"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "Qué hace el equipo ahora",
+        "en": "What the team is doing now"
+      },
+      "paragraphs": [
+        {
+          "text": "It is 10 in the morning, and the office is busy right now.",
+          "heading": {
+            "es": "Ahora mismo",
+            "en": "Right now"
+          },
+          "image": "oficina",
+          "alt": "La oficina"
+        },
+        {
+          "text": "Lina is coding. She is not talking."
+        },
+        {
+          "text": "Tom is fixing a bug. He is sitting near the window."
+        },
+        {
+          "text": "Mia is designing the home page. She is making a bigger button."
+        },
+        {
+          "text": "Sam is writing a short report. He is reading the old notes too."
+        },
+        {
+          "text": "Ana is talking to the client. She is listening carefully."
+        },
+        {
+          "text": "I am working now, Lina says. I am not sleeping."
+        },
+        {
+          "text": "Are you listening? Ana asks. Yes, I am."
+        },
+        {
+          "text": "Is Tom fixing the home bug? Yes, he is."
+        },
+        {
+          "text": "The printer is not working. Sam is not printing."
+        },
+        {
+          "text": "They are waiting for the test. They are not eating yet.",
+          "heading": {
+            "es": "La ortografía",
+            "en": "The spelling"
+          }
+        },
+        {
+          "text": "Write becomes writing. Make becomes making. The e goes away."
+        },
+        {
+          "text": "Sit becomes sitting. One t is not enough. Sitting has two."
+        },
+        {
+          "text": "Do not say she working. Say she is working."
+        },
+        {
+          "text": "Do not say she doesn't working. Say she isn't working."
+        },
+        {
+          "text": "A question starts with be. Are you working? Is she reading?"
+        },
+        {
+          "text": "The short answer is Yes, I am, or No, she isn't."
+        },
+        {
+          "text": "At the moment, everybody is doing one clear task."
+        },
+        {
+          "text": "The client is asking a question, and Ana is answering."
+        },
+        {
+          "text": "Now is the key word. The present continuous lives in this moment."
+        }
+      ],
+      "glossary": {
+        "morning": {
+          "es": "mañana",
+          "ipa": "/ˈmɔːrnɪŋ/"
+        },
+        "office": {
+          "es": "oficina",
+          "ipa": "/ˈɒfɪs/"
+        },
+        "busy": {
+          "es": "ocupado",
+          "ipa": "/ˈbɪzi/"
+        },
+        "right": {
+          "es": "bien",
+          "ipa": "/raɪt/"
+        },
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "coding": {
+          "es": "programar",
+          "ipa": "/ˈkoʊdɪŋ/"
+        },
+        "talking": {
+          "es": "hablando",
+          "ipa": "/ˈtɔːkɪŋ/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "fixing": {
+          "es": "arreglar",
+          "ipa": "/ˈfɪksɪŋ/"
+        },
+        "bug": {
+          "es": "fallo",
+          "ipa": "/bʌɡ/"
+        },
+        "sitting": {
+          "es": "sentado, sentarse",
+          "ipa": "/ˈsɪtɪŋ/"
+        },
+        "window": {
+          "es": "ventana",
+          "ipa": "/ˈwɪndoʊ/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "designing": {
+          "es": "diseñar",
+          "ipa": "/dɪˈzaɪnɪŋ/"
+        },
+        "home": {
+          "es": "casa",
+          "ipa": "/hoʊm/"
+        },
+        "page": {
+          "es": "página",
+          "ipa": "/peɪdʒ/"
+        },
+        "making": {
+          "es": "hacer",
+          "ipa": "/ˈmeɪkɪŋ/"
+        },
+        "bigger": {
+          "es": "más grande",
+          "ipa": "/ˈbɪɡər/"
+        },
+        "button": {
+          "es": "botón",
+          "ipa": "/ˈbʌtən/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "writing": {
+          "es": "escribir",
+          "ipa": "/ˈraɪtɪŋ/"
+        },
+        "short": {
+          "es": "corta",
+          "ipa": "/ʃɔːrt/"
+        },
+        "report": {
+          "es": "informe",
+          "ipa": "/rɪˈpɔːrt/"
+        },
+        "reading": {
+          "es": "leer",
+          "ipa": "/ˈriːdɪŋ/"
+        },
+        "old": {
+          "es": "viejo",
+          "ipa": "/oʊld/"
+        },
+        "notes": {
+          "es": "notas",
+          "ipa": "/noʊts/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "client": {
+          "es": "cliente",
+          "ipa": "/ˈklaɪənt/"
+        },
+        "listening": {
+          "es": "escuchando",
+          "ipa": "/ˈlɪsənɪŋ/"
+        },
+        "carefully": {
+          "es": "con cuidado",
+          "ipa": "/ˈkerfəli/"
+        },
+        "working": {
+          "es": "trabajar",
+          "ipa": "/ˈwɜːrkɪŋ/"
+        },
+        "sleeping": {
+          "es": "durmiendo",
+          "ipa": "/ˈsliːpɪŋ/"
+        },
+        "asks": {
+          "es": "pregunta",
+          "ipa": "/æsks/"
+        },
+        "printer": {
+          "es": "impresora",
+          "ipa": "/ˈprɪntər/"
+        },
+        "printing": {
+          "es": "imprimiendo",
+          "ipa": "/ˈprɪntɪŋ/"
+        },
+        "waiting": {
+          "es": "esperar",
+          "ipa": "/ˈweɪtɪŋ/"
+        },
+        "test": {
+          "es": "prueba",
+          "ipa": "/test/"
+        },
+        "eating": {
+          "es": "comiendo",
+          "ipa": "/ˈiːtɪŋ/"
+        },
+        "yet": {
+          "es": "aún",
+          "ipa": "/jet/"
+        },
+        "write": {
+          "es": "escribir",
+          "ipa": "/raɪt/"
+        },
+        "becomes": {
+          "es": "se convierte en",
+          "ipa": "/bɪˈkʌmz/"
+        },
+        "make": {
+          "es": "hacer",
+          "ipa": "/meɪk/"
+        },
+        "e": {
+          "es": "letra e",
+          "ipa": "/iː/"
+        },
+        "goes": {
+          "es": "va",
+          "ipa": "/ɡoʊz/"
+        },
+        "away": {
+          "es": "lejos",
+          "ipa": "/əˈweɪ/"
+        },
+        "sit": {
+          "es": "sentarse",
+          "ipa": "/sɪt/"
+        },
+        "one": {
+          "es": "una",
+          "ipa": "/wʌn/"
+        },
+        "t": {
+          "es": "letra t",
+          "ipa": "/tiː/"
+        },
+        "enough": {
+          "es": "bastante",
+          "ipa": "/ɪˈnʌf/"
+        },
+        "two": {
+          "es": "dos",
+          "ipa": "/tuː/"
+        },
+        "doesn't": {
+          "es": "no",
+          "ipa": "/ˈdʌzənt/"
+        },
+        "question": {
+          "es": "pregunta",
+          "ipa": "/ˈkwestʃən/"
+        },
+        "starts": {
+          "es": "empieza",
+          "ipa": "/stɑːrts/"
+        },
+        "be": {
+          "es": "ser, estar",
+          "ipa": "/biː/"
+        },
+        "answer": {
+          "es": "respuesta",
+          "ipa": "/ˈænsər/"
+        },
+        "moment": {
+          "es": "momento",
+          "ipa": "/ˈmoʊmənt/"
+        },
+        "everybody": {
+          "es": "todos",
+          "ipa": "/ˈevribɑːdi/"
+        },
+        "doing": {
+          "es": "haciendo",
+          "ipa": "/ˈduːɪŋ/"
+        },
+        "clear": {
+          "es": "claro, clara",
+          "ipa": "/klɪr/"
+        },
+        "task": {
+          "es": "tarea",
+          "ipa": "/tæsk/"
+        },
+        "asking": {
+          "es": "preguntando",
+          "ipa": "/ˈæskɪŋ/"
+        },
+        "answering": {
+          "es": "respondiendo",
+          "ipa": "/ˈænsərɪŋ/"
+        },
+        "key": {
+          "es": "clave",
+          "ipa": "/kiː/"
+        },
+        "word": {
+          "es": "palabra",
+          "ipa": "/wɜːrd/"
+        },
+        "present": {
+          "es": "presente",
+          "ipa": "/ˈprezənt/"
+        },
+        "continuous": {
+          "es": "continuo",
+          "ipa": "/kənˈtɪnjuəs/"
+        },
+        "lives": {
+          "es": "vive",
+          "ipa": "/lɪvz/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Present continuous",
+      "en": "Present continuous"
+    },
+    "tracks": [
+      {
+        "id": "now-t",
+        "title": {
+          "es": "Ahora",
+          "en": "Now"
+        },
+        "sentences": [
+          "The present continuous is for now.",
+          "Lina is coding.",
+          "Tom is fixing a bug.",
+          "Mia is designing the home page.",
+          "Sam is writing a report.",
+          "Ana is talking to the client.",
+          "I am working, she is reading, they are waiting.",
+          "Use am with I, is with he and she, are with you, we, and they.",
+          "Do not say she working. Say she is working.",
+          "The ing verb cannot stand alone.",
+          "At the moment, everybody is doing one task.",
+          "Now is the signal word.",
+          "Lina repeats, I am working now.",
+          "Be plus ing is the form.",
+          "One more time. The present continuous is for now.",
+          "One more time. Lina is coding.",
+          "One more time. Tom is fixing a bug.",
+          "One more time. Mia is designing the home page.",
+          "One more time. Sam is writing a report.",
+          "One more time. Ana is talking to the client.",
+          "One more time. I am working, she is reading, they are waiting.",
+          "One more time. Use am with I, is with he and she, are with you, we, and they.",
+          "One more time. Do not say she working. Say she is working.",
+          "One more time. The ing verb cannot stand alone.",
+          "One more time. At the moment, everybody is doing one task.",
+          "One more time. Now is the signal word.",
+          "One more time. Lina repeats, I am working now.",
+          "One more time. Be plus ing is the form.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Ella está leyendo.",
+              "en": "She is reading."
+            },
+            "sentence": "She ____ reading.",
+            "options": [
+              {
+                "id": "is",
+                "label": "is"
+              },
+              {
+                "id": "are",
+                "label": "are"
+              },
+              {
+                "id": "am",
+                "label": "am"
+              }
+            ],
+            "answer": "is",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Ellos están esperando.",
+              "en": "They are waiting."
+            },
+            "sentence": "They ____ waiting.",
+            "options": [
+              {
+                "id": "are",
+                "label": "are"
+              },
+              {
+                "id": "is",
+                "label": "is"
+              },
+              {
+                "id": "am",
+                "label": "am"
+              }
+            ],
+            "answer": "are",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "She is working now."
+              },
+              {
+                "id": "bad",
+                "label": "She working now."
+              },
+              {
+                "id": "bad2",
+                "label": "She are working now."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "I"
+              },
+              {
+                "id": "w1",
+                "label": "am"
+              },
+              {
+                "id": "w2",
+                "label": "working"
+              },
+              {
+                "id": "w3",
+                "label": "now"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "spell-t",
+        "title": {
+          "es": "Ortografía",
+          "en": "Spelling"
+        },
+        "sentences": [
+          "Some verbs change before ing.",
+          "Write loses e. Sam is writing a report.",
+          "Make loses e. Mia is making a bigger button.",
+          "Do not write writeing or makeing.",
+          "Sit doubles the t. Tom is sitting near the window.",
+          "Stop doubles the p. The printer is stopping.",
+          "Sitting and stopping have a double consonant.",
+          "A normal verb just adds ing. Coding, reading, fixing, listening.",
+          "Lina is coding. Tom is fixing. Ana is listening.",
+          "They are talking. That verb only adds ing.",
+          "They are not eating. Eating keeps the normal form.",
+          "Check the e, then check the short verb.",
+          "Writing, making, sitting.",
+          "Ana writes the three hard words on the board.",
+          "One more time. Some verbs change before ing.",
+          "One more time. Write loses e. Sam is writing a report.",
+          "One more time. Make loses e. Mia is making a bigger button.",
+          "One more time. Do not write writeing or makeing.",
+          "One more time. Sit doubles the t. Tom is sitting near the window.",
+          "One more time. Stop doubles the p. The printer is stopping.",
+          "One more time. Sitting and stopping have a double consonant.",
+          "One more time. A normal verb just adds ing. Coding, reading, fixing, listening.",
+          "One more time. Lina is coding. Tom is fixing. Ana is listening.",
+          "One more time. They are talking. That verb only adds ing.",
+          "One more time. They are not eating. Eating keeps the normal form.",
+          "One more time. Check the e, then check the short verb.",
+          "One more time. Writing, making, sitting.",
+          "One more time. Ana writes the three hard words on the board.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice."
+        ],
+        "questions": [
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Write.",
+              "en": "Write."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "writing"
+              },
+              {
+                "id": "bad",
+                "label": "writeing"
+              },
+              {
+                "id": "bad2",
+                "label": "writting"
+              }
+            ],
+            "answer": "ok",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Sit.",
+              "en": "Sit."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "sitting"
+              },
+              {
+                "id": "bad",
+                "label": "siting"
+              },
+              {
+                "id": "bad2",
+                "label": "sittin"
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Haciendo.",
+              "en": "Making."
+            },
+            "sentence": "She is ____ a button.",
+            "options": [
+              {
+                "id": "making",
+                "label": "making"
+              },
+              {
+                "id": "makeing",
+                "label": "makeing"
+              },
+              {
+                "id": "make",
+                "label": "make"
+              }
+            ],
+            "answer": "making",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "He"
+              },
+              {
+                "id": "w1",
+                "label": "is"
+              },
+              {
+                "id": "w2",
+                "label": "sitting"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "ask-t",
+        "title": {
+          "es": "No y preguntas",
+          "en": "Not and questions"
+        },
+        "sentences": [
+          "Not goes after be.",
+          "Lina is not sleeping. She is working.",
+          "The printer is not working.",
+          "They are not eating yet.",
+          "Do not say she doesn't working.",
+          "Say she isn't working.",
+          "Questions start with be.",
+          "Are you listening? Yes, I am.",
+          "Is Tom fixing the bug? Yes, he is.",
+          "Is she reading? No, she isn't. She is coding.",
+          "Do you working is wrong.",
+          "Are you working is right.",
+          "The short answer uses am, is, or are.",
+          "Yes, I am. No, she isn't. Yes, they are.",
+          "One more time. Not goes after be.",
+          "One more time. Lina is not sleeping. She is working.",
+          "One more time. The printer is not working.",
+          "One more time. They are not eating yet.",
+          "One more time. Do not say she doesn't working.",
+          "One more time. Say she isn't working.",
+          "One more time. Questions start with be.",
+          "One more time. Are you listening? Yes, I am.",
+          "One more time. Is Tom fixing the bug? Yes, he is.",
+          "One more time. Is she reading? No, she isn't. She is coding.",
+          "One more time. Do you working is wrong.",
+          "One more time. Are you working is right.",
+          "One more time. The short answer uses am, is, or are.",
+          "One more time. Yes, I am. No, she isn't. Yes, they are.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "¿Estás escuchando?",
+              "en": "Are you listening?"
+            },
+            "sentence": "____ you listening?",
+            "options": [
+              {
+                "id": "Are",
+                "label": "Are"
+              },
+              {
+                "id": "Do",
+                "label": "Do"
+              },
+              {
+                "id": "Is",
+                "label": "Is"
+              }
+            ],
+            "answer": "Are",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "She isn't working."
+              },
+              {
+                "id": "bad",
+                "label": "She doesn't working."
+              },
+              {
+                "id": "bad2",
+                "label": "She not working."
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Respuesta corta.",
+              "en": "A short answer."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "Yes, I am."
+              },
+              {
+                "id": "bad",
+                "label": "Yes, I do."
+              },
+              {
+                "id": "bad2",
+                "label": "Yes, I working."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "Is"
+              },
+              {
+                "id": "w1",
+                "label": "she"
+              },
+              {
+                "id": "w2",
+                "label": "coding"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre lo que pasa ahora en tu casa o en tu trabajo. Usa am, is o are con verbos -ing, y una negativa o una pregunta.",
+      "en": "Write 2 or 3 paragraphs about what is happening now at home or at work. Use am, is, or are with -ing verbs, and one negative or one question."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "I am writing. She is reading. They are not waiting. Are you listening?",
+      "en": "I am writing. She is reading. They are not waiting. Are you listening?"
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Di tres cosas que están pasando ahora, con am, is o are y un verbo -ing.",
+      "en": "Say three things happening now, with am, is, or are and an -ing verb."
+    },
+    "prompts": [
+      {
+        "say": "Say I am and an -ing verb.",
+        "tip": {
+          "es": "I am writing.",
+          "en": "I am writing."
+        },
+        "keywords": [
+          "am"
+        ]
+      },
+      {
+        "say": "Say she is or he is.",
+        "tip": {
+          "es": "She is reading.",
+          "en": "She is reading."
+        },
+        "keywords": [
+          "is"
+        ]
+      },
+      {
+        "say": "Say they are.",
+        "tip": {
+          "es": "They are waiting.",
+          "en": "They are waiting."
+        },
+        "keywords": [
+          "are"
+        ]
+      },
+      {
+        "say": "Say a negative.",
+        "tip": {
+          "es": "I am not sleeping.",
+          "en": "I am not sleeping."
+        },
+        "keywords": [
+          "not"
+        ]
+      },
+      {
+        "say": "Ask a question.",
+        "tip": {
+          "es": "Are you listening?",
+          "en": "Are you listening?"
+        },
+        "keywords": [
+          "are"
+        ]
+      },
+      {
+        "say": "Use now or at the moment.",
+        "tip": {
+          "es": "I am working now.",
+          "en": "I am working now."
+        },
+        "keywords": [
+          "now"
+        ]
+      }
+    ]
+  }
+}

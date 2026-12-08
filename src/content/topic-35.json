@@ -1,0 +1,1839 @@
+{
+  "id": 35,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "too",
+      "title": {
+        "es": "Too + adjetivo",
+        "en": "Too + adjective"
+      },
+      "highlight": "too",
+      "lead": {
+        "es": "Too significa más de lo bueno. Va antes del adjetivo.",
+        "en": "Too means more than is good. It comes before the adjective."
+      },
+      "lina": {
+        "es": "The coffee is **too hot**. The button is **too small**. I am **too tired**.",
+        "en": "The coffee is **too hot**. The button is **too small**. I am **too tired**."
+      },
+      "rule": {
+        "text": {
+          "es": "**too** + adjetivo: **too hot, too small, too tired, too long**.",
+          "en": "**too** + adjective: **too hot, too small, too tired, too long**."
+        },
+        "table": [
+          {
+            "left": "too small",
+            "right": "size",
+            "klass": "am"
+          },
+          {
+            "left": "too tired",
+            "right": "feeling",
+            "klass": "am"
+          },
+          {
+            "left": "before the adjective",
+            "right": "place",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Too no es also. Also es también. Too aquí es demasiado.",
+          "en": "Too is not also here. Too here means more than is good."
+        },
+        "bad": "The coffee is too, as also.",
+        "ok": "The coffee is too hot."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "The button is ____ small.",
+        "options": [
+          {
+            "id": "too",
+            "label": "too"
+          },
+          {
+            "id": "enough",
+            "label": "enough"
+          },
+          {
+            "id": "very to",
+            "label": "very to"
+          }
+        ],
+        "answer": "too"
+      },
+      "formula": [
+        {
+          "text": "too"
+        },
+        {
+          "text": "hot",
+          "klass": "am"
+        },
+        {
+          "text": "too small"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Café",
+          "before": "The coffee is",
+          "verb": "too",
+          "klass": "am",
+          "after": "hot.",
+          "es": "El café está demasiado caliente."
+        },
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "This text is",
+          "verb": "too",
+          "klass": "am",
+          "after": "small.",
+          "es": "Este texto es demasiado pequeño."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "too + adjective",
+          "to": "before"
+        },
+        {
+          "from": "too hot",
+          "to": "a problem"
+        }
+      ]
+    },
+    {
+      "id": "adj-enough",
+      "title": {
+        "es": "Adjetivo + enough",
+        "en": "Adjective + enough"
+      },
+      "highlight": "enough",
+      "lead": {
+        "es": "Enough después del adjetivo significa suficiente.",
+        "en": "Enough after the adjective means sufficient."
+      },
+      "lina": {
+        "es": "The button is **big enough**. The note is **clear enough**. She is **calm enough**.",
+        "en": "The button is **big enough**. The note is **clear enough**. She is **calm enough**."
+      },
+      "rule": {
+        "text": {
+          "es": "Adjetivo + **enough**: **big enough, clear enough, old enough**.",
+          "en": "Adjective + **enough**: **big enough, clear enough, old enough**."
+        },
+        "table": [
+          {
+            "left": "big enough",
+            "right": "after",
+            "klass": "am"
+          },
+          {
+            "left": "too big",
+            "right": "before",
+            "klass": "am"
+          },
+          {
+            "left": "not big enough",
+            "right": "negative",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas enough big.",
+          "en": "Do not say enough big."
+        },
+        "bad": "The button is enough big.",
+        "ok": "The button is big enough."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "The text is clear ____.",
+        "options": [
+          {
+            "id": "enough",
+            "label": "enough"
+          },
+          {
+            "id": "too",
+            "label": "too"
+          },
+          {
+            "id": "very",
+            "label": "very"
+          }
+        ],
+        "answer": "enough"
+      },
+      "formula": [
+        {
+          "text": "big"
+        },
+        {
+          "text": "enough",
+          "klass": "am"
+        },
+        {
+          "text": "clear enough"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Pantalla",
+          "before": "The screen is",
+          "verb": "big enough",
+          "klass": "am",
+          "after": ".",
+          "es": "La pantalla es suficientemente grande."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "He is",
+          "verb": "tall enough",
+          "klass": "am",
+          "after": ".",
+          "es": "Él es suficientemente alto."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "adjective + enough",
+          "to": "after"
+        },
+        {
+          "from": "too + adjective",
+          "to": "before"
+        }
+      ]
+    },
+    {
+      "id": "noun",
+      "title": {
+        "es": "Enough + sustantivo",
+        "en": "Enough + noun"
+      },
+      "highlight": "enough",
+      "lead": {
+        "es": "Con un sustantivo, enough va antes.",
+        "en": "With a noun, enough comes before it."
+      },
+      "lina": {
+        "es": "We have **enough time**. There is **enough coffee**. There are **enough chairs**.",
+        "en": "We have **enough time**. There is **enough coffee**. There are **enough chairs**."
+      },
+      "rule": {
+        "text": {
+          "es": "**enough** + sustantivo: **enough time, enough coffee, enough people**.",
+          "en": "**enough** + noun: **enough time, enough coffee, enough people**."
+        },
+        "table": [
+          {
+            "left": "enough time",
+            "right": "noun",
+            "klass": "am"
+          },
+          {
+            "left": "clear enough",
+            "right": "adjective",
+            "klass": "am"
+          },
+          {
+            "left": "two places",
+            "right": "remember",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Antes del sustantivo, después del adjetivo.",
+          "en": "Before the noun, after the adjective."
+        },
+        "bad": "We have time enough for this lesson.",
+        "ok": "We have enough time."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "We have ____ time.",
+        "options": [
+          {
+            "id": "enough",
+            "label": "enough"
+          },
+          {
+            "id": "too",
+            "label": "too"
+          },
+          {
+            "id": "many",
+            "label": "many"
+          }
+        ],
+        "answer": "enough"
+      },
+      "formula": [
+        {
+          "text": "enough"
+        },
+        {
+          "text": "time",
+          "klass": "am"
+        },
+        {
+          "text": "enough coffee"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "We have",
+          "verb": "enough",
+          "klass": "am",
+          "after": "time.",
+          "es": "Tenemos suficiente tiempo."
+        },
+        {
+          "image": "laptop-cafe",
+          "alt": "Café",
+          "before": "There is",
+          "verb": "enough",
+          "klass": "am",
+          "after": "coffee.",
+          "es": "Hay suficiente café."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "enough time",
+          "to": "before the noun"
+        },
+        {
+          "from": "time enough",
+          "to": "wrong here"
+        }
+      ]
+    },
+    {
+      "id": "not",
+      "title": {
+        "es": "Not enough",
+        "en": "Not enough"
+      },
+      "highlight": "not",
+      "lead": {
+        "es": "Not enough es la negativa. El lugar de enough no cambia.",
+        "en": "Not enough is the negative. The place of enough does not change."
+      },
+      "lina": {
+        "es": "The text is **not big enough**. There is **not enough coffee**. There are **not enough chairs**.",
+        "en": "The text is **not big enough**. There is **not enough coffee**. There are **not enough chairs**."
+      },
+      "rule": {
+        "text": {
+          "es": "**not big enough**. **not enough time**. Too es el exceso. Not enough es la falta.",
+          "en": "**not big enough**. **not enough time**. Too is too much. Not enough is not sufficient."
+        },
+        "table": [
+          {
+            "left": "too small",
+            "right": "excess",
+            "klass": "am"
+          },
+          {
+            "left": "not big enough",
+            "right": "lack",
+            "klass": "am"
+          },
+          {
+            "left": "not enough chairs",
+            "right": "lack",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No mezcles el orden en la negativa.",
+          "en": "Do not mix the order in the negative."
+        },
+        "bad": "The text is not enough big.",
+        "ok": "The text is not big enough."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "¿Cuál es correcta?",
+          "en": "Which one is correct?"
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "not enough time"
+          },
+          {
+            "id": "bad",
+            "label": "enough not time"
+          },
+          {
+            "id": "bad2",
+            "label": "time not enough"
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "not"
+        },
+        {
+          "text": "big enough",
+          "klass": "am"
+        },
+        {
+          "text": "not enough"
+        }
+      ],
+      "examples": [
+        {
+          "image": "amigos",
+          "alt": "Caja",
+          "before": "The box is",
+          "verb": "not big enough",
+          "klass": "am",
+          "after": ".",
+          "es": "La caja no es suficientemente grande."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "There are",
+          "verb": "not enough",
+          "klass": "am",
+          "after": "chairs.",
+          "es": "No hay suficientes sillas."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "not + adj + enough",
+          "to": "not big enough"
+        },
+        {
+          "from": "not enough + noun",
+          "to": "not enough time"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Demasiado caliente.",
+        "en": "Too hot."
+      },
+      "sentence": "The coffee is ____ hot.",
+      "options": [
+        {
+          "id": "too",
+          "label": "too"
+        },
+        {
+          "id": "enough",
+          "label": "enough"
+        },
+        {
+          "id": "very to",
+          "label": "very to"
+        }
+      ],
+      "answer": "too"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Demasiado pequeño.",
+        "en": "Too small."
+      },
+      "sentence": "The button is too ____.",
+      "options": [
+        {
+          "id": "small",
+          "label": "small"
+        },
+        {
+          "id": "enough",
+          "label": "enough"
+        },
+        {
+          "id": "small enough",
+          "label": "small enough"
+        }
+      ],
+      "answer": "small"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "Suficientemente grande.",
+        "en": "Big enough."
+      },
+      "sentence": "The button is big ____.",
+      "options": [
+        {
+          "id": "enough",
+          "label": "enough"
+        },
+        {
+          "id": "too",
+          "label": "too"
+        },
+        {
+          "id": "very",
+          "label": "very"
+        }
+      ],
+      "answer": "enough"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "Suficientemente claro.",
+        "en": "Clear enough."
+      },
+      "sentence": "The note is ____ enough.",
+      "options": [
+        {
+          "id": "clear",
+          "label": "clear"
+        },
+        {
+          "id": "clearly",
+          "label": "clearly"
+        },
+        {
+          "id": "too",
+          "label": "too"
+        }
+      ],
+      "answer": "clear"
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "big enough"
+        },
+        {
+          "id": "bad",
+          "label": "enough big"
+        },
+        {
+          "id": "bad2",
+          "label": "big too"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "Suficiente tiempo.",
+        "en": "Enough time."
+      },
+      "sentence": "We have ____ time.",
+      "options": [
+        {
+          "id": "enough",
+          "label": "enough"
+        },
+        {
+          "id": "too",
+          "label": "too"
+        },
+        {
+          "id": "many",
+          "label": "many"
+        }
+      ],
+      "answer": "enough"
+    },
+    {
+      "id": "e7",
+      "type": "fill",
+      "prompt": {
+        "es": "Suficiente café.",
+        "en": "Enough coffee."
+      },
+      "sentence": "There is enough ____.",
+      "options": [
+        {
+          "id": "coffee",
+          "label": "coffee"
+        },
+        {
+          "id": "hot",
+          "label": "hot"
+        },
+        {
+          "id": "too",
+          "label": "too"
+        }
+      ],
+      "answer": "coffee"
+    },
+    {
+      "id": "e8",
+      "type": "fill",
+      "prompt": {
+        "es": "No hay suficiente.",
+        "en": "Not enough."
+      },
+      "sentence": "There is not ____ coffee.",
+      "options": [
+        {
+          "id": "enough",
+          "label": "enough"
+        },
+        {
+          "id": "too",
+          "label": "too"
+        },
+        {
+          "id": "many",
+          "label": "many"
+        }
+      ],
+      "answer": "enough"
+    },
+    {
+      "id": "e9",
+      "type": "fill",
+      "prompt": {
+        "es": "No es suficientemente grande.",
+        "en": "Not big enough."
+      },
+      "sentence": "The text is not big ____.",
+      "options": [
+        {
+          "id": "enough",
+          "label": "enough"
+        },
+        {
+          "id": "too",
+          "label": "too"
+        },
+        {
+          "id": "very",
+          "label": "very"
+        }
+      ],
+      "answer": "enough"
+    },
+    {
+      "id": "e10",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "not enough chairs"
+        },
+        {
+          "id": "bad",
+          "label": "enough not chairs"
+        },
+        {
+          "id": "bad2",
+          "label": "chairs enough not"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e11",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "The"
+        },
+        {
+          "id": "w1",
+          "label": "coffee"
+        },
+        {
+          "id": "w2",
+          "label": "is"
+        },
+        {
+          "id": "w3",
+          "label": "too"
+        },
+        {
+          "id": "w4",
+          "label": "hot"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "big"
+        },
+        {
+          "id": "w1",
+          "label": "enough"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "choice",
+      "prompt": {
+        "es": "Exceso.",
+        "en": "Too much of a quality."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "too tired"
+        },
+        {
+          "id": "bad",
+          "label": "tired too"
+        },
+        {
+          "id": "bad2",
+          "label": "enough tired"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e14",
+      "type": "fill",
+      "prompt": {
+        "es": "Demasiado largo.",
+        "en": "Too long."
+      },
+      "sentence": "The meeting is ____ long.",
+      "options": [
+        {
+          "id": "too",
+          "label": "too"
+        },
+        {
+          "id": "enough",
+          "label": "enough"
+        },
+        {
+          "id": "very enough",
+          "label": "very enough"
+        }
+      ],
+      "answer": "too"
+    },
+    {
+      "id": "e15",
+      "type": "fill",
+      "prompt": {
+        "es": "Suficientes personas.",
+        "en": "Enough people."
+      },
+      "sentence": "There are ____ people for the call.",
+      "options": [
+        {
+          "id": "enough",
+          "label": "enough"
+        },
+        {
+          "id": "too",
+          "label": "too"
+        },
+        {
+          "id": "many enough",
+          "label": "many enough"
+        }
+      ],
+      "answer": "enough"
+    },
+    {
+      "id": "e16",
+      "type": "choice",
+      "prompt": {
+        "es": "Falta.",
+        "en": "A lack."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "not big enough"
+        },
+        {
+          "id": "bad",
+          "label": "not enough big"
+        },
+        {
+          "id": "bad2",
+          "label": "too enough big"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e17",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "not"
+        },
+        {
+          "id": "w1",
+          "label": "enough"
+        },
+        {
+          "id": "w2",
+          "label": "time"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e18",
+      "type": "fill",
+      "prompt": {
+        "es": "Estoy demasiado cansada.",
+        "en": "I am too tired."
+      },
+      "sentence": "I am too ____.",
+      "options": [
+        {
+          "id": "tired",
+          "label": "tired"
+        },
+        {
+          "id": "tiredly",
+          "label": "tiredly"
+        },
+        {
+          "id": "enough",
+          "label": "enough"
+        }
+      ],
+      "answer": "tired"
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: the best.",
+        "en": "Review: the best."
+      },
+      "sentence": "This is the ____ coffee, but it is too hot.",
+      "options": [
+        {
+          "id": "best",
+          "label": "best"
+        },
+        {
+          "id": "better",
+          "label": "better"
+        },
+        {
+          "id": "good",
+          "label": "good"
+        }
+      ],
+      "answer": "best",
+      "review": 34
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "Dos lugares.",
+        "en": "Two places."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "too hot, clear enough, enough time"
+        },
+        {
+          "id": "bad",
+          "label": "hot too, enough clear, time enough"
+        },
+        {
+          "id": "bad2",
+          "label": "too enough hot"
+        }
+      ],
+      "answer": "ok"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "Demasiado y suficiente",
+        "en": "Too much and enough"
+      },
+      "paragraphs": [
+        {
+          "text": "The new coffee is good, but it is too hot. Lina waits.",
+          "heading": {
+            "es": "Too",
+            "en": "Too"
+          },
+          "image": "laptop-cafe",
+          "alt": "Laptop y café"
+        },
+        {
+          "text": "The pink button is big enough. The blue text is too small."
+        },
+        {
+          "text": "The text is not big enough, Mia says. People cannot read it."
+        },
+        {
+          "text": "We have enough time for one more check. We do not have enough time for a new design."
+        },
+        {
+          "text": "There is enough coffee for the team, but there is not enough milk."
+        },
+        {
+          "text": "Tom is too tired for a long meeting. A short meeting is enough."
+        },
+        {
+          "text": "The report is long enough. It is not too long."
+        },
+        {
+          "text": "There are enough chairs for four people. There are not enough chairs for six."
+        },
+        {
+          "text": "This box is too small for the papers. That box is big enough."
+        },
+        {
+          "text": "Ana is calm enough to explain the bug again."
+        },
+        {
+          "text": "The screen is big enough, and the light is good enough.",
+          "heading": {
+            "es": "Enough",
+            "en": "Enough"
+          }
+        },
+        {
+          "text": "Too comes before the adjective. Enough comes after the adjective."
+        },
+        {
+          "text": "Enough comes before a noun. Enough time, enough coffee, enough people."
+        },
+        {
+          "text": "Not enough keeps the same place. Not big enough. Not enough time."
+        },
+        {
+          "text": "Do not say enough big. Say big enough."
+        },
+        {
+          "text": "Do not say time enough in this lesson. Say enough time."
+        },
+        {
+          "text": "The client is not late. The team is ready enough."
+        },
+        {
+          "text": "I am too busy for a joke, Sam, Lina says, but she smiles."
+        },
+        {
+          "text": "The plan is clear enough, and the button is not too small now."
+        },
+        {
+          "text": "Too is the excess. Enough is the right amount. Not enough is the lack."
+        }
+      ],
+      "glossary": {
+        "coffee": {
+          "es": "café",
+          "ipa": "/ˈkɒfi/"
+        },
+        "hot": {
+          "es": "caliente",
+          "ipa": "/hɑːt/"
+        },
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "waits": {
+          "es": "espera",
+          "ipa": "/weɪts/"
+        },
+        "pink": {
+          "es": "rosa",
+          "ipa": "/pɪŋk/"
+        },
+        "button": {
+          "es": "botón",
+          "ipa": "/ˈbʌtən/"
+        },
+        "big": {
+          "es": "grande",
+          "ipa": "/bɪɡ/"
+        },
+        "enough": {
+          "es": "bastante",
+          "ipa": "/ɪˈnʌf/"
+        },
+        "blue": {
+          "es": "azul",
+          "ipa": "/bluː/"
+        },
+        "text": {
+          "es": "texto",
+          "ipa": "/tekst/"
+        },
+        "small": {
+          "es": "pequeño",
+          "ipa": "/smɔːl/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "people": {
+          "es": "gente",
+          "ipa": "/ˈpiːpəl/"
+        },
+        "cannot": {
+          "es": "no se puede",
+          "ipa": "/ˈkænɑːt/"
+        },
+        "read": {
+          "es": "leer",
+          "ipa": "/riːd/"
+        },
+        "time": {
+          "es": "vez",
+          "ipa": "/taɪm/"
+        },
+        "one": {
+          "es": "una",
+          "ipa": "/wʌn/"
+        },
+        "more": {
+          "es": "más",
+          "ipa": "/mɔːr/"
+        },
+        "check": {
+          "es": "revisar",
+          "ipa": "/tʃek/"
+        },
+        "design": {
+          "es": "diseñar / diseño",
+          "ipa": "/dɪˈzaɪn/"
+        },
+        "team": {
+          "es": "equipo",
+          "ipa": "/tiːm/"
+        },
+        "milk": {
+          "es": "leche",
+          "ipa": "/mɪlk/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "tired": {
+          "es": "cansado",
+          "ipa": "/ˈtaɪərd/"
+        },
+        "long": {
+          "es": "largo",
+          "ipa": "/lɔːŋ/"
+        },
+        "meeting": {
+          "es": "reunión",
+          "ipa": "/ˈmiːtɪŋ/"
+        },
+        "short": {
+          "es": "corta",
+          "ipa": "/ʃɔːrt/"
+        },
+        "report": {
+          "es": "informe",
+          "ipa": "/rɪˈpɔːrt/"
+        },
+        "chair": {
+          "es": "silla",
+          "ipa": "/tʃer/"
+        },
+        "four": {
+          "es": "cuatro",
+          "ipa": "/fɔːr/"
+        },
+        "six": {
+          "es": "seis",
+          "ipa": "/sɪks/"
+        },
+        "box": {
+          "es": "caja",
+          "ipa": "/bɑːks/"
+        },
+        "paper": {
+          "es": "papel",
+          "ipa": "/ˈpeɪpər/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "calm": {
+          "es": "tranquilo",
+          "ipa": "/kɑːm/"
+        },
+        "explain": {
+          "es": "explicar",
+          "ipa": "/ɪkˈspleɪn/"
+        },
+        "bug": {
+          "es": "fallo",
+          "ipa": "/bʌɡ/"
+        },
+        "again": {
+          "es": "otra vez",
+          "ipa": "/əˈɡen/"
+        },
+        "screen": {
+          "es": "pantalla",
+          "ipa": "/skriːn/"
+        },
+        "light": {
+          "es": "ligero",
+          "ipa": "/laɪt/"
+        },
+        "comes": {
+          "es": "viene",
+          "ipa": "/kʌmz/"
+        },
+        "before": {
+          "es": "antes",
+          "ipa": "/bɪˈfɔːr/"
+        },
+        "adjective": {
+          "es": "adjetivo",
+          "ipa": "/ˈædʒɪktɪv/"
+        },
+        "after": {
+          "es": "después",
+          "ipa": "/ˈæftər/"
+        },
+        "noun": {
+          "es": "sustantivo",
+          "ipa": "/naʊn/"
+        },
+        "keeps": {
+          "es": "mantiene",
+          "ipa": "/kiːps/"
+        },
+        "place": {
+          "es": "lugar",
+          "ipa": "/pleɪs/"
+        },
+        "lesson": {
+          "es": "lección",
+          "ipa": "/ˈlesən/"
+        },
+        "client": {
+          "es": "cliente",
+          "ipa": "/ˈklaɪənt/"
+        },
+        "late": {
+          "es": "tarde",
+          "ipa": "/leɪt/"
+        },
+        "ready": {
+          "es": "listo, lista",
+          "ipa": "/ˈredi/"
+        },
+        "busy": {
+          "es": "ocupado",
+          "ipa": "/ˈbɪzi/"
+        },
+        "joke": {
+          "es": "broma",
+          "ipa": "/dʒoʊk/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "smiles": {
+          "es": "sonríe",
+          "ipa": "/smaɪlz/"
+        },
+        "plan": {
+          "es": "plan",
+          "ipa": "/plæn/"
+        },
+        "clear": {
+          "es": "claro, clara",
+          "ipa": "/klɪr/"
+        },
+        "excess": {
+          "es": "exceso",
+          "ipa": "/ɪkˈses/"
+        },
+        "right": {
+          "es": "bien",
+          "ipa": "/raɪt/"
+        },
+        "amount": {
+          "es": "cantidad",
+          "ipa": "/əˈmaʊnt/"
+        },
+        "lack": {
+          "es": "falta",
+          "ipa": "/læk/"
+        },
+        "too": {
+          "es": "demasiado",
+          "ipa": "/tuː/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Too y enough",
+      "en": "Too and enough"
+    },
+    "tracks": [
+      {
+        "id": "too-t",
+        "title": {
+          "es": "Too",
+          "en": "Too"
+        },
+        "sentences": [
+          "Too means more than is good.",
+          "The coffee is too hot.",
+          "The blue text is too small.",
+          "Tom is too tired for a long meeting.",
+          "The meeting is too long on some days, but today it is short.",
+          "This box is too small for the papers.",
+          "Too comes before the adjective.",
+          "Too hot, too small, too tired, too long.",
+          "Too here is not the word also.",
+          "The problem is the amount, not a second idea.",
+          "Lina waits because the coffee is too hot.",
+          "Mia changes the text because it is too small.",
+          "Ana repeats too plus an adjective.",
+          "If it is a problem of excess, use too.",
+          "One more time. Too means more than is good.",
+          "One more time. The coffee is too hot.",
+          "One more time. The blue text is too small.",
+          "One more time. Tom is too tired for a long meeting.",
+          "One more time. The meeting is too long on some days, but today it is short.",
+          "One more time. This box is too small for the papers.",
+          "One more time. Too comes before the adjective.",
+          "One more time. Too hot, too small, too tired, too long.",
+          "One more time. Too here is not the word also.",
+          "One more time. The problem is the amount, not a second idea.",
+          "One more time. Lina waits because the coffee is too hot.",
+          "One more time. Mia changes the text because it is too small.",
+          "One more time. Ana repeats too plus an adjective.",
+          "One more time. If it is a problem of excess, use too.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Demasiado caliente.",
+              "en": "Too hot."
+            },
+            "sentence": "The coffee is ____ hot.",
+            "options": [
+              {
+                "id": "too",
+                "label": "too"
+              },
+              {
+                "id": "enough",
+                "label": "enough"
+              },
+              {
+                "id": "very to",
+                "label": "very to"
+              }
+            ],
+            "answer": "too",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Demasiado cansado.",
+              "en": "Too tired."
+            },
+            "sentence": "Tom is too ____.",
+            "options": [
+              {
+                "id": "tired",
+                "label": "tired"
+              },
+              {
+                "id": "tiredly",
+                "label": "tiredly"
+              },
+              {
+                "id": "enough",
+                "label": "enough"
+              }
+            ],
+            "answer": "tired",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "too small"
+              },
+              {
+                "id": "bad",
+                "label": "small too"
+              },
+              {
+                "id": "bad2",
+                "label": "enough small"
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "The"
+              },
+              {
+                "id": "w1",
+                "label": "coffee"
+              },
+              {
+                "id": "w2",
+                "label": "is"
+              },
+              {
+                "id": "w3",
+                "label": "too"
+              },
+              {
+                "id": "w4",
+                "label": "hot"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "enough-t",
+        "title": {
+          "es": "Enough",
+          "en": "Enough"
+        },
+        "sentences": [
+          "Enough means sufficient.",
+          "After an adjective, say big enough or clear enough.",
+          "The pink button is big enough.",
+          "The screen is big enough.",
+          "The note is clear enough.",
+          "Ana is calm enough.",
+          "The report is long enough.",
+          "Do not say enough big.",
+          "Before a noun, say enough time or enough coffee.",
+          "We have enough time for one more check.",
+          "There is enough coffee for the team.",
+          "There are enough chairs for four people.",
+          "Adjective enough. Enough noun.",
+          "The two places are the whole rule.",
+          "One more time. Enough means sufficient.",
+          "One more time. After an adjective, say big enough or clear enough.",
+          "One more time. The pink button is big enough.",
+          "One more time. The screen is big enough.",
+          "One more time. The note is clear enough.",
+          "One more time. Ana is calm enough.",
+          "One more time. The report is long enough.",
+          "One more time. Do not say enough big.",
+          "One more time. Before a noun, say enough time or enough coffee.",
+          "One more time. We have enough time for one more check.",
+          "One more time. There is enough coffee for the team.",
+          "One more time. There are enough chairs for four people.",
+          "One more time. Adjective enough. Enough noun.",
+          "One more time. The two places are the whole rule.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Suficientemente grande.",
+              "en": "Big enough."
+            },
+            "sentence": "The button is big ____.",
+            "options": [
+              {
+                "id": "enough",
+                "label": "enough"
+              },
+              {
+                "id": "too",
+                "label": "too"
+              },
+              {
+                "id": "very",
+                "label": "very"
+              }
+            ],
+            "answer": "enough",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Suficiente tiempo.",
+              "en": "Enough time."
+            },
+            "sentence": "We have ____ time.",
+            "options": [
+              {
+                "id": "enough",
+                "label": "enough"
+              },
+              {
+                "id": "too",
+                "label": "too"
+              },
+              {
+                "id": "many",
+                "label": "many"
+              }
+            ],
+            "answer": "enough",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "big enough"
+              },
+              {
+                "id": "bad",
+                "label": "enough big"
+              },
+              {
+                "id": "bad2",
+                "label": "big too"
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "enough"
+              },
+              {
+                "id": "w1",
+                "label": "coffee"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "not-t",
+        "title": {
+          "es": "Not enough",
+          "en": "Not enough"
+        },
+        "sentences": [
+          "Not enough means there is a lack.",
+          "The text is not big enough.",
+          "There is not enough milk.",
+          "There are not enough chairs for six people.",
+          "We do not have enough time for a new design.",
+          "The place of enough does not change.",
+          "Not big enough, not not enough big.",
+          "Not enough time, not enough not time.",
+          "Too is the excess. Not enough is the lack.",
+          "The box is too small, so it is not big enough.",
+          "Those two sentences mean the same problem.",
+          "The plan is clear enough now.",
+          "The button is not too small.",
+          "Ana asks the team to say one too and one enough.",
+          "One more time. Not enough means there is a lack.",
+          "One more time. The text is not big enough.",
+          "One more time. There is not enough milk.",
+          "One more time. There are not enough chairs for six people.",
+          "One more time. We do not have enough time for a new design.",
+          "One more time. The place of enough does not change.",
+          "One more time. Not big enough, not not enough big.",
+          "One more time. Not enough time, not enough not time.",
+          "One more time. Too is the excess. Not enough is the lack.",
+          "One more time. The box is too small, so it is not big enough.",
+          "One more time. Those two sentences mean the same problem.",
+          "One more time. The plan is clear enough now.",
+          "One more time. The button is not too small.",
+          "One more time. Ana asks the team to say one too and one enough.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "No es suficientemente grande.",
+              "en": "Not big enough."
+            },
+            "sentence": "The text is not big ____.",
+            "options": [
+              {
+                "id": "enough",
+                "label": "enough"
+              },
+              {
+                "id": "too",
+                "label": "too"
+              },
+              {
+                "id": "very",
+                "label": "very"
+              }
+            ],
+            "answer": "enough",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "not enough time"
+              },
+              {
+                "id": "bad",
+                "label": "enough not time"
+              },
+              {
+                "id": "bad2",
+                "label": "time not enough"
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Falta.",
+              "en": "A lack."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "not big enough"
+              },
+              {
+                "id": "bad",
+                "label": "not enough big"
+              },
+              {
+                "id": "bad2",
+                "label": "too enough big"
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "not"
+              },
+              {
+                "id": "w1",
+                "label": "enough"
+              },
+              {
+                "id": "w2",
+                "label": "chairs"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre un problema pequeño de tamaño, tiempo o trabajo. Usa too, enough después de un adjetivo, y enough antes de un sustantivo.",
+      "en": "Write 2 or 3 paragraphs about a small problem of size, time, or work. Use too, enough after an adjective, and enough before a noun."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "The button is too small. The note is clear enough. We have enough time.",
+      "en": "The button is too small. The note is clear enough. We have enough time."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Di algo que es too y algo que es enough.",
+      "en": "Say something that is too and something that is enough."
+    },
+    "prompts": [
+      {
+        "say": "Say too and an adjective.",
+        "tip": {
+          "es": "The coffee is too hot.",
+          "en": "The coffee is too hot."
+        },
+        "keywords": [
+          "too"
+        ]
+      },
+      {
+        "say": "Say an adjective and enough.",
+        "tip": {
+          "es": "The button is big enough.",
+          "en": "The button is big enough."
+        },
+        "keywords": [
+          "enough"
+        ]
+      },
+      {
+        "say": "Say not and enough.",
+        "tip": {
+          "es": "The text is not big enough.",
+          "en": "The text is not big enough."
+        },
+        "keywords": [
+          "enough"
+        ]
+      },
+      {
+        "say": "Say enough and a noun.",
+        "tip": {
+          "es": "We have enough time.",
+          "en": "We have enough time."
+        },
+        "keywords": [
+          "time"
+        ]
+      },
+      {
+        "say": "Say not enough and a noun.",
+        "tip": {
+          "es": "There is not enough coffee.",
+          "en": "There is not enough coffee."
+        },
+        "keywords": [
+          "coffee"
+        ]
+      },
+      {
+        "say": "Use too tired or too small.",
+        "tip": {
+          "es": "I am too tired.",
+          "en": "I am too tired."
+        },
+        "keywords": [
+          "tired"
+        ]
+      }
+    ]
+  }
+}
