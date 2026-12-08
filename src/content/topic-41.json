@@ -1,0 +1,1930 @@
+{
+  "id": 41,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "did-q",
+      "title": {
+        "es": "Did + verbo base",
+        "en": "Did + base verb"
+      },
+      "highlight": "Did",
+      "lead": {
+        "es": "La pregunta de pasado usa did y el verbo base. El pasado no se repite en el verbo.",
+        "en": "A past question uses did and the base verb. The past is not repeated on the verb."
+      },
+      "lina": {
+        "es": "**Did she work** yesterday? **Did they go** home? No digas Did she worked.",
+        "en": "**Did she work** yesterday? **Did they go** home? Do not say Did she worked."
+      },
+      "rule": {
+        "text": {
+          "es": "**Did + sujeto + verbo base.** **Did I work? Did she go? Did they see?**",
+          "en": "**Did + subject + base verb.** **Did I work? Did she go? Did they see?**"
+        },
+        "table": [
+          {
+            "left": "work",
+            "right": "not worked",
+            "klass": "am"
+          },
+          {
+            "left": "go",
+            "right": "not went",
+            "klass": "am"
+          },
+          {
+            "left": "see",
+            "right": "not saw",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Did ya lleva el pasado. El otro verbo vuelve a la base.",
+          "en": "Did already carries the past. The other verb returns to the base."
+        },
+        "bad": "Did she worked yesterday?",
+        "ok": "Did she work yesterday?"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "Did she ____ yesterday?",
+        "options": [
+          {
+            "id": "work",
+            "label": "work"
+          },
+          {
+            "id": "worked",
+            "label": "worked"
+          },
+          {
+            "id": "works",
+            "label": "works"
+          }
+        ],
+        "answer": "work"
+      },
+      "formula": [
+        {
+          "text": "Did"
+        },
+        {
+          "text": "she",
+          "klass": "am"
+        },
+        {
+          "text": "work?"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Did Lina",
+          "verb": "work",
+          "klass": "am",
+          "after": "yesterday?",
+          "es": "¿Lina trabajó ayer?"
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "Did Tom",
+          "verb": "see",
+          "klass": "am",
+          "after": "the bug?",
+          "es": "¿Tom vio el error?"
+        }
+      ],
+      "pairs": [
+        {
+          "from": "Did + base",
+          "to": "question"
+        },
+        {
+          "from": "not worked",
+          "to": "after did"
+        },
+        {
+          "from": "all persons",
+          "to": "same"
+        }
+      ]
+    },
+    {
+      "id": "short",
+      "title": {
+        "es": "Yes, I did",
+        "en": "Yes, I did"
+      },
+      "highlight": "did",
+      "lead": {
+        "es": "La respuesta corta repite did. No repite el verbo principal.",
+        "en": "The short answer repeats did. It does not repeat the main verb."
+      },
+      "lina": {
+        "es": "Did you see the bug? **Yes, I did.** Did she stay? **No, she didn't.**",
+        "en": "Did you see the bug? **Yes, I did.** Did she stay? **No, she didn't.**"
+      },
+      "rule": {
+        "text": {
+          "es": "**Yes, I did. No, she didn't.** Igual para he, we y they.",
+          "en": "**Yes, I did. No, she didn't.** The same for he, we, and they."
+        },
+        "table": [
+          {
+            "left": "Yes, he did.",
+            "right": "short",
+            "klass": "am"
+          },
+          {
+            "left": "No, we didn't.",
+            "right": "short",
+            "klass": "am"
+          },
+          {
+            "left": "Yes, I worked",
+            "right": "not the short form",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas Yes, she worked como respuesta corta de esta lección.",
+          "en": "Do not say Yes, she worked as the short answer in this lesson."
+        },
+        "bad": "Yes, she worked.",
+        "ok": "Yes, she did."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "Respuesta corta.",
+          "en": "A short answer."
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "Yes, I did."
+          },
+          {
+            "id": "bad",
+            "label": "Yes, I worked."
+          },
+          {
+            "id": "bad2",
+            "label": "Yes, I did work it."
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "Yes,"
+        },
+        {
+          "text": "I did.",
+          "klass": "am"
+        },
+        {
+          "text": "No, she didn't."
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Yes, she",
+          "verb": "did.",
+          "klass": "am",
+          "after": "",
+          "es": "Sí, ella lo hizo."
+        },
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "No, they",
+          "verb": "didn't.",
+          "klass": "am",
+          "after": "",
+          "es": "No, ellos no."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "Yes, I did.",
+          "to": "short"
+        },
+        {
+          "from": "No, she didn't.",
+          "to": "short"
+        },
+        {
+          "from": "not Yes, I worked",
+          "to": "too much"
+        }
+      ]
+    },
+    {
+      "id": "neg",
+      "title": {
+        "es": "Didn't + verbo base",
+        "en": "Didn't + base verb"
+      },
+      "highlight": "didn't",
+      "lead": {
+        "es": "La negativa es didn't más el verbo base. Tampoco aquí va el pasado en el verbo.",
+        "en": "The negative is didn't plus the base verb. The past does not go on the verb here either."
+      },
+      "lina": {
+        "es": "She **didn't go** home. They **didn't see** the email. I **didn't write** the note.",
+        "en": "She **didn't go** home. They **didn't see** the email. I **didn't write** the note."
+      },
+      "rule": {
+        "text": {
+          "es": "**didn't + verbo base:** **I didn't go. She didn't see. They didn't write.**",
+          "en": "**didn't + base verb:** **I didn't go. She didn't see. They didn't write.**"
+        },
+        "table": [
+          {
+            "left": "go",
+            "right": "not went",
+            "klass": "am"
+          },
+          {
+            "left": "see",
+            "right": "not saw",
+            "klass": "am"
+          },
+          {
+            "left": "write",
+            "right": "not wrote",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas she didn't went.",
+          "en": "Do not say she didn't went."
+        },
+        "bad": "She didn't went home.",
+        "ok": "She didn't go home."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "She didn't ____ home.",
+        "options": [
+          {
+            "id": "go",
+            "label": "go"
+          },
+          {
+            "id": "went",
+            "label": "went"
+          },
+          {
+            "id": "goes",
+            "label": "goes"
+          }
+        ],
+        "answer": "go"
+      },
+      "formula": [
+        {
+          "text": "She"
+        },
+        {
+          "text": "didn't",
+          "klass": "am"
+        },
+        {
+          "text": "go"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Lina",
+          "verb": "didn't stay",
+          "klass": "am",
+          "after": "late.",
+          "es": "Lina no se quedó tarde."
+        },
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "They",
+          "verb": "didn't take",
+          "klass": "am",
+          "after": "the bus.",
+          "es": "No tomaron el bus."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "didn't + base",
+          "to": "negative"
+        },
+        {
+          "from": "not didn't went",
+          "to": "wrong"
+        },
+        {
+          "from": "all persons",
+          "to": "same"
+        }
+      ],
+      "interactive": {
+        "type": "subjects",
+        "start": "I",
+        "items": [
+          {
+            "subject": "I",
+            "verb": "am",
+            "label": "didn't"
+          },
+          {
+            "subject": "She",
+            "verb": "am",
+            "label": "didn't"
+          },
+          {
+            "subject": "They",
+            "verb": "am",
+            "label": "didn't"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wh",
+      "title": {
+        "es": "Where did you go?",
+        "en": "Where did you go?"
+      },
+      "highlight": "Where",
+      "lead": {
+        "es": "La palabra de pregunta va primero. Después did, el sujeto y el verbo base.",
+        "en": "The question word goes first. Then did, the subject, and the base verb."
+      },
+      "lina": {
+        "es": "**Where did you go?** **What did she see?** **When did they leave?**",
+        "en": "**Where did you go?** **What did she see?** **When did they leave?**"
+      },
+      "rule": {
+        "text": {
+          "es": "**Wh- + did + sujeto + base.** **Where did she go? What did he see?**",
+          "en": "**Wh- + did + subject + base.** **Where did she go? What did he see?**"
+        },
+        "table": [
+          {
+            "left": "Where did you go?",
+            "right": "place",
+            "klass": "am"
+          },
+          {
+            "left": "What did she see?",
+            "right": "thing",
+            "klass": "am"
+          },
+          {
+            "left": "not Where did you went?",
+            "right": "wrong",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "El verbo base sigue al sujeto, no a did solo si falta el sujeto.",
+          "en": "The base verb follows the subject."
+        },
+        "bad": "Where did went she?",
+        "ok": "Where did she go?"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "Where ____ she go?",
+        "options": [
+          {
+            "id": "did",
+            "label": "did"
+          },
+          {
+            "id": "does",
+            "label": "does"
+          },
+          {
+            "id": "was",
+            "label": "was"
+          }
+        ],
+        "answer": "did"
+      },
+      "formula": [
+        {
+          "text": "Where"
+        },
+        {
+          "text": "did",
+          "klass": "am"
+        },
+        {
+          "text": "you go?"
+        }
+      ],
+      "examples": [
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "What did Tom",
+          "verb": "see",
+          "klass": "am",
+          "after": "?",
+          "es": "¿Qué vio Tom?"
+        },
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "When did they",
+          "verb": "finish",
+          "klass": "am",
+          "after": "?",
+          "es": "¿Cuándo terminaron?"
+        }
+      ],
+      "pairs": [
+        {
+          "from": "Where did",
+          "to": "place"
+        },
+        {
+          "from": "What did",
+          "to": "thing"
+        },
+        {
+          "from": "When did",
+          "to": "time"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Trabajó?",
+        "en": "Did she work?"
+      },
+      "sentence": "Did she ____ yesterday?",
+      "options": [
+        {
+          "id": "work",
+          "label": "work"
+        },
+        {
+          "id": "worked",
+          "label": "worked"
+        },
+        {
+          "id": "works",
+          "label": "works"
+        }
+      ],
+      "answer": "work"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "No fue.",
+        "en": "She didn't go."
+      },
+      "sentence": "She didn't ____ home.",
+      "options": [
+        {
+          "id": "go",
+          "label": "go"
+        },
+        {
+          "id": "went",
+          "label": "went"
+        },
+        {
+          "id": "goes",
+          "label": "goes"
+        }
+      ],
+      "answer": "go"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Viste el error?",
+        "en": "Did you see the bug?"
+      },
+      "sentence": "____ you see the bug?",
+      "options": [
+        {
+          "id": "Did",
+          "label": "Did"
+        },
+        {
+          "id": "Do",
+          "label": "Do"
+        },
+        {
+          "id": "Are",
+          "label": "Are"
+        }
+      ],
+      "answer": "Did"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "Sí.",
+        "en": "Yes."
+      },
+      "sentence": "Yes, I ____.",
+      "options": [
+        {
+          "id": "did",
+          "label": "did"
+        },
+        {
+          "id": "didn't",
+          "label": "didn't"
+        },
+        {
+          "id": "do",
+          "label": "do"
+        }
+      ],
+      "answer": "did"
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "She didn't go."
+        },
+        {
+          "id": "bad",
+          "label": "She didn't went."
+        },
+        {
+          "id": "bad2",
+          "label": "She didn't goed."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Adónde?",
+        "en": "Where?"
+      },
+      "sentence": "Where ____ she go?",
+      "options": [
+        {
+          "id": "did",
+          "label": "did"
+        },
+        {
+          "id": "does",
+          "label": "does"
+        },
+        {
+          "id": "was",
+          "label": "was"
+        }
+      ],
+      "answer": "did"
+    },
+    {
+      "id": "e7",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Qué vio?",
+        "en": "What did he see?"
+      },
+      "sentence": "What did he ____?",
+      "options": [
+        {
+          "id": "see",
+          "label": "see"
+        },
+        {
+          "id": "saw",
+          "label": "saw"
+        },
+        {
+          "id": "sees",
+          "label": "sees"
+        }
+      ],
+      "answer": "see"
+    },
+    {
+      "id": "e8",
+      "type": "fill",
+      "prompt": {
+        "es": "No terminaron.",
+        "en": "They didn't finish."
+      },
+      "sentence": "They ____ finish.",
+      "options": [
+        {
+          "id": "didn't",
+          "label": "didn't"
+        },
+        {
+          "id": "did not to",
+          "label": "did not to"
+        },
+        {
+          "id": "don't",
+          "label": "don't"
+        }
+      ],
+      "answer": "didn't"
+    },
+    {
+      "id": "e9",
+      "type": "choice",
+      "prompt": {
+        "es": "Pregunta.",
+        "en": "A question."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Did she work?"
+        },
+        {
+          "id": "bad",
+          "label": "Did she worked?"
+        },
+        {
+          "id": "bad2",
+          "label": "Worked she?"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e10",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Did"
+        },
+        {
+          "id": "w1",
+          "label": "she"
+        },
+        {
+          "id": "w2",
+          "label": "work"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "She"
+        },
+        {
+          "id": "w1",
+          "label": "didn't"
+        },
+        {
+          "id": "w2",
+          "label": "go"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Where"
+        },
+        {
+          "id": "w1",
+          "label": "did"
+        },
+        {
+          "id": "w2",
+          "label": "you"
+        },
+        {
+          "id": "w3",
+          "label": "go"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "fill",
+      "prompt": {
+        "es": "No lo vi.",
+        "en": "I didn't see it."
+      },
+      "sentence": "I ____ see it.",
+      "options": [
+        {
+          "id": "didn't",
+          "label": "didn't"
+        },
+        {
+          "id": "wasn't",
+          "label": "wasn't"
+        },
+        {
+          "id": "don't",
+          "label": "don't"
+        }
+      ],
+      "answer": "didn't"
+    },
+    {
+      "id": "e14",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Tomó el bus?",
+        "en": "Did Tom take the bus?"
+      },
+      "sentence": "____ Tom take the bus?",
+      "options": [
+        {
+          "id": "Did",
+          "label": "Did"
+        },
+        {
+          "id": "Was",
+          "label": "Was"
+        },
+        {
+          "id": "Does",
+          "label": "Does"
+        }
+      ],
+      "answer": "Did"
+    },
+    {
+      "id": "e15",
+      "type": "choice",
+      "prompt": {
+        "es": "Respuesta corta.",
+        "en": "A short answer."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "No, she didn't."
+        },
+        {
+          "id": "bad",
+          "label": "No, she didn't went."
+        },
+        {
+          "id": "bad2",
+          "label": "No, she not did."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e16",
+      "type": "fill",
+      "prompt": {
+        "es": "No escribió.",
+        "en": "He didn't write."
+      },
+      "sentence": "He didn't ____ a note.",
+      "options": [
+        {
+          "id": "write",
+          "label": "write"
+        },
+        {
+          "id": "wrote",
+          "label": "wrote"
+        },
+        {
+          "id": "written",
+          "label": "written"
+        }
+      ],
+      "answer": "write"
+    },
+    {
+      "id": "e17",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "What"
+        },
+        {
+          "id": "w1",
+          "label": "did"
+        },
+        {
+          "id": "w2",
+          "label": "she"
+        },
+        {
+          "id": "w3",
+          "label": "see"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e18",
+      "type": "fill",
+      "prompt": {
+        "es": "No hicimos café.",
+        "en": "We didn't make coffee."
+      },
+      "sentence": "We didn't ____ coffee.",
+      "options": [
+        {
+          "id": "make",
+          "label": "make"
+        },
+        {
+          "id": "made",
+          "label": "made"
+        },
+        {
+          "id": "makes",
+          "label": "makes"
+        }
+      ],
+      "answer": "make"
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: went.",
+        "en": "Review: went."
+      },
+      "sentence": "Yesterday she ____ to the office, but she didn't stay.",
+      "options": [
+        {
+          "id": "went",
+          "label": "went"
+        },
+        {
+          "id": "goed",
+          "label": "goed"
+        },
+        {
+          "id": "go",
+          "label": "go"
+        }
+      ],
+      "answer": "went",
+      "review": 40
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "El verbo base.",
+        "en": "The base verb."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Did she go?"
+        },
+        {
+          "id": "bad",
+          "label": "Did she went?"
+        },
+        {
+          "id": "bad2",
+          "label": "Did she goes?"
+        }
+      ],
+      "answer": "ok"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "Preguntas sobre ayer",
+        "en": "Questions about yesterday"
+      },
+      "paragraphs": [
+        {
+          "text": "Yesterday is easy to ask about. The word is did.",
+          "heading": {
+            "es": "Did",
+            "en": "Did"
+          },
+          "image": "amigos",
+          "alt": "El equipo"
+        },
+        {
+          "text": "Did Lina work yesterday? Yes, she did."
+        },
+        {
+          "text": "Did Tom see the red bug? Yes, he did. He saw it on the home page."
+        },
+        {
+          "text": "Did Mia design a new button? No, she didn't. She waited."
+        },
+        {
+          "text": "Did they take the bus? Tom did. Lina didn't. She walked."
+        },
+        {
+          "text": "The past sits on did. The next verb stays in the base form."
+        },
+        {
+          "text": "Do not say did she worked. Say did she work."
+        },
+        {
+          "text": "Do not say she didn't went. Say she didn't go."
+        },
+        {
+          "text": "Ana asks, Where did you go at lunch? Lina says, I went to the kitchen."
+        },
+        {
+          "text": "What did Sam see? He saw the same email as Tom."
+        },
+        {
+          "text": "When did the meeting finish? It finished at two.",
+          "heading": {
+            "es": "Didn't",
+            "en": "Didn't"
+          }
+        },
+        {
+          "text": "Short answers are small. Yes, I did. No, she didn't."
+        },
+        {
+          "text": "You do not repeat the main verb in the short answer."
+        },
+        {
+          "text": "I didn't write the long note. I wrote three lines, and then I stopped."
+        },
+        {
+          "text": "They didn't make coffee at four. They made it at ten."
+        },
+        {
+          "text": "He didn't take the train. He took the bus."
+        },
+        {
+          "text": "Where did the client go after the call? She went back to her office."
+        },
+        {
+          "text": "What did Ana say? She said the test was green."
+        },
+        {
+          "text": "Did and didn't are the same for I, you, she, and they."
+        },
+        {
+          "text": "Ask with did, answer with did or didn't, and keep the other verb in its base form."
+        }
+      ],
+      "glossary": {
+        "yesterday": {
+          "es": "ayer",
+          "ipa": "/ˈjestərdeɪ/"
+        },
+        "easy": {
+          "es": "fácil",
+          "ipa": "/ˈiːzi/"
+        },
+        "ask": {
+          "es": "pedir, preguntar",
+          "ipa": "/æsk/"
+        },
+        "about": {
+          "es": "alrededor de",
+          "ipa": "/əˈbaʊt/"
+        },
+        "word": {
+          "es": "palabra",
+          "ipa": "/wɜːrd/"
+        },
+        "did": {
+          "es": "auxiliar de pasado",
+          "ipa": "/dɪd/"
+        },
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "work": {
+          "es": "trabajo",
+          "ipa": "/wɜːrk/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "see": {
+          "es": "ver",
+          "ipa": "/siː/"
+        },
+        "red": {
+          "es": "rojo",
+          "ipa": "/red/"
+        },
+        "bug": {
+          "es": "fallo",
+          "ipa": "/bʌɡ/"
+        },
+        "saw": {
+          "es": "vio",
+          "ipa": "/sɔː/"
+        },
+        "home": {
+          "es": "casa",
+          "ipa": "/hoʊm/"
+        },
+        "page": {
+          "es": "página",
+          "ipa": "/peɪdʒ/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "design": {
+          "es": "diseñar / diseño",
+          "ipa": "/dɪˈzaɪn/"
+        },
+        "button": {
+          "es": "botón",
+          "ipa": "/ˈbʌtən/"
+        },
+        "didn't": {
+          "es": "no (pasado)",
+          "ipa": "/ˈdɪdənt/"
+        },
+        "waited": {
+          "es": "esperó",
+          "ipa": "/ˈweɪtɪd/"
+        },
+        "take": {
+          "es": "tomar",
+          "ipa": "/teɪk/"
+        },
+        "bus": {
+          "es": "autobús",
+          "ipa": "/bʌs/"
+        },
+        "walked": {
+          "es": "caminó",
+          "ipa": "/wɔːkt/"
+        },
+        "past": {
+          "es": "y cuarto, y media",
+          "ipa": "/pæst/"
+        },
+        "sits": {
+          "es": "se sienta",
+          "ipa": "/sɪts/"
+        },
+        "verb": {
+          "es": "verbo",
+          "ipa": "/vɜːrb/"
+        },
+        "stays": {
+          "es": "sigue",
+          "ipa": "/steɪz/"
+        },
+        "base": {
+          "es": "base",
+          "ipa": "/beɪs/"
+        },
+        "form": {
+          "es": "forma",
+          "ipa": "/fɔːrm/"
+        },
+        "worked": {
+          "es": "trabajó",
+          "ipa": "/wɜːrkt/"
+        },
+        "went": {
+          "es": "fue (pasado de go)",
+          "ipa": "/went/"
+        },
+        "go": {
+          "es": "ir",
+          "ipa": "/ɡoʊ/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "where": {
+          "es": "dónde",
+          "ipa": "/wer/"
+        },
+        "lunch": {
+          "es": "almuerzo",
+          "ipa": "/lʌntʃ/"
+        },
+        "kitchen": {
+          "es": "cocina",
+          "ipa": "/ˈkɪtʃən/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "email": {
+          "es": "correo",
+          "ipa": "/ˈiːmeɪl/"
+        },
+        "as": {
+          "es": "tan, como",
+          "ipa": "/æz/"
+        },
+        "when": {
+          "es": "cuando",
+          "ipa": "/wen/"
+        },
+        "meeting": {
+          "es": "reunión",
+          "ipa": "/ˈmiːtɪŋ/"
+        },
+        "finish": {
+          "es": "terminar",
+          "ipa": "/ˈfɪnɪʃ/"
+        },
+        "finished": {
+          "es": "terminó",
+          "ipa": "/ˈfɪnɪʃt/"
+        },
+        "two": {
+          "es": "dos",
+          "ipa": "/tuː/"
+        },
+        "short": {
+          "es": "corta",
+          "ipa": "/ʃɔːrt/"
+        },
+        "answers": {
+          "es": "responde",
+          "ipa": "/ˈænsərz/"
+        },
+        "small": {
+          "es": "pequeño",
+          "ipa": "/smɔːl/"
+        },
+        "repeat": {
+          "es": "repetir",
+          "ipa": "/rɪˈpiːt/"
+        },
+        "main": {
+          "es": "principal",
+          "ipa": "/meɪn/"
+        },
+        "answer": {
+          "es": "respuesta",
+          "ipa": "/ˈænsər/"
+        },
+        "write": {
+          "es": "escribir",
+          "ipa": "/raɪt/"
+        },
+        "long": {
+          "es": "largo",
+          "ipa": "/lɔːŋ/"
+        },
+        "note": {
+          "es": "nota",
+          "ipa": "/noʊt/"
+        },
+        "wrote": {
+          "es": "escribió",
+          "ipa": "/roʊt/"
+        },
+        "three": {
+          "es": "tres",
+          "ipa": "/θriː/"
+        },
+        "line": {
+          "es": "línea",
+          "ipa": "/laɪn/"
+        },
+        "then": {
+          "es": "entonces",
+          "ipa": "/ðen/"
+        },
+        "stopped": {
+          "es": "paró",
+          "ipa": "/stɑːpt/"
+        },
+        "make": {
+          "es": "hacer",
+          "ipa": "/meɪk/"
+        },
+        "coffee": {
+          "es": "café",
+          "ipa": "/ˈkɒfi/"
+        },
+        "four": {
+          "es": "cuatro",
+          "ipa": "/fɔːr/"
+        },
+        "made": {
+          "es": "hizo",
+          "ipa": "/meɪd/"
+        },
+        "ten": {
+          "es": "diez",
+          "ipa": "/ten/"
+        },
+        "train": {
+          "es": "tren",
+          "ipa": "/treɪn/"
+        },
+        "took": {
+          "es": "tomó",
+          "ipa": "/tʊk/"
+        },
+        "client": {
+          "es": "cliente",
+          "ipa": "/ˈklaɪənt/"
+        },
+        "after": {
+          "es": "después",
+          "ipa": "/ˈæftər/"
+        },
+        "call": {
+          "es": "llamada",
+          "ipa": "/kɔːl/"
+        },
+        "back": {
+          "es": "atrás",
+          "ipa": "/bæk/"
+        },
+        "office": {
+          "es": "oficina",
+          "ipa": "/ˈɒfɪs/"
+        },
+        "test": {
+          "es": "prueba",
+          "ipa": "/test/"
+        },
+        "was": {
+          "es": "era, estaba",
+          "ipa": "/wʌz/"
+        },
+        "green": {
+          "es": "verde",
+          "ipa": "/ɡriːn/"
+        },
+        "keep": {
+          "es": "mantener",
+          "ipa": "/kiːp/"
+        },
+        "other": {
+          "es": "otro",
+          "ipa": "/ˈʌðər/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Did y didn't",
+      "en": "Did and didn't"
+    },
+    "tracks": [
+      {
+        "id": "did-t",
+        "title": {
+          "es": "Did",
+          "en": "Did"
+        },
+        "sentences": [
+          "Past questions use did.",
+          "Did Lina work yesterday? Yes, she did.",
+          "Did Tom see the bug? Yes, he did.",
+          "Did Mia design a new button? No, she didn't.",
+          "The verb after did is the base form.",
+          "Say did she work, not did she worked.",
+          "Say did they go, not did they went.",
+          "Say did he see, not did he saw.",
+          "Did is the same for every person.",
+          "Did I, did you, did she, did they.",
+          "The short answer is Yes, I did or No, she didn't.",
+          "Do not answer Yes, she worked in the short form.",
+          "Ana asks the team three did questions.",
+          "The base verb never carries the past after did.",
+          "One more time. Past questions use did.",
+          "One more time. Did Lina work yesterday? Yes, she did.",
+          "One more time. Did Tom see the bug? Yes, he did.",
+          "One more time. Did Mia design a new button? No, she didn't.",
+          "One more time. The verb after did is the base form.",
+          "One more time. Say did she work, not did she worked.",
+          "One more time. Say did they go, not did they went.",
+          "One more time. Say did he see, not did he saw.",
+          "One more time. Did is the same for every person.",
+          "One more time. Did I, did you, did she, did they.",
+          "One more time. The short answer is Yes, I did or No, she didn't.",
+          "One more time. Do not answer Yes, she worked in the short form.",
+          "One more time. Ana asks the team three did questions.",
+          "One more time. The base verb never carries the past after did.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "¿Trabajó?",
+              "en": "Did she work?"
+            },
+            "sentence": "Did she ____ yesterday?",
+            "options": [
+              {
+                "id": "work",
+                "label": "work"
+              },
+              {
+                "id": "worked",
+                "label": "worked"
+              },
+              {
+                "id": "works",
+                "label": "works"
+              }
+            ],
+            "answer": "work",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Pregunta.",
+              "en": "A question."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "Did she work?"
+              },
+              {
+                "id": "bad",
+                "label": "Did she worked?"
+              },
+              {
+                "id": "bad2",
+                "label": "Worked she?"
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Respuesta.",
+              "en": "An answer."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "Yes, I did."
+              },
+              {
+                "id": "bad",
+                "label": "Yes, I worked."
+              },
+              {
+                "id": "bad2",
+                "label": "Yes, I did work it."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "Did"
+              },
+              {
+                "id": "w1",
+                "label": "she"
+              },
+              {
+                "id": "w2",
+                "label": "work"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "not-t",
+        "title": {
+          "es": "Didn't",
+          "en": "Didn't"
+        },
+        "sentences": [
+          "Negatives use didn't plus the base verb.",
+          "Lina didn't stay late.",
+          "Mia didn't design the button.",
+          "They didn't take the train.",
+          "Tom didn't write the long note.",
+          "Say she didn't go, not she didn't went.",
+          "Say he didn't see, not he didn't saw.",
+          "Say I didn't write, not I didn't wrote.",
+          "I didn't, she didn't, they didn't.",
+          "The form does not change with the person.",
+          "They didn't make coffee at four.",
+          "He didn't take the train. He took the bus.",
+          "Didn't already means the past negative.",
+          "The next verb is just the base.",
+          "One more time. Negatives use didn't plus the base verb.",
+          "One more time. Lina didn't stay late.",
+          "One more time. Mia didn't design the button.",
+          "One more time. They didn't take the train.",
+          "One more time. Tom didn't write the long note.",
+          "One more time. Say she didn't go, not she didn't went.",
+          "One more time. Say he didn't see, not he didn't saw.",
+          "One more time. Say I didn't write, not I didn't wrote.",
+          "One more time. I didn't, she didn't, they didn't.",
+          "One more time. The form does not change with the person.",
+          "One more time. They didn't make coffee at four.",
+          "One more time. He didn't take the train. He took the bus.",
+          "One more time. Didn't already means the past negative.",
+          "One more time. The next verb is just the base.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "No fue.",
+              "en": "She didn't go."
+            },
+            "sentence": "She didn't ____ home.",
+            "options": [
+              {
+                "id": "go",
+                "label": "go"
+              },
+              {
+                "id": "went",
+                "label": "went"
+              },
+              {
+                "id": "goes",
+                "label": "goes"
+              }
+            ],
+            "answer": "go",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "She didn't go."
+              },
+              {
+                "id": "bad",
+                "label": "She didn't went."
+              },
+              {
+                "id": "bad2",
+                "label": "She didn't goed."
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "No lo vi.",
+              "en": "I didn't see it."
+            },
+            "sentence": "I ____ see it.",
+            "options": [
+              {
+                "id": "didn't",
+                "label": "didn't"
+              },
+              {
+                "id": "wasn't",
+                "label": "wasn't"
+              },
+              {
+                "id": "don't",
+                "label": "don't"
+              }
+            ],
+            "answer": "didn't",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "She"
+              },
+              {
+                "id": "w1",
+                "label": "didn't"
+              },
+              {
+                "id": "w2",
+                "label": "go"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "wh-t",
+        "title": {
+          "es": "Where did",
+          "en": "Where did"
+        },
+        "sentences": [
+          "Question words come first.",
+          "Where did you go at lunch?",
+          "Lina went to the kitchen.",
+          "What did Sam see? He saw the email.",
+          "When did the meeting finish? It finished at two.",
+          "Where did the client go? She went back to her office.",
+          "What did Ana say? She said the test was green.",
+          "The order is question word, did, subject, base verb.",
+          "Where did she go, not where did she went.",
+          "What did he see, not what did he saw.",
+          "When did they leave, not when did they left.",
+          "Ask, then answer with a past sentence.",
+          "The question uses the base. The answer can use went, saw, or said.",
+          "That pair is the whole idea.",
+          "One more time. Question words come first.",
+          "One more time. Where did you go at lunch?",
+          "One more time. Lina went to the kitchen.",
+          "One more time. What did Sam see? He saw the email.",
+          "One more time. When did the meeting finish? It finished at two.",
+          "One more time. Where did the client go? She went back to her office.",
+          "One more time. What did Ana say? She said the test was green.",
+          "One more time. The order is question word, did, subject, base verb.",
+          "One more time. Where did she go, not where did she went.",
+          "One more time. What did he see, not what did he saw.",
+          "One more time. When did they leave, not when did they left.",
+          "One more time. Ask, then answer with a past sentence.",
+          "One more time. The question uses the base. The answer can use went, saw, or said.",
+          "One more time. That pair is the whole idea.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "¿Adónde?",
+              "en": "Where?"
+            },
+            "sentence": "Where ____ she go?",
+            "options": [
+              {
+                "id": "did",
+                "label": "did"
+              },
+              {
+                "id": "does",
+                "label": "does"
+              },
+              {
+                "id": "was",
+                "label": "was"
+              }
+            ],
+            "answer": "did",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "¿Qué vio?",
+              "en": "What did he see?"
+            },
+            "sentence": "What did he ____?",
+            "options": [
+              {
+                "id": "see",
+                "label": "see"
+              },
+              {
+                "id": "saw",
+                "label": "saw"
+              },
+              {
+                "id": "sees",
+                "label": "sees"
+              }
+            ],
+            "answer": "see",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Orden de la pregunta.",
+              "en": "Question order."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "Where did she go?"
+              },
+              {
+                "id": "bad",
+                "label": "Where did she went?"
+              },
+              {
+                "id": "bad2",
+                "label": "Where she did go?"
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "What"
+              },
+              {
+                "id": "w1",
+                "label": "did"
+              },
+              {
+                "id": "w2",
+                "label": "she"
+              },
+              {
+                "id": "w3",
+                "label": "see"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre ayer. Haz dos preguntas con did, dos negativas con didn't, y una respuesta corta.",
+      "en": "Write 2 or 3 paragraphs about yesterday. Ask two did questions, write two didn't negatives, and one short answer."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "Did you go to the office? I didn't stay late. Yes, I did. Where did she go?",
+      "en": "Did you go to the office? I didn't stay late. Yes, I did. Where did she go?"
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Pregunta qué hizo alguien ayer y responde con did o didn't. El verbo se queda en base.",
+      "en": "Ask what someone did yesterday and answer with did or didn't. Keep the main verb in the base form."
+    },
+    "prompts": [
+      {
+        "say": "Ask a yes/no question with did.",
+        "tip": {
+          "es": "Did you work yesterday?",
+          "en": "Did you work yesterday?"
+        },
+        "keywords": [
+          "did"
+        ]
+      },
+      {
+        "say": "Answer Yes, I did or No, I didn't.",
+        "tip": {
+          "es": "Yes, I did.",
+          "en": "Yes, I did."
+        },
+        "keywords": [
+          "did"
+        ]
+      },
+      {
+        "say": "Say a negative with didn't and a base verb.",
+        "tip": {
+          "es": "She didn't go home at five.",
+          "en": "She didn't go home at five."
+        },
+        "keywords": [
+          "didn't"
+        ]
+      },
+      {
+        "say": "Ask where with did.",
+        "tip": {
+          "es": "Where did you go?",
+          "en": "Where did you go?"
+        },
+        "keywords": [
+          "where"
+        ]
+      },
+      {
+        "say": "Ask what with did.",
+        "tip": {
+          "es": "What did she see?",
+          "en": "What did she see?"
+        },
+        "keywords": [
+          "what"
+        ]
+      },
+      {
+        "say": "Use he or she. The verb stays the same.",
+        "tip": {
+          "es": "Did she write a note? She didn't write it.",
+          "en": "Did she write a note?"
+        },
+        "keywords": [
+          "didn't"
+        ]
+      }
+    ]
+  }
+}

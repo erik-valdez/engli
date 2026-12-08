@@ -1,0 +1,1913 @@
+{
+  "id": 42,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "could",
+      "title": {
+        "es": "Could",
+        "en": "Could"
+      },
+      "highlight": "could",
+      "lead": {
+        "es": "Could es el pasado de can para habilidad. Es igual para todas las personas.",
+        "en": "Could is the past of can for ability. It is the same for every person."
+      },
+      "lina": {
+        "es": "I **could read** the file. She **could finish** the test. They **could see** the bug.",
+        "en": "I **could read** the file. She **could finish** the test. They **could see** the bug."
+      },
+      "rule": {
+        "text": {
+          "es": "**could + verbo base.** **I could, she could, they could.** Sin s y sin ed.",
+          "en": "**could + base verb.** **I could, she could, they could.** No s and no ed."
+        },
+        "table": [
+          {
+            "left": "I could read",
+            "right": "ability",
+            "klass": "am"
+          },
+          {
+            "left": "she could finish",
+            "right": "ability",
+            "klass": "am"
+          },
+          {
+            "left": "not coulded",
+            "right": "wrong",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Esta lección es habilidad, no una petición.",
+          "en": "This lesson is ability, not a request."
+        },
+        "bad": "She coulded read the file.",
+        "ok": "She could read the file."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "She ____ read the file yesterday.",
+        "options": [
+          {
+            "id": "could",
+            "label": "could"
+          },
+          {
+            "id": "can",
+            "label": "can"
+          },
+          {
+            "id": "coulded",
+            "label": "coulded"
+          }
+        ],
+        "answer": "could"
+      },
+      "formula": [
+        {
+          "text": "She"
+        },
+        {
+          "text": "could",
+          "klass": "am"
+        },
+        {
+          "text": "read"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Lina",
+          "verb": "could read",
+          "klass": "am",
+          "after": "the note.",
+          "es": "Lina podía leer la nota."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "Tom",
+          "verb": "could fix",
+          "klass": "am",
+          "after": "the small bug.",
+          "es": "Tom podía arreglar el error pequeño."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "can",
+          "to": "now"
+        },
+        {
+          "from": "could",
+          "to": "yesterday"
+        },
+        {
+          "from": "all persons",
+          "to": "could"
+        }
+      ]
+    },
+    {
+      "id": "not",
+      "title": {
+        "es": "Couldn't",
+        "en": "Couldn't"
+      },
+      "highlight": "couldn't",
+      "lead": {
+        "es": "Couldn't es la negativa. También va con el verbo base.",
+        "en": "Couldn't is the negative. It also takes the base verb."
+      },
+      "lina": {
+        "es": "I **couldn't open** the old file. We **couldn't hear** the client. She **couldn't stay**.",
+        "en": "I **couldn't open** the old file. We **couldn't hear** the client. She **couldn't stay**."
+      },
+      "rule": {
+        "text": {
+          "es": "**couldn't + base.** **I couldn't open it. She couldn't hear the call.**",
+          "en": "**couldn't + base.** **I couldn't open it. She couldn't hear the call.**"
+        },
+        "table": [
+          {
+            "left": "couldn't open",
+            "right": "negative",
+            "klass": "am"
+          },
+          {
+            "left": "couldn't hear",
+            "right": "negative",
+            "klass": "am"
+          },
+          {
+            "left": "not couldn't opened",
+            "right": "wrong",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas didn't could.",
+          "en": "Do not say didn't could."
+        },
+        "bad": "I didn't could open it.",
+        "ok": "I couldn't open it."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "I ____ open the old file.",
+        "options": [
+          {
+            "id": "couldn't",
+            "label": "couldn't"
+          },
+          {
+            "id": "could not to",
+            "label": "could not to"
+          },
+          {
+            "id": "didn't could",
+            "label": "didn't could"
+          }
+        ],
+        "answer": "couldn't"
+      },
+      "formula": [
+        {
+          "text": "I"
+        },
+        {
+          "text": "couldn't",
+          "klass": "am"
+        },
+        {
+          "text": "open"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Icono",
+          "before": "Mia",
+          "verb": "couldn't find",
+          "klass": "am",
+          "after": "the icon.",
+          "es": "Mia no encontraba el icono."
+        },
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "They",
+          "verb": "couldn't use",
+          "klass": "am",
+          "after": "the old laptop.",
+          "es": "No podían usar la laptop vieja."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "couldn't",
+          "to": "negative"
+        },
+        {
+          "from": "base verb",
+          "to": "after it"
+        },
+        {
+          "from": "not didn't could",
+          "to": "wrong"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "title": {
+        "es": "Could she?",
+        "en": "Could she?"
+      },
+      "highlight": "Could",
+      "lead": {
+        "es": "La pregunta empieza con Could. La respuesta corta es Yes, she could o No, she couldn't.",
+        "en": "The question starts with Could. The short answer is Yes, she could or No, she couldn't."
+      },
+      "lina": {
+        "es": "**Could she finish** the test? **Yes, she could.** **Could they hear** Ana? **No, they couldn't.**",
+        "en": "**Could she finish** the test? **Yes, she could.** **Could they hear** Ana? **No, they couldn't.**"
+      },
+      "rule": {
+        "text": {
+          "es": "**Could + sujeto + base.** **Could you see it? Yes, I could.**",
+          "en": "**Could + subject + base.** **Could you see it? Yes, I could.**"
+        },
+        "table": [
+          {
+            "left": "Could she finish?",
+            "right": "question",
+            "klass": "am"
+          },
+          {
+            "left": "Yes, she could.",
+            "right": "answer",
+            "klass": "am"
+          },
+          {
+            "left": "not Could she finished?",
+            "right": "wrong",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Could you en esta lección pregunta por habilidad, no pide un favor.",
+          "en": "Could you in this lesson asks about ability, not a favor."
+        },
+        "bad": "Could she finished the test?",
+        "ok": "Could she finish the test?"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "Respuesta.",
+          "en": "An answer."
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "Yes, she could."
+          },
+          {
+            "id": "bad",
+            "label": "Yes, she coulded."
+          },
+          {
+            "id": "bad2",
+            "label": "Yes, she did could."
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "Could"
+        },
+        {
+          "text": "she",
+          "klass": "am"
+        },
+        {
+          "text": "finish?"
+        }
+      ],
+      "examples": [
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "Could Tom",
+          "verb": "see",
+          "klass": "am",
+          "after": "the button?",
+          "es": "¿Tom podía ver el botón?"
+        },
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Could you",
+          "verb": "read",
+          "klass": "am",
+          "after": "the note?",
+          "es": "¿Podías leer la nota?"
+        }
+      ],
+      "pairs": [
+        {
+          "from": "Could she...?",
+          "to": "question"
+        },
+        {
+          "from": "Yes, she could.",
+          "to": "short"
+        },
+        {
+          "from": "No, I couldn't.",
+          "to": "short"
+        }
+      ]
+    },
+    {
+      "id": "now",
+      "title": {
+        "es": "Ayer y hoy",
+        "en": "Yesterday and today"
+      },
+      "highlight": "can",
+      "lead": {
+        "es": "Can es ahora. Could es antes.",
+        "en": "Can is now. Could is before."
+      },
+      "lina": {
+        "es": "Yesterday I **couldn't** open the file. Today I **can**. The password was wrong, and now it is right.",
+        "en": "Yesterday I **couldn't** open the file. Today I **can**. The password was wrong, and now it is right."
+      },
+      "rule": {
+        "text": {
+          "es": "**Today I can. Yesterday I could. Yesterday I couldn't.**",
+          "en": "**Today I can. Yesterday I could. Yesterday I couldn't.**"
+        },
+        "table": [
+          {
+            "left": "today",
+            "right": "can",
+            "klass": "am"
+          },
+          {
+            "left": "yesterday",
+            "right": "could",
+            "klass": "am"
+          },
+          {
+            "left": "not yesterday I can",
+            "right": "wrong",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No uses can para ayer.",
+          "en": "Do not use can for yesterday."
+        },
+        "bad": "Yesterday I can open it.",
+        "ok": "Yesterday I could open it."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "Yesterday I ____ open it. Today I can.",
+        "options": [
+          {
+            "id": "couldn't",
+            "label": "couldn't"
+          },
+          {
+            "id": "can't",
+            "label": "can't"
+          },
+          {
+            "id": "don't",
+            "label": "don't"
+          }
+        ],
+        "answer": "couldn't"
+      },
+      "formula": [
+        {
+          "text": "yesterday"
+        },
+        {
+          "text": "couldn't",
+          "klass": "am"
+        },
+        {
+          "text": "today can"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Today she",
+          "verb": "can",
+          "klass": "am",
+          "after": "finish.",
+          "es": "Hoy ella puede terminar."
+        },
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "Yesterday they",
+          "verb": "couldn't",
+          "klass": "am",
+          "after": "hear.",
+          "es": "Ayer no podían oír."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "now",
+          "to": "can"
+        },
+        {
+          "from": "yesterday",
+          "to": "could"
+        },
+        {
+          "from": "yesterday negative",
+          "to": "couldn't"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Podía leer.",
+        "en": "She could read."
+      },
+      "sentence": "She ____ read the file yesterday.",
+      "options": [
+        {
+          "id": "could",
+          "label": "could"
+        },
+        {
+          "id": "can",
+          "label": "can"
+        },
+        {
+          "id": "coulded",
+          "label": "coulded"
+        }
+      ],
+      "answer": "could"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "No pude abrir.",
+        "en": "I couldn't open it."
+      },
+      "sentence": "I ____ open the old file.",
+      "options": [
+        {
+          "id": "couldn't",
+          "label": "couldn't"
+        },
+        {
+          "id": "could not to",
+          "label": "could not to"
+        },
+        {
+          "id": "didn't could",
+          "label": "didn't could"
+        }
+      ],
+      "answer": "couldn't"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Pudo terminar?",
+        "en": "Could she finish?"
+      },
+      "sentence": "____ she finish the test?",
+      "options": [
+        {
+          "id": "Could",
+          "label": "Could"
+        },
+        {
+          "id": "Did could",
+          "label": "Did could"
+        },
+        {
+          "id": "Can",
+          "label": "Can"
+        }
+      ],
+      "answer": "Could"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "Sí, pudo.",
+        "en": "Yes, she could."
+      },
+      "sentence": "Yes, she ____.",
+      "options": [
+        {
+          "id": "could",
+          "label": "could"
+        },
+        {
+          "id": "can",
+          "label": "can"
+        },
+        {
+          "id": "did",
+          "label": "did"
+        }
+      ],
+      "answer": "could"
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "I could see it."
+        },
+        {
+          "id": "bad",
+          "label": "I could saw it."
+        },
+        {
+          "id": "bad2",
+          "label": "I could to see it."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "Ahora puedo.",
+        "en": "Now I can."
+      },
+      "sentence": "Today I ____ open it.",
+      "options": [
+        {
+          "id": "can",
+          "label": "can"
+        },
+        {
+          "id": "could",
+          "label": "could"
+        },
+        {
+          "id": "couldn't",
+          "label": "couldn't"
+        }
+      ],
+      "answer": "can"
+    },
+    {
+      "id": "e7",
+      "type": "fill",
+      "prompt": {
+        "es": "Ayer no pude.",
+        "en": "Yesterday I couldn't."
+      },
+      "sentence": "Yesterday I ____.",
+      "options": [
+        {
+          "id": "couldn't",
+          "label": "couldn't"
+        },
+        {
+          "id": "can't",
+          "label": "can't"
+        },
+        {
+          "id": "didn't could",
+          "label": "didn't could"
+        }
+      ],
+      "answer": "couldn't"
+    },
+    {
+      "id": "e8",
+      "type": "fill",
+      "prompt": {
+        "es": "Podían usar.",
+        "en": "They could use."
+      },
+      "sentence": "They ____ use the old laptop.",
+      "options": [
+        {
+          "id": "could",
+          "label": "could"
+        },
+        {
+          "id": "coulded",
+          "label": "coulded"
+        },
+        {
+          "id": "caned",
+          "label": "caned"
+        }
+      ],
+      "answer": "could"
+    },
+    {
+      "id": "e9",
+      "type": "choice",
+      "prompt": {
+        "es": "Negativa.",
+        "en": "A negative."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "I couldn't hear the client."
+        },
+        {
+          "id": "bad",
+          "label": "I didn't could hear the client."
+        },
+        {
+          "id": "bad2",
+          "label": "I couldn't heard the client."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e10",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "She"
+        },
+        {
+          "id": "w1",
+          "label": "could"
+        },
+        {
+          "id": "w2",
+          "label": "read"
+        },
+        {
+          "id": "w3",
+          "label": "the"
+        },
+        {
+          "id": "w4",
+          "label": "file"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "I"
+        },
+        {
+          "id": "w1",
+          "label": "couldn't"
+        },
+        {
+          "id": "w2",
+          "label": "open"
+        },
+        {
+          "id": "w3",
+          "label": "it"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "fill",
+      "prompt": {
+        "es": "Podía tomar el bus.",
+        "en": "He could take the bus."
+      },
+      "sentence": "Tom could ____ the early bus.",
+      "options": [
+        {
+          "id": "take",
+          "label": "take"
+        },
+        {
+          "id": "took",
+          "label": "took"
+        },
+        {
+          "id": "taken",
+          "label": "taken"
+        }
+      ],
+      "answer": "take"
+    },
+    {
+      "id": "e13",
+      "type": "fill",
+      "prompt": {
+        "es": "No oíamos.",
+        "en": "We couldn't hear."
+      },
+      "sentence": "We couldn't ____ the client.",
+      "options": [
+        {
+          "id": "hear",
+          "label": "hear"
+        },
+        {
+          "id": "heard",
+          "label": "heard"
+        },
+        {
+          "id": "hearing",
+          "label": "hearing"
+        }
+      ],
+      "answer": "hear"
+    },
+    {
+      "id": "e14",
+      "type": "choice",
+      "prompt": {
+        "es": "Habilidad.",
+        "en": "Ability."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "She could finish the test."
+        },
+        {
+          "id": "bad",
+          "label": "Could you pass the salt, please?"
+        },
+        {
+          "id": "bad2",
+          "label": "Could you please wait a minute?"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e15",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Podías verlo?",
+        "en": "Could you see it?"
+      },
+      "sentence": "____ you see the button?",
+      "options": [
+        {
+          "id": "Could",
+          "label": "Could"
+        },
+        {
+          "id": "Did could",
+          "label": "Did could"
+        },
+        {
+          "id": "Are",
+          "label": "Are"
+        }
+      ],
+      "answer": "Could"
+    },
+    {
+      "id": "e16",
+      "type": "choice",
+      "prompt": {
+        "es": "Respuesta.",
+        "en": "An answer."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "No, I couldn't."
+        },
+        {
+          "id": "bad",
+          "label": "No, I couldn't saw."
+        },
+        {
+          "id": "bad2",
+          "label": "No, I didn't could."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e17",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Could"
+        },
+        {
+          "id": "w1",
+          "label": "she"
+        },
+        {
+          "id": "w2",
+          "label": "finish"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e18",
+      "type": "fill",
+      "prompt": {
+        "es": "Mia podía diseñar.",
+        "en": "Mia could design."
+      },
+      "sentence": "Mia ____ design the page. She had time.",
+      "options": [
+        {
+          "id": "could",
+          "label": "could"
+        },
+        {
+          "id": "can",
+          "label": "can"
+        },
+        {
+          "id": "must",
+          "label": "must"
+        }
+      ],
+      "answer": "could"
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: didn't.",
+        "en": "Review: didn't."
+      },
+      "sentence": "She ____ go out, because she couldn't find the key.",
+      "options": [
+        {
+          "id": "didn't",
+          "label": "didn't"
+        },
+        {
+          "id": "don't",
+          "label": "don't"
+        },
+        {
+          "id": "wasn't",
+          "label": "wasn't"
+        }
+      ],
+      "answer": "didn't",
+      "review": 41
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "Ayer y hoy.",
+        "en": "Yesterday and today."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Yesterday she could. Today she can."
+        },
+        {
+          "id": "bad",
+          "label": "Yesterday she can."
+        },
+        {
+          "id": "bad2",
+          "label": "She coulds yesterday."
+        }
+      ],
+      "answer": "ok"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "Lo que sí pudieron",
+        "en": "What they could do"
+      },
+      "paragraphs": [
+        {
+          "text": "Yesterday the team could do some things, and they couldn't do others.",
+          "heading": {
+            "es": "Could",
+            "en": "Could"
+          },
+          "image": "laptop-cafe",
+          "alt": "Laptop y café"
+        },
+        {
+          "text": "Lina could read the long note. The words were clear."
+        },
+        {
+          "text": "She couldn't open the old file. The password was wrong."
+        },
+        {
+          "text": "Tom could see the bug, and he could fix the small one."
+        },
+        {
+          "text": "He couldn't fix the big one before lunch."
+        },
+        {
+          "text": "Mia could design the page. She had a quiet hour."
+        },
+        {
+          "text": "Sam couldn't hear the client at first. The call was noisy."
+        },
+        {
+          "text": "Later he could hear every word."
+        },
+        {
+          "text": "Could is the past of can for ability. It is the same for every person."
+        },
+        {
+          "text": "I could, you could, she could, they could. No s, and no ed."
+        },
+        {
+          "text": "Couldn't is the negative. I couldn't open it. We couldn't use the old laptop.",
+          "heading": {
+            "es": "Couldn't",
+            "en": "Couldn't"
+          }
+        },
+        {
+          "text": "Do not say didn't could. Say couldn't."
+        },
+        {
+          "text": "Could she finish the test? Yes, she could."
+        },
+        {
+          "text": "Could they hear Ana? At first, no, they couldn't."
+        },
+        {
+          "text": "This could asks about ability. It does not ask for a favor."
+        },
+        {
+          "text": "Today Lina can open the file. Yesterday she couldn't."
+        },
+        {
+          "text": "The password is right now. Yesterday it wasn't."
+        },
+        {
+          "text": "Ana could explain the plan, and the team could follow it."
+        },
+        {
+          "text": "They couldn't stay after six, so they stopped."
+        },
+        {
+          "text": "Can is now. Could is yesterday. Couldn't closes the door on that past ability."
+        }
+      ],
+      "glossary": {
+        "yesterday": {
+          "es": "ayer",
+          "ipa": "/ˈjestərdeɪ/"
+        },
+        "team": {
+          "es": "equipo",
+          "ipa": "/tiːm/"
+        },
+        "could": {
+          "es": "podía, podía hacer",
+          "ipa": "/kʊd/"
+        },
+        "some": {
+          "es": "algunos",
+          "ipa": "/sʌm/"
+        },
+        "things": {
+          "es": "cosas",
+          "ipa": "/θɪŋz/"
+        },
+        "couldn't": {
+          "es": "no podía",
+          "ipa": "/ˈkʊdənt/"
+        },
+        "other": {
+          "es": "otro",
+          "ipa": "/ˈʌðər/"
+        },
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "read": {
+          "es": "leer",
+          "ipa": "/riːd/"
+        },
+        "long": {
+          "es": "largo",
+          "ipa": "/lɔːŋ/"
+        },
+        "note": {
+          "es": "nota",
+          "ipa": "/noʊt/"
+        },
+        "words": {
+          "es": "palabras",
+          "ipa": "/wɜːrdz/"
+        },
+        "were": {
+          "es": "eran, estaban",
+          "ipa": "/wɜːr/"
+        },
+        "clear": {
+          "es": "claro, clara",
+          "ipa": "/klɪr/"
+        },
+        "open": {
+          "es": "abrir / abierto",
+          "ipa": "/ˈoʊpən/"
+        },
+        "old": {
+          "es": "viejo",
+          "ipa": "/oʊld/"
+        },
+        "file": {
+          "es": "archivo",
+          "ipa": "/faɪl/"
+        },
+        "password": {
+          "es": "contraseña",
+          "ipa": "/ˈpæswɜːrd/"
+        },
+        "was": {
+          "es": "era, estaba",
+          "ipa": "/wʌz/"
+        },
+        "wrong": {
+          "es": "incorrecto",
+          "ipa": "/rɔːŋ/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "see": {
+          "es": "ver",
+          "ipa": "/siː/"
+        },
+        "bug": {
+          "es": "fallo",
+          "ipa": "/bʌɡ/"
+        },
+        "fix": {
+          "es": "arreglar",
+          "ipa": "/fɪks/"
+        },
+        "small": {
+          "es": "pequeño",
+          "ipa": "/smɔːl/"
+        },
+        "one": {
+          "es": "una",
+          "ipa": "/wʌn/"
+        },
+        "big": {
+          "es": "grande",
+          "ipa": "/bɪɡ/"
+        },
+        "before": {
+          "es": "antes",
+          "ipa": "/bɪˈfɔːr/"
+        },
+        "lunch": {
+          "es": "almuerzo",
+          "ipa": "/lʌntʃ/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "design": {
+          "es": "diseñar / diseño",
+          "ipa": "/dɪˈzaɪn/"
+        },
+        "page": {
+          "es": "página",
+          "ipa": "/peɪdʒ/"
+        },
+        "had": {
+          "es": "tuvo, tenía",
+          "ipa": "/hæd/"
+        },
+        "quiet": {
+          "es": "tranquilo",
+          "ipa": "/ˈkwaɪət/"
+        },
+        "hour": {
+          "es": "hora",
+          "ipa": "/aʊər/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "hear": {
+          "es": "oír",
+          "ipa": "/hɪr/"
+        },
+        "client": {
+          "es": "cliente",
+          "ipa": "/ˈklaɪənt/"
+        },
+        "call": {
+          "es": "llamada",
+          "ipa": "/kɔːl/"
+        },
+        "noisy": {
+          "es": "ruidoso",
+          "ipa": "/ˈnɔɪzi/"
+        },
+        "later": {
+          "es": "más tarde",
+          "ipa": "/ˈleɪtər/"
+        },
+        "every": {
+          "es": "cada",
+          "ipa": "/ˈevri/"
+        },
+        "word": {
+          "es": "palabra",
+          "ipa": "/wɜːrd/"
+        },
+        "past": {
+          "es": "y cuarto, y media",
+          "ipa": "/pæst/"
+        },
+        "ability": {
+          "es": "habilidad",
+          "ipa": "/əˈbɪləti/"
+        },
+        "person": {
+          "es": "persona",
+          "ipa": "/ˈpɜːrsən/"
+        },
+        "s": {
+          "es": "ese de plural",
+          "ipa": "/es/"
+        },
+        "ed": {
+          "es": "terminación de pasado regular",
+          "ipa": "/ed/"
+        },
+        "negative": {
+          "es": "negativo",
+          "ipa": "/ˈneɡətɪv/"
+        },
+        "use": {
+          "es": "usar",
+          "ipa": "/juːz/"
+        },
+        "laptop": {
+          "es": "laptop, portátil",
+          "ipa": "/ˈlæptɑːp/"
+        },
+        "didn't": {
+          "es": "no (pasado)",
+          "ipa": "/ˈdɪdənt/"
+        },
+        "finish": {
+          "es": "terminar",
+          "ipa": "/ˈfɪnɪʃ/"
+        },
+        "test": {
+          "es": "prueba",
+          "ipa": "/test/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "asks": {
+          "es": "pregunta",
+          "ipa": "/æsks/"
+        },
+        "about": {
+          "es": "alrededor de",
+          "ipa": "/əˈbaʊt/"
+        },
+        "ask": {
+          "es": "pedir, preguntar",
+          "ipa": "/æsk/"
+        },
+        "favor": {
+          "es": "favor",
+          "ipa": "/ˈfeɪvər/"
+        },
+        "right": {
+          "es": "bien",
+          "ipa": "/raɪt/"
+        },
+        "wasn't": {
+          "es": "no era, no estaba",
+          "ipa": "/ˈwʌzənt/"
+        },
+        "explain": {
+          "es": "explicar",
+          "ipa": "/ɪkˈspleɪn/"
+        },
+        "plan": {
+          "es": "plan",
+          "ipa": "/plæn/"
+        },
+        "follow": {
+          "es": "seguir",
+          "ipa": "/ˈfɑːloʊ/"
+        },
+        "stay": {
+          "es": "quedarse",
+          "ipa": "/steɪ/"
+        },
+        "after": {
+          "es": "después",
+          "ipa": "/ˈæftər/"
+        },
+        "six": {
+          "es": "seis",
+          "ipa": "/sɪks/"
+        },
+        "so": {
+          "es": "por eso",
+          "ipa": "/soʊ/"
+        },
+        "stopped": {
+          "es": "paró",
+          "ipa": "/stɑːpt/"
+        },
+        "closes": {
+          "es": "cierra",
+          "ipa": "/ˈkloʊzɪz/"
+        },
+        "door": {
+          "es": "puerta",
+          "ipa": "/dɔːr/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Could y couldn't",
+      "en": "Could and couldn't"
+    },
+    "tracks": [
+      {
+        "id": "could-t",
+        "title": {
+          "es": "Could",
+          "en": "Could"
+        },
+        "sentences": [
+          "Could is the past of can.",
+          "Lina could read the long note.",
+          "Tom could see the bug.",
+          "He could fix the small one.",
+          "Mia could design the page.",
+          "Sam could hear the client later.",
+          "Ana could explain the plan.",
+          "The team could follow it.",
+          "Could is the same for I, she, and they.",
+          "Do not add s or ed. Not coulds, not coulded.",
+          "The verb after could is the base form.",
+          "Say could read, not could to read, and not could saw.",
+          "This lesson is about ability.",
+          "It is not a polite request.",
+          "One more time. Could is the past of can.",
+          "One more time. Lina could read the long note.",
+          "One more time. Tom could see the bug.",
+          "One more time. He could fix the small one.",
+          "One more time. Mia could design the page.",
+          "One more time. Sam could hear the client later.",
+          "One more time. Ana could explain the plan.",
+          "One more time. The team could follow it.",
+          "One more time. Could is the same for I, she, and they.",
+          "One more time. Do not add s or ed. Not coulds, not coulded.",
+          "One more time. The verb after could is the base form.",
+          "One more time. Say could read, not could to read, and not could saw.",
+          "One more time. This lesson is about ability.",
+          "One more time. It is not a polite request.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Podía.",
+              "en": "She could."
+            },
+            "sentence": "She ____ read the file.",
+            "options": [
+              {
+                "id": "could",
+                "label": "could"
+              },
+              {
+                "id": "can",
+                "label": "can"
+              },
+              {
+                "id": "coulded",
+                "label": "coulded"
+              }
+            ],
+            "answer": "could",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "I could see it."
+              },
+              {
+                "id": "bad",
+                "label": "I could saw it."
+              },
+              {
+                "id": "bad2",
+                "label": "I could to see it."
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Habilidad.",
+              "en": "Ability."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "She could finish the test."
+              },
+              {
+                "id": "bad",
+                "label": "Could you pass the salt, please?"
+              },
+              {
+                "id": "bad2",
+                "label": "Could you please wait?"
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "She"
+              },
+              {
+                "id": "w1",
+                "label": "could"
+              },
+              {
+                "id": "w2",
+                "label": "read"
+              },
+              {
+                "id": "w3",
+                "label": "the"
+              },
+              {
+                "id": "w4",
+                "label": "file"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "not-t",
+        "title": {
+          "es": "Couldn't",
+          "en": "Couldn't"
+        },
+        "sentences": [
+          "Couldn't is the negative.",
+          "Lina couldn't open the old file.",
+          "The password was wrong.",
+          "Tom couldn't fix the big bug before lunch.",
+          "Sam couldn't hear the client at first.",
+          "They couldn't use the old laptop.",
+          "They couldn't stay after six.",
+          "Say couldn't, not didn't could.",
+          "The verb stays in the base form.",
+          "I couldn't open it. She couldn't hear the call.",
+          "No, I couldn't is the short answer.",
+          "Could they hear Ana? At first, no, they couldn't.",
+          "Couldn't does not take a past verb after it.",
+          "Not couldn't opened, and not couldn't heard.",
+          "One more time. Couldn't is the negative.",
+          "One more time. Lina couldn't open the old file.",
+          "One more time. The password was wrong.",
+          "One more time. Tom couldn't fix the big bug before lunch.",
+          "One more time. Sam couldn't hear the client at first.",
+          "One more time. They couldn't use the old laptop.",
+          "One more time. They couldn't stay after six.",
+          "One more time. Say couldn't, not didn't could.",
+          "One more time. The verb stays in the base form.",
+          "One more time. I couldn't open it. She couldn't hear the call.",
+          "One more time. No, I couldn't is the short answer.",
+          "One more time. Could they hear Ana? At first, no, they couldn't.",
+          "One more time. Couldn't does not take a past verb after it.",
+          "One more time. Not couldn't opened, and not couldn't heard.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "No pude.",
+              "en": "I couldn't."
+            },
+            "sentence": "I ____ open the old file.",
+            "options": [
+              {
+                "id": "couldn't",
+                "label": "couldn't"
+              },
+              {
+                "id": "didn't could",
+                "label": "didn't could"
+              },
+              {
+                "id": "could not to",
+                "label": "could not to"
+              }
+            ],
+            "answer": "couldn't",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Negativa.",
+              "en": "A negative."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "I couldn't hear the client."
+              },
+              {
+                "id": "bad",
+                "label": "I didn't could hear the client."
+              },
+              {
+                "id": "bad2",
+                "label": "I couldn't heard the client."
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Respuesta.",
+              "en": "An answer."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "No, I couldn't."
+              },
+              {
+                "id": "bad",
+                "label": "No, I couldn't saw."
+              },
+              {
+                "id": "bad2",
+                "label": "No, I didn't could."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "I"
+              },
+              {
+                "id": "w1",
+                "label": "couldn't"
+              },
+              {
+                "id": "w2",
+                "label": "open"
+              },
+              {
+                "id": "w3",
+                "label": "it"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "time-t",
+        "title": {
+          "es": "Ayer y hoy",
+          "en": "Yesterday and today"
+        },
+        "sentences": [
+          "Time chooses can or could.",
+          "Yesterday Lina couldn't open the file.",
+          "Today she can.",
+          "The password was wrong yesterday.",
+          "The password is right today.",
+          "Yesterday Tom could fix the small bug.",
+          "Today he can start the big one.",
+          "Do not say yesterday I can.",
+          "Say yesterday I could, or yesterday I couldn't.",
+          "Could she finish the test yesterday? Yes, she could.",
+          "Can she open the file now? Yes, she can.",
+          "Same ability, two times, two forms.",
+          "Could for the past. Can for now.",
+          "Ana repeats the pair one more time in class.",
+          "One more time. Time chooses can or could.",
+          "One more time. Yesterday Lina couldn't open the file.",
+          "One more time. Today she can.",
+          "One more time. The password was wrong yesterday.",
+          "One more time. The password is right today.",
+          "One more time. Yesterday Tom could fix the small bug.",
+          "One more time. Today he can start the big one.",
+          "One more time. Do not say yesterday I can.",
+          "One more time. Say yesterday I could, or yesterday I couldn't.",
+          "One more time. Could she finish the test yesterday? Yes, she could.",
+          "One more time. Can she open the file now? Yes, she can.",
+          "One more time. Same ability, two times, two forms.",
+          "One more time. Could for the past. Can for now.",
+          "One more time. Ana repeats the pair one more time in class.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Ayer.",
+              "en": "Yesterday."
+            },
+            "sentence": "Yesterday I ____ open it. Today I can.",
+            "options": [
+              {
+                "id": "couldn't",
+                "label": "couldn't"
+              },
+              {
+                "id": "can't",
+                "label": "can't"
+              },
+              {
+                "id": "don't",
+                "label": "don't"
+              }
+            ],
+            "answer": "couldn't",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Hoy.",
+              "en": "Today."
+            },
+            "sentence": "Today I ____ open it.",
+            "options": [
+              {
+                "id": "can",
+                "label": "can"
+              },
+              {
+                "id": "could",
+                "label": "could"
+              },
+              {
+                "id": "couldn't",
+                "label": "couldn't"
+              }
+            ],
+            "answer": "can",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "Yesterday she could. Today she can."
+              },
+              {
+                "id": "bad",
+                "label": "Yesterday she can."
+              },
+              {
+                "id": "bad2",
+                "label": "She coulds yesterday."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "Could"
+              },
+              {
+                "id": "w1",
+                "label": "she"
+              },
+              {
+                "id": "w2",
+                "label": "finish"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre ayer. Usa could, couldn't y una pregunta Could...?",
+      "en": "Write 2 or 3 paragraphs about yesterday. Use could, couldn't, and one Could question."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "I could read the file. I couldn't open the old one. Could she finish the test? Yes, she could.",
+      "en": "I could read the file. I couldn't open the old one. Could she finish the test? Yes, she could."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Di una cosa que podías hacer ayer y una que no podías, con could y couldn't.",
+      "en": "Say one thing you could do yesterday and one thing you couldn't, with could and couldn't."
+    },
+    "prompts": [
+      {
+        "say": "Say something you could do.",
+        "tip": {
+          "es": "I could read the file.",
+          "en": "I could read the file."
+        },
+        "keywords": [
+          "could"
+        ]
+      },
+      {
+        "say": "Say something you couldn't do.",
+        "tip": {
+          "es": "I couldn't open the old file.",
+          "en": "I couldn't open the old file."
+        },
+        "keywords": [
+          "couldn't"
+        ]
+      },
+      {
+        "say": "Ask Could she...?",
+        "tip": {
+          "es": "Could she finish the test?",
+          "en": "Could she finish the test?"
+        },
+        "keywords": [
+          "could"
+        ]
+      },
+      {
+        "say": "Answer Yes, she could or No, she couldn't.",
+        "tip": {
+          "es": "Yes, she could.",
+          "en": "Yes, she could."
+        },
+        "keywords": [
+          "could"
+        ]
+      },
+      {
+        "say": "Contrast today and yesterday.",
+        "tip": {
+          "es": "Today I can open it. Yesterday I couldn't.",
+          "en": "Today I can open it. Yesterday I couldn't."
+        },
+        "keywords": [
+          "couldn't"
+        ]
+      },
+      {
+        "say": "Use they or we.",
+        "tip": {
+          "es": "They could see the bug, but they couldn't fix it before lunch.",
+          "en": "They could see the bug."
+        },
+        "keywords": [
+          "could"
+        ]
+      }
+    ]
+  }
+}

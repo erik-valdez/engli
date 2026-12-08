@@ -1,0 +1,2010 @@
+{
+  "id": 44,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "background",
+      "title": {
+        "es": "El fondo",
+        "en": "The background"
+      },
+      "highlight": "was",
+      "lead": {
+        "es": "Una historia abre con lo que ya estaba pasando.",
+        "en": "A story opens with what was already happening."
+      },
+      "lina": {
+        "es": "It **was raining**. The office **was quiet**. People **were talking** softly.",
+        "en": "It **was raining**. The office **was quiet**. People **were talking** softly."
+      },
+      "rule": {
+        "text": {
+          "es": "El fondo usa **was/were**. **It was raining. They were working.**",
+          "en": "The background uses **was/were**. **It was raining. They were working.**"
+        },
+        "table": [
+          {
+            "left": "it was raining",
+            "right": "scene",
+            "klass": "am"
+          },
+          {
+            "left": "they were working",
+            "right": "background",
+            "klass": "am"
+          },
+          {
+            "left": "then",
+            "right": "comes later",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No empieces cada frase del fondo con did.",
+          "en": "Do not start every background sentence with did."
+        },
+        "bad": "It did raining.",
+        "ok": "It was raining."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "It ____ raining.",
+        "options": [
+          {
+            "id": "was",
+            "label": "was"
+          },
+          {
+            "id": "were",
+            "label": "were"
+          },
+          {
+            "id": "did",
+            "label": "did"
+          }
+        ],
+        "answer": "was"
+      },
+      "formula": [
+        {
+          "text": "It was"
+        },
+        {
+          "text": "raining",
+          "klass": "am"
+        },
+        {
+          "text": "were talking"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Lluvia",
+          "before": "It",
+          "verb": "was raining",
+          "klass": "am",
+          "after": ".",
+          "es": "Estaba lloviendo."
+        },
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "People",
+          "verb": "were talking",
+          "klass": "am",
+          "after": "softly.",
+          "es": "La gente hablaba en voz baja."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "was / were + ing",
+          "to": "background"
+        },
+        {
+          "from": "was + adjective",
+          "to": "scene"
+        },
+        {
+          "from": "not the main event",
+          "to": "yet"
+        }
+      ]
+    },
+    {
+      "id": "events",
+      "title": {
+        "es": "Los hechos, en orden",
+        "en": "The events, in order"
+      },
+      "highlight": "then",
+      "lead": {
+        "es": "Los hechos cortos van en pasado simple, uno después de otro.",
+        "en": "The short events go in the past simple, one after another."
+      },
+      "lina": {
+        "es": "She **arrived**. Then she **opened** the laptop. After that she **found** the bug.",
+        "en": "She **arrived**. Then she **opened** the laptop. After that she **found** the bug."
+      },
+      "rule": {
+        "text": {
+          "es": "**First, then, after that** ordenan el pasado simple.",
+          "en": "**First, then, after that** order the past simple."
+        },
+        "table": [
+          {
+            "left": "first",
+            "right": "start",
+            "klass": "am"
+          },
+          {
+            "left": "then",
+            "right": "next",
+            "klass": "am"
+          },
+          {
+            "left": "after that",
+            "right": "later",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "El hecho corto no lleva was + ing si ya terminó.",
+          "en": "The short finished event does not take was + ing."
+        },
+        "bad": "Then she was call Tom.",
+        "ok": "Then she called Tom."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "____ she called Tom.",
+        "options": [
+          {
+            "id": "Then",
+            "label": "Then"
+          },
+          {
+            "id": "While",
+            "label": "While"
+          },
+          {
+            "id": "Did",
+            "label": "Did"
+          }
+        ],
+        "answer": "Then"
+      },
+      "formula": [
+        {
+          "text": "arrived"
+        },
+        {
+          "text": "then",
+          "klass": "am"
+        },
+        {
+          "text": "found"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Then she",
+          "verb": "called",
+          "klass": "am",
+          "after": "Tom.",
+          "es": "Luego llamó a Tom."
+        },
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "After that they",
+          "verb": "went",
+          "klass": "am",
+          "after": "home.",
+          "es": "Después se fueron a casa."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "then",
+          "to": "next"
+        },
+        {
+          "from": "after that",
+          "to": "later"
+        },
+        {
+          "from": "past simple",
+          "to": "the event"
+        }
+      ]
+    },
+    {
+      "id": "when",
+      "title": {
+        "es": "When corta el fondo",
+        "en": "When cuts the background"
+      },
+      "highlight": "when",
+      "lead": {
+        "es": "When pone el hecho corto dentro de la acción larga.",
+        "en": "When puts the short event inside the long action."
+      },
+      "lina": {
+        "es": "She **was reading when** the test **failed**. He **was writing when** the client **called**.",
+        "en": "She **was reading when** the test **failed**. He **was writing when** the client **called**."
+      },
+      "rule": {
+        "text": {
+          "es": "**was/were + ing + when + pasado simple.**",
+          "en": "**was/were + ing + when + past simple.**"
+        },
+        "table": [
+          {
+            "left": "was reading",
+            "right": "long",
+            "klass": "am"
+          },
+          {
+            "left": "failed",
+            "right": "short",
+            "klass": "am"
+          },
+          {
+            "left": "when",
+            "right": "join",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "El verbo de when es el hecho que interrumpe.",
+          "en": "The verb after when is the event that interrupts."
+        },
+        "bad": "She was reading when the test was fail.",
+        "ok": "She was reading when the test failed."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "She was reading ____ the test failed.",
+        "options": [
+          {
+            "id": "when",
+            "label": "when"
+          },
+          {
+            "id": "then",
+            "label": "then"
+          },
+          {
+            "id": "did",
+            "label": "did"
+          }
+        ],
+        "answer": "when"
+      },
+      "formula": [
+        {
+          "text": "was reading"
+        },
+        {
+          "text": "when",
+          "klass": "am"
+        },
+        {
+          "text": "failed"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Lina was reading",
+          "verb": "when",
+          "klass": "am",
+          "after": "the test failed.",
+          "es": "Lina leía cuando falló la prueba."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "Tom was fixing the button",
+          "verb": "when",
+          "klass": "am",
+          "after": "Ana arrived.",
+          "es": "Tom arreglaba el botón cuando Ana llegó."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "long",
+          "to": "was reading"
+        },
+        {
+          "from": "short",
+          "to": "failed"
+        },
+        {
+          "from": "when",
+          "to": "joins them"
+        }
+      ]
+    },
+    {
+      "id": "shape",
+      "title": {
+        "es": "La forma de la historia",
+        "en": "The shape of the story"
+      },
+      "highlight": "suddenly",
+      "lead": {
+        "es": "Fondo, interrupción, siguiente paso, final.",
+        "en": "Background, interruption, next step, ending."
+      },
+      "lina": {
+        "es": "It was quiet. **Suddenly** the test failed. She called Tom. **After that** they went home.",
+        "en": "It was quiet. **Suddenly** the test failed. She called Tom. **After that** they went home."
+      },
+      "rule": {
+        "text": {
+          "es": "Una historia corta: **fondo, suddenly o when, then, after that**.",
+          "en": "A short story: **background, suddenly or when, then, after that**."
+        },
+        "table": [
+          {
+            "left": "background",
+            "right": "was / were",
+            "klass": "am"
+          },
+          {
+            "left": "event",
+            "right": "past simple",
+            "klass": "am"
+          },
+          {
+            "left": "ending",
+            "right": "after that",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No mezcles el presente en medio del viernes.",
+          "en": "Do not mix the present into the middle of Friday."
+        },
+        "bad": "Suddenly the test fails yesterday.",
+        "ok": "Suddenly the test failed."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "¿Cuál es una historia?",
+          "en": "Which one is a story?"
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "It was raining when she arrived. Then she called Tom."
+          },
+          {
+            "id": "bad",
+            "label": "It is raining when she arrives yesterday."
+          },
+          {
+            "id": "bad2",
+            "label": "It was rain and she call."
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "background"
+        },
+        {
+          "text": "suddenly",
+          "klass": "am"
+        },
+        {
+          "text": "after that"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Prueba",
+          "before": "Suddenly the test",
+          "verb": "failed",
+          "klass": "am",
+          "after": ".",
+          "es": "De pronto la prueba falló."
+        },
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "They",
+          "verb": "closed",
+          "klass": "am",
+          "after": "the laptops.",
+          "es": "Cerraron las laptops."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "suddenly",
+          "to": "surprise"
+        },
+        {
+          "from": "then",
+          "to": "next"
+        },
+        {
+          "from": "after that",
+          "to": "ending"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Estaba lloviendo.",
+        "en": "It was raining."
+      },
+      "sentence": "It ____ raining.",
+      "options": [
+        {
+          "id": "was",
+          "label": "was"
+        },
+        {
+          "id": "were",
+          "label": "were"
+        },
+        {
+          "id": "did",
+          "label": "did"
+        }
+      ],
+      "answer": "was"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Estaban hablando.",
+        "en": "They were talking."
+      },
+      "sentence": "People ____ talking softly.",
+      "options": [
+        {
+          "id": "were",
+          "label": "were"
+        },
+        {
+          "id": "was",
+          "label": "was"
+        },
+        {
+          "id": "did",
+          "label": "did"
+        }
+      ],
+      "answer": "were"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "Luego llamó.",
+        "en": "Then she called."
+      },
+      "sentence": "____ she called Tom.",
+      "options": [
+        {
+          "id": "Then",
+          "label": "Then"
+        },
+        {
+          "id": "While",
+          "label": "While"
+        },
+        {
+          "id": "Did",
+          "label": "Did"
+        }
+      ],
+      "answer": "Then"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "Cuando falló.",
+        "en": "When it failed."
+      },
+      "sentence": "She was reading ____ the test failed.",
+      "options": [
+        {
+          "id": "when",
+          "label": "when"
+        },
+        {
+          "id": "then",
+          "label": "then"
+        },
+        {
+          "id": "did",
+          "label": "did"
+        }
+      ],
+      "answer": "when"
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": {
+        "es": "Hecho terminado.",
+        "en": "A finished event."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Then she called Tom."
+        },
+        {
+          "id": "bad",
+          "label": "Then she was call Tom."
+        },
+        {
+          "id": "bad2",
+          "label": "Then she calling Tom."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "Después.",
+        "en": "After that."
+      },
+      "sentence": "____ that they went home.",
+      "options": [
+        {
+          "id": "After",
+          "label": "After"
+        },
+        {
+          "id": "While",
+          "label": "While"
+        },
+        {
+          "id": "Did",
+          "label": "Did"
+        }
+      ],
+      "answer": "After"
+    },
+    {
+      "id": "e7",
+      "type": "fill",
+      "prompt": {
+        "es": "Se fueron.",
+        "en": "They went."
+      },
+      "sentence": "They ____ home at six.",
+      "options": [
+        {
+          "id": "went",
+          "label": "went"
+        },
+        {
+          "id": "goed",
+          "label": "goed"
+        },
+        {
+          "id": "go",
+          "label": "go"
+        }
+      ],
+      "answer": "went"
+    },
+    {
+      "id": "e8",
+      "type": "fill",
+      "prompt": {
+        "es": "Cerraron.",
+        "en": "They closed."
+      },
+      "sentence": "They ____ the laptops.",
+      "options": [
+        {
+          "id": "closed",
+          "label": "closed"
+        },
+        {
+          "id": "close",
+          "label": "close"
+        },
+        {
+          "id": "closing",
+          "label": "closing"
+        }
+      ],
+      "answer": "closed"
+    },
+    {
+      "id": "e9",
+      "type": "fill",
+      "prompt": {
+        "es": "De pronto.",
+        "en": "Suddenly."
+      },
+      "sentence": "____ the test failed.",
+      "options": [
+        {
+          "id": "Suddenly",
+          "label": "Suddenly"
+        },
+        {
+          "id": "While",
+          "label": "While"
+        },
+        {
+          "id": "Are",
+          "label": "Are"
+        }
+      ],
+      "answer": "Suddenly"
+    },
+    {
+      "id": "e10",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "It"
+        },
+        {
+          "id": "w1",
+          "label": "was"
+        },
+        {
+          "id": "w2",
+          "label": "raining"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Then"
+        },
+        {
+          "id": "w1",
+          "label": "she"
+        },
+        {
+          "id": "w2",
+          "label": "called"
+        },
+        {
+          "id": "w3",
+          "label": "Tom"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "She"
+        },
+        {
+          "id": "w1",
+          "label": "was"
+        },
+        {
+          "id": "w2",
+          "label": "reading"
+        },
+        {
+          "id": "w3",
+          "label": "when"
+        },
+        {
+          "id": "w4",
+          "label": "the"
+        },
+        {
+          "id": "w5",
+          "label": "test"
+        },
+        {
+          "id": "w6",
+          "label": "failed"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "choice",
+      "prompt": {
+        "es": "Tres hechos.",
+        "en": "Three events."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "She arrived, opened the laptop, and found the bug."
+        },
+        {
+          "id": "bad",
+          "label": "She was arrive and was open."
+        },
+        {
+          "id": "bad2",
+          "label": "She arrives and finds the bug yesterday."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e14",
+      "type": "fill",
+      "prompt": {
+        "es": "Escribió y llamó.",
+        "en": "He wrote and called."
+      },
+      "sentence": "He ____ a note and then he called Ana.",
+      "options": [
+        {
+          "id": "wrote",
+          "label": "wrote"
+        },
+        {
+          "id": "write",
+          "label": "write"
+        },
+        {
+          "id": "writing",
+          "label": "writing"
+        }
+      ],
+      "answer": "wrote"
+    },
+    {
+      "id": "e15",
+      "type": "fill",
+      "prompt": {
+        "es": "No esperaron.",
+        "en": "They didn't wait."
+      },
+      "sentence": "They didn't ____ long.",
+      "options": [
+        {
+          "id": "wait",
+          "label": "wait"
+        },
+        {
+          "id": "waited",
+          "label": "waited"
+        },
+        {
+          "id": "waiting",
+          "label": "waiting"
+        }
+      ],
+      "answer": "wait"
+    },
+    {
+      "id": "e16",
+      "type": "fill",
+      "prompt": {
+        "es": "El cliente vino.",
+        "en": "The client came."
+      },
+      "sentence": "The client ____ at three.",
+      "options": [
+        {
+          "id": "came",
+          "label": "came"
+        },
+        {
+          "id": "comed",
+          "label": "comed"
+        },
+        {
+          "id": "come",
+          "label": "come"
+        }
+      ],
+      "answer": "came"
+    },
+    {
+      "id": "e17",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "After"
+        },
+        {
+          "id": "w1",
+          "label": "that"
+        },
+        {
+          "id": "w2",
+          "label": "they"
+        },
+        {
+          "id": "w3",
+          "label": "went"
+        },
+        {
+          "id": "w4",
+          "label": "home"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "id": "e18",
+      "type": "fill",
+      "prompt": {
+        "es": "Mientras llovía.",
+        "en": "While it was raining."
+      },
+      "sentence": "While it was raining, they ____ inside.",
+      "options": [
+        {
+          "id": "worked",
+          "label": "worked"
+        },
+        {
+          "id": "work",
+          "label": "work"
+        },
+        {
+          "id": "working",
+          "label": "working"
+        }
+      ],
+      "answer": "worked"
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: was reading.",
+        "en": "Review: was reading."
+      },
+      "sentence": "At noon she ____ the report.",
+      "options": [
+        {
+          "id": "was reading",
+          "label": "was reading"
+        },
+        {
+          "id": "readed",
+          "label": "readed"
+        },
+        {
+          "id": "is reading",
+          "label": "is reading"
+        }
+      ],
+      "answer": "was reading",
+      "review": 43
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "Fondo y hecho.",
+        "en": "Background and event."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "It was raining when she arrived."
+        },
+        {
+          "id": "bad",
+          "label": "It was rain when she arrived."
+        },
+        {
+          "id": "bad2",
+          "label": "It rained when she was arrive."
+        }
+      ],
+      "answer": "ok"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "El viernes por la tarde",
+        "en": "Friday afternoon"
+      },
+      "paragraphs": [
+        {
+          "text": "Friday afternoon was a short story, and it started before the problem.",
+          "heading": {
+            "es": "El fondo",
+            "en": "The background"
+          },
+          "image": "amigos",
+          "alt": "El equipo"
+        },
+        {
+          "text": "It was raining. The office was quiet, and the lights were warm."
+        },
+        {
+          "text": "Lina was reading a ticket. Tom was fixing a small button."
+        },
+        {
+          "text": "Mia was designing a page. Sam was making coffee."
+        },
+        {
+          "text": "Ana was talking to a client in a calm voice."
+        },
+        {
+          "text": "People were working, but nobody was hurrying."
+        },
+        {
+          "text": "That was the background. The actions were open."
+        },
+        {
+          "text": "Then the test failed. The red line was sudden."
+        },
+        {
+          "text": "Lina was reading when it failed. She stopped."
+        },
+        {
+          "text": "She called Tom. While she was calling, the client asked about the button."
+        },
+        {
+          "text": "Tom found the bug in one line. He changed that line.",
+          "heading": {
+            "es": "Los hechos",
+            "en": "The events"
+          }
+        },
+        {
+          "text": "Mia was waiting. Sam was watching the screen."
+        },
+        {
+          "text": "The test ran again. This time it passed."
+        },
+        {
+          "text": "Ana told the client, and the client smiled."
+        },
+        {
+          "text": "After that the team closed the laptops."
+        },
+        {
+          "text": "They didn't wait for a long meeting. The story was already clear."
+        },
+        {
+          "text": "First the quiet office, then the red test, then the fix, then home."
+        },
+        {
+          "text": "Suddenly, when, then, and after that keep a story in order."
+        },
+        {
+          "text": "The background uses was and were. The events use the past simple."
+        },
+        {
+          "text": "At six they went home, and the Friday story closed."
+        }
+      ],
+      "glossary": {
+        "friday": {
+          "es": "viernes",
+          "ipa": "/ˈfraɪdeɪ/"
+        },
+        "afternoon": {
+          "es": "tarde",
+          "ipa": "/ˌæftərˈnuːn/"
+        },
+        "was": {
+          "es": "era, estaba",
+          "ipa": "/wʌz/"
+        },
+        "short": {
+          "es": "corta",
+          "ipa": "/ʃɔːrt/"
+        },
+        "story": {
+          "es": "historia",
+          "ipa": "/ˈstɔːri/"
+        },
+        "started": {
+          "es": "empezó",
+          "ipa": "/ˈstɑːrtɪd/"
+        },
+        "before": {
+          "es": "antes",
+          "ipa": "/bɪˈfɔːr/"
+        },
+        "problem": {
+          "es": "problema",
+          "ipa": "/ˈprɑːbləm/"
+        },
+        "raining": {
+          "es": "lloviendo",
+          "ipa": "/ˈreɪnɪŋ/"
+        },
+        "office": {
+          "es": "oficina",
+          "ipa": "/ˈɒfɪs/"
+        },
+        "quiet": {
+          "es": "tranquilo",
+          "ipa": "/ˈkwaɪət/"
+        },
+        "light": {
+          "es": "ligero",
+          "ipa": "/laɪt/"
+        },
+        "were": {
+          "es": "eran, estaban",
+          "ipa": "/wɜːr/"
+        },
+        "warm": {
+          "es": "cálido",
+          "ipa": "/wɔːrm/"
+        },
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "reading": {
+          "es": "leer",
+          "ipa": "/ˈriːdɪŋ/"
+        },
+        "ticket": {
+          "es": "ticket",
+          "ipa": "/ˈtɪkɪt/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "fixing": {
+          "es": "arreglar",
+          "ipa": "/ˈfɪksɪŋ/"
+        },
+        "small": {
+          "es": "pequeño",
+          "ipa": "/smɔːl/"
+        },
+        "button": {
+          "es": "botón",
+          "ipa": "/ˈbʌtən/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "designing": {
+          "es": "diseñar",
+          "ipa": "/dɪˈzaɪnɪŋ/"
+        },
+        "page": {
+          "es": "página",
+          "ipa": "/peɪdʒ/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "making": {
+          "es": "hacer",
+          "ipa": "/ˈmeɪkɪŋ/"
+        },
+        "coffee": {
+          "es": "café",
+          "ipa": "/ˈkɒfi/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "talking": {
+          "es": "hablando",
+          "ipa": "/ˈtɔːkɪŋ/"
+        },
+        "client": {
+          "es": "cliente",
+          "ipa": "/ˈklaɪənt/"
+        },
+        "calm": {
+          "es": "tranquilo",
+          "ipa": "/kɑːm/"
+        },
+        "voice": {
+          "es": "voz",
+          "ipa": "/vɔɪs/"
+        },
+        "people": {
+          "es": "gente",
+          "ipa": "/ˈpiːpəl/"
+        },
+        "working": {
+          "es": "trabajar",
+          "ipa": "/ˈwɜːrkɪŋ/"
+        },
+        "nobody": {
+          "es": "nadie",
+          "ipa": "/ˈnoʊbɑːdi/"
+        },
+        "hurrying": {
+          "es": "apurándose",
+          "ipa": "/ˈhɜːriɪŋ/"
+        },
+        "background": {
+          "es": "fondo, situación",
+          "ipa": "/ˈbækɡraʊnd/"
+        },
+        "actions": {
+          "es": "acciones",
+          "ipa": "/ˈækʃənz/"
+        },
+        "open": {
+          "es": "abrir / abierto",
+          "ipa": "/ˈoʊpən/"
+        },
+        "then": {
+          "es": "entonces",
+          "ipa": "/ðen/"
+        },
+        "test": {
+          "es": "prueba",
+          "ipa": "/test/"
+        },
+        "failed": {
+          "es": "falló",
+          "ipa": "/feɪld/"
+        },
+        "red": {
+          "es": "rojo",
+          "ipa": "/red/"
+        },
+        "line": {
+          "es": "línea",
+          "ipa": "/laɪn/"
+        },
+        "sudden": {
+          "es": "repentino",
+          "ipa": "/ˈsʌdən/"
+        },
+        "when": {
+          "es": "cuando",
+          "ipa": "/wen/"
+        },
+        "stopped": {
+          "es": "paró",
+          "ipa": "/stɑːpt/"
+        },
+        "called": {
+          "es": "llamó",
+          "ipa": "/kɔːld/"
+        },
+        "while": {
+          "es": "mientras",
+          "ipa": "/waɪl/"
+        },
+        "calling": {
+          "es": "llamando",
+          "ipa": "/ˈkɔːlɪŋ/"
+        },
+        "asked": {
+          "es": "preguntó, pidió",
+          "ipa": "/æskt/"
+        },
+        "about": {
+          "es": "alrededor de",
+          "ipa": "/əˈbaʊt/"
+        },
+        "found": {
+          "es": "encontró",
+          "ipa": "/faʊnd/"
+        },
+        "bug": {
+          "es": "fallo",
+          "ipa": "/bʌɡ/"
+        },
+        "one": {
+          "es": "una",
+          "ipa": "/wʌn/"
+        },
+        "changed": {
+          "es": "cambió",
+          "ipa": "/tʃeɪndʒd/"
+        },
+        "waiting": {
+          "es": "esperar",
+          "ipa": "/ˈweɪtɪŋ/"
+        },
+        "watching": {
+          "es": "mirando",
+          "ipa": "/ˈwɑːtʃɪŋ/"
+        },
+        "screen": {
+          "es": "pantalla",
+          "ipa": "/skriːn/"
+        },
+        "ran": {
+          "es": "corrió, se ejecutó",
+          "ipa": "/ræn/"
+        },
+        "again": {
+          "es": "otra vez",
+          "ipa": "/əˈɡen/"
+        },
+        "time": {
+          "es": "vez",
+          "ipa": "/taɪm/"
+        },
+        "passed": {
+          "es": "pasó (la prueba)",
+          "ipa": "/pæst/"
+        },
+        "told": {
+          "es": "dijo, contó",
+          "ipa": "/toʊld/"
+        },
+        "smiled": {
+          "es": "sonrió",
+          "ipa": "/smaɪld/"
+        },
+        "after": {
+          "es": "después",
+          "ipa": "/ˈæftər/"
+        },
+        "team": {
+          "es": "equipo",
+          "ipa": "/tiːm/"
+        },
+        "closed": {
+          "es": "cerró, cerrado",
+          "ipa": "/kloʊzd/"
+        },
+        "laptops": {
+          "es": "laptops",
+          "ipa": "/ˈlæptɑːps/"
+        },
+        "didn't": {
+          "es": "no (pasado)",
+          "ipa": "/ˈdɪdənt/"
+        },
+        "wait": {
+          "es": "esperar",
+          "ipa": "/weɪt/"
+        },
+        "long": {
+          "es": "largo",
+          "ipa": "/lɔːŋ/"
+        },
+        "meeting": {
+          "es": "reunión",
+          "ipa": "/ˈmiːtɪŋ/"
+        },
+        "already": {
+          "es": "ya",
+          "ipa": "/ɔːlˈredi/"
+        },
+        "clear": {
+          "es": "claro, clara",
+          "ipa": "/klɪr/"
+        },
+        "fix": {
+          "es": "arreglar",
+          "ipa": "/fɪks/"
+        },
+        "home": {
+          "es": "casa",
+          "ipa": "/hoʊm/"
+        },
+        "suddenly": {
+          "es": "de pronto",
+          "ipa": "/ˈsʌdənli/"
+        },
+        "keep": {
+          "es": "mantener",
+          "ipa": "/kiːp/"
+        },
+        "order": {
+          "es": "orden",
+          "ipa": "/ˈɔːrdər/"
+        },
+        "uses": {
+          "es": "usa",
+          "ipa": "/ˈjuːzɪz/"
+        },
+        "events": {
+          "es": "hechos",
+          "ipa": "/ɪˈvents/"
+        },
+        "use": {
+          "es": "usar",
+          "ipa": "/juːz/"
+        },
+        "past": {
+          "es": "y cuarto, y media",
+          "ipa": "/pæst/"
+        },
+        "simple": {
+          "es": "simple",
+          "ipa": "/ˈsɪmpəl/"
+        },
+        "six": {
+          "es": "seis",
+          "ipa": "/sɪks/"
+        },
+        "went": {
+          "es": "fue (pasado de go)",
+          "ipa": "/went/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Una historia corta",
+      "en": "A short story"
+    },
+    "tracks": [
+      {
+        "id": "back-t",
+        "title": {
+          "es": "El fondo",
+          "en": "The background"
+        },
+        "sentences": [
+          "A story starts with the background.",
+          "Friday afternoon it was raining.",
+          "The office was quiet.",
+          "The lights were warm.",
+          "Lina was reading a ticket.",
+          "Tom was fixing a small button.",
+          "Mia was designing a page.",
+          "Sam was making coffee.",
+          "Ana was talking to a client.",
+          "People were working, and nobody was hurrying.",
+          "Was and were plus ing show the open actions.",
+          "Do not say it did raining.",
+          "Say it was raining.",
+          "The problem has not started yet.",
+          "One more time. A story starts with the background.",
+          "One more time. Friday afternoon it was raining.",
+          "One more time. The office was quiet.",
+          "One more time. The lights were warm.",
+          "One more time. Lina was reading a ticket.",
+          "One more time. Tom was fixing a small button.",
+          "One more time. Mia was designing a page.",
+          "One more time. Sam was making coffee.",
+          "One more time. Ana was talking to a client.",
+          "One more time. People were working, and nobody was hurrying.",
+          "One more time. Was and were plus ing show the open actions.",
+          "One more time. Do not say it did raining.",
+          "One more time. Say it was raining.",
+          "One more time. The problem has not started yet.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Llovía.",
+              "en": "It was raining."
+            },
+            "sentence": "It ____ raining.",
+            "options": [
+              {
+                "id": "was",
+                "label": "was"
+              },
+              {
+                "id": "were",
+                "label": "were"
+              },
+              {
+                "id": "did",
+                "label": "did"
+              }
+            ],
+            "answer": "was",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Hablaban.",
+              "en": "They were talking."
+            },
+            "sentence": "People ____ working.",
+            "options": [
+              {
+                "id": "were",
+                "label": "were"
+              },
+              {
+                "id": "was",
+                "label": "was"
+              },
+              {
+                "id": "did",
+                "label": "did"
+              }
+            ],
+            "answer": "were",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Fondo.",
+              "en": "Background."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "It was raining."
+              },
+              {
+                "id": "bad",
+                "label": "It did raining."
+              },
+              {
+                "id": "bad2",
+                "label": "It was rain."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "It"
+              },
+              {
+                "id": "w1",
+                "label": "was"
+              },
+              {
+                "id": "w2",
+                "label": "raining"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "event-t",
+        "title": {
+          "es": "Los hechos",
+          "en": "The events"
+        },
+        "sentences": [
+          "Then the short events begin.",
+          "The test failed.",
+          "Lina was reading when it failed.",
+          "She stopped and called Tom.",
+          "While she was calling, the client asked about the button.",
+          "Tom found the bug in one line.",
+          "He changed that line.",
+          "The test ran again and passed.",
+          "Ana told the client.",
+          "These verbs are past simple because the events finished.",
+          "Then she called Tom, not then she was call Tom.",
+          "First, then, and after that show the order.",
+          "She arrived, opened the laptop, and found the bug.",
+          "One event, then the next.",
+          "One more time. Then the short events begin.",
+          "One more time. The test failed.",
+          "One more time. Lina was reading when it failed.",
+          "One more time. She stopped and called Tom.",
+          "One more time. While she was calling, the client asked about the button.",
+          "One more time. Tom found the bug in one line.",
+          "One more time. He changed that line.",
+          "One more time. The test ran again and passed.",
+          "One more time. Ana told the client.",
+          "One more time. These verbs are past simple because the events finished.",
+          "One more time. Then she called Tom, not then she was call Tom.",
+          "One more time. First, then, and after that show the order.",
+          "One more time. She arrived, opened the laptop, and found the bug.",
+          "One more time. One event, then the next.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Luego.",
+              "en": "Then."
+            },
+            "sentence": "____ she called Tom.",
+            "options": [
+              {
+                "id": "Then",
+                "label": "Then"
+              },
+              {
+                "id": "While",
+                "label": "While"
+              },
+              {
+                "id": "Did",
+                "label": "Did"
+              }
+            ],
+            "answer": "Then",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Cuando.",
+              "en": "When."
+            },
+            "sentence": "She was reading ____ the test failed.",
+            "options": [
+              {
+                "id": "when",
+                "label": "when"
+              },
+              {
+                "id": "then",
+                "label": "then"
+              },
+              {
+                "id": "did",
+                "label": "did"
+              }
+            ],
+            "answer": "when",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Hecho.",
+              "en": "An event."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "Then she called Tom."
+              },
+              {
+                "id": "bad",
+                "label": "Then she was call Tom."
+              },
+              {
+                "id": "bad2",
+                "label": "Then she calling Tom."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "Then"
+              },
+              {
+                "id": "w1",
+                "label": "she"
+              },
+              {
+                "id": "w2",
+                "label": "called"
+              },
+              {
+                "id": "w3",
+                "label": "Tom"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "end-t",
+        "title": {
+          "es": "El final",
+          "en": "The ending"
+        },
+        "sentences": [
+          "The ending closes the story.",
+          "The test passed.",
+          "The client smiled.",
+          "After that the team closed the laptops.",
+          "They didn't wait for a long meeting.",
+          "The story was already clear.",
+          "At six they went home.",
+          "Suddenly, when, then, and after that keep the order.",
+          "Background first. Events next. Home last.",
+          "It was raining when she arrived is background plus event.",
+          "They went home is the last event.",
+          "Do not return to the present in the middle.",
+          "Friday stays in the past until the last line.",
+          "The story closed with the laptops.",
+          "One more time. The ending closes the story.",
+          "One more time. The test passed.",
+          "One more time. The client smiled.",
+          "One more time. After that the team closed the laptops.",
+          "One more time. They didn't wait for a long meeting.",
+          "One more time. The story was already clear.",
+          "One more time. At six they went home.",
+          "One more time. Suddenly, when, then, and after that keep the order.",
+          "One more time. Background first. Events next. Home last.",
+          "One more time. It was raining when she arrived is background plus event.",
+          "One more time. They went home is the last event.",
+          "One more time. Do not return to the present in the middle.",
+          "One more time. Friday stays in the past until the last line.",
+          "One more time. The story closed with the laptops.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Después.",
+              "en": "After that."
+            },
+            "sentence": "____ that they went home.",
+            "options": [
+              {
+                "id": "After",
+                "label": "After"
+              },
+              {
+                "id": "While",
+                "label": "While"
+              },
+              {
+                "id": "Did",
+                "label": "Did"
+              }
+            ],
+            "answer": "After",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Se fueron.",
+              "en": "They went."
+            },
+            "sentence": "They ____ home at six.",
+            "options": [
+              {
+                "id": "went",
+                "label": "went"
+              },
+              {
+                "id": "goed",
+                "label": "goed"
+              },
+              {
+                "id": "go",
+                "label": "go"
+              }
+            ],
+            "answer": "went",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Historia.",
+              "en": "A story."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "It was raining when she arrived. Then she called Tom."
+              },
+              {
+                "id": "bad",
+                "label": "It is raining when she arrives yesterday."
+              },
+              {
+                "id": "bad2",
+                "label": "It was rain and she call."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "After"
+              },
+              {
+                "id": "w1",
+                "label": "that"
+              },
+              {
+                "id": "w2",
+                "label": "they"
+              },
+              {
+                "id": "w3",
+                "label": "went"
+              },
+              {
+                "id": "w4",
+                "label": "home"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos con una historia corta. Empieza con una acción en pasado continuo y sigue con then, when o after that.",
+      "en": "Write 2 or 3 paragraphs as a short story. Start with a past continuous action and continue with then, when, or after that."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "It was raining. Lina was reading. Then the test failed. She called Tom. After that they went home.",
+      "en": "It was raining. Lina was reading. Then the test failed. She called Tom. After that they went home."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Cuenta una historia corta de ayer: primero el fondo con was o were, luego dos hechos en pasado.",
+      "en": "Tell a short story from yesterday: first the background with was or were, then two events in the past simple."
+    },
+    "prompts": [
+      {
+        "say": "Set the background with was or were.",
+        "tip": {
+          "es": "It was raining, and the office was quiet.",
+          "en": "It was raining, and the office was quiet."
+        },
+        "keywords": [
+          "was"
+        ]
+      },
+      {
+        "say": "Say what people were doing.",
+        "tip": {
+          "es": "Lina was reading, and Tom was fixing a button.",
+          "en": "Lina was reading."
+        },
+        "keywords": [
+          "was"
+        ]
+      },
+      {
+        "say": "Add a short event with when.",
+        "tip": {
+          "es": "She was reading when the test failed.",
+          "en": "She was reading when the test failed."
+        },
+        "keywords": [
+          "when"
+        ]
+      },
+      {
+        "say": "Use then for the next event.",
+        "tip": {
+          "es": "Then she called Tom.",
+          "en": "Then she called Tom."
+        },
+        "keywords": [
+          "then"
+        ]
+      },
+      {
+        "say": "Use after that.",
+        "tip": {
+          "es": "After that they closed the laptops.",
+          "en": "After that they closed the laptops."
+        },
+        "keywords": [
+          "after"
+        ]
+      },
+      {
+        "say": "End the story.",
+        "tip": {
+          "es": "They went home at six.",
+          "en": "They went home at six."
+        },
+        "keywords": [
+          "went"
+        ]
+      }
+    ]
+  }
+}

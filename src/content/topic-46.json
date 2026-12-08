@@ -1,0 +1,1936 @@
+{
+  "id": 46,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "time",
+      "title": {
+        "es": "Cita con hora",
+        "en": "An appointment with a time"
+      },
+      "highlight": "tomorrow",
+      "lead": {
+        "es": "El presente continuo también nombra un plan fijo, casi siempre con una hora.",
+        "en": "The present continuous also names a fixed plan, almost always with a time."
+      },
+      "lina": {
+        "es": "I **am meeting** Ana **tomorrow at three**. She **is presenting** the design **on Friday**.",
+        "en": "I **am meeting** Ana **tomorrow at three**. She **is presenting** the design **on Friday**."
+      },
+      "rule": {
+        "text": {
+          "es": "Plan en la agenda → **continuo + hora**. **I'm meeting Ana at three.**",
+          "en": "A calendar plan → **continuous + time**. **I'm meeting Ana at three.**"
+        },
+        "table": [
+          {
+            "left": "tomorrow",
+            "right": "future",
+            "klass": "am"
+          },
+          {
+            "left": "at three",
+            "right": "time",
+            "klass": "am"
+          },
+          {
+            "left": "on Friday",
+            "right": "day",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Sin la hora, la frase puede sonar a ahora mismo.",
+          "en": "Without the time, the sentence can sound like right now."
+        },
+        "bad": "I meet Ana tomorrow at three, for this fixed plan.",
+        "ok": "I'm meeting Ana tomorrow at three."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "I ____ Ana tomorrow at three.",
+        "options": [
+          {
+            "id": "am meeting",
+            "label": "am meeting"
+          },
+          {
+            "id": "meet",
+            "label": "meet"
+          },
+          {
+            "id": "meeting",
+            "label": "meeting"
+          }
+        ],
+        "answer": "am meeting"
+      },
+      "formula": [
+        {
+          "text": "am meeting"
+        },
+        {
+          "text": "tomorrow",
+          "klass": "am"
+        },
+        {
+          "text": "at three"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Lina is",
+          "verb": "meeting",
+          "klass": "am",
+          "after": "Ana at three.",
+          "es": "Lina se reúne con Ana a las tres."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "Tom is",
+          "verb": "flying",
+          "klass": "am",
+          "after": "on Friday.",
+          "es": "Tom vuela el viernes."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "tomorrow at three",
+          "to": "fixed"
+        },
+        {
+          "from": "on Friday",
+          "to": "fixed"
+        },
+        {
+          "from": "am/is/are + ing",
+          "to": "the form"
+        }
+      ]
+    },
+    {
+      "id": "habit",
+      "title": {
+        "es": "Hábito o cita",
+        "en": "Habit or appointment"
+      },
+      "highlight": "every",
+      "lead": {
+        "es": "Every day es hábito, presente simple. Tomorrow es cita, continuo.",
+        "en": "Every day is a habit, present simple. Tomorrow is an appointment, continuous."
+      },
+      "lina": {
+        "es": "I **meet** clients **every Monday**. I **am meeting** Ana **tomorrow**. Las dos frases son de Lina, y no dicen lo mismo.",
+        "en": "I **meet** clients **every Monday**. I **am meeting** Ana **tomorrow**. Both sentences are about Lina, and they do not say the same thing."
+      },
+      "rule": {
+        "text": {
+          "es": "**Every Monday → simple. Tomorrow → continuous.**",
+          "en": "**Every Monday → simple. Tomorrow → continuous.**"
+        },
+        "table": [
+          {
+            "left": "every Monday",
+            "right": "meet",
+            "klass": "am"
+          },
+          {
+            "left": "tomorrow",
+            "right": "am meeting",
+            "klass": "am"
+          },
+          {
+            "left": "tonight",
+            "right": "am doing",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "La hora futura pide el continuo en esta lección.",
+          "en": "A future time asks for the continuous in this lesson."
+        },
+        "bad": "I am meeting clients every Monday.",
+        "ok": "I meet clients every Monday, and I'm meeting Ana tomorrow."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "She ____ early tomorrow.",
+        "options": [
+          {
+            "id": "is leaving",
+            "label": "is leaving"
+          },
+          {
+            "id": "leaves",
+            "label": "leaves"
+          },
+          {
+            "id": "leave",
+            "label": "leave"
+          }
+        ],
+        "answer": "is leaving"
+      },
+      "formula": [
+        {
+          "text": "every Monday"
+        },
+        {
+          "text": "meet",
+          "klass": "am"
+        },
+        {
+          "text": "tomorrow"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "She",
+          "verb": "works",
+          "klass": "am",
+          "after": "every day.",
+          "es": "Ella trabaja todos los días."
+        },
+        {
+          "image": "laptop-cafe",
+          "alt": "Salida",
+          "before": "She is",
+          "verb": "leaving",
+          "klass": "am",
+          "after": "early tomorrow.",
+          "es": "Ella sale temprano mañana."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "every day",
+          "to": "simple"
+        },
+        {
+          "from": "tomorrow",
+          "to": "continuous"
+        },
+        {
+          "from": "on Friday",
+          "to": "continuous"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "title": {
+        "es": "What are you doing tonight?",
+        "en": "What are you doing tonight?"
+      },
+      "highlight": "What",
+      "lead": {
+        "es": "La pregunta de agenda es la pregunta del continuo, con una hora futura.",
+        "en": "A calendar question is the continuous question, with a future time."
+      },
+      "lina": {
+        "es": "**What are you doing tonight?** **Are you coming** to the review? **Is she flying** on Friday?",
+        "en": "**What are you doing tonight?** **Are you coming** to the review? **Is she flying** on Friday?"
+      },
+      "rule": {
+        "text": {
+          "es": "**What are you doing tonight? Are you coming? Is she flying on Friday?**",
+          "en": "**What are you doing tonight? Are you coming? Is she flying on Friday?**"
+        },
+        "table": [
+          {
+            "left": "What are you doing?",
+            "right": "plan",
+            "klass": "am"
+          },
+          {
+            "left": "Are you coming?",
+            "right": "yes/no",
+            "klass": "am"
+          },
+          {
+            "left": "not Do you doing",
+            "right": "wrong",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No uses do con el verbo en ing.",
+          "en": "Do not use do with the verb in ing."
+        },
+        "bad": "Do you coming tonight?",
+        "ok": "Are you coming tonight?"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "What ____ you doing tonight?",
+        "options": [
+          {
+            "id": "are",
+            "label": "are"
+          },
+          {
+            "id": "do",
+            "label": "do"
+          },
+          {
+            "id": "did",
+            "label": "did"
+          }
+        ],
+        "answer": "are"
+      },
+      "formula": [
+        {
+          "text": "What are you"
+        },
+        {
+          "text": "doing",
+          "klass": "am"
+        },
+        {
+          "text": "tonight?"
+        }
+      ],
+      "examples": [
+        {
+          "image": "amigos",
+          "alt": "Ana",
+          "before": "Are you",
+          "verb": "coming",
+          "klass": "am",
+          "after": "to the review?",
+          "es": "¿Vienes a la revisión?"
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "What is Tom",
+          "verb": "doing",
+          "klass": "am",
+          "after": "on Friday?",
+          "es": "¿Qué hace Tom el viernes?"
+        }
+      ],
+      "pairs": [
+        {
+          "from": "What are you doing?",
+          "to": "plan"
+        },
+        {
+          "from": "Are you coming?",
+          "to": "yes/no"
+        },
+        {
+          "from": "tonight / on Friday",
+          "to": "time"
+        }
+      ]
+    },
+    {
+      "id": "vs-going",
+      "title": {
+        "es": "Cita o intención",
+        "en": "Appointment or intention"
+      },
+      "highlight": "meeting",
+      "lead": {
+        "es": "El continuo es la cita. Going to es la intención, a menudo sin hora fija.",
+        "en": "The continuous is the appointment. Going to is the intention, often with no fixed hour."
+      },
+      "lina": {
+        "es": "I **am meeting** Ana **at three**. That is in the calendar. I **am going to call** her first. That is my intention.",
+        "en": "I **am meeting** Ana **at three**. That is in the calendar. I **am going to call** her first. That is my intention."
+      },
+      "rule": {
+        "text": {
+          "es": "**I'm meeting Ana at three. I'm going to call her first.**",
+          "en": "**I'm meeting Ana at three. I'm going to call her first.**"
+        },
+        "table": [
+          {
+            "left": "at three",
+            "right": "continuous",
+            "klass": "am"
+          },
+          {
+            "left": "intention",
+            "right": "going to",
+            "klass": "am"
+          },
+          {
+            "left": "tomorrow",
+            "right": "either, with the right meaning",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "La hora en la agenda empuja al continuo.",
+          "en": "A time in the calendar pushes you to the continuous."
+        },
+        "bad": "I am going to meeting at three.",
+        "ok": "I am meeting Ana at three."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "Cita en la agenda.",
+          "en": "A calendar appointment."
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "I'm meeting Ana at three."
+          },
+          {
+            "id": "bad",
+            "label": "I meet Ana tomorrow at three."
+          },
+          {
+            "id": "bad2",
+            "label": "I am going to meeting at three."
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "am meeting at three"
+        },
+        {
+          "text": "am going to call",
+          "klass": "am"
+        },
+        {
+          "text": "calendar"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "She is",
+          "verb": "seeing",
+          "klass": "am",
+          "after": "the client at four.",
+          "es": "Ve al cliente a las cuatro."
+        },
+        {
+          "image": "laptop-cafe",
+          "alt": "Notas",
+          "before": "She is",
+          "verb": "going to",
+          "klass": "am",
+          "after": "prepare tonight.",
+          "es": "Va a preparar esta noche."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "fixed time",
+          "to": "continuous"
+        },
+        {
+          "from": "intention",
+          "to": "going to"
+        },
+        {
+          "from": "both",
+          "to": "future"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Me reúno con Ana.",
+        "en": "I'm meeting Ana."
+      },
+      "sentence": "I ____ Ana tomorrow at three.",
+      "options": [
+        {
+          "id": "am meeting",
+          "label": "am meeting"
+        },
+        {
+          "id": "meet",
+          "label": "meet"
+        },
+        {
+          "id": "meeting",
+          "label": "meeting"
+        }
+      ],
+      "answer": "am meeting"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Ella presenta.",
+        "en": "She is presenting."
+      },
+      "sentence": "She ____ the design on Friday.",
+      "options": [
+        {
+          "id": "is presenting",
+          "label": "is presenting"
+        },
+        {
+          "id": "presents",
+          "label": "presents"
+        },
+        {
+          "id": "present",
+          "label": "present"
+        }
+      ],
+      "answer": "is presenting"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "Hábito.",
+        "en": "A habit."
+      },
+      "sentence": "I ____ clients every Monday.",
+      "options": [
+        {
+          "id": "meet",
+          "label": "meet"
+        },
+        {
+          "id": "am meeting",
+          "label": "am meeting"
+        },
+        {
+          "id": "meeting",
+          "label": "meeting"
+        }
+      ],
+      "answer": "meet"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "Sale temprano.",
+        "en": "She is leaving early."
+      },
+      "sentence": "She ____ early tomorrow.",
+      "options": [
+        {
+          "id": "is leaving",
+          "label": "is leaving"
+        },
+        {
+          "id": "leaves",
+          "label": "leaves"
+        },
+        {
+          "id": "leave",
+          "label": "leave"
+        }
+      ],
+      "answer": "is leaving"
+    },
+    {
+      "id": "e5",
+      "type": "fill",
+      "prompt": {
+        "es": "Esta noche.",
+        "en": "Tonight."
+      },
+      "sentence": "What ____ you doing tonight?",
+      "options": [
+        {
+          "id": "are",
+          "label": "are"
+        },
+        {
+          "id": "do",
+          "label": "do"
+        },
+        {
+          "id": "did",
+          "label": "did"
+        }
+      ],
+      "answer": "are"
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Are you coming tonight?"
+        },
+        {
+          "id": "bad",
+          "label": "Do you coming tonight?"
+        },
+        {
+          "id": "bad2",
+          "label": "Are you come tonight?"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e7",
+      "type": "fill",
+      "prompt": {
+        "es": "No trabajo el domingo.",
+        "en": "I'm not working on Sunday."
+      },
+      "sentence": "I am ____ working on Sunday.",
+      "options": [
+        {
+          "id": "not",
+          "label": "not"
+        },
+        {
+          "id": "don't",
+          "label": "don't"
+        },
+        {
+          "id": "no",
+          "label": "no"
+        }
+      ],
+      "answer": "not"
+    },
+    {
+      "id": "e8",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Vuela el viernes?",
+        "en": "Is he flying on Friday?"
+      },
+      "sentence": "____ Tom flying on Friday?",
+      "options": [
+        {
+          "id": "Is",
+          "label": "Is"
+        },
+        {
+          "id": "Does",
+          "label": "Does"
+        },
+        {
+          "id": "Did",
+          "label": "Did"
+        }
+      ],
+      "answer": "Is"
+    },
+    {
+      "id": "e9",
+      "type": "choice",
+      "prompt": {
+        "es": "Hábito y cita.",
+        "en": "Habit and appointment."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "I meet clients every Monday, and I'm meeting Ana tomorrow."
+        },
+        {
+          "id": "bad",
+          "label": "I am meeting clients every Monday, and I meet Ana tomorrow."
+        },
+        {
+          "id": "bad2",
+          "label": "I meeting clients every Monday."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e10",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "I"
+        },
+        {
+          "id": "w1",
+          "label": "am"
+        },
+        {
+          "id": "w2",
+          "label": "meeting"
+        },
+        {
+          "id": "w3",
+          "label": "Ana"
+        },
+        {
+          "id": "w4",
+          "label": "tomorrow"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "What"
+        },
+        {
+          "id": "w1",
+          "label": "are"
+        },
+        {
+          "id": "w2",
+          "label": "you"
+        },
+        {
+          "id": "w3",
+          "label": "doing"
+        },
+        {
+          "id": "w4",
+          "label": "tonight"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Are"
+        },
+        {
+          "id": "w1",
+          "label": "you"
+        },
+        {
+          "id": "w2",
+          "label": "coming"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "fill",
+      "prompt": {
+        "es": "A las cuatro.",
+        "en": "At four."
+      },
+      "sentence": "She is seeing the client ____ four.",
+      "options": [
+        {
+          "id": "at",
+          "label": "at"
+        },
+        {
+          "id": "in",
+          "label": "in"
+        },
+        {
+          "id": "on",
+          "label": "on"
+        }
+      ],
+      "answer": "at"
+    },
+    {
+      "id": "e14",
+      "type": "fill",
+      "prompt": {
+        "es": "El viernes.",
+        "en": "On Friday."
+      },
+      "sentence": "He is flying ____ Friday.",
+      "options": [
+        {
+          "id": "on",
+          "label": "on"
+        },
+        {
+          "id": "in",
+          "label": "in"
+        },
+        {
+          "id": "at",
+          "label": "at"
+        }
+      ],
+      "answer": "on"
+    },
+    {
+      "id": "e15",
+      "type": "choice",
+      "prompt": {
+        "es": "Cita.",
+        "en": "An appointment."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "I'm meeting Ana at three."
+        },
+        {
+          "id": "bad",
+          "label": "I am going to meeting at three."
+        },
+        {
+          "id": "bad2",
+          "label": "I meeting Ana at three."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e16",
+      "type": "fill",
+      "prompt": {
+        "es": "Intención.",
+        "en": "An intention."
+      },
+      "sentence": "I am going to ____ her before the meeting.",
+      "options": [
+        {
+          "id": "call",
+          "label": "call"
+        },
+        {
+          "id": "calling",
+          "label": "calling"
+        },
+        {
+          "id": "called",
+          "label": "called"
+        }
+      ],
+      "answer": "call"
+    },
+    {
+      "id": "e17",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "She"
+        },
+        {
+          "id": "w1",
+          "label": "is"
+        },
+        {
+          "id": "w2",
+          "label": "leaving"
+        },
+        {
+          "id": "w3",
+          "label": "early"
+        },
+        {
+          "id": "w4",
+          "label": "tomorrow"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "id": "e18",
+      "type": "choice",
+      "prompt": {
+        "es": "Pregunta de agenda.",
+        "en": "A calendar question."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "What are you doing tonight?"
+        },
+        {
+          "id": "bad",
+          "label": "What do you doing tonight?"
+        },
+        {
+          "id": "bad2",
+          "label": "What are you do tonight?"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: going to.",
+        "en": "Review: going to."
+      },
+      "sentence": "The build is red, so it ____ fail.",
+      "options": [
+        {
+          "id": "is going to",
+          "label": "is going to"
+        },
+        {
+          "id": "is failing",
+          "label": "is failing"
+        },
+        {
+          "id": "fails",
+          "label": "fails"
+        }
+      ],
+      "answer": "is going to",
+      "review": 45
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "Dos futuros.",
+        "en": "Two futures."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "I'm meeting Ana at three, and I'm going to call her first."
+        },
+        {
+          "id": "bad",
+          "label": "I meet Ana at three tomorrow, and I going to call."
+        },
+        {
+          "id": "bad2",
+          "label": "I'm going to meeting at three."
+        }
+      ],
+      "answer": "ok"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "La agenda de mañana",
+        "en": "Tomorrow's calendar"
+      },
+      "paragraphs": [
+        {
+          "text": "Tomorrow is already on the calendar, so the present continuous can talk about the future.",
+          "heading": {
+            "es": "Un plan con hora",
+            "en": "A plan with a time"
+          },
+          "image": "oficina",
+          "alt": "La oficina"
+        },
+        {
+          "text": "Lina is meeting Ana tomorrow at three. The hour is fixed."
+        },
+        {
+          "text": "Tom is flying on Friday. His ticket is in the folder."
+        },
+        {
+          "text": "Mia is presenting the design at four. The room is booked."
+        },
+        {
+          "text": "Sam is not working on Sunday. That day is free."
+        },
+        {
+          "text": "A time word shows that this is not right now. Tomorrow, tonight, on Friday, at three."
+        },
+        {
+          "text": "Habits stay in the simple. Lina meets clients every Monday."
+        },
+        {
+          "text": "The special day uses the continuous. She is meeting Ana tomorrow, not every Monday."
+        },
+        {
+          "text": "What are you doing tonight? Ana asks the team."
+        },
+        {
+          "text": "I am reviewing the notes tonight, Tom says."
+        },
+        {
+          "text": "Are you coming to the review? Yes, I am.",
+          "heading": {
+            "es": "Hábito o cita",
+            "en": "Habit or appointment"
+          }
+        },
+        {
+          "text": "Is Mia joining at four? Yes, she is. She is presenting."
+        },
+        {
+          "text": "Do not say do you coming. Say are you coming."
+        },
+        {
+          "text": "The negative is also be plus not. I'm not working on Sunday."
+        },
+        {
+          "text": "Going to is still here for intentions. Lina is going to call Ana before the meeting."
+        },
+        {
+          "text": "The call is an intention. The meeting at three is an appointment."
+        },
+        {
+          "text": "I'm meeting Ana at three. I'm going to call her first."
+        },
+        {
+          "text": "At is the hour. On is the day. In is not the choice for Friday or for three o'clock."
+        },
+        {
+          "text": "Every Monday she meets clients. This Friday she is leaving after the presentation."
+        },
+        {
+          "text": "If it is written in the calendar, the present continuous can carry the future."
+        }
+      ],
+      "glossary": {
+        "tomorrow": {
+          "es": "mañana",
+          "ipa": "/təˈmɑːroʊ/"
+        },
+        "already": {
+          "es": "ya",
+          "ipa": "/ɔːlˈredi/"
+        },
+        "calendar": {
+          "es": "calendario",
+          "ipa": "/ˈkælɪndər/"
+        },
+        "so": {
+          "es": "por eso",
+          "ipa": "/soʊ/"
+        },
+        "present": {
+          "es": "presente",
+          "ipa": "/ˈprezənt/"
+        },
+        "continuous": {
+          "es": "continuo",
+          "ipa": "/kənˈtɪnjuəs/"
+        },
+        "talk": {
+          "es": "hablar",
+          "ipa": "/tɔːk/"
+        },
+        "about": {
+          "es": "alrededor de",
+          "ipa": "/əˈbaʊt/"
+        },
+        "future": {
+          "es": "futuro",
+          "ipa": "/ˈfjuːtʃər/"
+        },
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "meeting": {
+          "es": "reunión",
+          "ipa": "/ˈmiːtɪŋ/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "three": {
+          "es": "tres",
+          "ipa": "/θriː/"
+        },
+        "hour": {
+          "es": "hora",
+          "ipa": "/aʊər/"
+        },
+        "fixed": {
+          "es": "fijo, fijado",
+          "ipa": "/fɪkst/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "flying": {
+          "es": "volando",
+          "ipa": "/ˈflaɪɪŋ/"
+        },
+        "friday": {
+          "es": "viernes",
+          "ipa": "/ˈfraɪdeɪ/"
+        },
+        "ticket": {
+          "es": "ticket",
+          "ipa": "/ˈtɪkɪt/"
+        },
+        "folder": {
+          "es": "carpeta",
+          "ipa": "/ˈfoʊldər/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "presenting": {
+          "es": "presentando",
+          "ipa": "/prɪˈzentɪŋ/"
+        },
+        "design": {
+          "es": "diseñar / diseño",
+          "ipa": "/dɪˈzaɪn/"
+        },
+        "four": {
+          "es": "cuatro",
+          "ipa": "/fɔːr/"
+        },
+        "room": {
+          "es": "cuarto",
+          "ipa": "/ruːm/"
+        },
+        "booked": {
+          "es": "reservado",
+          "ipa": "/bʊkt/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "working": {
+          "es": "trabajar",
+          "ipa": "/ˈwɜːrkɪŋ/"
+        },
+        "sunday": {
+          "es": "domingo",
+          "ipa": "/ˈsʌndeɪ/"
+        },
+        "free": {
+          "es": "libre",
+          "ipa": "/friː/"
+        },
+        "time": {
+          "es": "vez",
+          "ipa": "/taɪm/"
+        },
+        "word": {
+          "es": "palabra",
+          "ipa": "/wɜːrd/"
+        },
+        "shows": {
+          "es": "muestra",
+          "ipa": "/ʃoʊz/"
+        },
+        "right": {
+          "es": "bien",
+          "ipa": "/raɪt/"
+        },
+        "tonight": {
+          "es": "esta noche",
+          "ipa": "/təˈnaɪt/"
+        },
+        "habit": {
+          "es": "hábito",
+          "ipa": "/ˈhæbɪt/"
+        },
+        "stay": {
+          "es": "quedarse",
+          "ipa": "/steɪ/"
+        },
+        "simple": {
+          "es": "simple",
+          "ipa": "/ˈsɪmpəl/"
+        },
+        "meets": {
+          "es": "se encuentra",
+          "ipa": "/miːts/"
+        },
+        "client": {
+          "es": "cliente",
+          "ipa": "/ˈklaɪənt/"
+        },
+        "every": {
+          "es": "cada",
+          "ipa": "/ˈevri/"
+        },
+        "monday": {
+          "es": "lunes",
+          "ipa": "/ˈmʌndeɪ/"
+        },
+        "special": {
+          "es": "especial",
+          "ipa": "/ˈspeʃəl/"
+        },
+        "uses": {
+          "es": "usa",
+          "ipa": "/ˈjuːzɪz/"
+        },
+        "doing": {
+          "es": "haciendo",
+          "ipa": "/ˈduːɪŋ/"
+        },
+        "asks": {
+          "es": "pregunta",
+          "ipa": "/æsks/"
+        },
+        "team": {
+          "es": "equipo",
+          "ipa": "/tiːm/"
+        },
+        "reviewing": {
+          "es": "revisando",
+          "ipa": "/rɪˈvjuːɪŋ/"
+        },
+        "notes": {
+          "es": "notas",
+          "ipa": "/noʊts/"
+        },
+        "coming": {
+          "es": "viniendo",
+          "ipa": "/ˈkʌmɪŋ/"
+        },
+        "review": {
+          "es": "revisar, revisión",
+          "ipa": "/rɪˈvjuː/"
+        },
+        "joining": {
+          "es": "uniéndose",
+          "ipa": "/ˈdʒɔɪnɪŋ/"
+        },
+        "negative": {
+          "es": "negativo",
+          "ipa": "/ˈneɡətɪv/"
+        },
+        "also": {
+          "es": "también",
+          "ipa": "/ˈɔːlsoʊ/"
+        },
+        "be": {
+          "es": "ser, estar",
+          "ipa": "/biː/"
+        },
+        "plus": {
+          "es": "más",
+          "ipa": "/plʌs/"
+        },
+        "going": {
+          "es": "ir a (going to)",
+          "ipa": "/ˈɡoʊɪŋ/"
+        },
+        "still": {
+          "es": "todavía",
+          "ipa": "/stɪl/"
+        },
+        "intentions": {
+          "es": "intenciones",
+          "ipa": "/ɪnˈtenʃənz/"
+        },
+        "call": {
+          "es": "llamada",
+          "ipa": "/kɔːl/"
+        },
+        "before": {
+          "es": "antes",
+          "ipa": "/bɪˈfɔːr/"
+        },
+        "intention": {
+          "es": "intención",
+          "ipa": "/ɪnˈtenʃən/"
+        },
+        "appointment": {
+          "es": "cita",
+          "ipa": "/əˈpɔɪntmənt/"
+        },
+        "choice": {
+          "es": "elección",
+          "ipa": "/tʃɔɪs/"
+        },
+        "o'clock": {
+          "es": "en punto",
+          "ipa": "/əˈklɑːk/"
+        },
+        "leaving": {
+          "es": "saliendo",
+          "ipa": "/ˈliːvɪŋ/"
+        },
+        "after": {
+          "es": "después",
+          "ipa": "/ˈæftər/"
+        },
+        "presentation": {
+          "es": "presentación",
+          "ipa": "/ˌprezənˈteɪʃən/"
+        },
+        "if": {
+          "es": "si",
+          "ipa": "/ɪf/"
+        },
+        "written": {
+          "es": "escrito",
+          "ipa": "/ˈrɪtən/"
+        },
+        "carry": {
+          "es": "llevar",
+          "ipa": "/ˈkæri/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Presente continuo para planes",
+      "en": "Present continuous for plans"
+    },
+    "tracks": [
+      {
+        "id": "time-t",
+        "title": {
+          "es": "La hora",
+          "en": "The time"
+        },
+        "sentences": [
+          "A fixed plan uses the present continuous plus a time.",
+          "Lina is meeting Ana tomorrow at three.",
+          "Tom is flying on Friday.",
+          "Mia is presenting the design at four.",
+          "The room is booked.",
+          "Sam is not working on Sunday.",
+          "Tomorrow, tonight, on Friday, and at three make the future clear.",
+          "Without a time, the same form can mean now.",
+          "With a time, it means the calendar.",
+          "Say I'm meeting Ana tomorrow, not I meet Ana tomorrow, for this appointment.",
+          "The ticket is in the folder, so the plan is fixed.",
+          "At is the hour. On is the day.",
+          "The team reads the calendar out loud.",
+          "Every line has a person, a verb in ing, and a time.",
+          "One more time. A fixed plan uses the present continuous plus a time.",
+          "One more time. Lina is meeting Ana tomorrow at three.",
+          "One more time. Tom is flying on Friday.",
+          "One more time. Mia is presenting the design at four.",
+          "One more time. The room is booked.",
+          "One more time. Sam is not working on Sunday.",
+          "One more time. Tomorrow, tonight, on Friday, and at three make the future clear.",
+          "One more time. Without a time, the same form can mean now.",
+          "One more time. With a time, it means the calendar.",
+          "One more time. Say I'm meeting Ana tomorrow, not I meet Ana tomorrow, for this appointment.",
+          "One more time. The ticket is in the folder, so the plan is fixed.",
+          "One more time. At is the hour. On is the day.",
+          "One more time. The team reads the calendar out loud.",
+          "One more time. Every line has a person, a verb in ing, and a time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Cita.",
+              "en": "An appointment."
+            },
+            "sentence": "I ____ Ana tomorrow at three.",
+            "options": [
+              {
+                "id": "am meeting",
+                "label": "am meeting"
+              },
+              {
+                "id": "meet",
+                "label": "meet"
+              },
+              {
+                "id": "meeting",
+                "label": "meeting"
+              }
+            ],
+            "answer": "am meeting",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "El viernes.",
+              "en": "On Friday."
+            },
+            "sentence": "He is flying ____ Friday.",
+            "options": [
+              {
+                "id": "on",
+                "label": "on"
+              },
+              {
+                "id": "in",
+                "label": "in"
+              },
+              {
+                "id": "at",
+                "label": "at"
+              }
+            ],
+            "answer": "on",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Cita.",
+              "en": "An appointment."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "I'm meeting Ana at three."
+              },
+              {
+                "id": "bad",
+                "label": "I am going to meeting at three."
+              },
+              {
+                "id": "bad2",
+                "label": "I meeting Ana at three."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "I"
+              },
+              {
+                "id": "w1",
+                "label": "am"
+              },
+              {
+                "id": "w2",
+                "label": "meeting"
+              },
+              {
+                "id": "w3",
+                "label": "Ana"
+              },
+              {
+                "id": "w4",
+                "label": "tomorrow"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "habit-t",
+        "title": {
+          "es": "Hábito",
+          "en": "Habit"
+        },
+        "sentences": [
+          "Habits and appointments use different forms.",
+          "Lina meets clients every Monday.",
+          "That is a habit, so it is the present simple.",
+          "She is meeting Ana tomorrow.",
+          "That is one day, so it is the present continuous.",
+          "She works every day, and she is leaving early this Friday.",
+          "Do not say I am meeting clients every Monday for a routine.",
+          "Do not say I meet Ana tomorrow for a fixed appointment.",
+          "Every and always point to the simple.",
+          "Tomorrow and tonight point to the continuous.",
+          "Both can be true for the same person.",
+          "The signal chooses the form.",
+          "Ana writes the two sentences on the board.",
+          "Habit on the left. Appointment on the right.",
+          "One more time. Habits and appointments use different forms.",
+          "One more time. Lina meets clients every Monday.",
+          "One more time. That is a habit, so it is the present simple.",
+          "One more time. She is meeting Ana tomorrow.",
+          "One more time. That is one day, so it is the present continuous.",
+          "One more time. She works every day, and she is leaving early this Friday.",
+          "One more time. Do not say I am meeting clients every Monday for a routine.",
+          "One more time. Do not say I meet Ana tomorrow for a fixed appointment.",
+          "One more time. Every and always point to the simple.",
+          "One more time. Tomorrow and tonight point to the continuous.",
+          "One more time. Both can be true for the same person.",
+          "One more time. The signal chooses the form.",
+          "One more time. Ana writes the two sentences on the board.",
+          "One more time. Habit on the left. Appointment on the right.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Hábito.",
+              "en": "A habit."
+            },
+            "sentence": "I ____ clients every Monday.",
+            "options": [
+              {
+                "id": "meet",
+                "label": "meet"
+              },
+              {
+                "id": "am meeting",
+                "label": "am meeting"
+              },
+              {
+                "id": "meeting",
+                "label": "meeting"
+              }
+            ],
+            "answer": "meet",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Mañana.",
+              "en": "Tomorrow."
+            },
+            "sentence": "She ____ early tomorrow.",
+            "options": [
+              {
+                "id": "is leaving",
+                "label": "is leaving"
+              },
+              {
+                "id": "leaves",
+                "label": "leaves"
+              },
+              {
+                "id": "leave",
+                "label": "leave"
+              }
+            ],
+            "answer": "is leaving",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Las dos.",
+              "en": "Both."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "I meet clients every Monday, and I'm meeting Ana tomorrow."
+              },
+              {
+                "id": "bad",
+                "label": "I am meeting clients every Monday."
+              },
+              {
+                "id": "bad2",
+                "label": "I meeting Ana tomorrow."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "She"
+              },
+              {
+                "id": "w1",
+                "label": "is"
+              },
+              {
+                "id": "w2",
+                "label": "leaving"
+              },
+              {
+                "id": "w3",
+                "label": "early"
+              },
+              {
+                "id": "w4",
+                "label": "tomorrow"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "ask-t",
+        "title": {
+          "es": "Preguntas",
+          "en": "Questions"
+        },
+        "sentences": [
+          "Calendar questions use be.",
+          "What are you doing tonight?",
+          "Tom is reviewing the notes tonight.",
+          "Are you coming to the review?",
+          "Yes, I am.",
+          "Is Mia joining at four? Yes, she is.",
+          "Is Tom flying on Friday? Yes, he is.",
+          "Do not say do you coming.",
+          "Say are you coming.",
+          "I'm not working on Sunday.",
+          "Lina is going to call Ana before the meeting.",
+          "The meeting is the appointment. The call is the intention.",
+          "I'm meeting Ana at three, and I'm going to call her first.",
+          "Ask the time, then choose the form.",
+          "One more time. Calendar questions use be.",
+          "One more time. What are you doing tonight?",
+          "One more time. Tom is reviewing the notes tonight.",
+          "One more time. Are you coming to the review?",
+          "One more time. Yes, I am.",
+          "One more time. Is Mia joining at four? Yes, she is.",
+          "One more time. Is Tom flying on Friday? Yes, he is.",
+          "One more time. Do not say do you coming.",
+          "One more time. Say are you coming.",
+          "One more time. I'm not working on Sunday.",
+          "One more time. Lina is going to call Ana before the meeting.",
+          "One more time. The meeting is the appointment. The call is the intention.",
+          "One more time. I'm meeting Ana at three, and I'm going to call her first.",
+          "One more time. Ask the time, then choose the form.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Esta noche.",
+              "en": "Tonight."
+            },
+            "sentence": "What ____ you doing tonight?",
+            "options": [
+              {
+                "id": "are",
+                "label": "are"
+              },
+              {
+                "id": "do",
+                "label": "do"
+              },
+              {
+                "id": "did",
+                "label": "did"
+              }
+            ],
+            "answer": "are",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Pregunta.",
+              "en": "A question."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "Are you coming tonight?"
+              },
+              {
+                "id": "bad",
+                "label": "Do you coming tonight?"
+              },
+              {
+                "id": "bad2",
+                "label": "Are you come tonight?"
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Dos futuros.",
+              "en": "Two futures."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "I'm meeting Ana at three, and I'm going to call her first."
+              },
+              {
+                "id": "bad",
+                "label": "I am going to meeting at three."
+              },
+              {
+                "id": "bad2",
+                "label": "I meet Ana tomorrow at three."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "What"
+              },
+              {
+                "id": "w1",
+                "label": "are"
+              },
+              {
+                "id": "w2",
+                "label": "you"
+              },
+              {
+                "id": "w3",
+                "label": "doing"
+              },
+              {
+                "id": "w4",
+                "label": "tonight"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre tu agenda. Usa el presente continuo para una cita, el presente simple para un hábito, y tomorrow o on Friday.",
+      "en": "Write 2 or 3 paragraphs about your calendar. Use the present continuous for an appointment, the present simple for a habit, and tomorrow or on Friday."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "I meet clients every Monday. I'm meeting Ana tomorrow at three. Are you coming to the review?",
+      "en": "I meet clients every Monday. I'm meeting Ana tomorrow at three. Are you coming to the review?"
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Di una cita de tu agenda, con el presente continuo y una hora o un día.",
+      "en": "Say one appointment from your calendar, with the present continuous and a time or a day."
+    },
+    "prompts": [
+      {
+        "say": "Say an appointment with a time.",
+        "tip": {
+          "es": "I'm meeting Ana tomorrow at three.",
+          "en": "I'm meeting Ana tomorrow at three."
+        },
+        "keywords": [
+          "meeting"
+        ]
+      },
+      {
+        "say": "Say what a colleague is doing on Friday.",
+        "tip": {
+          "es": "She is flying to the client on Friday.",
+          "en": "She is flying to the client on Friday."
+        },
+        "keywords": [
+          "friday"
+        ]
+      },
+      {
+        "say": "Contrast a habit and a plan.",
+        "tip": {
+          "es": "I meet clients every Monday, but I'm meeting Ana tomorrow.",
+          "en": "I meet clients every Monday."
+        },
+        "keywords": [
+          "every"
+        ]
+      },
+      {
+        "say": "Ask about tonight.",
+        "tip": {
+          "es": "What are you doing tonight?",
+          "en": "What are you doing tonight?"
+        },
+        "keywords": [
+          "tonight"
+        ]
+      },
+      {
+        "say": "Ask Are you coming?",
+        "tip": {
+          "es": "Are you coming to the review?",
+          "en": "Are you coming to the review?"
+        },
+        "keywords": [
+          "coming"
+        ]
+      },
+      {
+        "say": "Say a negative plan.",
+        "tip": {
+          "es": "I'm not working on Sunday.",
+          "en": "I'm not working on Sunday."
+        },
+        "keywords": [
+          "not"
+        ]
+      }
+    ]
+  }
+}

@@ -4,7 +4,7 @@ Cada tema listo es un archivo `src/content/topic-NN.json`. `NN` es el número de
 
 Si el tema no tiene archivo, en el camino dice **Próximamente** y no se puede abrir. Un archivo `"ready"` no abre el tema por sí solo: en el camino solo está disponible el primer tema sin terminar, más los que Erik desbloqueó en Admin. Desbloquear da acceso; no marca el tema como terminado. Al completar un tema, el siguiente queda disponible.
 
-El tema 58 usa `"status": "exam"` y solo describe las partes del examen. Los temas 1 a 40 usan `"status": "ready"`. Si un tema no tiene archivo, el camino dice **Próximamente**.
+El tema 58 usa `"status": "exam"` y solo describe las partes del examen. Los temas 1 a 50 usan `"status": "ready"`. Si un tema no tiene archivo, el camino dice **Próximamente**.
 
 ## Esquema
 
@@ -159,4 +159,4 @@ npm run check
 npm run build
 ```
 
-`scripts/check-content.mjs` revisa que el sílabo tenga 58 temas y que los temas 1 a 40 y el 58 cumplan el mínimo: lectura de 20 párrafos, 3 audios de 380 a 450 palabras, y que cada respuesta exista entre las opciones. Un archivo `"ready"` sigue sin abrir el tema: hace falta el progreso anterior o el desbloqueo de Admin.
+`scripts/check-content.mjs` revisa que el sílabo tenga 58 temas y que los temas 1 a 50 y el 58 cumplan el mínimo: lectura de 20 párrafos, 3 audios de 380 a 450 palabras, y que cada respuesta exista entre las opciones. Un archivo `"ready"` sigue sin abrir el tema: hace falta el progreso anterior o el desbloqueo de Admin.

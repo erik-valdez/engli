@@ -1,0 +1,1908 @@
+{
+  "id": 49,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "should",
+      "title": {
+        "es": "Should + base",
+        "en": "Should + base"
+      },
+      "highlight": "should",
+      "lead": {
+        "es": "Should da un consejo. Es igual para todas las personas y el verbo no lleva s.",
+        "en": "Should gives advice. It is the same for every person, and the verb takes no s."
+      },
+      "lina": {
+        "es": "You **should rest**. She **should read** the note. They **should test** the button again.",
+        "en": "You **should rest**. She **should read** the note. They **should test** the button again."
+      },
+      "rule": {
+        "text": {
+          "es": "**should + base.** **You should rest. She should wait.** Sin s.",
+          "en": "**should + base.** **You should rest. She should wait.** No s."
+        },
+        "table": [
+          {
+            "left": "you should",
+            "right": "advice",
+            "klass": "am"
+          },
+          {
+            "left": "she should",
+            "right": "same form",
+            "klass": "am"
+          },
+          {
+            "left": "not shoulds",
+            "right": "wrong",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Un consejo no es una orden de esta lección.",
+          "en": "Advice is not an order in this lesson."
+        },
+        "bad": "She shoulds rest.",
+        "ok": "She should rest."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "You ____ rest.",
+        "options": [
+          {
+            "id": "should",
+            "label": "should"
+          },
+          {
+            "id": "shoulds",
+            "label": "shoulds"
+          },
+          {
+            "id": "are should",
+            "label": "are should"
+          }
+        ],
+        "answer": "should"
+      },
+      "formula": [
+        {
+          "text": "You"
+        },
+        {
+          "text": "should",
+          "klass": "am"
+        },
+        {
+          "text": "rest"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "You",
+          "verb": "should rest",
+          "klass": "am",
+          "after": ".",
+          "es": "Deberías descansar."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "She",
+          "verb": "should read",
+          "klass": "am",
+          "after": "the note.",
+          "es": "Debería leer la nota."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "advice",
+          "to": "should"
+        },
+        {
+          "from": "all persons",
+          "to": "same"
+        },
+        {
+          "from": "base verb",
+          "to": "no s"
+        }
+      ]
+    },
+    {
+      "id": "not",
+      "title": {
+        "es": "Shouldn't",
+        "en": "Shouldn't"
+      },
+      "highlight": "shouldn't",
+      "lead": {
+        "es": "Shouldn't aconseja no hacer algo.",
+        "en": "Shouldn't advises you not to do something."
+      },
+      "lina": {
+        "es": "You **shouldn't stay** all night. He **shouldn't ignore** the red test. We **shouldn't hurry**.",
+        "en": "You **shouldn't stay** all night. He **shouldn't ignore** the red test. We **shouldn't hurry**."
+      },
+      "rule": {
+        "text": {
+          "es": "**shouldn't + base.** **You shouldn't stay. She shouldn't ignore it.**",
+          "en": "**shouldn't + base.** **You shouldn't stay. She shouldn't ignore it.**"
+        },
+        "table": [
+          {
+            "left": "shouldn't stay",
+            "right": "advice",
+            "klass": "am"
+          },
+          {
+            "left": "shouldn't ignore",
+            "right": "advice",
+            "klass": "am"
+          },
+          {
+            "left": "not don't should",
+            "right": "wrong",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas don't should.",
+          "en": "Do not say don't should."
+        },
+        "bad": "You don't should stay.",
+        "ok": "You shouldn't stay."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "You ____ stay all night.",
+        "options": [
+          {
+            "id": "shouldn't",
+            "label": "shouldn't"
+          },
+          {
+            "id": "should not to",
+            "label": "should not to"
+          },
+          {
+            "id": "don't should",
+            "label": "don't should"
+          }
+        ],
+        "answer": "shouldn't"
+      },
+      "formula": [
+        {
+          "text": "shouldn't"
+        },
+        {
+          "text": "stay",
+          "klass": "am"
+        },
+        {
+          "text": "ignore"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "You",
+          "verb": "shouldn't stay",
+          "klass": "am",
+          "after": "all night.",
+          "es": "No deberías quedarte toda la noche."
+        },
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "They",
+          "verb": "shouldn't ignore",
+          "klass": "am",
+          "after": "the bug.",
+          "es": "No deberían ignorar el error."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "shouldn't",
+          "to": "negative advice"
+        },
+        {
+          "from": "base verb",
+          "to": "after it"
+        },
+        {
+          "from": "not should not to",
+          "to": "wrong"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "title": {
+        "es": "Should I?",
+        "en": "Should I?"
+      },
+      "highlight": "Should",
+      "lead": {
+        "es": "La pregunta pone Should al inicio. La respuesta corta repite should.",
+        "en": "The question puts Should first. The short answer repeats should."
+      },
+      "lina": {
+        "es": "**Should I call** the client? **Yes, you should.** **Should we deploy** tonight? **No, you shouldn't.**",
+        "en": "**Should I call** the client? **Yes, you should.** **Should we deploy** tonight? **No, you shouldn't.**"
+      },
+      "rule": {
+        "text": {
+          "es": "**Should I call? Yes, you should. No, you shouldn't.**",
+          "en": "**Should I call? Yes, you should. No, you shouldn't.**"
+        },
+        "table": [
+          {
+            "left": "Should I",
+            "right": "question",
+            "klass": "am"
+          },
+          {
+            "left": "you should",
+            "right": "answer",
+            "klass": "am"
+          },
+          {
+            "left": "not Do I should",
+            "right": "wrong",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No uses do con should.",
+          "en": "Do not use do with should."
+        },
+        "bad": "Do I should call?",
+        "ok": "Should I call?"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "____ I call the client?",
+        "options": [
+          {
+            "id": "Should",
+            "label": "Should"
+          },
+          {
+            "id": "Do",
+            "label": "Do"
+          },
+          {
+            "id": "Am",
+            "label": "Am"
+          }
+        ],
+        "answer": "Should"
+      },
+      "formula": [
+        {
+          "text": "Should I"
+        },
+        {
+          "text": "call?",
+          "klass": "am"
+        },
+        {
+          "text": "Yes, you should."
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Should I",
+          "verb": "wait",
+          "klass": "am",
+          "after": "?",
+          "es": "¿Debería esperar?"
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "Yes, you",
+          "verb": "should",
+          "klass": "am",
+          "after": ".",
+          "es": "Sí, deberías."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "Should I...?",
+          "to": "ask for advice"
+        },
+        {
+          "from": "Yes, you should.",
+          "to": "short"
+        },
+        {
+          "from": "No, you shouldn't.",
+          "to": "short"
+        }
+      ]
+    },
+    {
+      "id": "think",
+      "title": {
+        "es": "I think you should",
+        "en": "I think you should"
+      },
+      "highlight": "think",
+      "lead": {
+        "es": "I think you should suaviza el consejo.",
+        "en": "I think you should softens the advice."
+      },
+      "lina": {
+        "es": "**I think you should wait** until tomorrow. **I think she should ask** Ana. No es una regla. Es una idea.",
+        "en": "**I think you should wait** until tomorrow. **I think she should ask** Ana. It is not a rule. It is an idea."
+      },
+      "rule": {
+        "text": {
+          "es": "**I think you should + base.** El consejo sigue siendo should, no una obligación.",
+          "en": "**I think you should + base.** The advice is still should, not an obligation."
+        },
+        "table": [
+          {
+            "left": "I think you should",
+            "right": "soft",
+            "klass": "am"
+          },
+          {
+            "left": "you should",
+            "right": "direct advice",
+            "klass": "am"
+          },
+          {
+            "left": "you have to",
+            "right": "not this lesson",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Si es solo una buena idea, should alcanza.",
+          "en": "If it is only a good idea, should is enough."
+        },
+        "bad": "I think you should to wait.",
+        "ok": "I think you should wait."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "Consejo.",
+          "en": "Advice."
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "I think you should wait."
+          },
+          {
+            "id": "bad",
+            "label": "I think you should to wait."
+          },
+          {
+            "id": "bad2",
+            "label": "I think you must to wait."
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "I think"
+        },
+        {
+          "text": "you should",
+          "klass": "am"
+        },
+        {
+          "text": "wait"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "I think you",
+          "verb": "should wait",
+          "klass": "am",
+          "after": ".",
+          "es": "Creo que deberías esperar."
+        },
+        {
+          "image": "amigos",
+          "alt": "Ana",
+          "before": "I think we",
+          "verb": "should ask",
+          "klass": "am",
+          "after": "Ana.",
+          "es": "Creo que deberíamos preguntar a Ana."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "I think",
+          "to": "softer"
+        },
+        {
+          "from": "should",
+          "to": "advice"
+        },
+        {
+          "from": "a rule",
+          "to": "later, have to / must"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Deberías descansar.",
+        "en": "You should rest."
+      },
+      "sentence": "You ____ rest.",
+      "options": [
+        {
+          "id": "should",
+          "label": "should"
+        },
+        {
+          "id": "shoulds",
+          "label": "shoulds"
+        },
+        {
+          "id": "are should",
+          "label": "are should"
+        }
+      ],
+      "answer": "should"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Debería leer.",
+        "en": "She should read."
+      },
+      "sentence": "She should ____ the note.",
+      "options": [
+        {
+          "id": "read",
+          "label": "read"
+        },
+        {
+          "id": "reads",
+          "label": "reads"
+        },
+        {
+          "id": "reading",
+          "label": "reading"
+        }
+      ],
+      "answer": "read"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "No deberías quedarte.",
+        "en": "You shouldn't stay."
+      },
+      "sentence": "You ____ stay all night.",
+      "options": [
+        {
+          "id": "shouldn't",
+          "label": "shouldn't"
+        },
+        {
+          "id": "should not to",
+          "label": "should not to"
+        },
+        {
+          "id": "don't should",
+          "label": "don't should"
+        }
+      ],
+      "answer": "shouldn't"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "No debería ignorarlo.",
+        "en": "He shouldn't ignore it."
+      },
+      "sentence": "He shouldn't ____ the red test.",
+      "options": [
+        {
+          "id": "ignore",
+          "label": "ignore"
+        },
+        {
+          "id": "ignores",
+          "label": "ignores"
+        },
+        {
+          "id": "ignored",
+          "label": "ignored"
+        }
+      ],
+      "answer": "ignore"
+    },
+    {
+      "id": "e5",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Debería llamar?",
+        "en": "Should I call?"
+      },
+      "sentence": "____ I call the client?",
+      "options": [
+        {
+          "id": "Should",
+          "label": "Should"
+        },
+        {
+          "id": "Do",
+          "label": "Do"
+        },
+        {
+          "id": "Am",
+          "label": "Am"
+        }
+      ],
+      "answer": "Should"
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": {
+        "es": "Respuesta.",
+        "en": "An answer."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Yes, you should."
+        },
+        {
+          "id": "bad",
+          "label": "Yes, you shoulds."
+        },
+        {
+          "id": "bad2",
+          "label": "Yes, you do should."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": {
+        "es": "No.",
+        "en": "No."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "No, you shouldn't."
+        },
+        {
+          "id": "bad",
+          "label": "No, you don't should."
+        },
+        {
+          "id": "bad2",
+          "label": "No, you shouldn't to."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e8",
+      "type": "fill",
+      "prompt": {
+        "es": "Creo que deberías esperar.",
+        "en": "I think you should wait."
+      },
+      "sentence": "I think you should ____.",
+      "options": [
+        {
+          "id": "wait",
+          "label": "wait"
+        },
+        {
+          "id": "to wait",
+          "label": "to wait"
+        },
+        {
+          "id": "waiting",
+          "label": "waiting"
+        }
+      ],
+      "answer": "wait"
+    },
+    {
+      "id": "e9",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "She should read the note."
+        },
+        {
+          "id": "bad",
+          "label": "She shoulds read the note."
+        },
+        {
+          "id": "bad2",
+          "label": "She should to read the note."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e10",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "You"
+        },
+        {
+          "id": "w1",
+          "label": "should"
+        },
+        {
+          "id": "w2",
+          "label": "rest"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "You"
+        },
+        {
+          "id": "w1",
+          "label": "shouldn't"
+        },
+        {
+          "id": "w2",
+          "label": "stay"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Should"
+        },
+        {
+          "id": "w1",
+          "label": "I"
+        },
+        {
+          "id": "w2",
+          "label": "call"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "fill",
+      "prompt": {
+        "es": "Deberían probar.",
+        "en": "They should test."
+      },
+      "sentence": "I think they ____ test the button again.",
+      "options": [
+        {
+          "id": "should",
+          "label": "should"
+        },
+        {
+          "id": "shoulds",
+          "label": "shoulds"
+        },
+        {
+          "id": "to should",
+          "label": "to should"
+        }
+      ],
+      "answer": "should"
+    },
+    {
+      "id": "e14",
+      "type": "choice",
+      "prompt": {
+        "es": "Consejo, no regla.",
+        "en": "Advice, not a rule."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "I think you should wait."
+        },
+        {
+          "id": "bad",
+          "label": "I think you should to wait."
+        },
+        {
+          "id": "bad2",
+          "label": "You must to wait."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e15",
+      "type": "fill",
+      "prompt": {
+        "es": "No deberíamos apresurarnos.",
+        "en": "We shouldn't hurry."
+      },
+      "sentence": "We shouldn't ____.",
+      "options": [
+        {
+          "id": "hurry",
+          "label": "hurry"
+        },
+        {
+          "id": "hurries",
+          "label": "hurries"
+        },
+        {
+          "id": "to hurry",
+          "label": "to hurry"
+        }
+      ],
+      "answer": "hurry"
+    },
+    {
+      "id": "e16",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Deberíamos publicar?",
+        "en": "Should we deploy?"
+      },
+      "sentence": "____ we deploy tonight?",
+      "options": [
+        {
+          "id": "Should",
+          "label": "Should"
+        },
+        {
+          "id": "Do",
+          "label": "Do"
+        },
+        {
+          "id": "Are",
+          "label": "Are"
+        }
+      ],
+      "answer": "Should"
+    },
+    {
+      "id": "e17",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "I"
+        },
+        {
+          "id": "w1",
+          "label": "think"
+        },
+        {
+          "id": "w2",
+          "label": "you"
+        },
+        {
+          "id": "w3",
+          "label": "should"
+        },
+        {
+          "id": "w4",
+          "label": "wait"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "id": "e18",
+      "type": "choice",
+      "prompt": {
+        "es": "Negativa.",
+        "en": "A negative."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "You shouldn't ignore the bug."
+        },
+        {
+          "id": "bad",
+          "label": "You don't should ignore the bug."
+        },
+        {
+          "id": "bad2",
+          "label": "You shouldn't to ignore the bug."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: would like.",
+        "en": "Review: would like."
+      },
+      "sentence": "I ____ like to rest, and you should rest too.",
+      "options": [
+        {
+          "id": "would",
+          "label": "would"
+        },
+        {
+          "id": "will",
+          "label": "will"
+        },
+        {
+          "id": "should",
+          "label": "should"
+        }
+      ],
+      "answer": "would",
+      "review": 48
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "Todas las personas.",
+        "en": "Every person."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "I should, you should, she should"
+        },
+        {
+          "id": "bad",
+          "label": "she shoulds, they shoulds"
+        },
+        {
+          "id": "bad2",
+          "label": "should takes s with she"
+        }
+      ],
+      "answer": "ok"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "Un consejo",
+        "en": "A piece of advice"
+      },
+      "paragraphs": [
+        {
+          "text": "Tom looks tired, and Lina gives advice, not an order.",
+          "heading": {
+            "es": "Should",
+            "en": "Should"
+          },
+          "image": "oficina",
+          "alt": "La oficina"
+        },
+        {
+          "text": "You should rest, she says. You shouldn't stay all night."
+        },
+        {
+          "text": "Should is the same for I, you, she, and they. The next verb has no s."
+        },
+        {
+          "text": "She should read the note again. They should test the button one more time."
+        },
+        {
+          "text": "Do not say she shoulds, and do not say should to rest."
+        },
+        {
+          "text": "You shouldn't ignore a red test. He shouldn't hurry the release."
+        },
+        {
+          "text": "Shouldn't is one word. Don't should is not the form."
+        },
+        {
+          "text": "Tom asks, Should I call the client today?"
+        },
+        {
+          "text": "Lina answers, No, you shouldn't. I think you should wait until tomorrow."
+        },
+        {
+          "text": "Should we deploy tonight? No, we shouldn't. Friday is the plan."
+        },
+        {
+          "text": "Yes, you should and No, you shouldn't are the short answers.",
+          "heading": {
+            "es": "Shouldn't",
+            "en": "Shouldn't"
+          }
+        },
+        {
+          "text": "I think makes the advice softer. I think you should ask Ana."
+        },
+        {
+          "text": "A good idea is should. A rule is a different lesson."
+        },
+        {
+          "text": "You should drink water. You shouldn't skip lunch."
+        },
+        {
+          "text": "Mia should save the file before she leaves. That is advice Sam gives kindly."
+        },
+        {
+          "text": "The client should see the button, Ana thinks, but not tonight."
+        },
+        {
+          "text": "I'd like to rest, Lina says, and you should rest too."
+        },
+        {
+          "text": "Should I close the laptop? Yes, you should."
+        },
+        {
+          "text": "Advice can be a yes or a no. Should and shouldn't cover both."
+        },
+        {
+          "text": "If you are helping, not ordering, should is the word."
+        }
+      ],
+      "glossary": {
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "looks": {
+          "es": "mira",
+          "ipa": "/lʊks/"
+        },
+        "tired": {
+          "es": "cansado",
+          "ipa": "/ˈtaɪərd/"
+        },
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "gives": {
+          "es": "da",
+          "ipa": "/ɡɪvz/"
+        },
+        "advice": {
+          "es": "consejo",
+          "ipa": "/ədˈvaɪs/"
+        },
+        "order": {
+          "es": "orden",
+          "ipa": "/ˈɔːrdər/"
+        },
+        "should": {
+          "es": "debería",
+          "ipa": "/ʃʊd/"
+        },
+        "rest": {
+          "es": "descansar",
+          "ipa": "/rest/"
+        },
+        "shouldn't": {
+          "es": "no debería",
+          "ipa": "/ˈʃʊdənt/"
+        },
+        "stay": {
+          "es": "quedarse",
+          "ipa": "/steɪ/"
+        },
+        "all": {
+          "es": "todos",
+          "ipa": "/ɔːl/"
+        },
+        "night": {
+          "es": "noche",
+          "ipa": "/naɪt/"
+        },
+        "verb": {
+          "es": "verbo",
+          "ipa": "/vɜːrb/"
+        },
+        "s": {
+          "es": "ese de plural",
+          "ipa": "/es/"
+        },
+        "read": {
+          "es": "leer",
+          "ipa": "/riːd/"
+        },
+        "note": {
+          "es": "nota",
+          "ipa": "/noʊt/"
+        },
+        "again": {
+          "es": "otra vez",
+          "ipa": "/əˈɡen/"
+        },
+        "test": {
+          "es": "prueba",
+          "ipa": "/test/"
+        },
+        "button": {
+          "es": "botón",
+          "ipa": "/ˈbʌtən/"
+        },
+        "one": {
+          "es": "una",
+          "ipa": "/wʌn/"
+        },
+        "more": {
+          "es": "más",
+          "ipa": "/mɔːr/"
+        },
+        "time": {
+          "es": "vez",
+          "ipa": "/taɪm/"
+        },
+        "ignore": {
+          "es": "ignorar",
+          "ipa": "/ɪɡˈnɔːr/"
+        },
+        "red": {
+          "es": "rojo",
+          "ipa": "/red/"
+        },
+        "hurry": {
+          "es": "darse prisa",
+          "ipa": "/ˈhɜːri/"
+        },
+        "release": {
+          "es": "entrega",
+          "ipa": "/rɪˈliːs/"
+        },
+        "word": {
+          "es": "palabra",
+          "ipa": "/wɜːrd/"
+        },
+        "form": {
+          "es": "forma",
+          "ipa": "/fɔːrm/"
+        },
+        "asks": {
+          "es": "pregunta",
+          "ipa": "/æsks/"
+        },
+        "call": {
+          "es": "llamada",
+          "ipa": "/kɔːl/"
+        },
+        "client": {
+          "es": "cliente",
+          "ipa": "/ˈklaɪənt/"
+        },
+        "answers": {
+          "es": "responde",
+          "ipa": "/ˈænsərz/"
+        },
+        "think": {
+          "es": "pensar",
+          "ipa": "/θɪŋk/"
+        },
+        "wait": {
+          "es": "esperar",
+          "ipa": "/weɪt/"
+        },
+        "until": {
+          "es": "hasta",
+          "ipa": "/ənˈtɪl/"
+        },
+        "tomorrow": {
+          "es": "mañana",
+          "ipa": "/təˈmɑːroʊ/"
+        },
+        "deploy": {
+          "es": "publicar (una versión)",
+          "ipa": "/dɪˈplɔɪ/"
+        },
+        "tonight": {
+          "es": "esta noche",
+          "ipa": "/təˈnaɪt/"
+        },
+        "friday": {
+          "es": "viernes",
+          "ipa": "/ˈfraɪdeɪ/"
+        },
+        "plan": {
+          "es": "plan",
+          "ipa": "/plæn/"
+        },
+        "short": {
+          "es": "corta",
+          "ipa": "/ʃɔːrt/"
+        },
+        "makes": {
+          "es": "hace",
+          "ipa": "/meɪks/"
+        },
+        "softer": {
+          "es": "más suave",
+          "ipa": "/ˈsɔːftər/"
+        },
+        "ask": {
+          "es": "pedir, preguntar",
+          "ipa": "/æsk/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "idea": {
+          "es": "idea",
+          "ipa": "/aɪˈdɪə/"
+        },
+        "rule": {
+          "es": "regla",
+          "ipa": "/ruːl/"
+        },
+        "different": {
+          "es": "diferente",
+          "ipa": "/ˈdɪfrənt/"
+        },
+        "lesson": {
+          "es": "lección",
+          "ipa": "/ˈlesən/"
+        },
+        "drink": {
+          "es": "beber",
+          "ipa": "/drɪŋk/"
+        },
+        "water": {
+          "es": "agua",
+          "ipa": "/ˈwɔːtər/"
+        },
+        "skip": {
+          "es": "saltarse",
+          "ipa": "/skɪp/"
+        },
+        "lunch": {
+          "es": "almuerzo",
+          "ipa": "/lʌntʃ/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "save": {
+          "es": "guardar",
+          "ipa": "/seɪv/"
+        },
+        "file": {
+          "es": "archivo",
+          "ipa": "/faɪl/"
+        },
+        "before": {
+          "es": "antes",
+          "ipa": "/bɪˈfɔːr/"
+        },
+        "leaves": {
+          "es": "se va",
+          "ipa": "/liːvz/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "kindly": {
+          "es": "amablemente",
+          "ipa": "/ˈkaɪndli/"
+        },
+        "see": {
+          "es": "ver",
+          "ipa": "/siː/"
+        },
+        "i'd": {
+          "es": "me gustaría (I would)",
+          "ipa": "/aɪd/"
+        },
+        "close": {
+          "es": "cerrar",
+          "ipa": "/kloʊz/"
+        },
+        "laptop": {
+          "es": "laptop, portátil",
+          "ipa": "/ˈlæptɑːp/"
+        },
+        "be": {
+          "es": "ser, estar",
+          "ipa": "/biː/"
+        },
+        "cover": {
+          "es": "cubrir",
+          "ipa": "/ˈkʌvər/"
+        },
+        "both": {
+          "es": "ambos",
+          "ipa": "/boʊθ/"
+        },
+        "if": {
+          "es": "si",
+          "ipa": "/ɪf/"
+        },
+        "helping": {
+          "es": "ayudando",
+          "ipa": "/ˈhelpɪŋ/"
+        },
+        "ordering": {
+          "es": "ordenando",
+          "ipa": "/ˈɔːrdərɪŋ/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Should y shouldn't",
+      "en": "Should and shouldn't"
+    },
+    "tracks": [
+      {
+        "id": "should-t",
+        "title": {
+          "es": "Should",
+          "en": "Should"
+        },
+        "sentences": [
+          "Should gives advice.",
+          "You should rest.",
+          "She should read the note again.",
+          "They should test the button.",
+          "The form is the same for every person.",
+          "Do not add s. Not she shoulds.",
+          "Do not add to. Not you should to rest.",
+          "The next verb is the base.",
+          "You should drink water.",
+          "Mia should save the file.",
+          "This is help, not an order.",
+          "Lina speaks kindly.",
+          "Should plus the base verb.",
+          "That is the whole positive form.",
+          "One more time. Should gives advice.",
+          "One more time. You should rest.",
+          "One more time. She should read the note again.",
+          "One more time. They should test the button.",
+          "One more time. The form is the same for every person.",
+          "One more time. Do not add s. Not she shoulds.",
+          "One more time. Do not add to. Not you should to rest.",
+          "One more time. The next verb is the base.",
+          "One more time. You should drink water.",
+          "One more time. Mia should save the file.",
+          "One more time. This is help, not an order.",
+          "One more time. Lina speaks kindly.",
+          "One more time. Should plus the base verb.",
+          "One more time. That is the whole positive form.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Descansa.",
+              "en": "Rest."
+            },
+            "sentence": "You ____ rest.",
+            "options": [
+              {
+                "id": "should",
+                "label": "should"
+              },
+              {
+                "id": "shoulds",
+                "label": "shoulds"
+              },
+              {
+                "id": "are should",
+                "label": "are should"
+              }
+            ],
+            "answer": "should",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Forma.",
+              "en": "Form."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "She should read the note."
+              },
+              {
+                "id": "bad",
+                "label": "She shoulds read the note."
+              },
+              {
+                "id": "bad2",
+                "label": "She should to read the note."
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Leer.",
+              "en": "Read."
+            },
+            "sentence": "She should ____ the note.",
+            "options": [
+              {
+                "id": "read",
+                "label": "read"
+              },
+              {
+                "id": "reads",
+                "label": "reads"
+              },
+              {
+                "id": "reading",
+                "label": "reading"
+              }
+            ],
+            "answer": "read",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "You"
+              },
+              {
+                "id": "w1",
+                "label": "should"
+              },
+              {
+                "id": "w2",
+                "label": "rest"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "not-t",
+        "title": {
+          "es": "Shouldn't",
+          "en": "Shouldn't"
+        },
+        "sentences": [
+          "Shouldn't is negative advice.",
+          "You shouldn't stay all night.",
+          "You shouldn't ignore a red test.",
+          "He shouldn't hurry the release.",
+          "We shouldn't deploy tonight.",
+          "Do not say don't should.",
+          "Shouldn't is the negative by itself.",
+          "The base verb follows it.",
+          "You shouldn't skip lunch.",
+          "They shouldn't ignore the bug.",
+          "A no can still be kind.",
+          "Lina says shouldn't with a calm voice.",
+          "Should for the good idea.",
+          "Shouldn't for the bad idea.",
+          "One more time. Shouldn't is negative advice.",
+          "One more time. You shouldn't stay all night.",
+          "One more time. You shouldn't ignore a red test.",
+          "One more time. He shouldn't hurry the release.",
+          "One more time. We shouldn't deploy tonight.",
+          "One more time. Do not say don't should.",
+          "One more time. Shouldn't is the negative by itself.",
+          "One more time. The base verb follows it.",
+          "One more time. You shouldn't skip lunch.",
+          "One more time. They shouldn't ignore the bug.",
+          "One more time. A no can still be kind.",
+          "One more time. Lina says shouldn't with a calm voice.",
+          "One more time. Should for the good idea.",
+          "One more time. Shouldn't for the bad idea.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "No te quedes.",
+              "en": "Don't stay."
+            },
+            "sentence": "You ____ stay all night.",
+            "options": [
+              {
+                "id": "shouldn't",
+                "label": "shouldn't"
+              },
+              {
+                "id": "don't should",
+                "label": "don't should"
+              },
+              {
+                "id": "should not to",
+                "label": "should not to"
+              }
+            ],
+            "answer": "shouldn't",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Negativa.",
+              "en": "A negative."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "You shouldn't ignore the bug."
+              },
+              {
+                "id": "bad",
+                "label": "You don't should ignore the bug."
+              },
+              {
+                "id": "bad2",
+                "label": "You shouldn't to ignore the bug."
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Respuesta.",
+              "en": "An answer."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "No, you shouldn't."
+              },
+              {
+                "id": "bad",
+                "label": "No, you don't should."
+              },
+              {
+                "id": "bad2",
+                "label": "No, you shouldn't to."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "You"
+              },
+              {
+                "id": "w1",
+                "label": "shouldn't"
+              },
+              {
+                "id": "w2",
+                "label": "stay"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "ask-t",
+        "title": {
+          "es": "Should I",
+          "en": "Should I"
+        },
+        "sentences": [
+          "Questions ask for advice.",
+          "Should I call the client today?",
+          "No, you shouldn't.",
+          "I think you should wait until tomorrow.",
+          "Should we deploy tonight? No, we shouldn't.",
+          "Should I close the laptop? Yes, you should.",
+          "Do not say do I should.",
+          "Should comes first.",
+          "I think you should ask Ana.",
+          "I think keeps the advice soft.",
+          "A rule would use a different verb.",
+          "This lesson stops at advice.",
+          "Yes, you should. No, you shouldn't.",
+          "Ask, then give the kind answer.",
+          "One more time. Questions ask for advice.",
+          "One more time. Should I call the client today?",
+          "One more time. No, you shouldn't.",
+          "One more time. I think you should wait until tomorrow.",
+          "One more time. Should we deploy tonight? No, we shouldn't.",
+          "One more time. Should I close the laptop? Yes, you should.",
+          "One more time. Do not say do I should.",
+          "One more time. Should comes first.",
+          "One more time. I think you should ask Ana.",
+          "One more time. I think keeps the advice soft.",
+          "One more time. A rule would use a different verb.",
+          "One more time. This lesson stops at advice.",
+          "One more time. Yes, you should. No, you shouldn't.",
+          "One more time. Ask, then give the kind answer.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Pregunta.",
+              "en": "A question."
+            },
+            "sentence": "____ I call the client?",
+            "options": [
+              {
+                "id": "Should",
+                "label": "Should"
+              },
+              {
+                "id": "Do",
+                "label": "Do"
+              },
+              {
+                "id": "Am",
+                "label": "Am"
+              }
+            ],
+            "answer": "Should",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Consejo suave.",
+              "en": "Soft advice."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "I think you should wait."
+              },
+              {
+                "id": "bad",
+                "label": "I think you should to wait."
+              },
+              {
+                "id": "bad2",
+                "label": "Do I should wait?"
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Sí.",
+              "en": "Yes."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "Yes, you should."
+              },
+              {
+                "id": "bad",
+                "label": "Yes, you shoulds."
+              },
+              {
+                "id": "bad2",
+                "label": "Yes, you do should."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "Should"
+              },
+              {
+                "id": "w1",
+                "label": "I"
+              },
+              {
+                "id": "w2",
+                "label": "call"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos con consejos para un compañero. Usa should, shouldn't, y una pregunta Should I...?",
+      "en": "Write 2 or 3 paragraphs of advice for a coworker. Use should, shouldn't, and one Should I question."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "You should rest. You shouldn't stay all night. Should I call the client? I think you should wait.",
+      "en": "You should rest. You shouldn't stay all night. Should I call the client? I think you should wait."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Da dos consejos con should o shouldn't sobre el trabajo o el descanso.",
+      "en": "Give two pieces of advice with should or shouldn't about work or rest."
+    },
+    "prompts": [
+      {
+        "say": "Give advice with you should.",
+        "tip": {
+          "es": "You should rest.",
+          "en": "You should rest."
+        },
+        "keywords": [
+          "should"
+        ]
+      },
+      {
+        "say": "Give advice with she should.",
+        "tip": {
+          "es": "She should read the note again.",
+          "en": "She should read the note again."
+        },
+        "keywords": [
+          "should"
+        ]
+      },
+      {
+        "say": "Say shouldn't.",
+        "tip": {
+          "es": "You shouldn't stay all night.",
+          "en": "You shouldn't stay all night."
+        },
+        "keywords": [
+          "shouldn't"
+        ]
+      },
+      {
+        "say": "Ask Should I...?",
+        "tip": {
+          "es": "Should I call the client today?",
+          "en": "Should I call the client today?"
+        },
+        "keywords": [
+          "should"
+        ]
+      },
+      {
+        "say": "Answer Yes, you should or No, you shouldn't.",
+        "tip": {
+          "es": "Yes, you should.",
+          "en": "Yes, you should."
+        },
+        "keywords": [
+          "should"
+        ]
+      },
+      {
+        "say": "Use I think you should.",
+        "tip": {
+          "es": "I think you should wait until tomorrow.",
+          "en": "I think you should wait."
+        },
+        "keywords": [
+          "think"
+        ]
+      }
+    ]
+  }
+}
