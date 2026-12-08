@@ -1,0 +1,1905 @@
+{
+  "id": 26,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "some-yes",
+      "title": {
+        "es": "Some en afirmativo",
+        "en": "Some in affirmatives"
+      },
+      "highlight": "some",
+      "lead": {
+        "es": "Some se usa cuando hay una cantidad, y la frase es afirmativa.",
+        "en": "Some is used when there is a quantity, and the sentence is affirmative."
+      },
+      "lina": {
+        "es": "I have **some files**. There is **some coffee**. No decimos el número exacto.",
+        "en": "I have **some files**. There is **some coffee**. We do not say the exact number."
+      },
+      "rule": {
+        "text": {
+          "es": "**some** + plural o incontable, en frases afirmativas: **some files, some water**.",
+          "en": "**some** + plural or uncountable, in affirmative sentences: **some files, some water**."
+        },
+        "table": [
+          {
+            "left": "some files",
+            "right": "plural",
+            "klass": "am"
+          },
+          {
+            "left": "some coffee",
+            "right": "uncountable",
+            "klass": "am"
+          },
+          {
+            "left": "affirmative",
+            "right": "yes",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Some no va con un singular contable. No digas some file.",
+          "en": "Some does not go with a singular countable. Do not say some file."
+        },
+        "bad": "I have some file.",
+        "ok": "I have some files."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "There is ____ coffee in the mug.",
+        "options": [
+          {
+            "id": "some",
+            "label": "some"
+          },
+          {
+            "id": "any",
+            "label": "any"
+          },
+          {
+            "id": "a",
+            "label": "a"
+          }
+        ],
+        "answer": "some"
+      },
+      "formula": [
+        {
+          "text": "some"
+        },
+        {
+          "text": "files",
+          "klass": "am"
+        },
+        {
+          "text": "some coffee"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Notas",
+          "before": "There are",
+          "verb": "some",
+          "klass": "am",
+          "after": "notes on the desk.",
+          "es": "Hay algunas notas en el escritorio."
+        },
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "We have",
+          "verb": "some",
+          "klass": "am",
+          "after": "time.",
+          "es": "Tenemos algo de tiempo."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "some + plural",
+          "to": "files"
+        },
+        {
+          "from": "some + uncountable",
+          "to": "coffee"
+        }
+      ]
+    },
+    {
+      "id": "any-not",
+      "title": {
+        "es": "Any en negativa",
+        "en": "Any in negatives"
+      },
+      "highlight": "any",
+      "lead": {
+        "es": "Any se usa con not: don't, doesn't, isn't, aren't.",
+        "en": "Any is used with not: don't, doesn't, isn't, aren't."
+      },
+      "lina": {
+        "es": "I **don't have any** milk. There **aren't any** bugs. La frase es negativa.",
+        "en": "I **don't have any** milk. There **aren't any** bugs. The sentence is negative."
+      },
+      "rule": {
+        "text": {
+          "es": "Negativa: **any**. **I don't have any water. There isn't any milk.**",
+          "en": "Negative: **any**. **I don't have any water. There isn't any milk.**"
+        },
+        "table": [
+          {
+            "left": "don't / doesn't",
+            "right": "any",
+            "klass": "am"
+          },
+          {
+            "left": "isn't / aren't",
+            "right": "any",
+            "klass": "am"
+          },
+          {
+            "left": "some",
+            "right": "not here",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "En la negativa no uses some.",
+          "en": "Do not use some in the negative."
+        },
+        "bad": "I don't have some milk.",
+        "ok": "I don't have any milk."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "There aren't ____ bugs.",
+        "options": [
+          {
+            "id": "any",
+            "label": "any"
+          },
+          {
+            "id": "some",
+            "label": "some"
+          },
+          {
+            "id": "a",
+            "label": "a"
+          }
+        ],
+        "answer": "any"
+      },
+      "formula": [
+        {
+          "text": "don't"
+        },
+        {
+          "text": "any",
+          "klass": "am"
+        },
+        {
+          "text": "milk"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "I don't have",
+          "verb": "any",
+          "klass": "am",
+          "after": "time.",
+          "es": "No tengo nada de tiempo."
+        },
+        {
+          "image": "amigos",
+          "alt": "Ana",
+          "before": "There aren't",
+          "verb": "any",
+          "klass": "am",
+          "after": "questions.",
+          "es": "No hay preguntas."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "not",
+          "to": "any"
+        },
+        {
+          "from": "some",
+          "to": "affirmative"
+        }
+      ]
+    },
+    {
+      "id": "any-q",
+      "title": {
+        "es": "Any en preguntas",
+        "en": "Any in questions"
+      },
+      "highlight": "any",
+      "lead": {
+        "es": "Las preguntas normales también usan any.",
+        "en": "Normal questions also use any."
+      },
+      "lina": {
+        "es": "**Do you have any** water? **Are there any** files? Preguntamos con any.",
+        "en": "**Do you have any** water? **Are there any** files? We ask with any."
+      },
+      "rule": {
+        "text": {
+          "es": "Pregunta: **any**. **Do you have any files? Is there any coffee?**",
+          "en": "Question: **any**. **Do you have any files? Is there any coffee?**"
+        },
+        "table": [
+          {
+            "left": "Do you have any...?",
+            "right": "question",
+            "klass": "am"
+          },
+          {
+            "left": "Are there any...?",
+            "right": "plural",
+            "klass": "am"
+          },
+          {
+            "left": "Is there any...?",
+            "right": "uncountable",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Is there any va con incontable. Are there any va con plural.",
+          "en": "Is there any goes with uncountable. Are there any goes with a plural."
+        },
+        "bad": "Are there any coffee?",
+        "ok": "Is there any coffee?"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "Do you have ____ questions?",
+        "options": [
+          {
+            "id": "any",
+            "label": "any"
+          },
+          {
+            "id": "some",
+            "label": "some"
+          },
+          {
+            "id": "a",
+            "label": "a"
+          }
+        ],
+        "answer": "any"
+      },
+      "formula": [
+        {
+          "text": "Do you have"
+        },
+        {
+          "text": "any",
+          "klass": "am"
+        },
+        {
+          "text": "water?"
+        }
+      ],
+      "examples": [
+        {
+          "image": "amigos",
+          "alt": "Ana",
+          "before": "Are there",
+          "verb": "any",
+          "klass": "am",
+          "after": "questions?",
+          "es": "¿Hay preguntas?"
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "Does she have",
+          "verb": "any",
+          "klass": "am",
+          "after": "time?",
+          "es": "¿Ella tiene tiempo?"
+        }
+      ],
+      "pairs": [
+        {
+          "from": "questions",
+          "to": "any"
+        },
+        {
+          "from": "Are there any...?",
+          "to": "plural"
+        },
+        {
+          "from": "Is there any...?",
+          "to": "uncountable"
+        }
+      ]
+    },
+    {
+      "id": "offer",
+      "title": {
+        "es": "Some en un ofrecimiento",
+        "en": "Some in an offer"
+      },
+      "highlight": "some",
+      "lead": {
+        "es": "Si ofreces algo, la pregunta puede usar some.",
+        "en": "If you offer something, the question can use some."
+      },
+      "lina": {
+        "es": "**Do you want some coffee?** Ofrezco café, así que digo some, no any.",
+        "en": "**Do you want some coffee?** I am offering coffee, so I say some, not any."
+      },
+      "rule": {
+        "text": {
+          "es": "Ofrecimiento: **some**. Pregunta real: **any**. **Do you want some coffee? Do you have any coffee?**",
+          "en": "Offer: **some**. Real question: **any**. **Do you want some coffee? Do you have any coffee?**"
+        },
+        "table": [
+          {
+            "left": "Do you want some...?",
+            "right": "offer",
+            "klass": "am"
+          },
+          {
+            "left": "Do you have any...?",
+            "right": "real question",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Want some es una oferta. Have any es una pregunta de verdad.",
+          "en": "Want some is an offer. Have any is a real question."
+        },
+        "bad": "Do you want any coffee? when you offer it.",
+        "ok": "Do you want some coffee?"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "Ofreces café.",
+          "en": "You offer coffee."
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "Do you want some coffee?"
+          },
+          {
+            "id": "bad",
+            "label": "Do you want any coffee?"
+          },
+          {
+            "id": "bad2",
+            "label": "Do you want a coffees?"
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "Do you want"
+        },
+        {
+          "text": "some",
+          "klass": "am"
+        },
+        {
+          "text": "coffee?"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Do you want",
+          "verb": "some",
+          "klass": "am",
+          "after": "water?",
+          "es": "¿Quieres agua?"
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "Do you want",
+          "verb": "some",
+          "klass": "am",
+          "after": "notes?",
+          "es": "¿Quieres algunas notas?"
+        }
+      ],
+      "pairs": [
+        {
+          "from": "offer",
+          "to": "some"
+        },
+        {
+          "from": "real question",
+          "to": "any"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Hay archivos.",
+        "en": "There are some files."
+      },
+      "sentence": "There are ____ files on the desk.",
+      "options": [
+        {
+          "id": "some",
+          "label": "some"
+        },
+        {
+          "id": "any",
+          "label": "any"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        }
+      ],
+      "answer": "some"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Hay café.",
+        "en": "There is some coffee."
+      },
+      "sentence": "There is ____ coffee.",
+      "options": [
+        {
+          "id": "some",
+          "label": "some"
+        },
+        {
+          "id": "any",
+          "label": "any"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        }
+      ],
+      "answer": "some"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "No hay leche.",
+        "en": "There isn't any milk."
+      },
+      "sentence": "There isn't ____ milk.",
+      "options": [
+        {
+          "id": "any",
+          "label": "any"
+        },
+        {
+          "id": "some",
+          "label": "some"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        }
+      ],
+      "answer": "any"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "No tengo tiempo.",
+        "en": "I don't have any time."
+      },
+      "sentence": "I don't have ____ time.",
+      "options": [
+        {
+          "id": "any",
+          "label": "any"
+        },
+        {
+          "id": "some",
+          "label": "some"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        }
+      ],
+      "answer": "any"
+    },
+    {
+      "id": "e5",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Hay preguntas?",
+        "en": "Are there any questions?"
+      },
+      "sentence": "Are there ____ questions?",
+      "options": [
+        {
+          "id": "any",
+          "label": "any"
+        },
+        {
+          "id": "some",
+          "label": "some"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        }
+      ],
+      "answer": "any"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Hay agua?",
+        "en": "Is there any water?"
+      },
+      "sentence": "Is there ____ water?",
+      "options": [
+        {
+          "id": "any",
+          "label": "any"
+        },
+        {
+          "id": "some",
+          "label": "some"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        }
+      ],
+      "answer": "any"
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": {
+        "es": "Ofrecimiento.",
+        "en": "An offer."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Do you want some coffee?"
+        },
+        {
+          "id": "bad",
+          "label": "Do you want any coffee?"
+        },
+        {
+          "id": "bad2",
+          "label": "Do you want some cup?"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": {
+        "es": "Pregunta real.",
+        "en": "A real question."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Do you have any files?"
+        },
+        {
+          "id": "bad",
+          "label": "Do you have some file?"
+        },
+        {
+          "id": "bad2",
+          "label": "Do you have any file?"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e9",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "I"
+        },
+        {
+          "id": "w1",
+          "label": "have"
+        },
+        {
+          "id": "w2",
+          "label": "some"
+        },
+        {
+          "id": "w3",
+          "label": "files"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "I"
+        },
+        {
+          "id": "w1",
+          "label": "don't"
+        },
+        {
+          "id": "w2",
+          "label": "have"
+        },
+        {
+          "id": "w3",
+          "label": "any"
+        },
+        {
+          "id": "w4",
+          "label": "milk"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "fill",
+      "prompt": {
+        "es": "No hay errores.",
+        "en": "There aren't any bugs."
+      },
+      "sentence": "There aren't ____ bugs.",
+      "options": [
+        {
+          "id": "any",
+          "label": "any"
+        },
+        {
+          "id": "some",
+          "label": "some"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        }
+      ],
+      "answer": "any"
+    },
+    {
+      "id": "e12",
+      "type": "fill",
+      "prompt": {
+        "es": "Tenemos algo de tiempo.",
+        "en": "We have some time."
+      },
+      "sentence": "We have ____ time.",
+      "options": [
+        {
+          "id": "some",
+          "label": "some"
+        },
+        {
+          "id": "any",
+          "label": "any"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        }
+      ],
+      "answer": "some"
+    },
+    {
+      "id": "e13",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Is there any coffee?"
+        },
+        {
+          "id": "bad",
+          "label": "Are there any coffee?"
+        },
+        {
+          "id": "bad2",
+          "label": "Is there any files?"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e14",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Quieres agua?",
+        "en": "Do you want some water?"
+      },
+      "sentence": "Do you want ____ water?",
+      "options": [
+        {
+          "id": "some",
+          "label": "some"
+        },
+        {
+          "id": "any",
+          "label": "any"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        }
+      ],
+      "answer": "some"
+    },
+    {
+      "id": "e15",
+      "type": "fill",
+      "prompt": {
+        "es": "Ella no tiene notas.",
+        "en": "She doesn't have any notes."
+      },
+      "sentence": "She doesn't have ____ notes.",
+      "options": [
+        {
+          "id": "any",
+          "label": "any"
+        },
+        {
+          "id": "some",
+          "label": "some"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        }
+      ],
+      "answer": "any"
+    },
+    {
+      "id": "e16",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Are"
+        },
+        {
+          "id": "w1",
+          "label": "there"
+        },
+        {
+          "id": "w2",
+          "label": "any"
+        },
+        {
+          "id": "w3",
+          "label": "questions"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e17",
+      "type": "choice",
+      "prompt": {
+        "es": "Afirmativo.",
+        "en": "Affirmative."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "There is some information."
+        },
+        {
+          "id": "bad",
+          "label": "There is any information."
+        },
+        {
+          "id": "bad2",
+          "label": "There are some information."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e18",
+      "type": "fill",
+      "prompt": {
+        "es": "Algunas sillas.",
+        "en": "Some chairs."
+      },
+      "sentence": "There are ____ chairs for the client.",
+      "options": [
+        {
+          "id": "some",
+          "label": "some"
+        },
+        {
+          "id": "any",
+          "label": "any"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        }
+      ],
+      "answer": "some"
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: incontable.",
+        "en": "Review: uncountable."
+      },
+      "sentence": "I need ____.",
+      "options": [
+        {
+          "id": "time",
+          "label": "time"
+        },
+        {
+          "id": "a time",
+          "label": "a time"
+        },
+        {
+          "id": "times",
+          "label": "times"
+        }
+      ],
+      "answer": "time",
+      "review": 25
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "I don't have any information."
+        },
+        {
+          "id": "bad",
+          "label": "I don't have some information."
+        },
+        {
+          "id": "bad2",
+          "label": "I don't have any informations."
+        }
+      ],
+      "answer": "ok"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "Hay algo de café",
+        "en": "There is some coffee"
+      },
+      "paragraphs": [
+        {
+          "text": "There is some coffee in the kitchen, and there are some cups next to it.",
+          "heading": {
+            "es": "Some",
+            "en": "Some"
+          },
+          "image": "amigos",
+          "alt": "El equipo"
+        },
+        {
+          "text": "There isn't any milk today. Lina drinks the coffee black."
+        },
+        {
+          "text": "I have some files for the meeting, she says. I don't have any old notes."
+        },
+        {
+          "text": "Are there any questions? Ana asks. There aren't any questions yet."
+        },
+        {
+          "text": "Do you have any water? Tom asks. Yes, there is some water in the bottle."
+        },
+        {
+          "text": "Do you want some coffee? Lina offers. Yes, please. Just some coffee, no milk."
+        },
+        {
+          "text": "Sam has some time before lunch. He doesn't have any free time after lunch."
+        },
+        {
+          "text": "Is there any information about the client? Yes, there is some information in the folder."
+        },
+        {
+          "text": "There are some buttons on the new page. There aren't any blue buttons, only pink ones."
+        },
+        {
+          "text": "We have some music in the room. Mia doesn't play any loud music."
+        },
+        {
+          "text": "Does the printer have any paper? No, it doesn't. There isn't any paper in it.",
+          "heading": {
+            "es": "Any",
+            "en": "Any"
+          }
+        },
+        {
+          "text": "I want some quiet, Ana says. There is some quiet near the window."
+        },
+        {
+          "text": "There aren't any bugs in this file. There are some small notes, and that is all."
+        },
+        {
+          "text": "Do you want some water or some coffee? Tom asks the team."
+        },
+        {
+          "text": "We don't have any chairs for a sixth person, but we have some chairs for the client."
+        },
+        {
+          "text": "Some is for the sentences that say yes. Any is for no and for real questions."
+        },
+        {
+          "text": "An offer is special. Do you want some coffee? uses some."
+        },
+        {
+          "text": "Do you have any coffee? is a real question, so it uses any."
+        },
+        {
+          "text": "Lina writes the pair on the board: some for yes, any for no and for questions."
+        },
+        {
+          "text": "There is some work left, but there aren't any problems."
+        }
+      ],
+      "glossary": {
+        "some": {
+          "es": "algunos",
+          "ipa": "/sʌm/"
+        },
+        "coffee": {
+          "es": "café",
+          "ipa": "/ˈkɒfi/"
+        },
+        "kitchen": {
+          "es": "cocina",
+          "ipa": "/ˈkɪtʃən/"
+        },
+        "cup": {
+          "es": "taza",
+          "ipa": "/kʌp/"
+        },
+        "any": {
+          "es": "algún, alguna, nada de",
+          "ipa": "/ˈeni/"
+        },
+        "milk": {
+          "es": "leche",
+          "ipa": "/mɪlk/"
+        },
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "drinks": {
+          "es": "bebe",
+          "ipa": "/drɪŋks/"
+        },
+        "black": {
+          "es": "negro",
+          "ipa": "/blæk/"
+        },
+        "files": {
+          "es": "archivos",
+          "ipa": "/faɪlz/"
+        },
+        "meeting": {
+          "es": "reunión",
+          "ipa": "/ˈmiːtɪŋ/"
+        },
+        "old": {
+          "es": "viejo",
+          "ipa": "/oʊld/"
+        },
+        "notes": {
+          "es": "notas",
+          "ipa": "/noʊts/"
+        },
+        "questions": {
+          "es": "preguntas",
+          "ipa": "/ˈkwestʃənz/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "asks": {
+          "es": "pregunta",
+          "ipa": "/æsks/"
+        },
+        "yet": {
+          "es": "aún",
+          "ipa": "/jet/"
+        },
+        "water": {
+          "es": "agua",
+          "ipa": "/ˈwɔːtər/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "bottle": {
+          "es": "botella",
+          "ipa": "/ˈbɑːtəl/"
+        },
+        "want": {
+          "es": "querer",
+          "ipa": "/wɑːnt/"
+        },
+        "offers": {
+          "es": "ofrece",
+          "ipa": "/ˈɔːfərz/"
+        },
+        "please": {
+          "es": "por favor",
+          "ipa": "/pliːz/"
+        },
+        "just": {
+          "es": "acabar de / solo",
+          "ipa": "/dʒʌst/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "time": {
+          "es": "vez",
+          "ipa": "/taɪm/"
+        },
+        "before": {
+          "es": "antes",
+          "ipa": "/bɪˈfɔːr/"
+        },
+        "lunch": {
+          "es": "almuerzo",
+          "ipa": "/lʌntʃ/"
+        },
+        "doesn't": {
+          "es": "no",
+          "ipa": "/ˈdʌzənt/"
+        },
+        "free": {
+          "es": "libre",
+          "ipa": "/friː/"
+        },
+        "after": {
+          "es": "después",
+          "ipa": "/ˈæftər/"
+        },
+        "information": {
+          "es": "información",
+          "ipa": "/ˌɪnfərˈmeɪʃən/"
+        },
+        "about": {
+          "es": "alrededor de",
+          "ipa": "/əˈbaʊt/"
+        },
+        "client": {
+          "es": "cliente",
+          "ipa": "/ˈklaɪənt/"
+        },
+        "folder": {
+          "es": "carpeta",
+          "ipa": "/ˈfoʊldər/"
+        },
+        "button": {
+          "es": "botón",
+          "ipa": "/ˈbʌtən/"
+        },
+        "page": {
+          "es": "página",
+          "ipa": "/peɪdʒ/"
+        },
+        "blue": {
+          "es": "azul",
+          "ipa": "/bluː/"
+        },
+        "only": {
+          "es": "solamente",
+          "ipa": "/ˈoʊnli/"
+        },
+        "pink": {
+          "es": "rosa",
+          "ipa": "/pɪŋk/"
+        },
+        "one": {
+          "es": "una",
+          "ipa": "/wʌn/"
+        },
+        "music": {
+          "es": "música",
+          "ipa": "/ˈmjuːzɪk/"
+        },
+        "room": {
+          "es": "cuarto",
+          "ipa": "/ruːm/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "play": {
+          "es": "jugar",
+          "ipa": "/pleɪ/"
+        },
+        "loud": {
+          "es": "fuerte",
+          "ipa": "/laʊd/"
+        },
+        "printer": {
+          "es": "impresora",
+          "ipa": "/ˈprɪntər/"
+        },
+        "paper": {
+          "es": "papel",
+          "ipa": "/ˈpeɪpər/"
+        },
+        "quiet": {
+          "es": "tranquilo",
+          "ipa": "/ˈkwaɪət/"
+        },
+        "window": {
+          "es": "ventana",
+          "ipa": "/ˈwɪndoʊ/"
+        },
+        "bugs": {
+          "es": "errores",
+          "ipa": "/bʌɡz/"
+        },
+        "file": {
+          "es": "archivo",
+          "ipa": "/faɪl/"
+        },
+        "small": {
+          "es": "pequeño",
+          "ipa": "/smɔːl/"
+        },
+        "all": {
+          "es": "todos",
+          "ipa": "/ɔːl/"
+        },
+        "team": {
+          "es": "equipo",
+          "ipa": "/tiːm/"
+        },
+        "chair": {
+          "es": "silla",
+          "ipa": "/tʃer/"
+        },
+        "sixth": {
+          "es": "sexto",
+          "ipa": "/sɪksθ/"
+        },
+        "person": {
+          "es": "persona",
+          "ipa": "/ˈpɜːrsən/"
+        },
+        "sentence": {
+          "es": "oración",
+          "ipa": "/ˈsentəns/"
+        },
+        "real": {
+          "es": "de verdad",
+          "ipa": "/riːl/"
+        },
+        "offer": {
+          "es": "ofrecer",
+          "ipa": "/ˈɔːfər/"
+        },
+        "special": {
+          "es": "especial",
+          "ipa": "/ˈspeʃəl/"
+        },
+        "uses": {
+          "es": "usa",
+          "ipa": "/ˈjuːzɪz/"
+        },
+        "question": {
+          "es": "pregunta",
+          "ipa": "/ˈkwestʃən/"
+        },
+        "so": {
+          "es": "por eso",
+          "ipa": "/soʊ/"
+        },
+        "writes": {
+          "es": "escribe",
+          "ipa": "/raɪts/"
+        },
+        "pair": {
+          "es": "par",
+          "ipa": "/per/"
+        },
+        "board": {
+          "es": "pizarra",
+          "ipa": "/bɔːrd/"
+        },
+        "work": {
+          "es": "trabajo",
+          "ipa": "/wɜːrk/"
+        },
+        "left": {
+          "es": "izquierda",
+          "ipa": "/left/"
+        },
+        "problem": {
+          "es": "problema",
+          "ipa": "/ˈprɑːbləm/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Some y any",
+      "en": "Some and any"
+    },
+    "tracks": [
+      {
+        "id": "some-t",
+        "title": {
+          "es": "Some",
+          "en": "Some"
+        },
+        "sentences": [
+          "Some goes in affirmative sentences.",
+          "There is some coffee in the kitchen.",
+          "There are some cups next to the coffee.",
+          "Lina has some files for the meeting.",
+          "There is some water in the bottle.",
+          "There is some information in the folder.",
+          "Sam has some time before lunch.",
+          "There are some buttons on the new page.",
+          "There are some small notes in the file.",
+          "We have some chairs for the client.",
+          "Some can go with a plural: some files, some cups.",
+          "Some can go with an uncountable noun: some coffee, some time.",
+          "Do not say some file for one file. Say a file, or some files.",
+          "Ana repeats, There is some coffee.",
+          "One more time. Some goes in affirmative sentences.",
+          "One more time. There is some coffee in the kitchen.",
+          "One more time. There are some cups next to the coffee.",
+          "One more time. Lina has some files for the meeting.",
+          "One more time. There is some water in the bottle.",
+          "One more time. There is some information in the folder.",
+          "One more time. Sam has some time before lunch.",
+          "One more time. There are some buttons on the new page.",
+          "One more time. There are some small notes in the file.",
+          "One more time. We have some chairs for the client.",
+          "One more time. Some can go with a plural: some files, some cups.",
+          "One more time. Some can go with an uncountable noun: some coffee, some time.",
+          "One more time. Do not say some file for one file. Say a file, or some files.",
+          "One more time. Ana repeats, There is some coffee.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Hay café.",
+              "en": "There is some coffee."
+            },
+            "sentence": "There is ____ coffee.",
+            "options": [
+              {
+                "id": "some",
+                "label": "some"
+              },
+              {
+                "id": "any",
+                "label": "any"
+              },
+              {
+                "id": "a",
+                "label": "a"
+              }
+            ],
+            "answer": "some",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Hay archivos.",
+              "en": "There are some files."
+            },
+            "sentence": "She has ____ files.",
+            "options": [
+              {
+                "id": "some",
+                "label": "some"
+              },
+              {
+                "id": "any",
+                "label": "any"
+              },
+              {
+                "id": "a",
+                "label": "a"
+              }
+            ],
+            "answer": "some",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "some files"
+              },
+              {
+                "id": "bad",
+                "label": "some file"
+              },
+              {
+                "id": "bad2",
+                "label": "some a file"
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "There"
+              },
+              {
+                "id": "w1",
+                "label": "is"
+              },
+              {
+                "id": "w2",
+                "label": "some"
+              },
+              {
+                "id": "w3",
+                "label": "coffee"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "any-t",
+        "title": {
+          "es": "Any",
+          "en": "Any"
+        },
+        "sentences": [
+          "Any goes with negatives and with real questions.",
+          "There isn't any milk today.",
+          "Lina doesn't have any old notes.",
+          "There aren't any questions yet.",
+          "Tom asks, Do you have any water?",
+          "Are there any questions?",
+          "Is there any information about the client?",
+          "There aren't any blue buttons.",
+          "There isn't any paper in the printer.",
+          "Sam doesn't have any free time after lunch.",
+          "We don't have any chairs for a sixth person.",
+          "There aren't any bugs in this file.",
+          "Negative sentences use any, not some.",
+          "I don't have any milk, not I don't have some milk.",
+          "One more time. Any goes with negatives and with real questions.",
+          "One more time. There isn't any milk today.",
+          "One more time. Lina doesn't have any old notes.",
+          "One more time. There aren't any questions yet.",
+          "One more time. Tom asks, Do you have any water?",
+          "One more time. Are there any questions?",
+          "One more time. Is there any information about the client?",
+          "One more time. There aren't any blue buttons.",
+          "One more time. There isn't any paper in the printer.",
+          "One more time. Sam doesn't have any free time after lunch.",
+          "One more time. We don't have any chairs for a sixth person.",
+          "One more time. There aren't any bugs in this file.",
+          "One more time. Negative sentences use any, not some.",
+          "One more time. I don't have any milk, not I don't have some milk.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "No hay leche.",
+              "en": "There isn't any milk."
+            },
+            "sentence": "There isn't ____ milk.",
+            "options": [
+              {
+                "id": "any",
+                "label": "any"
+              },
+              {
+                "id": "some",
+                "label": "some"
+              },
+              {
+                "id": "a",
+                "label": "a"
+              }
+            ],
+            "answer": "any",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "¿Hay preguntas?",
+              "en": "Are there any questions?"
+            },
+            "sentence": "Are there ____ questions?",
+            "options": [
+              {
+                "id": "any",
+                "label": "any"
+              },
+              {
+                "id": "some",
+                "label": "some"
+              },
+              {
+                "id": "a",
+                "label": "a"
+              }
+            ],
+            "answer": "any",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "I don't have any time."
+              },
+              {
+                "id": "bad",
+                "label": "I don't have some time."
+              },
+              {
+                "id": "bad2",
+                "label": "I don't have any times."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "Do"
+              },
+              {
+                "id": "w1",
+                "label": "you"
+              },
+              {
+                "id": "w2",
+                "label": "have"
+              },
+              {
+                "id": "w3",
+                "label": "any"
+              },
+              {
+                "id": "w4",
+                "label": "water"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "offer-t",
+        "title": {
+          "es": "La oferta",
+          "en": "The offer"
+        },
+        "sentences": [
+          "One question is different.",
+          "Lina offers coffee. Do you want some coffee?",
+          "An offer uses some.",
+          "Do you want some water? Tom asks.",
+          "That is an offer, so some is correct.",
+          "Do you have any coffee? is not an offer. It is a real question, so any is correct.",
+          "Do you want some notes? is also an offer.",
+          "Are there any notes? is a real question.",
+          "Remember the pair.",
+          "Yes sentences use some. No sentences use any.",
+          "Real questions use any. Offers use some.",
+          "There is some work left.",
+          "There aren't any problems.",
+          "Ana writes the four ideas on the board and the team repeats them.",
+          "One more time. One question is different.",
+          "One more time. Lina offers coffee. Do you want some coffee?",
+          "One more time. An offer uses some.",
+          "One more time. Do you want some water? Tom asks.",
+          "One more time. That is an offer, so some is correct.",
+          "One more time. Do you have any coffee? is not an offer. It is a real question, so any is correct.",
+          "One more time. Do you want some notes? is also an offer.",
+          "One more time. Are there any notes? is a real question.",
+          "One more time. Remember the pair.",
+          "One more time. Yes sentences use some. No sentences use any.",
+          "One more time. Real questions use any. Offers use some.",
+          "One more time. There is some work left.",
+          "One more time. There aren't any problems.",
+          "One more time. Ana writes the four ideas on the board and the team repeats them.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word."
+        ],
+        "questions": [
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Ofreces café.",
+              "en": "You offer coffee."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "Do you want some coffee?"
+              },
+              {
+                "id": "bad",
+                "label": "Do you want any coffee?"
+              },
+              {
+                "id": "bad2",
+                "label": "Do you want some cup?"
+              }
+            ],
+            "answer": "ok",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Pregunta real.",
+              "en": "A real question."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "Do you have any coffee?"
+              },
+              {
+                "id": "bad",
+                "label": "Do you have some coffee?"
+              },
+              {
+                "id": "bad2",
+                "label": "Have you some coffee?"
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "No hay problemas.",
+              "en": "There aren't any problems."
+            },
+            "sentence": "There aren't ____ problems.",
+            "options": [
+              {
+                "id": "any",
+                "label": "any"
+              },
+              {
+                "id": "some",
+                "label": "some"
+              },
+              {
+                "id": "a",
+                "label": "a"
+              }
+            ],
+            "answer": "any",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "Do"
+              },
+              {
+                "id": "w1",
+                "label": "you"
+              },
+              {
+                "id": "w2",
+                "label": "want"
+              },
+              {
+                "id": "w3",
+                "label": "some"
+              },
+              {
+                "id": "w4",
+                "label": "coffee"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre lo que hay en tu cocina o en tu mochila. Usa some en afirmativo y any en una pregunta o una negativa.",
+      "en": "Write 2 or 3 paragraphs about what is in your kitchen or your bag. Use some in an affirmative and any in a question or a negative."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "I have some files. I don't have any milk. Do you have any water?",
+      "en": "I have some files. I don't have any milk. Do you have any water?"
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Di una frase con some y una con any. Una puede ser una pregunta.",
+      "en": "Say one sentence with some and one with any. One can be a question."
+    },
+    "prompts": [
+      {
+        "say": "Say some with a plural.",
+        "tip": {
+          "es": "I have some files.",
+          "en": "I have some files."
+        },
+        "keywords": [
+          "some"
+        ]
+      },
+      {
+        "say": "Say some with an uncountable noun.",
+        "tip": {
+          "es": "There is some coffee.",
+          "en": "There is some coffee."
+        },
+        "keywords": [
+          "coffee"
+        ]
+      },
+      {
+        "say": "Say a negative with any.",
+        "tip": {
+          "es": "I don't have any milk.",
+          "en": "I don't have any milk."
+        },
+        "keywords": [
+          "any"
+        ]
+      },
+      {
+        "say": "Ask a question with any.",
+        "tip": {
+          "es": "Do you have any water?",
+          "en": "Do you have any water?"
+        },
+        "keywords": [
+          "any"
+        ]
+      },
+      {
+        "say": "Offer something with some.",
+        "tip": {
+          "es": "Do you want some coffee?",
+          "en": "Do you want some coffee?"
+        },
+        "keywords": [
+          "some"
+        ]
+      },
+      {
+        "say": "Say there aren't any.",
+        "tip": {
+          "es": "There aren't any bugs.",
+          "en": "There aren't any bugs."
+        },
+        "keywords": [
+          "aren't"
+        ]
+      }
+    ]
+  }
+}

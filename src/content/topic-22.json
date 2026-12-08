@@ -1,0 +1,1867 @@
+{
+  "id": 22,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "in-on-under",
+      "title": {
+        "es": "In, on, under",
+        "en": "In, on, under"
+      },
+      "highlight": "on",
+      "lead": {
+        "es": "In es dentro. On es encima. Under es debajo.",
+        "en": "In means inside. On means on top. Under means below."
+      },
+      "lina": {
+        "es": "The files are **in** the folder. The mug is **on** the desk. The bag is **under** the desk.",
+        "en": "The files are **in** the folder. The mug is **on** the desk. The bag is **under** the desk."
+      },
+      "rule": {
+        "text": {
+          "es": "**in** = dentro. **on** = encima. **under** = debajo.",
+          "en": "**in** = inside. **on** = on top. **under** = below."
+        },
+        "table": [
+          {
+            "left": "in the folder",
+            "right": "inside",
+            "klass": "am"
+          },
+          {
+            "left": "on the desk",
+            "right": "top",
+            "klass": "am"
+          },
+          {
+            "left": "under the desk",
+            "right": "below",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "On no significa dentro. La laptop está on the desk, no in the desk.",
+          "en": "On does not mean inside. The laptop is on the desk, not in the desk."
+        },
+        "bad": "The files are on the folder.",
+        "ok": "The files are in the folder."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "The mug is ____ the desk.",
+        "options": [
+          {
+            "id": "on",
+            "label": "on"
+          },
+          {
+            "id": "in",
+            "label": "in"
+          },
+          {
+            "id": "under",
+            "label": "under"
+          }
+        ],
+        "answer": "on"
+      },
+      "formula": [
+        {
+          "text": "on"
+        },
+        {
+          "text": "the desk",
+          "klass": "am"
+        },
+        {
+          "text": "under"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Café",
+          "before": "The mug is",
+          "verb": "on",
+          "klass": "am",
+          "after": "the desk.",
+          "es": "La taza está sobre el escritorio."
+        },
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "The bag is",
+          "verb": "under",
+          "klass": "am",
+          "after": "the chair.",
+          "es": "La bolsa está debajo de la silla."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "in",
+          "to": "inside"
+        },
+        {
+          "from": "on",
+          "to": "on top"
+        },
+        {
+          "from": "under",
+          "to": "below"
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "title": {
+        "es": "Next to, behind, in front of",
+        "en": "Next to, behind, in front of"
+      },
+      "highlight": "next",
+      "lead": {
+        "es": "Next to es al lado. Behind es detrás. In front of es delante.",
+        "en": "Next to means beside. Behind means at the back. In front of means before you."
+      },
+      "lina": {
+        "es": "Tom sits **next to** Lina. The window is **behind** the plant. The screen is **in front of** Lina.",
+        "en": "Tom sits **next to** Lina. The window is **behind** the plant. The screen is **in front of** Lina."
+      },
+      "rule": {
+        "text": {
+          "es": "**next to**, **behind**, **in front of**. In front of son tres palabras.",
+          "en": "**next to**, **behind**, **in front of**. In front of is three words."
+        },
+        "table": [
+          {
+            "left": "next to",
+            "right": "beside",
+            "klass": "am"
+          },
+          {
+            "left": "behind",
+            "right": "back",
+            "klass": "am"
+          },
+          {
+            "left": "in front of",
+            "right": "three words",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas in front the desk. Falta of.",
+          "en": "Do not say in front the desk. Of is missing."
+        },
+        "bad": "The screen is in front the desk.",
+        "ok": "The screen is in front of Lina."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "Tom sits ____ Lina.",
+        "options": [
+          {
+            "id": "next to",
+            "label": "next to"
+          },
+          {
+            "id": "under",
+            "label": "under"
+          },
+          {
+            "id": "on",
+            "label": "on"
+          }
+        ],
+        "answer": "next to"
+      },
+      "formula": [
+        {
+          "text": "next to"
+        },
+        {
+          "text": "Lina",
+          "klass": "am"
+        },
+        {
+          "text": "behind"
+        }
+      ],
+      "examples": [
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "Tom sits",
+          "verb": "next to",
+          "klass": "am",
+          "after": "Lina.",
+          "es": "Tom se sienta al lado de Lina."
+        },
+        {
+          "image": "laptop-cafe",
+          "alt": "Pantalla",
+          "before": "The screen is",
+          "verb": "in front of",
+          "klass": "am",
+          "after": "Lina.",
+          "es": "La pantalla está delante de Lina."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "next to",
+          "to": "beside"
+        },
+        {
+          "from": "behind",
+          "to": "back"
+        },
+        {
+          "from": "in front of",
+          "to": "before"
+        }
+      ]
+    },
+    {
+      "id": "between",
+      "title": {
+        "es": "Between y near",
+        "en": "Between and near"
+      },
+      "highlight": "between",
+      "lead": {
+        "es": "Between es entre dos cosas. Near es cerca.",
+        "en": "Between is in the middle of two things. Near means close."
+      },
+      "lina": {
+        "es": "The plant is **between** the window and the desk. The chair is **near** the window.",
+        "en": "The plant is **between** the window and the desk. The chair is **near** the window."
+      },
+      "rule": {
+        "text": {
+          "es": "**between** necesita dos cosas: **between the window and the desk**. **Near** es cerca.",
+          "en": "**between** needs two things: **between the window and the desk**. **Near** means close."
+        },
+        "table": [
+          {
+            "left": "between",
+            "right": "two things",
+            "klass": "am"
+          },
+          {
+            "left": "and",
+            "right": "joins them",
+            "klass": "am"
+          },
+          {
+            "left": "near",
+            "right": "close",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Between no va con una sola cosa.",
+          "en": "Between does not go with only one thing."
+        },
+        "bad": "The plant is between the desk.",
+        "ok": "The plant is between the window and the desk."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "The chair is ____ the window.",
+        "options": [
+          {
+            "id": "near",
+            "label": "near"
+          },
+          {
+            "id": "between",
+            "label": "between"
+          },
+          {
+            "id": "under",
+            "label": "under"
+          }
+        ],
+        "answer": "near"
+      },
+      "formula": [
+        {
+          "text": "between"
+        },
+        {
+          "text": "A and B",
+          "klass": "am"
+        },
+        {
+          "text": "near"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "The plant is",
+          "verb": "between",
+          "klass": "am",
+          "after": "the window and the desk.",
+          "es": "La planta está entre la ventana y el escritorio."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "The chair is",
+          "verb": "near",
+          "klass": "am",
+          "after": "the window.",
+          "es": "La silla está cerca de la ventana."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "between A and B",
+          "to": "middle"
+        },
+        {
+          "from": "near",
+          "to": "close"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "title": {
+        "es": "Where is / Where are",
+        "en": "Where is / Where are"
+      },
+      "highlight": "Where",
+      "lead": {
+        "es": "Where pregunta el lugar. Where is para una cosa. Where are para varias.",
+        "en": "Where asks about place. Where is for one thing. Where are for several."
+      },
+      "lina": {
+        "es": "**Where is the mug?** It is on the desk. **Where are the files?** They are in the folder.",
+        "en": "**Where is the mug?** It is on the desk. **Where are the files?** They are in the folder."
+      },
+      "rule": {
+        "text": {
+          "es": "**Where is** + singular. **Where are** + plural. La respuesta usa la preposición.",
+          "en": "**Where is** + singular. **Where are** + plural. The answer uses the preposition."
+        },
+        "table": [
+          {
+            "left": "Where is the mug?",
+            "right": "on the desk",
+            "klass": "am"
+          },
+          {
+            "left": "Where are the files?",
+            "right": "in the folder",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Where no lleva do. Where is, no Where does is.",
+          "en": "Where does not take do. Where is, not Where does is."
+        },
+        "bad": "Where does the mug?",
+        "ok": "Where is the mug?"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "Where ____ the files?",
+        "options": [
+          {
+            "id": "are",
+            "label": "are"
+          },
+          {
+            "id": "is",
+            "label": "is"
+          },
+          {
+            "id": "do",
+            "label": "do"
+          }
+        ],
+        "answer": "are"
+      },
+      "formula": [
+        {
+          "text": "Where"
+        },
+        {
+          "text": "is",
+          "klass": "am"
+        },
+        {
+          "text": "the mug?"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Carpeta",
+          "before": "Where",
+          "verb": "is",
+          "klass": "am",
+          "after": "the folder?",
+          "es": "¿Dónde está la carpeta?"
+        },
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "Where",
+          "verb": "are",
+          "klass": "am",
+          "after": "the files?",
+          "es": "¿Dónde están los archivos?"
+        }
+      ],
+      "pairs": [
+        {
+          "from": "Where is",
+          "to": "one"
+        },
+        {
+          "from": "Where are",
+          "to": "plural"
+        },
+        {
+          "from": "It is on...",
+          "to": "answer"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Sobre el escritorio.",
+        "en": "On the desk."
+      },
+      "sentence": "The laptop is ____ the desk.",
+      "options": [
+        {
+          "id": "on",
+          "label": "on"
+        },
+        {
+          "id": "in",
+          "label": "in"
+        },
+        {
+          "id": "under",
+          "label": "under"
+        }
+      ],
+      "answer": "on"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Dentro de la carpeta.",
+        "en": "In the folder."
+      },
+      "sentence": "The files are ____ the folder.",
+      "options": [
+        {
+          "id": "in",
+          "label": "in"
+        },
+        {
+          "id": "on",
+          "label": "on"
+        },
+        {
+          "id": "under",
+          "label": "under"
+        }
+      ],
+      "answer": "in"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "Debajo de la silla.",
+        "en": "Under the chair."
+      },
+      "sentence": "The bag is ____ the chair.",
+      "options": [
+        {
+          "id": "under",
+          "label": "under"
+        },
+        {
+          "id": "on",
+          "label": "on"
+        },
+        {
+          "id": "in",
+          "label": "in"
+        }
+      ],
+      "answer": "under"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "Al lado de Lina.",
+        "en": "Next to Lina."
+      },
+      "sentence": "Tom sits ____ Lina.",
+      "options": [
+        {
+          "id": "next to",
+          "label": "next to"
+        },
+        {
+          "id": "under",
+          "label": "under"
+        },
+        {
+          "id": "between",
+          "label": "between"
+        }
+      ],
+      "answer": "next to"
+    },
+    {
+      "id": "e5",
+      "type": "fill",
+      "prompt": {
+        "es": "Detrás de la planta.",
+        "en": "Behind the plant."
+      },
+      "sentence": "The window is ____ the plant.",
+      "options": [
+        {
+          "id": "behind",
+          "label": "behind"
+        },
+        {
+          "id": "on",
+          "label": "on"
+        },
+        {
+          "id": "in",
+          "label": "in"
+        }
+      ],
+      "answer": "behind"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "Delante de Lina.",
+        "en": "In front of Lina."
+      },
+      "sentence": "The screen is ____ Lina.",
+      "options": [
+        {
+          "id": "in front of",
+          "label": "in front of"
+        },
+        {
+          "id": "behind",
+          "label": "behind"
+        },
+        {
+          "id": "under",
+          "label": "under"
+        }
+      ],
+      "answer": "in front of"
+    },
+    {
+      "id": "e7",
+      "type": "fill",
+      "prompt": {
+        "es": "Entre la ventana y el escritorio.",
+        "en": "Between the window and the desk."
+      },
+      "sentence": "The plant is ____ the window and the desk.",
+      "options": [
+        {
+          "id": "between",
+          "label": "between"
+        },
+        {
+          "id": "near",
+          "label": "near"
+        },
+        {
+          "id": "on",
+          "label": "on"
+        }
+      ],
+      "answer": "between"
+    },
+    {
+      "id": "e8",
+      "type": "fill",
+      "prompt": {
+        "es": "Cerca de la ventana.",
+        "en": "Near the window."
+      },
+      "sentence": "The chair is ____ the window.",
+      "options": [
+        {
+          "id": "near",
+          "label": "near"
+        },
+        {
+          "id": "under",
+          "label": "under"
+        },
+        {
+          "id": "in",
+          "label": "in"
+        }
+      ],
+      "answer": "near"
+    },
+    {
+      "id": "e9",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Dónde está la taza?",
+        "en": "Where is the mug?"
+      },
+      "sentence": "Where ____ the mug?",
+      "options": [
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "are",
+          "label": "are"
+        },
+        {
+          "id": "do",
+          "label": "do"
+        }
+      ],
+      "answer": "is"
+    },
+    {
+      "id": "e10",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Dónde están los archivos?",
+        "en": "Where are the files?"
+      },
+      "sentence": "Where ____ the files?",
+      "options": [
+        {
+          "id": "are",
+          "label": "are"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "do",
+          "label": "do"
+        }
+      ],
+      "answer": "are"
+    },
+    {
+      "id": "e11",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "in front of Lina"
+        },
+        {
+          "id": "bad",
+          "label": "in front Lina"
+        },
+        {
+          "id": "bad2",
+          "label": "front of Lina"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e12",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "The"
+        },
+        {
+          "id": "w1",
+          "label": "mug"
+        },
+        {
+          "id": "w2",
+          "label": "is"
+        },
+        {
+          "id": "w3",
+          "label": "on"
+        },
+        {
+          "id": "w4",
+          "label": "the"
+        },
+        {
+          "id": "w5",
+          "label": "desk"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Where"
+        },
+        {
+          "id": "w1",
+          "label": "are"
+        },
+        {
+          "id": "w2",
+          "label": "the"
+        },
+        {
+          "id": "w3",
+          "label": "files"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e14",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "between the window and the desk"
+        },
+        {
+          "id": "bad",
+          "label": "between the desk"
+        },
+        {
+          "id": "bad2",
+          "label": "between near the desk"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e15",
+      "type": "fill",
+      "prompt": {
+        "es": "La respuesta.",
+        "en": "The answer."
+      },
+      "sentence": "The files are ____ the folder.",
+      "options": [
+        {
+          "id": "in",
+          "label": "in"
+        },
+        {
+          "id": "on",
+          "label": "on"
+        },
+        {
+          "id": "under",
+          "label": "under"
+        }
+      ],
+      "answer": "in"
+    },
+    {
+      "id": "e16",
+      "type": "choice",
+      "prompt": {
+        "es": "Debajo, no encima.",
+        "en": "Under, not on."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "The bag is under the desk."
+        },
+        {
+          "id": "bad",
+          "label": "The bag is on under the desk."
+        },
+        {
+          "id": "bad2",
+          "label": "The bag is in under the desk."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e17",
+      "type": "fill",
+      "prompt": {
+        "es": "Al lado de la laptop.",
+        "en": "Next to the laptop."
+      },
+      "sentence": "The mug is next ____ the laptop.",
+      "options": [
+        {
+          "id": "to",
+          "label": "to"
+        },
+        {
+          "id": "of",
+          "label": "of"
+        },
+        {
+          "id": "on",
+          "label": "on"
+        }
+      ],
+      "answer": "to"
+    },
+    {
+      "id": "e18",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: there are.",
+        "en": "Review: there are."
+      },
+      "sentence": "There ____ two chairs near the window.",
+      "options": [
+        {
+          "id": "are",
+          "label": "are"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "am",
+          "label": "am"
+        }
+      ],
+      "answer": "are",
+      "review": 21
+    },
+    {
+      "id": "e19",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "The"
+        },
+        {
+          "id": "w1",
+          "label": "bag"
+        },
+        {
+          "id": "w2",
+          "label": "is"
+        },
+        {
+          "id": "w3",
+          "label": "under"
+        },
+        {
+          "id": "w4",
+          "label": "the"
+        },
+        {
+          "id": "w5",
+          "label": "desk"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5"
+      ]
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Dónde está la carpeta?",
+        "en": "Where is the folder?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "It is on the desk."
+        },
+        {
+          "id": "bad",
+          "label": "They are on the desk, for one folder."
+        },
+        {
+          "id": "bad2",
+          "label": "Where do the folder."
+        }
+      ],
+      "answer": "ok"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "Dónde está cada cosa",
+        "en": "Where each thing is"
+      },
+      "paragraphs": [
+        {
+          "text": "Lina draws a small map of the office on a note.",
+          "heading": {
+            "es": "In, on, under",
+            "en": "In, on, under"
+          },
+          "image": "laptop-cafe",
+          "alt": "Laptop y café"
+        },
+        {
+          "text": "The laptop is on the desk. The pink mug is next to the laptop."
+        },
+        {
+          "text": "The files are in a blue folder, and the folder is on the desk too."
+        },
+        {
+          "text": "The bag is under the desk. Tom's bag is under his chair."
+        },
+        {
+          "text": "Tom sits next to Lina. Mia sits behind Tom."
+        },
+        {
+          "text": "The screen is in front of Lina. She reads the ticket there."
+        },
+        {
+          "text": "The plant is between the window and the desk."
+        },
+        {
+          "text": "The chair is near the window, and the light is good."
+        },
+        {
+          "text": "Where is the report? It is in the folder, under the notes."
+        },
+        {
+          "text": "Where are the cups? They are on the kitchen table."
+        },
+        {
+          "text": "Ana stands in front of the board. The rule is on the board.",
+          "heading": {
+            "es": "Where",
+            "en": "Where"
+          }
+        },
+        {
+          "text": "Sam's laptop is next to a black mug. His phone is under a book."
+        },
+        {
+          "text": "There is a small box behind the plant. The keys are in the box."
+        },
+        {
+          "text": "Do not say the files are on the folder. They are in the folder."
+        },
+        {
+          "text": "In front of needs of. The client chair is in front of Ana's desk."
+        },
+        {
+          "text": "Between needs two places. The printer is between the door and the window."
+        },
+        {
+          "text": "Near is easy. The water is near the cups."
+        },
+        {
+          "text": "Lina asks, Where is my pen? It is next to the pink mug."
+        },
+        {
+          "text": "Where are the new files? They are in the blue folder, on the desk."
+        },
+        {
+          "text": "Now every person can say the place of one thing."
+        }
+      ],
+      "glossary": {
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "draws": {
+          "es": "dibuja",
+          "ipa": "/drɔːz/"
+        },
+        "small": {
+          "es": "pequeño",
+          "ipa": "/smɔːl/"
+        },
+        "map": {
+          "es": "mapa",
+          "ipa": "/mæp/"
+        },
+        "office": {
+          "es": "oficina",
+          "ipa": "/ˈɒfɪs/"
+        },
+        "note": {
+          "es": "nota",
+          "ipa": "/noʊt/"
+        },
+        "laptop": {
+          "es": "laptop, portátil",
+          "ipa": "/ˈlæptɑːp/"
+        },
+        "desk": {
+          "es": "escritorio",
+          "ipa": "/desk/"
+        },
+        "pink": {
+          "es": "rosa",
+          "ipa": "/pɪŋk/"
+        },
+        "mug": {
+          "es": "taza",
+          "ipa": "/mʌɡ/"
+        },
+        "files": {
+          "es": "archivos",
+          "ipa": "/faɪlz/"
+        },
+        "blue": {
+          "es": "azul",
+          "ipa": "/bluː/"
+        },
+        "folder": {
+          "es": "carpeta",
+          "ipa": "/ˈfoʊldər/"
+        },
+        "bag": {
+          "es": "bolsa",
+          "ipa": "/bæɡ/"
+        },
+        "under": {
+          "es": "debajo",
+          "ipa": "/ˈʌndər/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "chair": {
+          "es": "silla",
+          "ipa": "/tʃer/"
+        },
+        "sits": {
+          "es": "se sienta",
+          "ipa": "/sɪts/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "behind": {
+          "es": "detrás de",
+          "ipa": "/bɪˈhaɪnd/"
+        },
+        "screen": {
+          "es": "pantalla",
+          "ipa": "/skriːn/"
+        },
+        "front": {
+          "es": "delante",
+          "ipa": "/frʌnt/"
+        },
+        "reads": {
+          "es": "lee",
+          "ipa": "/riːdz/"
+        },
+        "ticket": {
+          "es": "ticket",
+          "ipa": "/ˈtɪkɪt/"
+        },
+        "plant": {
+          "es": "planta",
+          "ipa": "/plænt/"
+        },
+        "between": {
+          "es": "entre",
+          "ipa": "/bɪˈtwiːn/"
+        },
+        "window": {
+          "es": "ventana",
+          "ipa": "/ˈwɪndoʊ/"
+        },
+        "light": {
+          "es": "ligero",
+          "ipa": "/laɪt/"
+        },
+        "where": {
+          "es": "dónde",
+          "ipa": "/wer/"
+        },
+        "report": {
+          "es": "informe",
+          "ipa": "/rɪˈpɔːrt/"
+        },
+        "cup": {
+          "es": "taza",
+          "ipa": "/kʌp/"
+        },
+        "kitchen": {
+          "es": "cocina",
+          "ipa": "/ˈkɪtʃən/"
+        },
+        "table": {
+          "es": "mesa",
+          "ipa": "/ˈteɪbəl/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "stands": {
+          "es": "está de pie",
+          "ipa": "/stændz/"
+        },
+        "board": {
+          "es": "pizarra",
+          "ipa": "/bɔːrd/"
+        },
+        "rule": {
+          "es": "regla",
+          "ipa": "/ruːl/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "black": {
+          "es": "negro",
+          "ipa": "/blæk/"
+        },
+        "phone": {
+          "es": "teléfono",
+          "ipa": "/foʊn/"
+        },
+        "book": {
+          "es": "libro",
+          "ipa": "/bʊk/"
+        },
+        "box": {
+          "es": "caja",
+          "ipa": "/bɑːks/"
+        },
+        "keys": {
+          "es": "llaves",
+          "ipa": "/kiːz/"
+        },
+        "needs": {
+          "es": "necesita",
+          "ipa": "/niːdz/"
+        },
+        "client": {
+          "es": "cliente",
+          "ipa": "/ˈklaɪənt/"
+        },
+        "two": {
+          "es": "dos",
+          "ipa": "/tuː/"
+        },
+        "place": {
+          "es": "lugar",
+          "ipa": "/pleɪs/"
+        },
+        "printer": {
+          "es": "impresora",
+          "ipa": "/ˈprɪntər/"
+        },
+        "door": {
+          "es": "puerta",
+          "ipa": "/dɔːr/"
+        },
+        "easy": {
+          "es": "fácil",
+          "ipa": "/ˈiːzi/"
+        },
+        "water": {
+          "es": "agua",
+          "ipa": "/ˈwɔːtər/"
+        },
+        "asks": {
+          "es": "pregunta",
+          "ipa": "/æsks/"
+        },
+        "pen": {
+          "es": "pluma",
+          "ipa": "/pen/"
+        },
+        "every": {
+          "es": "cada",
+          "ipa": "/ˈevri/"
+        },
+        "person": {
+          "es": "persona",
+          "ipa": "/ˈpɜːrsən/"
+        },
+        "one": {
+          "es": "una",
+          "ipa": "/wʌn/"
+        },
+        "thing": {
+          "es": "cosa",
+          "ipa": "/θɪŋ/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Preposiciones de lugar",
+      "en": "Prepositions of place"
+    },
+    "tracks": [
+      {
+        "id": "on-in",
+        "title": {
+          "es": "On, in, under",
+          "en": "On, in, under"
+        },
+        "sentences": [
+          "Lina describes the desk.",
+          "The laptop is on the desk.",
+          "The pink mug is next to the laptop, but first she says on.",
+          "The folder is on the desk, and the files are in the folder.",
+          "In means inside. On means on top.",
+          "The bag is under the desk.",
+          "Tom's bag is under his chair.",
+          "The report is in the folder, under the notes.",
+          "Do not say the files are on the folder.",
+          "The files are in the folder.",
+          "The cups are on the kitchen table.",
+          "The water is near the cups, but the cups are on the table.",
+          "Ana repeats, on the desk, in the folder, under the chair.",
+          "Three places, three words.",
+          "One more time. Lina describes the desk.",
+          "One more time. The laptop is on the desk.",
+          "One more time. The pink mug is next to the laptop, but first she says on.",
+          "One more time. The folder is on the desk, and the files are in the folder.",
+          "One more time. In means inside. On means on top.",
+          "One more time. The bag is under the desk.",
+          "One more time. Tom's bag is under his chair.",
+          "One more time. The report is in the folder, under the notes.",
+          "One more time. Do not say the files are on the folder.",
+          "One more time. The files are in the folder.",
+          "One more time. The cups are on the kitchen table.",
+          "One more time. The water is near the cups, but the cups are on the table.",
+          "One more time. Ana repeats, on the desk, in the folder, under the chair.",
+          "One more time. Three places, three words.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Sobre el escritorio.",
+              "en": "On the desk."
+            },
+            "sentence": "The laptop is ____ the desk.",
+            "options": [
+              {
+                "id": "on",
+                "label": "on"
+              },
+              {
+                "id": "in",
+                "label": "in"
+              },
+              {
+                "id": "under",
+                "label": "under"
+              }
+            ],
+            "answer": "on",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Dentro.",
+              "en": "Inside."
+            },
+            "sentence": "The files are ____ the folder.",
+            "options": [
+              {
+                "id": "in",
+                "label": "in"
+              },
+              {
+                "id": "on",
+                "label": "on"
+              },
+              {
+                "id": "under",
+                "label": "under"
+              }
+            ],
+            "answer": "in",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "The bag is under the desk."
+              },
+              {
+                "id": "bad",
+                "label": "The bag is on the under desk."
+              },
+              {
+                "id": "bad2",
+                "label": "The files are on the folder."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "The"
+              },
+              {
+                "id": "w1",
+                "label": "bag"
+              },
+              {
+                "id": "w2",
+                "label": "is"
+              },
+              {
+                "id": "w3",
+                "label": "under"
+              },
+              {
+                "id": "w4",
+                "label": "the"
+              },
+              {
+                "id": "w5",
+                "label": "desk"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4",
+              "w5"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "beside",
+        "title": {
+          "es": "Al lado y detrás",
+          "en": "Beside and behind"
+        },
+        "sentences": [
+          "Tom sits next to Lina.",
+          "Mia sits behind Tom.",
+          "The screen is in front of Lina.",
+          "Ana stands in front of the board.",
+          "In front of is three words. Do not drop of.",
+          "The client chair is in front of Ana's desk.",
+          "The plant is between the window and the desk.",
+          "Between needs two things, with and.",
+          "The printer is between the door and the window.",
+          "The chair is near the window.",
+          "Near means close, not between.",
+          "A small box is behind the plant, and the keys are in the box.",
+          "Sam's phone is under a book, next to a black mug.",
+          "Lina repeats next to, behind, and in front of.",
+          "One more time. Tom sits next to Lina.",
+          "One more time. Mia sits behind Tom.",
+          "One more time. The screen is in front of Lina.",
+          "One more time. Ana stands in front of the board.",
+          "One more time. In front of is three words. Do not drop of.",
+          "One more time. The client chair is in front of Ana's desk.",
+          "One more time. The plant is between the window and the desk.",
+          "One more time. Between needs two things, with and.",
+          "One more time. The printer is between the door and the window.",
+          "One more time. The chair is near the window.",
+          "One more time. Near means close, not between.",
+          "One more time. A small box is behind the plant, and the keys are in the box.",
+          "One more time. Sam's phone is under a book, next to a black mug.",
+          "One more time. Lina repeats next to, behind, and in front of.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Al lado.",
+              "en": "Next to."
+            },
+            "sentence": "Tom sits ____ Lina.",
+            "options": [
+              {
+                "id": "next to",
+                "label": "next to"
+              },
+              {
+                "id": "under",
+                "label": "under"
+              },
+              {
+                "id": "in",
+                "label": "in"
+              }
+            ],
+            "answer": "next to",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Delante.",
+              "en": "In front of."
+            },
+            "sentence": "The screen is ____ Lina.",
+            "options": [
+              {
+                "id": "in front of",
+                "label": "in front of"
+              },
+              {
+                "id": "behind",
+                "label": "behind"
+              },
+              {
+                "id": "on",
+                "label": "on"
+              }
+            ],
+            "answer": "in front of",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "between the window and the desk"
+              },
+              {
+                "id": "bad",
+                "label": "between the desk"
+              },
+              {
+                "id": "bad2",
+                "label": "in front the desk"
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "next"
+              },
+              {
+                "id": "w1",
+                "label": "to"
+              },
+              {
+                "id": "w2",
+                "label": "the"
+              },
+              {
+                "id": "w3",
+                "label": "laptop"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "where-q",
+        "title": {
+          "es": "Where",
+          "en": "Where"
+        },
+        "sentences": [
+          "Ana asks where questions.",
+          "Where is the mug? It is on the desk.",
+          "Where is the report? It is in the folder.",
+          "Where is the pen? It is next to the pink mug.",
+          "Where are the files? They are in the blue folder.",
+          "Where are the cups? They are on the kitchen table.",
+          "Where is uses is for one thing.",
+          "Where are uses are for plural things.",
+          "Do not say Where does the mug.",
+          "Say Where is the mug.",
+          "The answer needs a preposition: on, in, under, next to, or behind.",
+          "Lina asks one question, and Tom answers with on the desk.",
+          "Mia asks where the plants are. They are near the window.",
+          "Place questions are short and clear.",
+          "One more time. Ana asks where questions.",
+          "One more time. Where is the mug? It is on the desk.",
+          "One more time. Where is the report? It is in the folder.",
+          "One more time. Where is the pen? It is next to the pink mug.",
+          "One more time. Where are the files? They are in the blue folder.",
+          "One more time. Where are the cups? They are on the kitchen table.",
+          "One more time. Where is uses is for one thing.",
+          "One more time. Where are uses are for plural things.",
+          "One more time. Do not say Where does the mug.",
+          "One more time. Say Where is the mug.",
+          "One more time. The answer needs a preposition: on, in, under, next to, or behind.",
+          "One more time. Lina asks one question, and Tom answers with on the desk.",
+          "One more time. Mia asks where the plants are. They are near the window.",
+          "One more time. Place questions are short and clear.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "¿Dónde está la taza?",
+              "en": "Where is the mug?"
+            },
+            "sentence": "Where ____ the mug?",
+            "options": [
+              {
+                "id": "is",
+                "label": "is"
+              },
+              {
+                "id": "are",
+                "label": "are"
+              },
+              {
+                "id": "do",
+                "label": "do"
+              }
+            ],
+            "answer": "is",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "¿Dónde están los archivos?",
+              "en": "Where are the files?"
+            },
+            "sentence": "Where ____ the files?",
+            "options": [
+              {
+                "id": "are",
+                "label": "are"
+              },
+              {
+                "id": "is",
+                "label": "is"
+              },
+              {
+                "id": "do",
+                "label": "do"
+              }
+            ],
+            "answer": "are",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "La pluma está…",
+              "en": "The pen is…"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "next to the pink mug"
+              },
+              {
+                "id": "bad",
+                "label": "between the mug"
+              },
+              {
+                "id": "bad2",
+                "label": "in front the mug"
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "Where"
+              },
+              {
+                "id": "w1",
+                "label": "is"
+              },
+              {
+                "id": "w2",
+                "label": "the"
+              },
+              {
+                "id": "w3",
+                "label": "folder"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre tu habitación o tu oficina. Usa on, in, under, next to y behind.",
+      "en": "Write 2 or 3 paragraphs about your room or your office. Use on, in, under, next to, and behind."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "The laptop is on the desk. The bag is under the desk. Tom sits next to Lina.",
+      "en": "The laptop is on the desk. The bag is under the desk. Tom sits next to Lina."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Di dónde está tu laptop, tu taza y una silla. Usa on, next to o under.",
+      "en": "Say where your laptop, your mug, and a chair are. Use on, next to, or under."
+    },
+    "prompts": [
+      {
+        "say": "Say where one thing is, with on.",
+        "tip": {
+          "es": "The laptop is on the desk.",
+          "en": "The laptop is on the desk."
+        },
+        "keywords": [
+          "on"
+        ]
+      },
+      {
+        "say": "Say where something is, with under.",
+        "tip": {
+          "es": "The bag is under the desk.",
+          "en": "The bag is under the desk."
+        },
+        "keywords": [
+          "under"
+        ]
+      },
+      {
+        "say": "Use next to.",
+        "tip": {
+          "es": "The mug is next to the laptop.",
+          "en": "The mug is next to the laptop."
+        },
+        "keywords": [
+          "next"
+        ]
+      },
+      {
+        "say": "Use behind or in front of.",
+        "tip": {
+          "es": "The screen is in front of me.",
+          "en": "The screen is in front of me."
+        },
+        "keywords": [
+          "front"
+        ]
+      },
+      {
+        "say": "Use between.",
+        "tip": {
+          "es": "The plant is between the window and the desk.",
+          "en": "The plant is between the window and the desk."
+        },
+        "keywords": [
+          "between"
+        ]
+      },
+      {
+        "say": "Ask where.",
+        "tip": {
+          "es": "Where is the folder?",
+          "en": "Where is the folder?"
+        },
+        "keywords": [
+          "where"
+        ]
+      }
+    ]
+  }
+}

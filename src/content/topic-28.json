@@ -1,0 +1,1917 @@
+{
+  "id": 28,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "can",
+      "title": {
+        "es": "Can + verbo",
+        "en": "Can + verb"
+      },
+      "highlight": "can",
+      "lead": {
+        "es": "Can va antes del verbo base. No cambia con he o she.",
+        "en": "Can comes before the base verb. It does not change with he or she."
+      },
+      "lina": {
+        "es": "**I can code. She can design. They can help.** El verbo después de can no lleva s.",
+        "en": "**I can code. She can design. They can help.** The verb after can has no s."
+      },
+      "rule": {
+        "text": {
+          "es": "**can** + verbo base, para todas las personas: **She can code**, no she cans.",
+          "en": "**can** + base verb, for every person: **She can code**, not she cans."
+        },
+        "table": [
+          {
+            "left": "I can",
+            "right": "can",
+            "klass": "am"
+          },
+          {
+            "left": "she can",
+            "right": "can",
+            "klass": "am"
+          },
+          {
+            "left": "code",
+            "right": "base",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No agregues s al verbo ni a can.",
+          "en": "Do not add s to the verb or to can."
+        },
+        "bad": "She can codes.",
+        "ok": "She can code."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "Mia ____ design the page.",
+        "options": [
+          {
+            "id": "can",
+            "label": "can"
+          },
+          {
+            "id": "cans",
+            "label": "cans"
+          },
+          {
+            "id": "can to",
+            "label": "can to"
+          }
+        ],
+        "answer": "can"
+      },
+      "formula": [
+        {
+          "text": "She"
+        },
+        {
+          "text": "can",
+          "klass": "am"
+        },
+        {
+          "text": "design"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "I",
+          "verb": "can",
+          "klass": "am",
+          "after": "read the ticket.",
+          "es": "Puedo leer el ticket."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "He",
+          "verb": "can",
+          "klass": "am",
+          "after": "fix the bug.",
+          "es": "Él puede arreglar el error."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "can",
+          "to": "all persons"
+        },
+        {
+          "from": "base verb",
+          "to": "no s"
+        }
+      ],
+      "interactive": {
+        "type": "subjects",
+        "start": "I",
+        "items": [
+          {
+            "subject": "I",
+            "verb": "am",
+            "label": "can"
+          },
+          {
+            "subject": "You",
+            "verb": "am",
+            "label": "can"
+          },
+          {
+            "subject": "She",
+            "verb": "am",
+            "label": "can"
+          },
+          {
+            "subject": "They",
+            "verb": "am",
+            "label": "can"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cant",
+      "title": {
+        "es": "Can't",
+        "en": "Can't"
+      },
+      "highlight": "can't",
+      "lead": {
+        "es": "Can't es can not. El verbo sigue en base.",
+        "en": "Can't is can not. The verb stays in the base form."
+      },
+      "lina": {
+        "es": "**I can't drive.** **She can't open** this file. Can't ya es negativo.",
+        "en": "**I can't drive.** **She can't open** this file. Can't is already negative."
+      },
+      "rule": {
+        "text": {
+          "es": "**can't** + verbo base. No uses don't can.",
+          "en": "**can't** + base verb. Do not use don't can."
+        },
+        "table": [
+          {
+            "left": "can't",
+            "right": "cannot",
+            "klass": "am"
+          },
+          {
+            "left": "open",
+            "right": "base",
+            "klass": "am"
+          },
+          {
+            "left": "don't can",
+            "right": "wrong",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Can no lleva don't. La forma negativa es can't.",
+          "en": "Can does not take don't. The negative form is can't."
+        },
+        "bad": "She doesn't can help.",
+        "ok": "She can't help."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "Tom ____ drive to the office.",
+        "options": [
+          {
+            "id": "can't",
+            "label": "can't"
+          },
+          {
+            "id": "don't can",
+            "label": "don't can"
+          },
+          {
+            "id": "not can",
+            "label": "not can"
+          }
+        ],
+        "answer": "can't"
+      },
+      "formula": [
+        {
+          "text": "I"
+        },
+        {
+          "text": "can't",
+          "klass": "am"
+        },
+        {
+          "text": "drive"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "I",
+          "verb": "can't",
+          "klass": "am",
+          "after": "find the keys.",
+          "es": "No puedo encontrar las llaves."
+        },
+        {
+          "image": "laptop-cafe",
+          "alt": "Página",
+          "before": "The page",
+          "verb": "can't",
+          "klass": "am",
+          "after": "open.",
+          "es": "La página no puede abrirse."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "can't",
+          "to": "negative"
+        },
+        {
+          "from": "can",
+          "to": "affirmative"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "title": {
+        "es": "Can you...?",
+        "en": "Can you...?"
+      },
+      "highlight": "Can",
+      "lead": {
+        "es": "La pregunta empieza con Can. El sujeto va en medio.",
+        "en": "The question starts with Can. The subject goes in the middle."
+      },
+      "lina": {
+        "es": "**Can you help** me? **Can she see** the screen? Can al inicio.",
+        "en": "**Can you help** me? **Can she see** the screen? Can at the start."
+      },
+      "rule": {
+        "text": {
+          "es": "**Can** + sujeto + verbo. No uses Do can.",
+          "en": "**Can** + subject + verb. Do not use Do can."
+        },
+        "table": [
+          {
+            "left": "Can you help?",
+            "right": "question",
+            "klass": "am"
+          },
+          {
+            "left": "Can she code?",
+            "right": "question",
+            "klass": "am"
+          },
+          {
+            "left": "Do you can",
+            "right": "wrong",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Can ya es el auxiliar. No añadas do.",
+          "en": "Can is already the auxiliary. Do not add do."
+        },
+        "bad": "Do you can help?",
+        "ok": "Can you help?"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "____ you read this note?",
+        "options": [
+          {
+            "id": "Can",
+            "label": "Can"
+          },
+          {
+            "id": "Do",
+            "label": "Do"
+          },
+          {
+            "id": "Are",
+            "label": "Are"
+          }
+        ],
+        "answer": "Can"
+      },
+      "formula": [
+        {
+          "text": "Can"
+        },
+        {
+          "text": "you",
+          "klass": "am"
+        },
+        {
+          "text": "help?"
+        }
+      ],
+      "examples": [
+        {
+          "image": "amigos",
+          "alt": "Ana",
+          "before": "Can",
+          "verb": "you",
+          "klass": "am",
+          "after": "open the file?",
+          "es": "¿Puedes abrir el archivo?"
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "Can",
+          "verb": "they",
+          "klass": "am",
+          "after": "stay today?",
+          "es": "¿Pueden quedarse hoy?"
+        }
+      ],
+      "pairs": [
+        {
+          "from": "Can you...?",
+          "to": "question"
+        },
+        {
+          "from": "Can she...?",
+          "to": "same form"
+        }
+      ]
+    },
+    {
+      "id": "short",
+      "title": {
+        "es": "Yes, I can / No, I can't",
+        "en": "Yes, I can / No, I can't"
+      },
+      "highlight": "can",
+      "lead": {
+        "es": "La respuesta corta repite can o can't, sin el verbo principal.",
+        "en": "The short answer repeats can or can't, without the main verb."
+      },
+      "lina": {
+        "es": "Can you help? **Yes, I can.** Can she drive? **No, she can't.**",
+        "en": "Can you help? **Yes, I can.** Can she drive? **No, she can't.**"
+      },
+      "rule": {
+        "text": {
+          "es": "**Yes, I can. No, I can't. Yes, she can. No, they can't.**",
+          "en": "**Yes, I can. No, I can't. Yes, she can. No, they can't.**"
+        },
+        "table": [
+          {
+            "left": "Yes",
+            "right": "can",
+            "klass": "am"
+          },
+          {
+            "left": "No",
+            "right": "can't",
+            "klass": "am"
+          },
+          {
+            "left": "no main verb",
+            "right": "short",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No repitas el verbo principal en la respuesta corta.",
+          "en": "Do not repeat the main verb in the short answer."
+        },
+        "bad": "Yes, I can help me.",
+        "ok": "Yes, I can."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "Can you code?",
+          "en": "Can you code?"
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "Yes, I can."
+          },
+          {
+            "id": "bad",
+            "label": "Yes, I can code you."
+          },
+          {
+            "id": "bad2",
+            "label": "Yes, I do can."
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "Yes,"
+        },
+        {
+          "text": "I can",
+          "klass": "am"
+        },
+        {
+          "text": "No, I can't"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Yes,",
+          "verb": "I can",
+          "klass": "am",
+          "after": ".",
+          "es": "Sí, puedo."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "No,",
+          "verb": "she can't",
+          "klass": "am",
+          "after": ".",
+          "es": "No, ella no puede."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "Yes, I can.",
+          "to": "short yes"
+        },
+        {
+          "from": "No, she can't.",
+          "to": "short no"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Puedo leer.",
+        "en": "I can read."
+      },
+      "sentence": "I ____ read the ticket.",
+      "options": [
+        {
+          "id": "can",
+          "label": "can"
+        },
+        {
+          "id": "cans",
+          "label": "cans"
+        },
+        {
+          "id": "can to",
+          "label": "can to"
+        }
+      ],
+      "answer": "can"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Ella puede diseñar.",
+        "en": "She can design."
+      },
+      "sentence": "She ____ design the page.",
+      "options": [
+        {
+          "id": "can",
+          "label": "can"
+        },
+        {
+          "id": "cans",
+          "label": "cans"
+        },
+        {
+          "id": "can designs",
+          "label": "can designs"
+        }
+      ],
+      "answer": "can"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "No puedo manejar.",
+        "en": "I can't drive."
+      },
+      "sentence": "I ____ drive.",
+      "options": [
+        {
+          "id": "can't",
+          "label": "can't"
+        },
+        {
+          "id": "don't can",
+          "label": "don't can"
+        },
+        {
+          "id": "not can",
+          "label": "not can"
+        }
+      ],
+      "answer": "can't"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "Él no puede abrir el archivo.",
+        "en": "He can't open the file."
+      },
+      "sentence": "He ____ open the file.",
+      "options": [
+        {
+          "id": "can't",
+          "label": "can't"
+        },
+        {
+          "id": "doesn't can",
+          "label": "doesn't can"
+        },
+        {
+          "id": "can not to",
+          "label": "can not to"
+        }
+      ],
+      "answer": "can't"
+    },
+    {
+      "id": "e5",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Puedes ayudar?",
+        "en": "Can you help?"
+      },
+      "sentence": "____ you help me?",
+      "options": [
+        {
+          "id": "Can",
+          "label": "Can"
+        },
+        {
+          "id": "Do",
+          "label": "Do"
+        },
+        {
+          "id": "Are",
+          "label": "Are"
+        }
+      ],
+      "answer": "Can"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Puede ella ver la pantalla?",
+        "en": "Can she see the screen?"
+      },
+      "sentence": "Can she ____ the screen?",
+      "options": [
+        {
+          "id": "see",
+          "label": "see"
+        },
+        {
+          "id": "sees",
+          "label": "sees"
+        },
+        {
+          "id": "to see",
+          "label": "to see"
+        }
+      ],
+      "answer": "see"
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": {
+        "es": "Respuesta corta, sí.",
+        "en": "A short yes."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Yes, I can."
+        },
+        {
+          "id": "bad",
+          "label": "Yes, I do."
+        },
+        {
+          "id": "bad2",
+          "label": "Yes, I can to."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": {
+        "es": "Respuesta corta, no.",
+        "en": "A short no."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "No, she can't."
+        },
+        {
+          "id": "bad",
+          "label": "No, she doesn't."
+        },
+        {
+          "id": "bad2",
+          "label": "No, she don't can."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e9",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "She"
+        },
+        {
+          "id": "w1",
+          "label": "can"
+        },
+        {
+          "id": "w2",
+          "label": "code"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Can"
+        },
+        {
+          "id": "w1",
+          "label": "you"
+        },
+        {
+          "id": "w2",
+          "label": "help"
+        },
+        {
+          "id": "w3",
+          "label": "me"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "He can fix the bug."
+        },
+        {
+          "id": "bad",
+          "label": "He can fixes the bug."
+        },
+        {
+          "id": "bad2",
+          "label": "He cans fix the bug."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e12",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "I can't find the keys."
+        },
+        {
+          "id": "bad",
+          "label": "I don't can find the keys."
+        },
+        {
+          "id": "bad2",
+          "label": "I can't to find the keys."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e13",
+      "type": "fill",
+      "prompt": {
+        "es": "Pueden quedarse.",
+        "en": "They can stay."
+      },
+      "sentence": "They ____ stay today.",
+      "options": [
+        {
+          "id": "can",
+          "label": "can"
+        },
+        {
+          "id": "cans",
+          "label": "cans"
+        },
+        {
+          "id": "are can",
+          "label": "are can"
+        }
+      ],
+      "answer": "can"
+    },
+    {
+      "id": "e14",
+      "type": "fill",
+      "prompt": {
+        "es": "La página no abre.",
+        "en": "The page can't open."
+      },
+      "sentence": "The page ____ open.",
+      "options": [
+        {
+          "id": "can't",
+          "label": "can't"
+        },
+        {
+          "id": "don't",
+          "label": "don't"
+        },
+        {
+          "id": "isn't can",
+          "label": "isn't can"
+        }
+      ],
+      "answer": "can't"
+    },
+    {
+      "id": "e15",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "No"
+        },
+        {
+          "id": "w1",
+          "label": "I"
+        },
+        {
+          "id": "w2",
+          "label": "can't"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e16",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Pueden ellos ayudar?",
+        "en": "Can they help?"
+      },
+      "sentence": "____ they help?",
+      "options": [
+        {
+          "id": "Can",
+          "label": "Can"
+        },
+        {
+          "id": "Do",
+          "label": "Do"
+        },
+        {
+          "id": "Are",
+          "label": "Are"
+        }
+      ],
+      "answer": "Can"
+    },
+    {
+      "id": "e17",
+      "type": "choice",
+      "prompt": {
+        "es": "Permiso.",
+        "en": "Permission."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Can I open the window?"
+        },
+        {
+          "id": "bad",
+          "label": "Do I can open the window?"
+        },
+        {
+          "id": "bad2",
+          "label": "Can I to open the window?"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e18",
+      "type": "fill",
+      "prompt": {
+        "es": "Puedo oír la música.",
+        "en": "I can hear the music."
+      },
+      "sentence": "I can ____ the music.",
+      "options": [
+        {
+          "id": "hear",
+          "label": "hear"
+        },
+        {
+          "id": "hears",
+          "label": "hears"
+        },
+        {
+          "id": "to hear",
+          "label": "to hear"
+        }
+      ],
+      "answer": "hear"
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: how many.",
+        "en": "Review: how many."
+      },
+      "sentence": "How ____ files are there?",
+      "options": [
+        {
+          "id": "many",
+          "label": "many"
+        },
+        {
+          "id": "much",
+          "label": "much"
+        },
+        {
+          "id": "lot",
+          "label": "lot"
+        }
+      ],
+      "answer": "many",
+      "review": 27
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "Todas las personas.",
+        "en": "Every person."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "She can code."
+        },
+        {
+          "id": "bad",
+          "label": "She cans code."
+        },
+        {
+          "id": "bad2",
+          "label": "She can to code."
+        }
+      ],
+      "answer": "ok"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "Lo que el equipo puede hacer",
+        "en": "What the team can do"
+      },
+      "paragraphs": [
+        {
+          "text": "Lina can code, and she can read a long ticket without help.",
+          "heading": {
+            "es": "Can",
+            "en": "Can"
+          },
+          "image": "oficina",
+          "alt": "La oficina"
+        },
+        {
+          "text": "Tom can fix a bug, and he can explain it in simple words."
+        },
+        {
+          "text": "Mia can design a page, and she can choose a calm color."
+        },
+        {
+          "text": "Sam can write a clear report. He can also find old files fast."
+        },
+        {
+          "text": "Ana can lead the meeting. She can ask good questions."
+        },
+        {
+          "text": "I can't drive, Lina says, so I take the bus."
+        },
+        {
+          "text": "Tom can't find the keys. Can you help me? he asks."
+        },
+        {
+          "text": "Yes, I can, Lina says. The keys are under the pink mug."
+        },
+        {
+          "text": "Can she see the screen from that chair? Yes, she can."
+        },
+        {
+          "text": "The new page can't open on Sam's laptop. He can't see the button."
+        },
+        {
+          "text": "Can I open the window? Mia asks. Yes, you can.",
+          "heading": {
+            "es": "Preguntas",
+            "en": "Questions"
+          }
+        },
+        {
+          "text": "We can stay until six, but we can't stay all night."
+        },
+        {
+          "text": "They can share files, and they can talk in English for ten minutes."
+        },
+        {
+          "text": "Can you hear the music? No, I can't. It is very soft."
+        },
+        {
+          "text": "She can code, not she cans code, and not she can codes."
+        },
+        {
+          "text": "Don't say I don't can. Say I can't."
+        },
+        {
+          "text": "A question starts with Can. Can you read this note?"
+        },
+        {
+          "text": "Short answers are short. Yes, I can. No, I can't."
+        },
+        {
+          "text": "The team can finish the task today. They can't finish every small wish."
+        },
+        {
+          "text": "Can is the same for I, you, he, she, we, and they."
+        }
+      ],
+      "glossary": {
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "code": {
+          "es": "código / programar",
+          "ipa": "/koʊd/"
+        },
+        "read": {
+          "es": "leer",
+          "ipa": "/riːd/"
+        },
+        "long": {
+          "es": "largo",
+          "ipa": "/lɔːŋ/"
+        },
+        "ticket": {
+          "es": "ticket",
+          "ipa": "/ˈtɪkɪt/"
+        },
+        "without": {
+          "es": "sin",
+          "ipa": "/wɪˈðaʊt/"
+        },
+        "help": {
+          "es": "ayuda / ayudar",
+          "ipa": "/help/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "fix": {
+          "es": "arreglar",
+          "ipa": "/fɪks/"
+        },
+        "bug": {
+          "es": "fallo",
+          "ipa": "/bʌɡ/"
+        },
+        "explain": {
+          "es": "explicar",
+          "ipa": "/ɪkˈspleɪn/"
+        },
+        "simple": {
+          "es": "simple",
+          "ipa": "/ˈsɪmpəl/"
+        },
+        "words": {
+          "es": "palabras",
+          "ipa": "/wɜːrdz/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "design": {
+          "es": "diseñar / diseño",
+          "ipa": "/dɪˈzaɪn/"
+        },
+        "page": {
+          "es": "página",
+          "ipa": "/peɪdʒ/"
+        },
+        "choose": {
+          "es": "elegir",
+          "ipa": "/tʃuːz/"
+        },
+        "calm": {
+          "es": "tranquilo",
+          "ipa": "/kɑːm/"
+        },
+        "color": {
+          "es": "color",
+          "ipa": "/ˈkʌlər/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "write": {
+          "es": "escribir",
+          "ipa": "/raɪt/"
+        },
+        "clear": {
+          "es": "claro, clara",
+          "ipa": "/klɪr/"
+        },
+        "report": {
+          "es": "informe",
+          "ipa": "/rɪˈpɔːrt/"
+        },
+        "also": {
+          "es": "también",
+          "ipa": "/ˈɔːlsoʊ/"
+        },
+        "find": {
+          "es": "encontrar",
+          "ipa": "/faɪnd/"
+        },
+        "old": {
+          "es": "viejo",
+          "ipa": "/oʊld/"
+        },
+        "files": {
+          "es": "archivos",
+          "ipa": "/faɪlz/"
+        },
+        "fast": {
+          "es": "rápido",
+          "ipa": "/fæst/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "lead": {
+          "es": "dirigir",
+          "ipa": "/liːd/"
+        },
+        "meeting": {
+          "es": "reunión",
+          "ipa": "/ˈmiːtɪŋ/"
+        },
+        "ask": {
+          "es": "pedir, preguntar",
+          "ipa": "/æsk/"
+        },
+        "questions": {
+          "es": "preguntas",
+          "ipa": "/ˈkwestʃənz/"
+        },
+        "can't": {
+          "es": "no puede",
+          "ipa": "/kænt/"
+        },
+        "drive": {
+          "es": "manejar",
+          "ipa": "/draɪv/"
+        },
+        "so": {
+          "es": "por eso",
+          "ipa": "/soʊ/"
+        },
+        "take": {
+          "es": "tomar",
+          "ipa": "/teɪk/"
+        },
+        "bus": {
+          "es": "autobús",
+          "ipa": "/bʌs/"
+        },
+        "keys": {
+          "es": "llaves",
+          "ipa": "/kiːz/"
+        },
+        "me": {
+          "es": "me (objeto)",
+          "ipa": "/miː/"
+        },
+        "under": {
+          "es": "debajo",
+          "ipa": "/ˈʌndər/"
+        },
+        "pink": {
+          "es": "rosa",
+          "ipa": "/pɪŋk/"
+        },
+        "mug": {
+          "es": "taza",
+          "ipa": "/mʌɡ/"
+        },
+        "see": {
+          "es": "ver",
+          "ipa": "/siː/"
+        },
+        "screen": {
+          "es": "pantalla",
+          "ipa": "/skriːn/"
+        },
+        "chair": {
+          "es": "silla",
+          "ipa": "/tʃer/"
+        },
+        "open": {
+          "es": "abrir / abierto",
+          "ipa": "/ˈoʊpən/"
+        },
+        "laptop": {
+          "es": "laptop, portátil",
+          "ipa": "/ˈlæptɑːp/"
+        },
+        "button": {
+          "es": "botón",
+          "ipa": "/ˈbʌtən/"
+        },
+        "window": {
+          "es": "ventana",
+          "ipa": "/ˈwɪndoʊ/"
+        },
+        "stay": {
+          "es": "quedarse",
+          "ipa": "/steɪ/"
+        },
+        "until": {
+          "es": "hasta",
+          "ipa": "/ənˈtɪl/"
+        },
+        "six": {
+          "es": "seis",
+          "ipa": "/sɪks/"
+        },
+        "all": {
+          "es": "todos",
+          "ipa": "/ɔːl/"
+        },
+        "night": {
+          "es": "noche",
+          "ipa": "/naɪt/"
+        },
+        "share": {
+          "es": "compartir",
+          "ipa": "/ʃer/"
+        },
+        "talk": {
+          "es": "hablar",
+          "ipa": "/tɔːk/"
+        },
+        "english": {
+          "es": "inglés",
+          "ipa": "/ˈɪŋɡlɪʃ/"
+        },
+        "ten": {
+          "es": "diez",
+          "ipa": "/ten/"
+        },
+        "minutes": {
+          "es": "minutos",
+          "ipa": "/ˈmɪnɪts/"
+        },
+        "hear": {
+          "es": "oír",
+          "ipa": "/hɪr/"
+        },
+        "music": {
+          "es": "música",
+          "ipa": "/ˈmjuːzɪk/"
+        },
+        "soft": {
+          "es": "suave",
+          "ipa": "/sɔːft/"
+        },
+        "question": {
+          "es": "pregunta",
+          "ipa": "/ˈkwestʃən/"
+        },
+        "starts": {
+          "es": "empieza",
+          "ipa": "/stɑːrts/"
+        },
+        "note": {
+          "es": "nota",
+          "ipa": "/noʊt/"
+        },
+        "short": {
+          "es": "corta",
+          "ipa": "/ʃɔːrt/"
+        },
+        "answers": {
+          "es": "responde",
+          "ipa": "/ˈænsərz/"
+        },
+        "team": {
+          "es": "equipo",
+          "ipa": "/tiːm/"
+        },
+        "finish": {
+          "es": "terminar",
+          "ipa": "/ˈfɪnɪʃ/"
+        },
+        "task": {
+          "es": "tarea",
+          "ipa": "/tæsk/"
+        },
+        "every": {
+          "es": "cada",
+          "ipa": "/ˈevri/"
+        },
+        "small": {
+          "es": "pequeño",
+          "ipa": "/smɔːl/"
+        },
+        "wish": {
+          "es": "desear",
+          "ipa": "/wɪʃ/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Can y can't",
+      "en": "Can and can't"
+    },
+    "tracks": [
+      {
+        "id": "ability",
+        "title": {
+          "es": "Puedo",
+          "en": "I can"
+        },
+        "sentences": [
+          "Ana talks about ability.",
+          "Lina can code, and she can read a long ticket.",
+          "Tom can fix a bug.",
+          "Mia can design a page.",
+          "Sam can write a clear report.",
+          "Ana can lead the meeting.",
+          "Can is the same for every person.",
+          "She can code, not she cans, and not she can codes.",
+          "The verb after can stays in the base form.",
+          "They can share files.",
+          "They can talk in English for ten minutes.",
+          "We can stay until six.",
+          "I can read this note.",
+          "Ability uses can plus a verb.",
+          "One more time. Ana talks about ability.",
+          "One more time. Lina can code, and she can read a long ticket.",
+          "One more time. Tom can fix a bug.",
+          "One more time. Mia can design a page.",
+          "One more time. Sam can write a clear report.",
+          "One more time. Ana can lead the meeting.",
+          "One more time. Can is the same for every person.",
+          "One more time. She can code, not she cans, and not she can codes.",
+          "One more time. The verb after can stays in the base form.",
+          "One more time. They can share files.",
+          "One more time. They can talk in English for ten minutes.",
+          "One more time. We can stay until six.",
+          "One more time. I can read this note.",
+          "One more time. Ability uses can plus a verb.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Ella puede diseñar.",
+              "en": "She can design."
+            },
+            "sentence": "She ____ design the page.",
+            "options": [
+              {
+                "id": "can",
+                "label": "can"
+              },
+              {
+                "id": "cans",
+                "label": "cans"
+              },
+              {
+                "id": "can to",
+                "label": "can to"
+              }
+            ],
+            "answer": "can",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "He can fix the bug."
+              },
+              {
+                "id": "bad",
+                "label": "He can fixes the bug."
+              },
+              {
+                "id": "bad2",
+                "label": "He cans fix the bug."
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Pueden compartir.",
+              "en": "They can share."
+            },
+            "sentence": "They ____ share files.",
+            "options": [
+              {
+                "id": "can",
+                "label": "can"
+              },
+              {
+                "id": "cans",
+                "label": "cans"
+              },
+              {
+                "id": "are",
+                "label": "are"
+              }
+            ],
+            "answer": "can",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "She"
+              },
+              {
+                "id": "w1",
+                "label": "can"
+              },
+              {
+                "id": "w2",
+                "label": "code"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "cannot",
+        "title": {
+          "es": "No puedo",
+          "en": "I can't"
+        },
+        "sentences": [
+          "Can't is the negative.",
+          "Lina can't drive, so she takes the bus.",
+          "Tom can't find the keys.",
+          "The new page can't open on Sam's laptop.",
+          "He can't see the button.",
+          "We can't stay all night.",
+          "I can't hear the music. It is very soft.",
+          "Do not say I don't can. Say I can't.",
+          "Do not say she doesn't can help. Say she can't help.",
+          "Can't is already negative, so don't is not there.",
+          "The verb after can't is still the base form.",
+          "I can't find the keys. I can't open the old file.",
+          "They can't finish every small wish.",
+          "Ana repeats, I can't drive.",
+          "One more time. Can't is the negative.",
+          "One more time. Lina can't drive, so she takes the bus.",
+          "One more time. Tom can't find the keys.",
+          "One more time. The new page can't open on Sam's laptop.",
+          "One more time. He can't see the button.",
+          "One more time. We can't stay all night.",
+          "One more time. I can't hear the music. It is very soft.",
+          "One more time. Do not say I don't can. Say I can't.",
+          "One more time. Do not say she doesn't can help. Say she can't help.",
+          "One more time. Can't is already negative, so don't is not there.",
+          "One more time. The verb after can't is still the base form.",
+          "One more time. I can't find the keys. I can't open the old file.",
+          "One more time. They can't finish every small wish.",
+          "One more time. Ana repeats, I can't drive.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "No puedo manejar.",
+              "en": "I can't drive."
+            },
+            "sentence": "I ____ drive.",
+            "options": [
+              {
+                "id": "can't",
+                "label": "can't"
+              },
+              {
+                "id": "don't can",
+                "label": "don't can"
+              },
+              {
+                "id": "not can",
+                "label": "not can"
+              }
+            ],
+            "answer": "can't",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "She can't help."
+              },
+              {
+                "id": "bad",
+                "label": "She doesn't can help."
+              },
+              {
+                "id": "bad2",
+                "label": "She don't can help."
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "No puede abrir.",
+              "en": "It can't open."
+            },
+            "sentence": "The page ____ open.",
+            "options": [
+              {
+                "id": "can't",
+                "label": "can't"
+              },
+              {
+                "id": "don't",
+                "label": "don't"
+              },
+              {
+                "id": "isn't",
+                "label": "isn't"
+              }
+            ],
+            "answer": "can't",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "I"
+              },
+              {
+                "id": "w1",
+                "label": "can't"
+              },
+              {
+                "id": "w2",
+                "label": "find"
+              },
+              {
+                "id": "w3",
+                "label": "the"
+              },
+              {
+                "id": "w4",
+                "label": "keys"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "can-q",
+        "title": {
+          "es": "Preguntas con can",
+          "en": "Questions with can"
+        },
+        "sentences": [
+          "Questions start with Can.",
+          "Tom asks, Can you help me?",
+          "Lina says, Yes, I can.",
+          "Can she see the screen? Yes, she can.",
+          "Can I open the window? Yes, you can.",
+          "Can you hear the music? No, I can't.",
+          "Do not say Do you can help.",
+          "Say Can you help.",
+          "The short answer does not repeat the main verb.",
+          "Yes, I can. No, I can't.",
+          "Can they stay today? Yes, they can, until six.",
+          "Can he see the button? No, he can't.",
+          "Can is the auxiliary, so do stays out.",
+          "The team asks one question each and answers with can or can't.",
+          "One more time. Questions start with Can.",
+          "One more time. Tom asks, Can you help me?",
+          "One more time. Lina says, Yes, I can.",
+          "One more time. Can she see the screen? Yes, she can.",
+          "One more time. Can I open the window? Yes, you can.",
+          "One more time. Can you hear the music? No, I can't.",
+          "One more time. Do not say Do you can help.",
+          "One more time. Say Can you help.",
+          "One more time. The short answer does not repeat the main verb.",
+          "One more time. Yes, I can. No, I can't.",
+          "One more time. Can they stay today? Yes, they can, until six.",
+          "One more time. Can he see the button? No, he can't.",
+          "One more time. Can is the auxiliary, so do stays out.",
+          "One more time. The team asks one question each and answers with can or can't.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "¿Puedes ayudar?",
+              "en": "Can you help?"
+            },
+            "sentence": "____ you help me?",
+            "options": [
+              {
+                "id": "Can",
+                "label": "Can"
+              },
+              {
+                "id": "Do",
+                "label": "Do"
+              },
+              {
+                "id": "Are",
+                "label": "Are"
+              }
+            ],
+            "answer": "Can",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Respuesta corta.",
+              "en": "A short answer."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "Yes, I can."
+              },
+              {
+                "id": "bad",
+                "label": "Yes, I do."
+              },
+              {
+                "id": "bad2",
+                "label": "Yes, I can help me."
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "Can I open the window?"
+              },
+              {
+                "id": "bad",
+                "label": "Do I can open the window?"
+              },
+              {
+                "id": "bad2",
+                "label": "Can I to open the window?"
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "No"
+              },
+              {
+                "id": "w1",
+                "label": "she"
+              },
+              {
+                "id": "w2",
+                "label": "can't"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre lo que puedes hacer en el trabajo o en casa. Usa can, can't y una pregunta con Can you.",
+      "en": "Write 2 or 3 paragraphs about what you can do at work or at home. Use can, can't, and one question with Can you."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "I can read the ticket. She can design. I can't drive. Can you help me?",
+      "en": "I can read the ticket. She can design. I can't drive. Can you help me?"
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Di dos cosas que puedes hacer y una que no puedes. Usa can y can't.",
+      "en": "Say two things you can do and one you can't. Use can and can't."
+    },
+    "prompts": [
+      {
+        "say": "Say I can and a verb.",
+        "tip": {
+          "es": "I can code.",
+          "en": "I can code."
+        },
+        "keywords": [
+          "can"
+        ]
+      },
+      {
+        "say": "Say she can or he can, with no s.",
+        "tip": {
+          "es": "She can design.",
+          "en": "She can design."
+        },
+        "keywords": [
+          "can"
+        ]
+      },
+      {
+        "say": "Say I can't.",
+        "tip": {
+          "es": "I can't drive.",
+          "en": "I can't drive."
+        },
+        "keywords": [
+          "can't"
+        ]
+      },
+      {
+        "say": "Ask Can you...?",
+        "tip": {
+          "es": "Can you help me?",
+          "en": "Can you help me?"
+        },
+        "keywords": [
+          "can"
+        ]
+      },
+      {
+        "say": "Answer Yes, I can.",
+        "tip": {
+          "es": "Yes, I can.",
+          "en": "Yes, I can."
+        },
+        "keywords": [
+          "yes"
+        ]
+      },
+      {
+        "say": "Answer No, I can't.",
+        "tip": {
+          "es": "No, I can't.",
+          "en": "No, I can't."
+        },
+        "keywords": [
+          "can't"
+        ]
+      }
+    ]
+  }
+}

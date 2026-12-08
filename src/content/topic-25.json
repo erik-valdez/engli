@@ -1,0 +1,1899 @@
+{
+  "id": 25,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "count",
+      "title": {
+        "es": "Contables",
+        "en": "Countable nouns"
+      },
+      "highlight": "a",
+      "lead": {
+        "es": "Un contable se puede contar: one bug, two bugs.",
+        "en": "A countable noun can be counted: one bug, two bugs."
+      },
+      "lina": {
+        "es": "**A file, two files. A mug, three mugs.** Puedes decir el número.",
+        "en": "**A file, two files. A mug, three mugs.** You can say the number."
+      },
+      "rule": {
+        "text": {
+          "es": "Contable: **a bug, two bugs, three files**. Tiene singular y plural.",
+          "en": "Countable: **a bug, two bugs, three files**. It has a singular and a plural."
+        },
+        "table": [
+          {
+            "left": "a file",
+            "right": "one",
+            "klass": "am"
+          },
+          {
+            "left": "files",
+            "right": "many",
+            "klass": "am"
+          },
+          {
+            "left": "an email",
+            "right": "vowel",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "El singular contable lleva a o an.",
+          "en": "A singular countable noun takes a or an."
+        },
+        "bad": "I have file.",
+        "ok": "I have a file."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "There are two ____ on the desk.",
+        "options": [
+          {
+            "id": "mugs",
+            "label": "mugs"
+          },
+          {
+            "id": "mug",
+            "label": "mug"
+          },
+          {
+            "id": "a mug",
+            "label": "a mug"
+          }
+        ],
+        "answer": "mugs"
+      },
+      "formula": [
+        {
+          "text": "a"
+        },
+        {
+          "text": "file",
+          "klass": "am"
+        },
+        {
+          "text": "two files"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "I have",
+          "verb": "a",
+          "klass": "am",
+          "after": "ticket.",
+          "es": "Tengo un ticket."
+        },
+        {
+          "image": "laptop-cafe",
+          "alt": "Página",
+          "before": "There are",
+          "verb": "three",
+          "klass": "am",
+          "after": "buttons.",
+          "es": "Hay tres botones."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "a / an",
+          "to": "one"
+        },
+        {
+          "from": "two, three",
+          "to": "plural"
+        }
+      ]
+    },
+    {
+      "id": "uncount",
+      "title": {
+        "es": "Incontables",
+        "en": "Uncountable nouns"
+      },
+      "highlight": "coffee",
+      "lead": {
+        "es": "Coffee, water, time, information y code no llevan a ni plural en esta lección.",
+        "en": "Coffee, water, time, information, and code do not take a or a plural in this lesson."
+      },
+      "lina": {
+        "es": "I drink **coffee**. I need **time**. Ana wants **information**. No decimos a coffee ni informations.",
+        "en": "I drink **coffee**. I need **time**. Ana wants **information**. We do not say a coffee or informations."
+      },
+      "rule": {
+        "text": {
+          "es": "Incontable: **coffee, water, time, information, code, music**. Sin a y sin s.",
+          "en": "Uncountable: **coffee, water, time, information, code, music**. No a and no s."
+        },
+        "table": [
+          {
+            "left": "coffee",
+            "right": "no a",
+            "klass": "am"
+          },
+          {
+            "left": "information",
+            "right": "no s",
+            "klass": "am"
+          },
+          {
+            "left": "time",
+            "right": "no plural",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas an information o a time.",
+          "en": "Do not say an information or a time."
+        },
+        "bad": "She needs an information.",
+        "ok": "She needs information."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "¿Cuál es correcta?",
+          "en": "Which one is correct?"
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "I need time."
+          },
+          {
+            "id": "bad",
+            "label": "I need a time."
+          },
+          {
+            "id": "bad2",
+            "label": "I need times."
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "coffee"
+        },
+        {
+          "text": "time",
+          "klass": "am"
+        },
+        {
+          "text": "information"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Café",
+          "before": "She drinks",
+          "verb": "coffee",
+          "klass": "am",
+          "after": "in the morning.",
+          "es": "Ella toma café por la mañana."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "We need",
+          "verb": "time",
+          "klass": "am",
+          "after": "for the test.",
+          "es": "Necesitamos tiempo para la prueba."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "coffee",
+          "to": "uncountable"
+        },
+        {
+          "from": "time",
+          "to": "uncountable"
+        },
+        {
+          "from": "information",
+          "to": "no s"
+        }
+      ]
+    },
+    {
+      "id": "cup",
+      "title": {
+        "es": "A cup of / a glass of",
+        "en": "A cup of / a glass of"
+      },
+      "highlight": "cup",
+      "lead": {
+        "es": "Para contar un incontable, cuenta el recipiente.",
+        "en": "To count an uncountable noun, count the container."
+      },
+      "lina": {
+        "es": "**A cup of coffee. A glass of water. A piece of information.** El número va en cup, glass o piece.",
+        "en": "**A cup of coffee. A glass of water. A piece of information.** The number goes on cup, glass, or piece."
+      },
+      "rule": {
+        "text": {
+          "es": "**a cup of coffee, a glass of water, a piece of information**.",
+          "en": "**a cup of coffee, a glass of water, a piece of information**."
+        },
+        "table": [
+          {
+            "left": "cup / glass / piece",
+            "right": "countable",
+            "klass": "am"
+          },
+          {
+            "left": "coffee / water",
+            "right": "uncountable",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Cuentas el vaso, no el agua.",
+          "en": "You count the glass, not the water."
+        },
+        "bad": "I want two waters.",
+        "ok": "I want two glasses of water."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "She wants a ____ of coffee.",
+        "options": [
+          {
+            "id": "cup",
+            "label": "cup"
+          },
+          {
+            "id": "coffee",
+            "label": "coffee"
+          },
+          {
+            "id": "waters",
+            "label": "waters"
+          }
+        ],
+        "answer": "cup"
+      },
+      "formula": [
+        {
+          "text": "a cup of"
+        },
+        {
+          "text": "coffee",
+          "klass": "am"
+        },
+        {
+          "text": "two cups"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Café",
+          "before": "I want",
+          "verb": "a cup of",
+          "klass": "am",
+          "after": "coffee.",
+          "es": "Quiero una taza de café."
+        },
+        {
+          "image": "amigos",
+          "alt": "Agua",
+          "before": "There are",
+          "verb": "two glasses of",
+          "klass": "am",
+          "after": "water.",
+          "es": "Hay dos vasos de agua."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "a cup of coffee",
+          "to": "one cup"
+        },
+        {
+          "from": "two glasses of water",
+          "to": "two glasses"
+        }
+      ]
+    },
+    {
+      "id": "mix",
+      "title": {
+        "es": "En la misma frase",
+        "en": "In the same sentence"
+      },
+      "highlight": "and",
+      "lead": {
+        "es": "Una frase puede mezclar los dos tipos.",
+        "en": "One sentence can mix both types."
+      },
+      "lina": {
+        "es": "I have **two files** and I drink **coffee**. Files se cuentan. Coffee no.",
+        "en": "I have **two files** and I drink **coffee**. Files can be counted. Coffee cannot."
+      },
+      "rule": {
+        "text": {
+          "es": "Pregunta: ¿puedo decir two? Si sí, es contable. Si no, es incontable.",
+          "en": "Ask: can I say two? If yes, it is countable. If no, it is uncountable."
+        },
+        "table": [
+          {
+            "left": "two files",
+            "right": "yes",
+            "klass": "am"
+          },
+          {
+            "left": "two coffees",
+            "right": "no, say two cups",
+            "klass": "am"
+          },
+          {
+            "left": "two times",
+            "right": "no",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Code, en esta lección, es incontable: I write code, no a code.",
+          "en": "Code, in this lesson, is uncountable: I write code, not a code."
+        },
+        "bad": "I write a code today.",
+        "ok": "I write code today."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "¿Cuál es incontable?",
+          "en": "Which one is uncountable?"
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "information"
+          },
+          {
+            "id": "bad",
+            "label": "ticket"
+          },
+          {
+            "id": "bad2",
+            "label": "button"
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "two files"
+        },
+        {
+          "text": "and",
+          "klass": "am"
+        },
+        {
+          "text": "coffee"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "There is",
+          "verb": "a",
+          "klass": "am",
+          "after": "ticket and some quiet.",
+          "es": "Hay un ticket y algo de calma."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "He has",
+          "verb": "three",
+          "klass": "am",
+          "after": "notes and time.",
+          "es": "Tiene tres notas y tiempo."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "files",
+          "to": "count"
+        },
+        {
+          "from": "coffee",
+          "to": "don't count"
+        },
+        {
+          "from": "a cup of",
+          "to": "the bridge"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Un archivo.",
+        "en": "A file."
+      },
+      "sentence": "I have ____ file.",
+      "options": [
+        {
+          "id": "a",
+          "label": "a"
+        },
+        {
+          "id": "an",
+          "label": "an"
+        },
+        {
+          "id": "two",
+          "label": "two"
+        }
+      ],
+      "answer": "a"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Un correo.",
+        "en": "An email."
+      },
+      "sentence": "There is ____ email.",
+      "options": [
+        {
+          "id": "an",
+          "label": "an"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        },
+        {
+          "id": "some",
+          "label": "some"
+        }
+      ],
+      "answer": "an"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "Tres botones.",
+        "en": "Three buttons."
+      },
+      "sentence": "There are three ____.",
+      "options": [
+        {
+          "id": "buttons",
+          "label": "buttons"
+        },
+        {
+          "id": "button",
+          "label": "button"
+        },
+        {
+          "id": "a button",
+          "label": "a button"
+        }
+      ],
+      "answer": "buttons"
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": {
+        "es": "Café.",
+        "en": "Coffee."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "I drink coffee."
+        },
+        {
+          "id": "bad",
+          "label": "I drink a coffee."
+        },
+        {
+          "id": "bad2",
+          "label": "I drink coffees."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": {
+        "es": "Información.",
+        "en": "Information."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Ana wants information."
+        },
+        {
+          "id": "bad",
+          "label": "Ana wants an information."
+        },
+        {
+          "id": "bad2",
+          "label": "Ana wants informations."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "Tiempo.",
+        "en": "Time."
+      },
+      "sentence": "We need ____ for the test.",
+      "options": [
+        {
+          "id": "time",
+          "label": "time"
+        },
+        {
+          "id": "a time",
+          "label": "a time"
+        },
+        {
+          "id": "times",
+          "label": "times"
+        }
+      ],
+      "answer": "time"
+    },
+    {
+      "id": "e7",
+      "type": "fill",
+      "prompt": {
+        "es": "Una taza de café.",
+        "en": "A cup of coffee."
+      },
+      "sentence": "She wants a cup ____ coffee.",
+      "options": [
+        {
+          "id": "of",
+          "label": "of"
+        },
+        {
+          "id": "for",
+          "label": "for"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        }
+      ],
+      "answer": "of"
+    },
+    {
+      "id": "e8",
+      "type": "fill",
+      "prompt": {
+        "es": "Dos vasos de agua.",
+        "en": "Two glasses of water."
+      },
+      "sentence": "There are two ____ of water.",
+      "options": [
+        {
+          "id": "glasses",
+          "label": "glasses"
+        },
+        {
+          "id": "water",
+          "label": "water"
+        },
+        {
+          "id": "waters",
+          "label": "waters"
+        }
+      ],
+      "answer": "glasses"
+    },
+    {
+      "id": "e9",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál puedes contar?",
+        "en": "Which one can you count?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "tickets"
+        },
+        {
+          "id": "bad",
+          "label": "information"
+        },
+        {
+          "id": "bad2",
+          "label": "music"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e10",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "a"
+        },
+        {
+          "id": "w1",
+          "label": "cup"
+        },
+        {
+          "id": "w2",
+          "label": "of"
+        },
+        {
+          "id": "w3",
+          "label": "coffee"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "I"
+        },
+        {
+          "id": "w1",
+          "label": "need"
+        },
+        {
+          "id": "w2",
+          "label": "time"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "fill",
+      "prompt": {
+        "es": "Música.",
+        "en": "Music."
+      },
+      "sentence": "Mia plays ____.",
+      "options": [
+        {
+          "id": "music",
+          "label": "music"
+        },
+        {
+          "id": "a music",
+          "label": "a music"
+        },
+        {
+          "id": "musics",
+          "label": "musics"
+        }
+      ],
+      "answer": "music"
+    },
+    {
+      "id": "e13",
+      "type": "fill",
+      "prompt": {
+        "es": "Código.",
+        "en": "Code."
+      },
+      "sentence": "Tom writes ____ every day.",
+      "options": [
+        {
+          "id": "code",
+          "label": "code"
+        },
+        {
+          "id": "a code",
+          "label": "a code"
+        },
+        {
+          "id": "codes",
+          "label": "codes"
+        }
+      ],
+      "answer": "code"
+    },
+    {
+      "id": "e14",
+      "type": "choice",
+      "prompt": {
+        "es": "Agua.",
+        "en": "Water."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "a glass of water"
+        },
+        {
+          "id": "bad",
+          "label": "a water"
+        },
+        {
+          "id": "bad2",
+          "label": "two waters"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e15",
+      "type": "fill",
+      "prompt": {
+        "es": "Un pedazo de información.",
+        "en": "A piece of information."
+      },
+      "sentence": "This is a ____ of information.",
+      "options": [
+        {
+          "id": "piece",
+          "label": "piece"
+        },
+        {
+          "id": "information",
+          "label": "information"
+        },
+        {
+          "id": "an",
+          "label": "an"
+        }
+      ],
+      "answer": "piece"
+    },
+    {
+      "id": "e16",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "two files and coffee"
+        },
+        {
+          "id": "bad",
+          "label": "two informations"
+        },
+        {
+          "id": "bad2",
+          "label": "a time and a code"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e17",
+      "type": "fill",
+      "prompt": {
+        "es": "Bugs se cuentan.",
+        "en": "Bugs are countable."
+      },
+      "sentence": "There are four ____.",
+      "options": [
+        {
+          "id": "bugs",
+          "label": "bugs"
+        },
+        {
+          "id": "bug",
+          "label": "bug"
+        },
+        {
+          "id": "information",
+          "label": "information"
+        }
+      ],
+      "answer": "bugs"
+    },
+    {
+      "id": "e18",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "I"
+        },
+        {
+          "id": "w1",
+          "label": "have"
+        },
+        {
+          "id": "w2",
+          "label": "a"
+        },
+        {
+          "id": "w3",
+          "label": "ticket"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: she has.",
+        "en": "Review: she has."
+      },
+      "sentence": "She ____ a cup.",
+      "options": [
+        {
+          "id": "has",
+          "label": "has"
+        },
+        {
+          "id": "have",
+          "label": "have"
+        },
+        {
+          "id": "haves",
+          "label": "haves"
+        }
+      ],
+      "answer": "has",
+      "review": 24
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "Incontable.",
+        "en": "Uncountable."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "water"
+        },
+        {
+          "id": "bad",
+          "label": "chair"
+        },
+        {
+          "id": "bad2",
+          "label": "pen"
+        }
+      ],
+      "answer": "ok"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "Café, archivos y tiempo",
+        "en": "Coffee, files, and time"
+      },
+      "paragraphs": [
+        {
+          "text": "Morning in the office is a mix of things you can count and things you cannot.",
+          "heading": {
+            "es": "Se pueden contar",
+            "en": "You can count them"
+          },
+          "image": "laptop-cafe",
+          "alt": "Laptop y café"
+        },
+        {
+          "text": "Lina has a laptop. She has two screens and three tickets."
+        },
+        {
+          "text": "There is an email from the client. Emails are countable, so she can say one email or five emails."
+        },
+        {
+          "text": "She drinks coffee. She does not say a coffee. She says a cup of coffee."
+        },
+        {
+          "text": "Tom wants water. He wants a glass of water, not a water."
+        },
+        {
+          "text": "There are two glasses on the table and a bottle of water near them."
+        },
+        {
+          "text": "Ana needs information about the bug. Information has no plural here."
+        },
+        {
+          "text": "She needs a piece of information, and then she needs time."
+        },
+        {
+          "text": "Time is uncountable. We need time. We do not say a time for this idea."
+        },
+        {
+          "text": "Mia plays music while she designs. Music is uncountable too."
+        },
+        {
+          "text": "The page has four buttons. Buttons are easy to count.",
+          "heading": {
+            "es": "No se pueden contar",
+            "en": "You cannot count them"
+          }
+        },
+        {
+          "text": "The code is not easy to count. Tom writes code. He does not write a code."
+        },
+        {
+          "text": "Sam has a pen, a folder, and a report. Those are countable."
+        },
+        {
+          "text": "He also has work and he has stress, but today he has calm."
+        },
+        {
+          "text": "There are files in the folder. Files have a number. Coffee does not."
+        },
+        {
+          "text": "Do you want a cup of coffee or a glass of water? Ana asks."
+        },
+        {
+          "text": "I want coffee, Lina says, and I want ten quiet minutes. Minutes are countable. Quiet is not a thing you count."
+        },
+        {
+          "text": "One ticket, two mugs, three buttons. Then coffee, water, time, and information."
+        },
+        {
+          "text": "If you can say two, the noun is countable. If you cannot, use a cup, a glass, or a piece."
+        },
+        {
+          "text": "Lina finishes the cup of coffee and opens the next file."
+        }
+      ],
+      "glossary": {
+        "morning": {
+          "es": "mañana",
+          "ipa": "/ˈmɔːrnɪŋ/"
+        },
+        "office": {
+          "es": "oficina",
+          "ipa": "/ˈɒfɪs/"
+        },
+        "mix": {
+          "es": "mezclar",
+          "ipa": "/mɪks/"
+        },
+        "things": {
+          "es": "cosas",
+          "ipa": "/θɪŋz/"
+        },
+        "count": {
+          "es": "contar",
+          "ipa": "/kaʊnt/"
+        },
+        "cannot": {
+          "es": "no se puede",
+          "ipa": "/ˈkænɑːt/"
+        },
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "laptop": {
+          "es": "laptop, portátil",
+          "ipa": "/ˈlæptɑːp/"
+        },
+        "two": {
+          "es": "dos",
+          "ipa": "/tuː/"
+        },
+        "screen": {
+          "es": "pantalla",
+          "ipa": "/skriːn/"
+        },
+        "three": {
+          "es": "tres",
+          "ipa": "/θriː/"
+        },
+        "ticket": {
+          "es": "ticket",
+          "ipa": "/ˈtɪkɪt/"
+        },
+        "email": {
+          "es": "correo",
+          "ipa": "/ˈiːmeɪl/"
+        },
+        "client": {
+          "es": "cliente",
+          "ipa": "/ˈklaɪənt/"
+        },
+        "countable": {
+          "es": "contable",
+          "ipa": "/ˈkaʊntəbəl/"
+        },
+        "so": {
+          "es": "por eso",
+          "ipa": "/soʊ/"
+        },
+        "one": {
+          "es": "una",
+          "ipa": "/wʌn/"
+        },
+        "five": {
+          "es": "cinco",
+          "ipa": "/faɪv/"
+        },
+        "drinks": {
+          "es": "bebe",
+          "ipa": "/drɪŋks/"
+        },
+        "coffee": {
+          "es": "café",
+          "ipa": "/ˈkɒfi/"
+        },
+        "cup": {
+          "es": "taza",
+          "ipa": "/kʌp/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "wants": {
+          "es": "quiere",
+          "ipa": "/wɑːnts/"
+        },
+        "water": {
+          "es": "agua",
+          "ipa": "/ˈwɔːtər/"
+        },
+        "glass": {
+          "es": "vaso",
+          "ipa": "/ɡlæs/"
+        },
+        "glasses": {
+          "es": "vasos",
+          "ipa": "/ˈɡlæsɪz/"
+        },
+        "table": {
+          "es": "mesa",
+          "ipa": "/ˈteɪbəl/"
+        },
+        "bottle": {
+          "es": "botella",
+          "ipa": "/ˈbɑːtəl/"
+        },
+        "them": {
+          "es": "los, les",
+          "ipa": "/ðem/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "needs": {
+          "es": "necesita",
+          "ipa": "/niːdz/"
+        },
+        "information": {
+          "es": "información",
+          "ipa": "/ˌɪnfərˈmeɪʃən/"
+        },
+        "about": {
+          "es": "alrededor de",
+          "ipa": "/əˈbaʊt/"
+        },
+        "bug": {
+          "es": "fallo",
+          "ipa": "/bʌɡ/"
+        },
+        "plural": {
+          "es": "plural",
+          "ipa": "/ˈplʊrəl/"
+        },
+        "piece": {
+          "es": "pedazo",
+          "ipa": "/piːs/"
+        },
+        "then": {
+          "es": "entonces",
+          "ipa": "/ðen/"
+        },
+        "time": {
+          "es": "vez",
+          "ipa": "/taɪm/"
+        },
+        "uncountable": {
+          "es": "incontable",
+          "ipa": "/ʌnˈkaʊntəbəl/"
+        },
+        "need": {
+          "es": "necesitar",
+          "ipa": "/niːd/"
+        },
+        "idea": {
+          "es": "idea",
+          "ipa": "/aɪˈdɪə/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "plays": {
+          "es": "juega",
+          "ipa": "/pleɪz/"
+        },
+        "music": {
+          "es": "música",
+          "ipa": "/ˈmjuːzɪk/"
+        },
+        "while": {
+          "es": "mientras",
+          "ipa": "/waɪl/"
+        },
+        "designs": {
+          "es": "diseña",
+          "ipa": "/dɪˈzaɪnz/"
+        },
+        "page": {
+          "es": "página",
+          "ipa": "/peɪdʒ/"
+        },
+        "four": {
+          "es": "cuatro",
+          "ipa": "/fɔːr/"
+        },
+        "button": {
+          "es": "botón",
+          "ipa": "/ˈbʌtən/"
+        },
+        "easy": {
+          "es": "fácil",
+          "ipa": "/ˈiːzi/"
+        },
+        "code": {
+          "es": "código / programar",
+          "ipa": "/koʊd/"
+        },
+        "writes": {
+          "es": "escribe",
+          "ipa": "/raɪts/"
+        },
+        "write": {
+          "es": "escribir",
+          "ipa": "/raɪt/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "pen": {
+          "es": "pluma",
+          "ipa": "/pen/"
+        },
+        "folder": {
+          "es": "carpeta",
+          "ipa": "/ˈfoʊldər/"
+        },
+        "report": {
+          "es": "informe",
+          "ipa": "/rɪˈpɔːrt/"
+        },
+        "those": {
+          "es": "esos, esas",
+          "ipa": "/ðoʊz/"
+        },
+        "also": {
+          "es": "también",
+          "ipa": "/ˈɔːlsoʊ/"
+        },
+        "work": {
+          "es": "trabajo",
+          "ipa": "/wɜːrk/"
+        },
+        "stress": {
+          "es": "estrés",
+          "ipa": "/stres/"
+        },
+        "calm": {
+          "es": "tranquilo",
+          "ipa": "/kɑːm/"
+        },
+        "files": {
+          "es": "archivos",
+          "ipa": "/faɪlz/"
+        },
+        "number": {
+          "es": "número",
+          "ipa": "/ˈnʌmbər/"
+        },
+        "want": {
+          "es": "querer",
+          "ipa": "/wɑːnt/"
+        },
+        "asks": {
+          "es": "pregunta",
+          "ipa": "/æsks/"
+        },
+        "ten": {
+          "es": "diez",
+          "ipa": "/ten/"
+        },
+        "quiet": {
+          "es": "tranquilo",
+          "ipa": "/ˈkwaɪət/"
+        },
+        "minutes": {
+          "es": "minutos",
+          "ipa": "/ˈmɪnɪts/"
+        },
+        "thing": {
+          "es": "cosa",
+          "ipa": "/θɪŋ/"
+        },
+        "mugs": {
+          "es": "tazas",
+          "ipa": "/mʌɡz/"
+        },
+        "if": {
+          "es": "si",
+          "ipa": "/ɪf/"
+        },
+        "noun": {
+          "es": "sustantivo",
+          "ipa": "/naʊn/"
+        },
+        "use": {
+          "es": "usar",
+          "ipa": "/juːz/"
+        },
+        "finishes": {
+          "es": "termina",
+          "ipa": "/ˈfɪnɪʃɪz/"
+        },
+        "opens": {
+          "es": "abre",
+          "ipa": "/ˈoʊpənz/"
+        },
+        "file": {
+          "es": "archivo",
+          "ipa": "/faɪl/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Contables e incontables",
+      "en": "Countable and uncountable"
+    },
+    "tracks": [
+      {
+        "id": "count-t",
+        "title": {
+          "es": "Contables",
+          "en": "Countables"
+        },
+        "sentences": [
+          "Ana puts countable nouns on the board.",
+          "A file, two files, three tickets.",
+          "A mug, two mugs, four buttons.",
+          "An email, five emails.",
+          "Lina has a laptop and two screens.",
+          "There is an email from the client.",
+          "Sam has a pen, a folder, and a report.",
+          "You can say a number before these nouns.",
+          "A singular countable noun needs a or an.",
+          "I have a file, not I have file.",
+          "Buttons are easy to count.",
+          "There are two glasses on the table.",
+          "Minutes are countable. Ten quiet minutes.",
+          "If you can say two, it is countable.",
+          "One more time. Ana puts countable nouns on the board.",
+          "One more time. A file, two files, three tickets.",
+          "One more time. A mug, two mugs, four buttons.",
+          "One more time. An email, five emails.",
+          "One more time. Lina has a laptop and two screens.",
+          "One more time. There is an email from the client.",
+          "One more time. Sam has a pen, a folder, and a report.",
+          "One more time. You can say a number before these nouns.",
+          "One more time. A singular countable noun needs a or an.",
+          "One more time. I have a file, not I have file.",
+          "One more time. Buttons are easy to count.",
+          "One more time. There are two glasses on the table.",
+          "One more time. Minutes are countable. Ten quiet minutes.",
+          "One more time. If you can say two, it is countable.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Un archivo.",
+              "en": "A file."
+            },
+            "sentence": "I have ____ file.",
+            "options": [
+              {
+                "id": "a",
+                "label": "a"
+              },
+              {
+                "id": "an",
+                "label": "an"
+              },
+              {
+                "id": "two",
+                "label": "two"
+              }
+            ],
+            "answer": "a",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Un correo.",
+              "en": "An email."
+            },
+            "sentence": "There is ____ email.",
+            "options": [
+              {
+                "id": "an",
+                "label": "an"
+              },
+              {
+                "id": "a",
+                "label": "a"
+              },
+              {
+                "id": "some",
+                "label": "some"
+              }
+            ],
+            "answer": "an",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál puedes contar?",
+              "en": "Which one can you count?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "buttons"
+              },
+              {
+                "id": "bad",
+                "label": "information"
+              },
+              {
+                "id": "bad2",
+                "label": "music"
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "two"
+              },
+              {
+                "id": "w1",
+                "label": "cups"
+              },
+              {
+                "id": "w2",
+                "label": "of"
+              },
+              {
+                "id": "w3",
+                "label": "coffee"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "uncount-t",
+        "title": {
+          "es": "Incontables",
+          "en": "Uncountables"
+        },
+        "sentences": [
+          "Some nouns do not take a number like that.",
+          "Lina drinks coffee. Not a coffee, and not coffees.",
+          "She can say a cup of coffee.",
+          "Tom wants a glass of water, not a water.",
+          "Ana needs information. Not an information, and not informations.",
+          "A piece of information is the countable form.",
+          "We need time. Time is uncountable in this lesson.",
+          "Mia plays music. Music has no plural here.",
+          "Tom writes code. He does not write a code.",
+          "Coffee, water, time, information, music, and code.",
+          "You do not say two coffees. You say two cups of coffee.",
+          "You do not say two waters. You say two glasses of water.",
+          "The team repeats the six uncountable words.",
+          "No a, and no s, on the noun itself.",
+          "One more time. Some nouns do not take a number like that.",
+          "One more time. Lina drinks coffee. Not a coffee, and not coffees.",
+          "One more time. She can say a cup of coffee.",
+          "One more time. Tom wants a glass of water, not a water.",
+          "One more time. Ana needs information. Not an information, and not informations.",
+          "One more time. A piece of information is the countable form.",
+          "One more time. We need time. Time is uncountable in this lesson.",
+          "One more time. Mia plays music. Music has no plural here.",
+          "One more time. Tom writes code. He does not write a code.",
+          "One more time. Coffee, water, time, information, music, and code.",
+          "One more time. You do not say two coffees. You say two cups of coffee.",
+          "One more time. You do not say two waters. You say two glasses of water.",
+          "One more time. The team repeats the six uncountable words.",
+          "One more time. No a, and no s, on the noun itself.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time."
+        ],
+        "questions": [
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Café.",
+              "en": "Coffee."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "I drink coffee."
+              },
+              {
+                "id": "bad",
+                "label": "I drink a coffee."
+              },
+              {
+                "id": "bad2",
+                "label": "I drink coffees."
+              }
+            ],
+            "answer": "ok",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Información.",
+              "en": "Information."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "Ana wants information."
+              },
+              {
+                "id": "bad",
+                "label": "Ana wants an information."
+              },
+              {
+                "id": "bad2",
+                "label": "Ana wants informations."
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Un vaso.",
+              "en": "A glass."
+            },
+            "sentence": "Tom wants a ____ of water.",
+            "options": [
+              {
+                "id": "glass",
+                "label": "glass"
+              },
+              {
+                "id": "water",
+                "label": "water"
+              },
+              {
+                "id": "waters",
+                "label": "waters"
+              }
+            ],
+            "answer": "glass",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "a"
+              },
+              {
+                "id": "w1",
+                "label": "piece"
+              },
+              {
+                "id": "w2",
+                "label": "of"
+              },
+              {
+                "id": "w3",
+                "label": "information"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "mix-t",
+        "title": {
+          "es": "Los dos juntos",
+          "en": "Both together"
+        },
+        "sentences": [
+          "Now Ana mixes the two groups.",
+          "Lina has two files and she drinks coffee.",
+          "Files are countable. Coffee is not.",
+          "There are four buttons, and there is music in the room.",
+          "Sam has a pen and he has time.",
+          "A pen is countable. Time is not.",
+          "She wants a cup of coffee and a ticket.",
+          "The cup is countable. The coffee is not. The ticket is countable.",
+          "Ask one question: can I say two?",
+          "Two files, yes. Two informations, no.",
+          "Two glasses of water, yes. Two waters, no.",
+          "I write code and I have three tickets.",
+          "Lina finishes one cup and opens one file.",
+          "Count the things you can count, and leave the others alone.",
+          "One more time. Now Ana mixes the two groups.",
+          "One more time. Lina has two files and she drinks coffee.",
+          "One more time. Files are countable. Coffee is not.",
+          "One more time. There are four buttons, and there is music in the room.",
+          "One more time. Sam has a pen and he has time.",
+          "One more time. A pen is countable. Time is not.",
+          "One more time. She wants a cup of coffee and a ticket.",
+          "One more time. The cup is countable. The coffee is not. The ticket is countable.",
+          "One more time. Ask one question: can I say two?",
+          "One more time. Two files, yes. Two informations, no.",
+          "One more time. Two glasses of water, yes. Two waters, no.",
+          "One more time. I write code and I have three tickets.",
+          "One more time. Lina finishes one cup and opens one file.",
+          "One more time. Count the things you can count, and leave the others alone.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same."
+        ],
+        "questions": [
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es incontable?",
+              "en": "Which one is uncountable?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "music"
+              },
+              {
+                "id": "bad",
+                "label": "ticket"
+              },
+              {
+                "id": "bad2",
+                "label": "button"
+              }
+            ],
+            "answer": "ok",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Tiempo.",
+              "en": "Time."
+            },
+            "sentence": "We need ____.",
+            "options": [
+              {
+                "id": "time",
+                "label": "time"
+              },
+              {
+                "id": "a time",
+                "label": "a time"
+              },
+              {
+                "id": "times",
+                "label": "times"
+              }
+            ],
+            "answer": "time",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "two glasses of water"
+              },
+              {
+                "id": "bad",
+                "label": "two waters"
+              },
+              {
+                "id": "bad2",
+                "label": "a water"
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "I"
+              },
+              {
+                "id": "w1",
+                "label": "drink"
+              },
+              {
+                "id": "w2",
+                "label": "coffee"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre tu desayuno o tu escritorio. Usa un sustantivo contable con a o un número, y uno incontable como coffee, time o information.",
+      "en": "Write 2 or 3 paragraphs about your breakfast or your desk. Use a countable noun with a or a number, and an uncountable noun such as coffee, time, or information."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "I have two files and a mug. I drink coffee. I need time.",
+      "en": "I have two files and a mug. I drink coffee. I need time."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Di dos cosas que puedes contar y dos que no, como files y coffee.",
+      "en": "Say two things you can count and two you cannot, like files and coffee."
+    },
+    "prompts": [
+      {
+        "say": "Say a countable noun with a.",
+        "tip": {
+          "es": "I have a ticket.",
+          "en": "I have a ticket."
+        },
+        "keywords": [
+          "ticket"
+        ]
+      },
+      {
+        "say": "Say a plural you can count.",
+        "tip": {
+          "es": "There are three files.",
+          "en": "There are three files."
+        },
+        "keywords": [
+          "files"
+        ]
+      },
+      {
+        "say": "Say an uncountable noun.",
+        "tip": {
+          "es": "I drink coffee.",
+          "en": "I drink coffee."
+        },
+        "keywords": [
+          "coffee"
+        ]
+      },
+      {
+        "say": "Say time or information.",
+        "tip": {
+          "es": "I need time.",
+          "en": "I need time."
+        },
+        "keywords": [
+          "time"
+        ]
+      },
+      {
+        "say": "Say a cup of.",
+        "tip": {
+          "es": "I want a cup of coffee.",
+          "en": "I want a cup of coffee."
+        },
+        "keywords": [
+          "cup"
+        ]
+      },
+      {
+        "say": "Correct a water or an information.",
+        "tip": {
+          "es": "Not a water. A glass of water.",
+          "en": "Not a water. A glass of water."
+        },
+        "keywords": [
+          "water"
+        ]
+      }
+    ]
+  }
+}
