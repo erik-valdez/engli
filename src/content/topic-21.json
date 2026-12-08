@@ -1,0 +1,1882 @@
+{
+  "id": 21,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "is",
+      "title": {
+        "es": "There is",
+        "en": "There is"
+      },
+      "highlight": "is",
+      "lead": {
+        "es": "There is presenta una cosa. Va con un singular.",
+        "en": "There is introduces one thing. It goes with a singular."
+      },
+      "lina": {
+        "es": "**There is a laptop** on the desk. **There is an email** in the box. Una cosa.",
+        "en": "**There is a laptop** on the desk. **There is an email** in the box. One thing."
+      },
+      "rule": {
+        "text": {
+          "es": "**There is** + **a/an** + singular: **There is a bug. There is an email.**",
+          "en": "**There is** + **a/an** + singular: **There is a bug. There is an email.**"
+        },
+        "table": [
+          {
+            "left": "There is",
+            "right": "one",
+            "klass": "am"
+          },
+          {
+            "left": "a bug",
+            "right": "singular",
+            "klass": "am"
+          },
+          {
+            "left": "an email",
+            "right": "vowel",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "There is no significa «ellos son». Habla de una sola cosa.",
+          "en": "There is is not They are. There is talks about one thing."
+        },
+        "bad": "There are a laptop.",
+        "ok": "There is a laptop."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "There ____ a bug in the file.",
+        "options": [
+          {
+            "id": "is",
+            "label": "is"
+          },
+          {
+            "id": "are",
+            "label": "are"
+          },
+          {
+            "id": "am",
+            "label": "am"
+          }
+        ],
+        "answer": "is"
+      },
+      "formula": [
+        {
+          "text": "There"
+        },
+        {
+          "text": "is",
+          "klass": "am"
+        },
+        {
+          "text": "a laptop"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Laptop",
+          "before": "There",
+          "verb": "is",
+          "klass": "am",
+          "after": "a laptop on the desk.",
+          "es": "Hay una laptop en el escritorio."
+        },
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "There",
+          "verb": "is",
+          "klass": "am",
+          "after": "an email for Ana.",
+          "es": "Hay un correo para Ana."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "one thing",
+          "to": "there is"
+        },
+        {
+          "from": "a / an",
+          "to": "singular"
+        }
+      ]
+    },
+    {
+      "id": "are",
+      "title": {
+        "es": "There are",
+        "en": "There are"
+      },
+      "highlight": "are",
+      "lead": {
+        "es": "There are presenta varias cosas. Va con un plural.",
+        "en": "There are introduces several things. It goes with a plural."
+      },
+      "lina": {
+        "es": "**There are two mugs.** **There are files** on the desk. Más de una.",
+        "en": "**There are two mugs.** **There are files** on the desk. More than one."
+      },
+      "rule": {
+        "text": {
+          "es": "**There are** + plural: **There are two bugs. There are files on the desk.**",
+          "en": "**There are** + plural: **There are two bugs. There are files on the desk.**"
+        },
+        "table": [
+          {
+            "left": "There are",
+            "right": "plural",
+            "klass": "am"
+          },
+          {
+            "left": "two mugs",
+            "right": "number",
+            "klass": "am"
+          },
+          {
+            "left": "files",
+            "right": "plural noun",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No uses there is con un plural.",
+          "en": "Do not use there is with a plural."
+        },
+        "bad": "There is two mugs.",
+        "ok": "There are two mugs."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "There ____ two files on the desk.",
+        "options": [
+          {
+            "id": "are",
+            "label": "are"
+          },
+          {
+            "id": "is",
+            "label": "is"
+          },
+          {
+            "id": "am",
+            "label": "am"
+          }
+        ],
+        "answer": "are"
+      },
+      "formula": [
+        {
+          "text": "There"
+        },
+        {
+          "text": "are",
+          "klass": "am"
+        },
+        {
+          "text": "two mugs"
+        }
+      ],
+      "examples": [
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "There",
+          "verb": "are",
+          "klass": "am",
+          "after": "two mugs on the table.",
+          "es": "Hay dos tazas en la mesa."
+        },
+        {
+          "image": "laptop-cafe",
+          "alt": "Laptop",
+          "before": "There",
+          "verb": "are",
+          "klass": "am",
+          "after": "files in the folder.",
+          "es": "Hay archivos en la carpeta."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "two or more",
+          "to": "there are"
+        },
+        {
+          "from": "files",
+          "to": "plural"
+        }
+      ]
+    },
+    {
+      "id": "not",
+      "title": {
+        "es": "There isn't / aren't",
+        "en": "There isn't / aren't"
+      },
+      "highlight": "isn't",
+      "lead": {
+        "es": "La negativa es there isn't para una cosa y there aren't para varias.",
+        "en": "The negative is there isn't for one thing and there aren't for several."
+      },
+      "lina": {
+        "es": "**There isn't a meeting** now. **There aren't bugs** in this file.",
+        "en": "**There isn't a meeting** now. **There aren't bugs** in this file."
+      },
+      "rule": {
+        "text": {
+          "es": "**There isn't** + singular. **There aren't** + plural.",
+          "en": "**There isn't** + singular. **There aren't** + plural."
+        },
+        "table": [
+          {
+            "left": "isn't",
+            "right": "singular",
+            "klass": "am"
+          },
+          {
+            "left": "aren't",
+            "right": "plural",
+            "klass": "am"
+          },
+          {
+            "left": "not",
+            "right": "inside",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas there isn't bugs. Bugs es plural: there aren't.",
+          "en": "Do not say there isn't bugs. Bugs is plural: there aren't."
+        },
+        "bad": "There isn't bugs.",
+        "ok": "There aren't bugs."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "There ____ a ticket on the desk.",
+        "options": [
+          {
+            "id": "isn't",
+            "label": "isn't"
+          },
+          {
+            "id": "aren't",
+            "label": "aren't"
+          },
+          {
+            "id": "not",
+            "label": "not"
+          }
+        ],
+        "answer": "isn't"
+      },
+      "formula": [
+        {
+          "text": "There"
+        },
+        {
+          "text": "isn't",
+          "klass": "am"
+        },
+        {
+          "text": "a meeting"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "There",
+          "verb": "isn't",
+          "klass": "am",
+          "after": "a meeting now.",
+          "es": "No hay reunión ahora."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "There",
+          "verb": "aren't",
+          "klass": "am",
+          "after": "bugs in this file.",
+          "es": "No hay errores en este archivo."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "isn't",
+          "to": "one"
+        },
+        {
+          "from": "aren't",
+          "to": "plural"
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "title": {
+        "es": "Is there / Are there",
+        "en": "Is there / Are there"
+      },
+      "highlight": "Is",
+      "lead": {
+        "es": "La pregunta pone is o are antes de there.",
+        "en": "The question puts is or are before there."
+      },
+      "lina": {
+        "es": "**Is there a bug?** Yes, there is. **Are there files?** No, there aren't.",
+        "en": "**Is there a bug?** Yes, there is. **Are there files?** No, there aren't."
+      },
+      "rule": {
+        "text": {
+          "es": "**Is there** + singular. **Are there** + plural. Respuestas: **Yes, there is. No, there aren't.**",
+          "en": "**Is there** + singular. **Are there** + plural. Answers: **Yes, there is. No, there aren't.**"
+        },
+        "table": [
+          {
+            "left": "Is there a bug?",
+            "right": "singular",
+            "klass": "am"
+          },
+          {
+            "left": "Are there files?",
+            "right": "plural",
+            "klass": "am"
+          },
+          {
+            "left": "Yes, there are.",
+            "right": "plural yes",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No uses Do there is.",
+          "en": "Do not use Do there is."
+        },
+        "bad": "Do there is a bug?",
+        "ok": "Is there a bug?"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "¿Cuál es correcta?",
+          "en": "Which one is correct?"
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "Are there files?"
+          },
+          {
+            "id": "bad",
+            "label": "There are files?"
+          },
+          {
+            "id": "bad2",
+            "label": "Do there are files?"
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "Is"
+        },
+        {
+          "text": "there",
+          "klass": "am"
+        },
+        {
+          "text": "a bug?"
+        }
+      ],
+      "examples": [
+        {
+          "image": "amigos",
+          "alt": "Ana",
+          "before": "Is",
+          "verb": "there",
+          "klass": "am",
+          "after": "a meeting today?",
+          "es": "¿Hay reunión hoy?"
+        },
+        {
+          "image": "laptop-cafe",
+          "alt": "Laptop",
+          "before": "Are",
+          "verb": "there",
+          "klass": "am",
+          "after": "files in the folder?",
+          "es": "¿Hay archivos en la carpeta?"
+        }
+      ],
+      "pairs": [
+        {
+          "from": "Is there...?",
+          "to": "one"
+        },
+        {
+          "from": "Are there...?",
+          "to": "plural"
+        },
+        {
+          "from": "Yes, there is.",
+          "to": "short"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Hay un error.",
+        "en": "There is a bug."
+      },
+      "sentence": "There ____ a bug in the file.",
+      "options": [
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "are",
+          "label": "are"
+        },
+        {
+          "id": "am",
+          "label": "am"
+        }
+      ],
+      "answer": "is"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Hay archivos.",
+        "en": "There are files."
+      },
+      "sentence": "There ____ files on the desk.",
+      "options": [
+        {
+          "id": "are",
+          "label": "are"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "am",
+          "label": "am"
+        }
+      ],
+      "answer": "are"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "Hay un correo.",
+        "en": "There is an email."
+      },
+      "sentence": "There is ____ email for Ana.",
+      "options": [
+        {
+          "id": "an",
+          "label": "an"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        },
+        {
+          "id": "two",
+          "label": "two"
+        }
+      ],
+      "answer": "an"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "Hay dos tazas.",
+        "en": "There are two mugs."
+      },
+      "sentence": "There ____ two mugs.",
+      "options": [
+        {
+          "id": "are",
+          "label": "are"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "am",
+          "label": "am"
+        }
+      ],
+      "answer": "are"
+    },
+    {
+      "id": "e5",
+      "type": "fill",
+      "prompt": {
+        "es": "No hay reunión.",
+        "en": "There isn't a meeting."
+      },
+      "sentence": "There ____ a meeting now.",
+      "options": [
+        {
+          "id": "isn't",
+          "label": "isn't"
+        },
+        {
+          "id": "aren't",
+          "label": "aren't"
+        },
+        {
+          "id": "not",
+          "label": "not"
+        }
+      ],
+      "answer": "isn't"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "No hay errores.",
+        "en": "There aren't bugs."
+      },
+      "sentence": "There ____ bugs in this file.",
+      "options": [
+        {
+          "id": "aren't",
+          "label": "aren't"
+        },
+        {
+          "id": "isn't",
+          "label": "isn't"
+        },
+        {
+          "id": "not",
+          "label": "not"
+        }
+      ],
+      "answer": "aren't"
+    },
+    {
+      "id": "e7",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Hay un error?",
+        "en": "Is there a bug?"
+      },
+      "sentence": "____ there a bug?",
+      "options": [
+        {
+          "id": "Is",
+          "label": "Is"
+        },
+        {
+          "id": "Are",
+          "label": "Are"
+        },
+        {
+          "id": "Do",
+          "label": "Do"
+        }
+      ],
+      "answer": "Is"
+    },
+    {
+      "id": "e8",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Hay archivos?",
+        "en": "Are there files?"
+      },
+      "sentence": "____ there files in the folder?",
+      "options": [
+        {
+          "id": "Are",
+          "label": "Are"
+        },
+        {
+          "id": "Is",
+          "label": "Is"
+        },
+        {
+          "id": "Do",
+          "label": "Do"
+        }
+      ],
+      "answer": "Are"
+    },
+    {
+      "id": "e9",
+      "type": "choice",
+      "prompt": {
+        "es": "Respuesta corta, sí.",
+        "en": "A short yes."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Yes, there is."
+        },
+        {
+          "id": "bad",
+          "label": "Yes, there are a bug."
+        },
+        {
+          "id": "bad2",
+          "label": "Yes, it is there is."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e10",
+      "type": "choice",
+      "prompt": {
+        "es": "Respuesta corta, no.",
+        "en": "A short no."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "No, there aren't."
+        },
+        {
+          "id": "bad",
+          "label": "No, there isn't files."
+        },
+        {
+          "id": "bad2",
+          "label": "No, there not."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e11",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "There"
+        },
+        {
+          "id": "w1",
+          "label": "is"
+        },
+        {
+          "id": "w2",
+          "label": "a"
+        },
+        {
+          "id": "w3",
+          "label": "laptop"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "There"
+        },
+        {
+          "id": "w1",
+          "label": "are"
+        },
+        {
+          "id": "w2",
+          "label": "two"
+        },
+        {
+          "id": "w3",
+          "label": "files"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "There is a mug."
+        },
+        {
+          "id": "bad",
+          "label": "There are a mug."
+        },
+        {
+          "id": "bad2",
+          "label": "There is two mugs."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e14",
+      "type": "fill",
+      "prompt": {
+        "es": "Hay una ventana.",
+        "en": "There is a window."
+      },
+      "sentence": "There ____ a window near the desk.",
+      "options": [
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "are",
+          "label": "are"
+        },
+        {
+          "id": "am",
+          "label": "am"
+        }
+      ],
+      "answer": "is"
+    },
+    {
+      "id": "e15",
+      "type": "fill",
+      "prompt": {
+        "es": "Hay sillas.",
+        "en": "There are chairs."
+      },
+      "sentence": "There ____ chairs in the room.",
+      "options": [
+        {
+          "id": "are",
+          "label": "are"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "am",
+          "label": "am"
+        }
+      ],
+      "answer": "are"
+    },
+    {
+      "id": "e16",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Hay un ticket?",
+        "en": "Is there a ticket?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Yes, there is."
+        },
+        {
+          "id": "bad",
+          "label": "Yes, there are."
+        },
+        {
+          "id": "bad2",
+          "label": "Yes, there isn't."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e17",
+      "type": "fill",
+      "prompt": {
+        "es": "No hay un correo.",
+        "en": "There isn't an email."
+      },
+      "sentence": "There isn't ____ email today.",
+      "options": [
+        {
+          "id": "an",
+          "label": "an"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        },
+        {
+          "id": "are",
+          "label": "are"
+        }
+      ],
+      "answer": "an"
+    },
+    {
+      "id": "e18",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Is"
+        },
+        {
+          "id": "w1",
+          "label": "there"
+        },
+        {
+          "id": "w2",
+          "label": "a"
+        },
+        {
+          "id": "w3",
+          "label": "meeting"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: así que.",
+        "en": "Review: so."
+      },
+      "sentence": "The test fails, ____ she stays.",
+      "options": [
+        {
+          "id": "so",
+          "label": "so"
+        },
+        {
+          "id": "because",
+          "label": "because"
+        },
+        {
+          "id": "but",
+          "label": "but"
+        }
+      ],
+      "answer": "so",
+      "review": 20
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "Plural.",
+        "en": "A plural."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "There are three buttons."
+        },
+        {
+          "id": "bad",
+          "label": "There is three buttons."
+        },
+        {
+          "id": "bad2",
+          "label": "There are a button."
+        }
+      ],
+      "answer": "ok"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "Qué hay en la oficina",
+        "en": "What is in the office"
+      },
+      "paragraphs": [
+        {
+          "text": "Lina opens the office door and looks at the room.",
+          "heading": {
+            "es": "There is",
+            "en": "There is"
+          },
+          "image": "oficina",
+          "alt": "La oficina"
+        },
+        {
+          "text": "There is a big window near her desk, and the light is good."
+        },
+        {
+          "text": "There is a laptop on the desk, and there is a pink mug next to it."
+        },
+        {
+          "text": "There are two chairs. One chair is for Lina, and one chair is for Tom."
+        },
+        {
+          "text": "There are files in a blue folder. There are notes on the folder too."
+        },
+        {
+          "text": "There is an email for Ana. The email is short."
+        },
+        {
+          "text": "There isn't a meeting now. The team is calm."
+        },
+        {
+          "text": "There aren't bugs in this file, Tom says. The test is clean."
+        },
+        {
+          "text": "Is there a ticket for today? Ana asks. Yes, there is. It is on the screen."
+        },
+        {
+          "text": "Are there questions? No, there aren't. The plan is clear."
+        },
+        {
+          "text": "In the kitchen there is water, and there are cups on the table.",
+          "heading": {
+            "es": "Preguntas",
+            "en": "Questions"
+          }
+        },
+        {
+          "text": "There is coffee in the pink mug, but there isn't milk today."
+        },
+        {
+          "text": "There are three buttons on the page. One button is pink."
+        },
+        {
+          "text": "There isn't a client in the room. The call is later."
+        },
+        {
+          "text": "There are plants near the window. Mia likes them."
+        },
+        {
+          "text": "Is there a problem? No, there isn't. Lina smiles."
+        },
+        {
+          "text": "There are new words on the board, and there is a short rule under them."
+        },
+        {
+          "text": "Sam looks at the folder. There are five files, and there is one big report."
+        },
+        {
+          "text": "There isn't noise, and there aren't long calls this morning."
+        },
+        {
+          "text": "There is work, and there are friends. That is enough for Lina."
+        }
+      ],
+      "glossary": {
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "opens": {
+          "es": "abre",
+          "ipa": "/ˈoʊpənz/"
+        },
+        "office": {
+          "es": "oficina",
+          "ipa": "/ˈɒfɪs/"
+        },
+        "door": {
+          "es": "puerta",
+          "ipa": "/dɔːr/"
+        },
+        "looks": {
+          "es": "mira",
+          "ipa": "/lʊks/"
+        },
+        "room": {
+          "es": "cuarto",
+          "ipa": "/ruːm/"
+        },
+        "big": {
+          "es": "grande",
+          "ipa": "/bɪɡ/"
+        },
+        "window": {
+          "es": "ventana",
+          "ipa": "/ˈwɪndoʊ/"
+        },
+        "desk": {
+          "es": "escritorio",
+          "ipa": "/desk/"
+        },
+        "light": {
+          "es": "ligero",
+          "ipa": "/laɪt/"
+        },
+        "laptop": {
+          "es": "laptop, portátil",
+          "ipa": "/ˈlæptɑːp/"
+        },
+        "pink": {
+          "es": "rosa",
+          "ipa": "/pɪŋk/"
+        },
+        "mug": {
+          "es": "taza",
+          "ipa": "/mʌɡ/"
+        },
+        "two": {
+          "es": "dos",
+          "ipa": "/tuː/"
+        },
+        "chair": {
+          "es": "silla",
+          "ipa": "/tʃer/"
+        },
+        "one": {
+          "es": "una",
+          "ipa": "/wʌn/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "files": {
+          "es": "archivos",
+          "ipa": "/faɪlz/"
+        },
+        "blue": {
+          "es": "azul",
+          "ipa": "/bluː/"
+        },
+        "folder": {
+          "es": "carpeta",
+          "ipa": "/ˈfoʊldər/"
+        },
+        "notes": {
+          "es": "notas",
+          "ipa": "/noʊts/"
+        },
+        "email": {
+          "es": "correo",
+          "ipa": "/ˈiːmeɪl/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "short": {
+          "es": "corta",
+          "ipa": "/ʃɔːrt/"
+        },
+        "meeting": {
+          "es": "reunión",
+          "ipa": "/ˈmiːtɪŋ/"
+        },
+        "team": {
+          "es": "equipo",
+          "ipa": "/tiːm/"
+        },
+        "calm": {
+          "es": "tranquilo",
+          "ipa": "/kɑːm/"
+        },
+        "bugs": {
+          "es": "errores",
+          "ipa": "/bʌɡz/"
+        },
+        "file": {
+          "es": "archivo",
+          "ipa": "/faɪl/"
+        },
+        "test": {
+          "es": "prueba",
+          "ipa": "/test/"
+        },
+        "clean": {
+          "es": "limpio",
+          "ipa": "/kliːn/"
+        },
+        "ticket": {
+          "es": "ticket",
+          "ipa": "/ˈtɪkɪt/"
+        },
+        "asks": {
+          "es": "pregunta",
+          "ipa": "/æsks/"
+        },
+        "screen": {
+          "es": "pantalla",
+          "ipa": "/skriːn/"
+        },
+        "questions": {
+          "es": "preguntas",
+          "ipa": "/ˈkwestʃənz/"
+        },
+        "plan": {
+          "es": "plan",
+          "ipa": "/plæn/"
+        },
+        "clear": {
+          "es": "claro, clara",
+          "ipa": "/klɪr/"
+        },
+        "kitchen": {
+          "es": "cocina",
+          "ipa": "/ˈkɪtʃən/"
+        },
+        "water": {
+          "es": "agua",
+          "ipa": "/ˈwɔːtər/"
+        },
+        "cup": {
+          "es": "taza",
+          "ipa": "/kʌp/"
+        },
+        "table": {
+          "es": "mesa",
+          "ipa": "/ˈteɪbəl/"
+        },
+        "coffee": {
+          "es": "café",
+          "ipa": "/ˈkɒfi/"
+        },
+        "milk": {
+          "es": "leche",
+          "ipa": "/mɪlk/"
+        },
+        "three": {
+          "es": "tres",
+          "ipa": "/θriː/"
+        },
+        "button": {
+          "es": "botón",
+          "ipa": "/ˈbʌtən/"
+        },
+        "page": {
+          "es": "página",
+          "ipa": "/peɪdʒ/"
+        },
+        "client": {
+          "es": "cliente",
+          "ipa": "/ˈklaɪənt/"
+        },
+        "call": {
+          "es": "llamada",
+          "ipa": "/kɔːl/"
+        },
+        "later": {
+          "es": "más tarde",
+          "ipa": "/ˈleɪtər/"
+        },
+        "plants": {
+          "es": "plantas",
+          "ipa": "/plænts/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "them": {
+          "es": "los, les",
+          "ipa": "/ðem/"
+        },
+        "problem": {
+          "es": "problema",
+          "ipa": "/ˈprɑːbləm/"
+        },
+        "smiles": {
+          "es": "sonríe",
+          "ipa": "/smaɪlz/"
+        },
+        "words": {
+          "es": "palabras",
+          "ipa": "/wɜːrdz/"
+        },
+        "board": {
+          "es": "pizarra",
+          "ipa": "/bɔːrd/"
+        },
+        "rule": {
+          "es": "regla",
+          "ipa": "/ruːl/"
+        },
+        "under": {
+          "es": "debajo",
+          "ipa": "/ˈʌndər/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "five": {
+          "es": "cinco",
+          "ipa": "/faɪv/"
+        },
+        "report": {
+          "es": "informe",
+          "ipa": "/rɪˈpɔːrt/"
+        },
+        "noise": {
+          "es": "ruido",
+          "ipa": "/nɔɪz/"
+        },
+        "long": {
+          "es": "largo",
+          "ipa": "/lɔːŋ/"
+        },
+        "morning": {
+          "es": "mañana",
+          "ipa": "/ˈmɔːrnɪŋ/"
+        },
+        "work": {
+          "es": "trabajo",
+          "ipa": "/wɜːrk/"
+        },
+        "friends": {
+          "es": "amigos",
+          "ipa": "/frendz/"
+        },
+        "enough": {
+          "es": "bastante",
+          "ipa": "/ɪˈnʌf/"
+        },
+        "there": {
+          "es": "hay (there is / there are)",
+          "ipa": "/ðer/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "There is / there are",
+      "en": "There is / there are"
+    },
+    "tracks": [
+      {
+        "id": "one",
+        "title": {
+          "es": "Una cosa",
+          "en": "One thing"
+        },
+        "sentences": [
+          "Ana starts with one thing.",
+          "There is a laptop on Lina's desk.",
+          "There is a pink mug next to the laptop.",
+          "There is a big window near the desk.",
+          "There is an email for Ana, and the email is short.",
+          "There is a ticket on the screen.",
+          "Use there is with one thing.",
+          "A laptop, a mug, a window, an email, a ticket.",
+          "Do not say there are a laptop.",
+          "There is a laptop is correct.",
+          "There is also coffee in the mug.",
+          "There is one big report in the folder.",
+          "Lina repeats, There is a laptop on the desk.",
+          "One thing, one is.",
+          "One more time. Ana starts with one thing.",
+          "One more time. There is a laptop on Lina's desk.",
+          "One more time. There is a pink mug next to the laptop.",
+          "One more time. There is a big window near the desk.",
+          "One more time. There is an email for Ana, and the email is short.",
+          "One more time. There is a ticket on the screen.",
+          "One more time. Use there is with one thing.",
+          "One more time. A laptop, a mug, a window, an email, a ticket.",
+          "One more time. Do not say there are a laptop.",
+          "One more time. There is a laptop is correct.",
+          "One more time. There is also coffee in the mug.",
+          "One more time. There is one big report in the folder.",
+          "One more time. Lina repeats, There is a laptop on the desk.",
+          "One more time. One thing, one is.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Hay una laptop.",
+              "en": "There is a laptop."
+            },
+            "sentence": "There ____ a laptop on the desk.",
+            "options": [
+              {
+                "id": "is",
+                "label": "is"
+              },
+              {
+                "id": "are",
+                "label": "are"
+              },
+              {
+                "id": "am",
+                "label": "am"
+              }
+            ],
+            "answer": "is",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Un correo.",
+              "en": "An email."
+            },
+            "sentence": "There is ____ email for Ana.",
+            "options": [
+              {
+                "id": "an",
+                "label": "an"
+              },
+              {
+                "id": "a",
+                "label": "a"
+              },
+              {
+                "id": "two",
+                "label": "two"
+              }
+            ],
+            "answer": "an",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "There is a mug."
+              },
+              {
+                "id": "bad",
+                "label": "There are a mug."
+              },
+              {
+                "id": "bad2",
+                "label": "There is two mugs."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "There"
+              },
+              {
+                "id": "w1",
+                "label": "is"
+              },
+              {
+                "id": "w2",
+                "label": "a"
+              },
+              {
+                "id": "w3",
+                "label": "laptop"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "many",
+        "title": {
+          "es": "Varias cosas",
+          "en": "Several things"
+        },
+        "sentences": [
+          "Now Ana talks about more than one thing.",
+          "There are two chairs in the room.",
+          "There are files in a blue folder.",
+          "There are notes on the folder.",
+          "There are three buttons on the page.",
+          "There are plants near the window.",
+          "There are five files and one big report.",
+          "Use there are with a plural.",
+          "Do not say there is two chairs.",
+          "There are two chairs is correct.",
+          "There are cups on the kitchen table.",
+          "Mia likes the plants near the window.",
+          "Tom repeats, There are files in the folder.",
+          "Plural takes are.",
+          "One more time. Now Ana talks about more than one thing.",
+          "One more time. There are two chairs in the room.",
+          "One more time. There are files in a blue folder.",
+          "One more time. There are notes on the folder.",
+          "One more time. There are three buttons on the page.",
+          "One more time. There are plants near the window.",
+          "One more time. There are five files and one big report.",
+          "One more time. Use there are with a plural.",
+          "One more time. Do not say there is two chairs.",
+          "One more time. There are two chairs is correct.",
+          "One more time. There are cups on the kitchen table.",
+          "One more time. Mia likes the plants near the window.",
+          "One more time. Tom repeats, There are files in the folder.",
+          "One more time. Plural takes are.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Hay dos sillas.",
+              "en": "There are two chairs."
+            },
+            "sentence": "There ____ two chairs.",
+            "options": [
+              {
+                "id": "are",
+                "label": "are"
+              },
+              {
+                "id": "is",
+                "label": "is"
+              },
+              {
+                "id": "am",
+                "label": "am"
+              }
+            ],
+            "answer": "are",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "There are three buttons."
+              },
+              {
+                "id": "bad",
+                "label": "There is three buttons."
+              },
+              {
+                "id": "bad2",
+                "label": "There are a button."
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Archivos.",
+              "en": "Files."
+            },
+            "sentence": "There are ____ in the folder.",
+            "options": [
+              {
+                "id": "files",
+                "label": "files"
+              },
+              {
+                "id": "file",
+                "label": "file"
+              },
+              {
+                "id": "a file",
+                "label": "a file"
+              }
+            ],
+            "answer": "files",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "There"
+              },
+              {
+                "id": "w1",
+                "label": "are"
+              },
+              {
+                "id": "w2",
+                "label": "two"
+              },
+              {
+                "id": "w3",
+                "label": "chairs"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "ask",
+        "title": {
+          "es": "Preguntas",
+          "en": "Questions"
+        },
+        "sentences": [
+          "Ana also teaches the negative and the question.",
+          "There isn't a meeting now.",
+          "There aren't bugs in this file.",
+          "There isn't milk today.",
+          "There isn't a client in the room.",
+          "Is there a ticket for today? Yes, there is.",
+          "Are there questions? No, there aren't.",
+          "Is there a problem? No, there isn't.",
+          "The question starts with Is there or Are there.",
+          "Do not say Do there is a bug.",
+          "Is there a bug? is the question.",
+          "Yes, there is. No, there aren't.",
+          "Lina asks, Is there a meeting? Ana says, No, there isn't.",
+          "The room is calm, and the answers are short.",
+          "One more time. Ana also teaches the negative and the question.",
+          "One more time. There isn't a meeting now.",
+          "One more time. There aren't bugs in this file.",
+          "One more time. There isn't milk today.",
+          "One more time. There isn't a client in the room.",
+          "One more time. Is there a ticket for today? Yes, there is.",
+          "One more time. Are there questions? No, there aren't.",
+          "One more time. Is there a problem? No, there isn't.",
+          "One more time. The question starts with Is there or Are there.",
+          "One more time. Do not say Do there is a bug.",
+          "One more time. Is there a bug? is the question.",
+          "One more time. Yes, there is. No, there aren't.",
+          "One more time. Lina asks, Is there a meeting? Ana says, No, there isn't.",
+          "One more time. The room is calm, and the answers are short.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "No hay reunión.",
+              "en": "There isn't a meeting."
+            },
+            "sentence": "There ____ a meeting now.",
+            "options": [
+              {
+                "id": "isn't",
+                "label": "isn't"
+              },
+              {
+                "id": "aren't",
+                "label": "aren't"
+              },
+              {
+                "id": "not",
+                "label": "not"
+              }
+            ],
+            "answer": "isn't",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "¿Hay un ticket?",
+              "en": "Is there a ticket?"
+            },
+            "sentence": "____ there a ticket?",
+            "options": [
+              {
+                "id": "Is",
+                "label": "Is"
+              },
+              {
+                "id": "Are",
+                "label": "Are"
+              },
+              {
+                "id": "Do",
+                "label": "Do"
+              }
+            ],
+            "answer": "Is",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Hay preguntas?",
+              "en": "Are there questions?"
+            },
+            "options": [
+              {
+                "id": "no",
+                "label": "No, there aren't."
+              },
+              {
+                "id": "yes",
+                "label": "Yes, there are many."
+              },
+              {
+                "id": "is",
+                "label": "Yes, there is questions."
+              }
+            ],
+            "answer": "no",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "Are"
+              },
+              {
+                "id": "w1",
+                "label": "there"
+              },
+              {
+                "id": "w2",
+                "label": "files"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre tu escritorio o tu oficina. Usa there is, there are, there isn't y there aren't.",
+      "en": "Write 2 or 3 paragraphs about your desk or your office. Use there is, there are, there isn't, and there aren't."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "There is a laptop on my desk. There are two mugs. There isn't a meeting now.",
+      "en": "There is a laptop on my desk. There are two mugs. There isn't a meeting now."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Di qué hay en tu mesa: una cosa con there is y dos cosas con there are.",
+      "en": "Say what is on your desk: one thing with there is and two things with there are."
+    },
+    "prompts": [
+      {
+        "say": "Say there is and one thing.",
+        "tip": {
+          "es": "There is a laptop on my desk.",
+          "en": "There is a laptop on my desk."
+        },
+        "keywords": [
+          "there"
+        ]
+      },
+      {
+        "say": "Say there are and two things.",
+        "tip": {
+          "es": "There are two mugs.",
+          "en": "There are two mugs."
+        },
+        "keywords": [
+          "are"
+        ]
+      },
+      {
+        "say": "Say there isn't.",
+        "tip": {
+          "es": "There isn't a meeting now.",
+          "en": "There isn't a meeting now."
+        },
+        "keywords": [
+          "isn't"
+        ]
+      },
+      {
+        "say": "Say there aren't.",
+        "tip": {
+          "es": "There aren't bugs in this file.",
+          "en": "There aren't bugs in this file."
+        },
+        "keywords": [
+          "aren't"
+        ]
+      },
+      {
+        "say": "Ask Is there...?",
+        "tip": {
+          "es": "Is there a ticket?",
+          "en": "Is there a ticket?"
+        },
+        "keywords": [
+          "is"
+        ]
+      },
+      {
+        "say": "Ask Are there...?",
+        "tip": {
+          "es": "Are there files on the desk?",
+          "en": "Are there files on the desk?"
+        },
+        "keywords": [
+          "are"
+        ]
+      }
+    ]
+  }
+}

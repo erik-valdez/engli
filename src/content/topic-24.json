@@ -1,0 +1,1874 @@
+{
+  "id": 24,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "have",
+      "title": {
+        "es": "I, you, we, they have",
+        "en": "I, you, we, they have"
+      },
+      "highlight": "have",
+      "lead": {
+        "es": "Have no cambia con I, you, we o they.",
+        "en": "Have does not change with I, you, we, or they."
+      },
+      "lina": {
+        "es": "**I have** a laptop. **You have** a ticket. **We have** time. **They have** a plan.",
+        "en": "**I have** a laptop. **You have** a ticket. **We have** time. **They have** a plan."
+      },
+      "rule": {
+        "text": {
+          "es": "**I, you, we, they + have.** No agregues s.",
+          "en": "**I, you, we, they + have.** Do not add s."
+        },
+        "table": [
+          {
+            "left": "I have",
+            "right": "have",
+            "klass": "am"
+          },
+          {
+            "left": "we have",
+            "right": "have",
+            "klass": "am"
+          },
+          {
+            "left": "they have",
+            "right": "have",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "They have, no they has.",
+          "en": "They have, not they has."
+        },
+        "bad": "They has a plan.",
+        "ok": "They have a plan."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "We ____ time today.",
+        "options": [
+          {
+            "id": "have",
+            "label": "have"
+          },
+          {
+            "id": "has",
+            "label": "has"
+          },
+          {
+            "id": "haves",
+            "label": "haves"
+          }
+        ],
+        "answer": "have"
+      },
+      "formula": [
+        {
+          "text": "I"
+        },
+        {
+          "text": "have",
+          "klass": "am"
+        },
+        {
+          "text": "a laptop"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "I",
+          "verb": "have",
+          "klass": "am",
+          "after": "a laptop.",
+          "es": "Yo tengo una laptop."
+        },
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "They",
+          "verb": "have",
+          "klass": "am",
+          "after": "two screens.",
+          "es": "Ellos tienen dos pantallas."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "I / you / we / they",
+          "to": "have"
+        },
+        {
+          "from": "a laptop",
+          "to": "thing"
+        }
+      ],
+      "interactive": {
+        "type": "subjects",
+        "start": "I",
+        "items": [
+          {
+            "subject": "I",
+            "verb": "am",
+            "label": "have"
+          },
+          {
+            "subject": "You",
+            "verb": "am",
+            "label": "have"
+          },
+          {
+            "subject": "We",
+            "verb": "am",
+            "label": "have"
+          },
+          {
+            "subject": "They",
+            "verb": "am",
+            "label": "have"
+          }
+        ]
+      }
+    },
+    {
+      "id": "has",
+      "title": {
+        "es": "He, she, it has",
+        "en": "He, she, it has"
+      },
+      "highlight": "has",
+      "lead": {
+        "es": "Con he, she e it el verbo es has.",
+        "en": "With he, she, and it the verb is has."
+      },
+      "lina": {
+        "es": "**She has** a pink mug. **He has** a black laptop. **It has** a blue button.",
+        "en": "**She has** a pink mug. **He has** a black laptop. **It has** a blue button."
+      },
+      "rule": {
+        "text": {
+          "es": "**He has, she has, it has.** Has ya lleva la marca de tercera persona.",
+          "en": "**He has, she has, it has.** Has already carries the third-person mark."
+        },
+        "table": [
+          {
+            "left": "she has",
+            "right": "has",
+            "klass": "am"
+          },
+          {
+            "left": "he has",
+            "right": "has",
+            "klass": "am"
+          },
+          {
+            "left": "I have",
+            "right": "have",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas she have.",
+          "en": "Do not say she have."
+        },
+        "bad": "She have a mug.",
+        "ok": "She has a mug."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "Mia ____ a pink mug.",
+        "options": [
+          {
+            "id": "has",
+            "label": "has"
+          },
+          {
+            "id": "have",
+            "label": "have"
+          },
+          {
+            "id": "haves",
+            "label": "haves"
+          }
+        ],
+        "answer": "has"
+      },
+      "formula": [
+        {
+          "text": "She"
+        },
+        {
+          "text": "has",
+          "klass": "am"
+        },
+        {
+          "text": "a mug"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "She",
+          "verb": "has",
+          "klass": "am",
+          "after": "a quiet desk.",
+          "es": "Ella tiene un escritorio tranquilo."
+        },
+        {
+          "image": "laptop-cafe",
+          "alt": "Página",
+          "before": "It",
+          "verb": "has",
+          "klass": "am",
+          "after": "three buttons.",
+          "es": "Tiene tres botones."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "he / she / it",
+          "to": "has"
+        },
+        {
+          "from": "have",
+          "to": "the others"
+        }
+      ]
+    },
+    {
+      "id": "negative",
+      "title": {
+        "es": "Don't have / doesn't have",
+        "en": "Don't have / doesn't have"
+      },
+      "highlight": "don't",
+      "lead": {
+        "es": "La negativa usa don't o doesn't, y have no lleva s.",
+        "en": "The negative uses don't or doesn't, and have has no s."
+      },
+      "lina": {
+        "es": "**I don't have** a meeting. **She doesn't have** the report. Después de doesn't, have no cambia.",
+        "en": "**I don't have** a meeting. **She doesn't have** the report. After doesn't, have does not change."
+      },
+      "rule": {
+        "text": {
+          "es": "**don't have** o **doesn't have**. Nunca doesn't has.",
+          "en": "**don't have** or **doesn't have**. Never doesn't has."
+        },
+        "table": [
+          {
+            "left": "I don't have",
+            "right": "don't",
+            "klass": "am"
+          },
+          {
+            "left": "she doesn't have",
+            "right": "doesn't",
+            "klass": "am"
+          },
+          {
+            "left": "have",
+            "right": "base after not",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "El s va en doesn't, no en have.",
+          "en": "The s goes on doesn't, not on have."
+        },
+        "bad": "She doesn't has time.",
+        "ok": "She doesn't have time."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "She ____ have the report.",
+        "options": [
+          {
+            "id": "doesn't",
+            "label": "doesn't"
+          },
+          {
+            "id": "don't",
+            "label": "don't"
+          },
+          {
+            "id": "not",
+            "label": "not"
+          }
+        ],
+        "answer": "doesn't"
+      },
+      "formula": [
+        {
+          "text": "don't"
+        },
+        {
+          "text": "have",
+          "klass": "am"
+        },
+        {
+          "text": "a meeting"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "I",
+          "verb": "don't have",
+          "klass": "am",
+          "after": "the keys.",
+          "es": "No tengo las llaves."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "He",
+          "verb": "doesn't have",
+          "klass": "am",
+          "after": "time.",
+          "es": "Él no tiene tiempo."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "don't have",
+          "to": "I / you / we / they"
+        },
+        {
+          "from": "doesn't have",
+          "to": "he / she / it"
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "title": {
+        "es": "Do you have / Does she have",
+        "en": "Do you have / Does she have"
+      },
+      "highlight": "Do",
+      "lead": {
+        "es": "La pregunta usa do o does, y otra vez have.",
+        "en": "The question uses do or does, and have again."
+      },
+      "lina": {
+        "es": "**Do you have** a pen? **Does she have** time? Respuestas: Yes, I do. No, she doesn't.",
+        "en": "**Do you have** a pen? **Does she have** time? Answers: Yes, I do. No, she doesn't."
+      },
+      "rule": {
+        "text": {
+          "es": "**Do** + sujeto + **have**. **Does** + he/she/it + **have**. No uses has en la pregunta.",
+          "en": "**Do** + subject + **have**. **Does** + he/she/it + **have**. Do not use has in the question."
+        },
+        "table": [
+          {
+            "left": "Do you have",
+            "right": "do",
+            "klass": "am"
+          },
+          {
+            "left": "Does she have",
+            "right": "does",
+            "klass": "am"
+          },
+          {
+            "left": "Yes, I do.",
+            "right": "short",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas Does she has.",
+          "en": "Do not say Does she has."
+        },
+        "bad": "Does she has time?",
+        "ok": "Does she have time?"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "____ she have a laptop?",
+        "options": [
+          {
+            "id": "Does",
+            "label": "Does"
+          },
+          {
+            "id": "Do",
+            "label": "Do"
+          },
+          {
+            "id": "Is",
+            "label": "Is"
+          }
+        ],
+        "answer": "Does"
+      },
+      "formula": [
+        {
+          "text": "Do"
+        },
+        {
+          "text": "you",
+          "klass": "am"
+        },
+        {
+          "text": "have"
+        }
+      ],
+      "examples": [
+        {
+          "image": "amigos",
+          "alt": "Ana",
+          "before": "Do",
+          "verb": "you",
+          "klass": "am",
+          "after": "have a ticket?",
+          "es": "¿Tienes un ticket?"
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "Does",
+          "verb": "he",
+          "klass": "am",
+          "after": "have the file?",
+          "es": "¿Él tiene el archivo?"
+        }
+      ],
+      "pairs": [
+        {
+          "from": "Do you have...?",
+          "to": "I / you / we / they"
+        },
+        {
+          "from": "Does she have...?",
+          "to": "he / she / it"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Yo tengo una laptop.",
+        "en": "I have a laptop."
+      },
+      "sentence": "I ____ a laptop.",
+      "options": [
+        {
+          "id": "have",
+          "label": "have"
+        },
+        {
+          "id": "has",
+          "label": "has"
+        },
+        {
+          "id": "haves",
+          "label": "haves"
+        }
+      ],
+      "answer": "have"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Ellos tienen un plan.",
+        "en": "They have a plan."
+      },
+      "sentence": "They ____ a plan.",
+      "options": [
+        {
+          "id": "have",
+          "label": "have"
+        },
+        {
+          "id": "has",
+          "label": "has"
+        },
+        {
+          "id": "haves",
+          "label": "haves"
+        }
+      ],
+      "answer": "have"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "Ella tiene una taza.",
+        "en": "She has a mug."
+      },
+      "sentence": "She ____ a pink mug.",
+      "options": [
+        {
+          "id": "has",
+          "label": "has"
+        },
+        {
+          "id": "have",
+          "label": "have"
+        },
+        {
+          "id": "haves",
+          "label": "haves"
+        }
+      ],
+      "answer": "has"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "Él tiene tiempo.",
+        "en": "He has time."
+      },
+      "sentence": "He ____ time today.",
+      "options": [
+        {
+          "id": "has",
+          "label": "has"
+        },
+        {
+          "id": "have",
+          "label": "have"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        }
+      ],
+      "answer": "has"
+    },
+    {
+      "id": "e5",
+      "type": "fill",
+      "prompt": {
+        "es": "No tengo reunión.",
+        "en": "I don't have a meeting."
+      },
+      "sentence": "I ____ have a meeting.",
+      "options": [
+        {
+          "id": "don't",
+          "label": "don't"
+        },
+        {
+          "id": "doesn't",
+          "label": "doesn't"
+        },
+        {
+          "id": "not",
+          "label": "not"
+        }
+      ],
+      "answer": "don't"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "Ella no tiene el informe.",
+        "en": "She doesn't have the report."
+      },
+      "sentence": "She ____ have the report.",
+      "options": [
+        {
+          "id": "doesn't",
+          "label": "doesn't"
+        },
+        {
+          "id": "don't",
+          "label": "don't"
+        },
+        {
+          "id": "not",
+          "label": "not"
+        }
+      ],
+      "answer": "doesn't"
+    },
+    {
+      "id": "e7",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Tienes una pluma?",
+        "en": "Do you have a pen?"
+      },
+      "sentence": "____ you have a pen?",
+      "options": [
+        {
+          "id": "Do",
+          "label": "Do"
+        },
+        {
+          "id": "Does",
+          "label": "Does"
+        },
+        {
+          "id": "Are",
+          "label": "Are"
+        }
+      ],
+      "answer": "Do"
+    },
+    {
+      "id": "e8",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Tiene ella tiempo?",
+        "en": "Does she have time?"
+      },
+      "sentence": "____ she have time?",
+      "options": [
+        {
+          "id": "Does",
+          "label": "Does"
+        },
+        {
+          "id": "Do",
+          "label": "Do"
+        },
+        {
+          "id": "Is",
+          "label": "Is"
+        }
+      ],
+      "answer": "Does"
+    },
+    {
+      "id": "e9",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "She doesn't have the keys."
+        },
+        {
+          "id": "bad",
+          "label": "She doesn't has the keys."
+        },
+        {
+          "id": "bad2",
+          "label": "She don't have the keys."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e10",
+      "type": "choice",
+      "prompt": {
+        "es": "Respuesta corta.",
+        "en": "A short answer."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Yes, I do."
+        },
+        {
+          "id": "bad",
+          "label": "Yes, I have do."
+        },
+        {
+          "id": "bad2",
+          "label": "Yes, I has."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e11",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "I"
+        },
+        {
+          "id": "w1",
+          "label": "have"
+        },
+        {
+          "id": "w2",
+          "label": "a"
+        },
+        {
+          "id": "w3",
+          "label": "laptop"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Does"
+        },
+        {
+          "id": "w1",
+          "label": "she"
+        },
+        {
+          "id": "w2",
+          "label": "have"
+        },
+        {
+          "id": "w3",
+          "label": "time"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "fill",
+      "prompt": {
+        "es": "Nosotros tenemos café.",
+        "en": "We have coffee."
+      },
+      "sentence": "We ____ coffee.",
+      "options": [
+        {
+          "id": "have",
+          "label": "have"
+        },
+        {
+          "id": "has",
+          "label": "has"
+        },
+        {
+          "id": "are",
+          "label": "are"
+        }
+      ],
+      "answer": "have"
+    },
+    {
+      "id": "e14",
+      "type": "fill",
+      "prompt": {
+        "es": "La página tiene un botón.",
+        "en": "The page has a button."
+      },
+      "sentence": "The page ____ a blue button.",
+      "options": [
+        {
+          "id": "has",
+          "label": "has"
+        },
+        {
+          "id": "have",
+          "label": "have"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        }
+      ],
+      "answer": "has"
+    },
+    {
+      "id": "e15",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Do they have a plan?"
+        },
+        {
+          "id": "bad",
+          "label": "Does they have a plan?"
+        },
+        {
+          "id": "bad2",
+          "label": "Do they has a plan?"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e16",
+      "type": "fill",
+      "prompt": {
+        "es": "Él no tiene el archivo.",
+        "en": "He doesn't have the file."
+      },
+      "sentence": "He doesn't ____ the file.",
+      "options": [
+        {
+          "id": "have",
+          "label": "have"
+        },
+        {
+          "id": "has",
+          "label": "has"
+        },
+        {
+          "id": "haves",
+          "label": "haves"
+        }
+      ],
+      "answer": "have"
+    },
+    {
+      "id": "e17",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "I"
+        },
+        {
+          "id": "w1",
+          "label": "don't"
+        },
+        {
+          "id": "w2",
+          "label": "have"
+        },
+        {
+          "id": "w3",
+          "label": "a"
+        },
+        {
+          "id": "w4",
+          "label": "meeting"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "id": "e18",
+      "type": "choice",
+      "prompt": {
+        "es": "No, ella no.",
+        "en": "No, she doesn't."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "No, she doesn't."
+        },
+        {
+          "id": "bad",
+          "label": "No, she don't."
+        },
+        {
+          "id": "bad2",
+          "label": "No, she not have."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: these.",
+        "en": "Review: these."
+      },
+      "sentence": "____ files are new.",
+      "options": [
+        {
+          "id": "These",
+          "label": "These"
+        },
+        {
+          "id": "This",
+          "label": "This"
+        },
+        {
+          "id": "That",
+          "label": "That"
+        }
+      ],
+      "answer": "These",
+      "review": 23
+    },
+    {
+      "id": "e20",
+      "type": "fill",
+      "prompt": {
+        "es": "Tú tienes un ticket.",
+        "en": "You have a ticket."
+      },
+      "sentence": "You ____ a ticket.",
+      "options": [
+        {
+          "id": "have",
+          "label": "have"
+        },
+        {
+          "id": "has",
+          "label": "has"
+        },
+        {
+          "id": "are",
+          "label": "are"
+        }
+      ],
+      "answer": "have"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "Lo que tiene el equipo",
+        "en": "What the team has"
+      },
+      "paragraphs": [
+        {
+          "text": "Lina has a laptop, a pink mug, and a blue folder.",
+          "heading": {
+            "es": "Have y has",
+            "en": "Have and has"
+          },
+          "image": "oficina",
+          "alt": "La oficina"
+        },
+        {
+          "text": "I have time this morning, she says. I don't have a meeting before lunch."
+        },
+        {
+          "text": "Tom has a black laptop. He has two screens on his desk."
+        },
+        {
+          "text": "He doesn't have the report. Sam has it in the blue folder."
+        },
+        {
+          "text": "We have a plan, Ana says. We have three tickets for today."
+        },
+        {
+          "text": "They have coffee, but they don't have milk."
+        },
+        {
+          "text": "Mia has a quiet desk near the window. She has good light."
+        },
+        {
+          "text": "The page has a pink button and a blue button."
+        },
+        {
+          "text": "Do you have a pen? Ana asks Lina. Yes, I do. It is next to the mug."
+        },
+        {
+          "text": "Does Tom have the keys? No, he doesn't. Lina has the keys."
+        },
+        {
+          "text": "I have a question, Sam says. Does the client have the new file?",
+          "heading": {
+            "es": "Preguntas",
+            "en": "Questions"
+          }
+        },
+        {
+          "text": "Yes, the client has the file, but the client doesn't have the old notes."
+        },
+        {
+          "text": "We don't have a problem. The test is clean."
+        },
+        {
+          "text": "It has five pages. It doesn't have pictures."
+        },
+        {
+          "text": "Do they have chairs for the client? Yes, they do. There are two chairs."
+        },
+        {
+          "text": "You have the ticket, Tom. I have the folder."
+        },
+        {
+          "text": "She has friends on the team, and she has work she likes."
+        },
+        {
+          "text": "Don't say she have. Say she has. Don't say she doesn't has."
+        },
+        {
+          "text": "Have stays have after don't, doesn't, do, and does."
+        },
+        {
+          "text": "At the end of the morning, everyone has a task, and nobody has an empty plan."
+        }
+      ],
+      "glossary": {
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "laptop": {
+          "es": "laptop, portátil",
+          "ipa": "/ˈlæptɑːp/"
+        },
+        "pink": {
+          "es": "rosa",
+          "ipa": "/pɪŋk/"
+        },
+        "mug": {
+          "es": "taza",
+          "ipa": "/mʌɡ/"
+        },
+        "blue": {
+          "es": "azul",
+          "ipa": "/bluː/"
+        },
+        "folder": {
+          "es": "carpeta",
+          "ipa": "/ˈfoʊldər/"
+        },
+        "time": {
+          "es": "vez",
+          "ipa": "/taɪm/"
+        },
+        "morning": {
+          "es": "mañana",
+          "ipa": "/ˈmɔːrnɪŋ/"
+        },
+        "meeting": {
+          "es": "reunión",
+          "ipa": "/ˈmiːtɪŋ/"
+        },
+        "before": {
+          "es": "antes",
+          "ipa": "/bɪˈfɔːr/"
+        },
+        "lunch": {
+          "es": "almuerzo",
+          "ipa": "/lʌntʃ/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "black": {
+          "es": "negro",
+          "ipa": "/blæk/"
+        },
+        "two": {
+          "es": "dos",
+          "ipa": "/tuː/"
+        },
+        "screen": {
+          "es": "pantalla",
+          "ipa": "/skriːn/"
+        },
+        "desk": {
+          "es": "escritorio",
+          "ipa": "/desk/"
+        },
+        "doesn't": {
+          "es": "no",
+          "ipa": "/ˈdʌzənt/"
+        },
+        "report": {
+          "es": "informe",
+          "ipa": "/rɪˈpɔːrt/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "plan": {
+          "es": "plan",
+          "ipa": "/plæn/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "three": {
+          "es": "tres",
+          "ipa": "/θriː/"
+        },
+        "ticket": {
+          "es": "ticket",
+          "ipa": "/ˈtɪkɪt/"
+        },
+        "coffee": {
+          "es": "café",
+          "ipa": "/ˈkɒfi/"
+        },
+        "milk": {
+          "es": "leche",
+          "ipa": "/mɪlk/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "quiet": {
+          "es": "tranquilo",
+          "ipa": "/ˈkwaɪət/"
+        },
+        "window": {
+          "es": "ventana",
+          "ipa": "/ˈwɪndoʊ/"
+        },
+        "light": {
+          "es": "ligero",
+          "ipa": "/laɪt/"
+        },
+        "page": {
+          "es": "página",
+          "ipa": "/peɪdʒ/"
+        },
+        "button": {
+          "es": "botón",
+          "ipa": "/ˈbʌtən/"
+        },
+        "pen": {
+          "es": "pluma",
+          "ipa": "/pen/"
+        },
+        "asks": {
+          "es": "pregunta",
+          "ipa": "/æsks/"
+        },
+        "keys": {
+          "es": "llaves",
+          "ipa": "/kiːz/"
+        },
+        "question": {
+          "es": "pregunta",
+          "ipa": "/ˈkwestʃən/"
+        },
+        "client": {
+          "es": "cliente",
+          "ipa": "/ˈklaɪənt/"
+        },
+        "file": {
+          "es": "archivo",
+          "ipa": "/faɪl/"
+        },
+        "old": {
+          "es": "viejo",
+          "ipa": "/oʊld/"
+        },
+        "notes": {
+          "es": "notas",
+          "ipa": "/noʊts/"
+        },
+        "problem": {
+          "es": "problema",
+          "ipa": "/ˈprɑːbləm/"
+        },
+        "test": {
+          "es": "prueba",
+          "ipa": "/test/"
+        },
+        "clean": {
+          "es": "limpio",
+          "ipa": "/kliːn/"
+        },
+        "five": {
+          "es": "cinco",
+          "ipa": "/faɪv/"
+        },
+        "pictures": {
+          "es": "imágenes",
+          "ipa": "/ˈpɪktʃərz/"
+        },
+        "chair": {
+          "es": "silla",
+          "ipa": "/tʃer/"
+        },
+        "friends": {
+          "es": "amigos",
+          "ipa": "/frendz/"
+        },
+        "team": {
+          "es": "equipo",
+          "ipa": "/tiːm/"
+        },
+        "work": {
+          "es": "trabajo",
+          "ipa": "/wɜːrk/"
+        },
+        "stays": {
+          "es": "sigue",
+          "ipa": "/steɪz/"
+        },
+        "after": {
+          "es": "después",
+          "ipa": "/ˈæftər/"
+        },
+        "end": {
+          "es": "fin",
+          "ipa": "/end/"
+        },
+        "everyone": {
+          "es": "todos",
+          "ipa": "/ˈevriwʌn/"
+        },
+        "task": {
+          "es": "tarea",
+          "ipa": "/tæsk/"
+        },
+        "nobody": {
+          "es": "nadie",
+          "ipa": "/ˈnoʊbɑːdi/"
+        },
+        "empty": {
+          "es": "vacío",
+          "ipa": "/ˈempti/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Have / has",
+      "en": "Have / has"
+    },
+    "tracks": [
+      {
+        "id": "have-base",
+        "title": {
+          "es": "Have",
+          "en": "Have"
+        },
+        "sentences": [
+          "Ana starts with have.",
+          "I have a laptop, Lina says.",
+          "You have the ticket, Tom.",
+          "We have a plan, and we have three tickets.",
+          "They have coffee.",
+          "I, you, we, and they use have.",
+          "Do not add s. They have a plan, not they has.",
+          "I have time this morning.",
+          "We don't change have for these people.",
+          "The team repeats, We have a plan.",
+          "You have the folder. I have the pen.",
+          "They have two chairs for the client.",
+          "Have is the base form.",
+          "Four subjects, one verb: have.",
+          "One more time. Ana starts with have.",
+          "One more time. I have a laptop, Lina says.",
+          "One more time. You have the ticket, Tom.",
+          "One more time. We have a plan, and we have three tickets.",
+          "One more time. They have coffee.",
+          "One more time. I, you, we, and they use have.",
+          "One more time. Do not add s. They have a plan, not they has.",
+          "One more time. I have time this morning.",
+          "One more time. We don't change have for these people.",
+          "One more time. The team repeats, We have a plan.",
+          "One more time. You have the folder. I have the pen.",
+          "One more time. They have two chairs for the client.",
+          "One more time. Have is the base form.",
+          "One more time. Four subjects, one verb: have.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Yo tengo.",
+              "en": "I have."
+            },
+            "sentence": "I ____ a laptop.",
+            "options": [
+              {
+                "id": "have",
+                "label": "have"
+              },
+              {
+                "id": "has",
+                "label": "has"
+              },
+              {
+                "id": "haves",
+                "label": "haves"
+              }
+            ],
+            "answer": "have",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Ellos tienen.",
+              "en": "They have."
+            },
+            "sentence": "They ____ a plan.",
+            "options": [
+              {
+                "id": "have",
+                "label": "have"
+              },
+              {
+                "id": "has",
+                "label": "has"
+              },
+              {
+                "id": "are",
+                "label": "are"
+              }
+            ],
+            "answer": "have",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "We have time."
+              },
+              {
+                "id": "bad",
+                "label": "We has time."
+              },
+              {
+                "id": "bad2",
+                "label": "We haves time."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "They"
+              },
+              {
+                "id": "w1",
+                "label": "have"
+              },
+              {
+                "id": "w2",
+                "label": "coffee"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "has-s",
+        "title": {
+          "es": "Has",
+          "en": "Has"
+        },
+        "sentences": [
+          "He, she, and it use has.",
+          "Lina has a pink mug.",
+          "Tom has a black laptop and two screens.",
+          "Mia has a quiet desk.",
+          "The page has a pink button.",
+          "Sam has the report in the blue folder.",
+          "It has five pages.",
+          "Do not say she have. Say she has.",
+          "The client has the new file.",
+          "She has friends on the team.",
+          "Has is only for he, she, and it.",
+          "Lina repeats, She has a laptop.",
+          "Tom repeats, He has two screens.",
+          "One person, has.",
+          "One more time. He, she, and it use has.",
+          "One more time. Lina has a pink mug.",
+          "One more time. Tom has a black laptop and two screens.",
+          "One more time. Mia has a quiet desk.",
+          "One more time. The page has a pink button.",
+          "One more time. Sam has the report in the blue folder.",
+          "One more time. It has five pages.",
+          "One more time. Do not say she have. Say she has.",
+          "One more time. The client has the new file.",
+          "One more time. She has friends on the team.",
+          "One more time. Has is only for he, she, and it.",
+          "One more time. Lina repeats, She has a laptop.",
+          "One more time. Tom repeats, He has two screens.",
+          "One more time. One person, has.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Ella tiene.",
+              "en": "She has."
+            },
+            "sentence": "She ____ a pink mug.",
+            "options": [
+              {
+                "id": "has",
+                "label": "has"
+              },
+              {
+                "id": "have",
+                "label": "have"
+              },
+              {
+                "id": "haves",
+                "label": "haves"
+              }
+            ],
+            "answer": "has",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "La página tiene.",
+              "en": "The page has."
+            },
+            "sentence": "The page ____ a button.",
+            "options": [
+              {
+                "id": "has",
+                "label": "has"
+              },
+              {
+                "id": "have",
+                "label": "have"
+              },
+              {
+                "id": "is",
+                "label": "is"
+              }
+            ],
+            "answer": "has",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "He has the report."
+              },
+              {
+                "id": "bad",
+                "label": "He have the report."
+              },
+              {
+                "id": "bad2",
+                "label": "He haves the report."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "Mia"
+              },
+              {
+                "id": "w1",
+                "label": "has"
+              },
+              {
+                "id": "w2",
+                "label": "a"
+              },
+              {
+                "id": "w3",
+                "label": "quiet"
+              },
+              {
+                "id": "w4",
+                "label": "desk"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "ask-have",
+        "title": {
+          "es": "Preguntas con have",
+          "en": "Questions with have"
+        },
+        "sentences": [
+          "Now the negative and the question.",
+          "I don't have a meeting before lunch.",
+          "They don't have milk.",
+          "He doesn't have the keys. Lina has the keys.",
+          "The client doesn't have the old notes.",
+          "After doesn't, the verb is have, not has.",
+          "She doesn't have the report. Not she doesn't has.",
+          "Do you have a pen? Yes, I do.",
+          "Does Tom have the keys? No, he doesn't.",
+          "Do they have chairs? Yes, they do.",
+          "Does the client have the file? Yes.",
+          "The question uses do or does, then have.",
+          "We don't have a problem.",
+          "Ana repeats one question: Do you have time?",
+          "One more time. Now the negative and the question.",
+          "One more time. I don't have a meeting before lunch.",
+          "One more time. They don't have milk.",
+          "One more time. He doesn't have the keys. Lina has the keys.",
+          "One more time. The client doesn't have the old notes.",
+          "One more time. After doesn't, the verb is have, not has.",
+          "One more time. She doesn't have the report. Not she doesn't has.",
+          "One more time. Do you have a pen? Yes, I do.",
+          "One more time. Does Tom have the keys? No, he doesn't.",
+          "One more time. Do they have chairs? Yes, they do.",
+          "One more time. Does the client have the file? Yes.",
+          "One more time. The question uses do or does, then have.",
+          "One more time. We don't have a problem.",
+          "One more time. Ana repeats one question: Do you have time?",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "No tengo reunión.",
+              "en": "I don't have a meeting."
+            },
+            "sentence": "I ____ have a meeting.",
+            "options": [
+              {
+                "id": "don't",
+                "label": "don't"
+              },
+              {
+                "id": "doesn't",
+                "label": "doesn't"
+              },
+              {
+                "id": "not",
+                "label": "not"
+              }
+            ],
+            "answer": "don't",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "¿Tiene ella tiempo?",
+              "en": "Does she have time?"
+            },
+            "sentence": "____ she have time?",
+            "options": [
+              {
+                "id": "Does",
+                "label": "Does"
+              },
+              {
+                "id": "Do",
+                "label": "Do"
+              },
+              {
+                "id": "Is",
+                "label": "Is"
+              }
+            ],
+            "answer": "Does",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "She doesn't have the keys."
+              },
+              {
+                "id": "bad",
+                "label": "She doesn't has the keys."
+              },
+              {
+                "id": "bad2",
+                "label": "She don't have the keys."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "Do"
+              },
+              {
+                "id": "w1",
+                "label": "you"
+              },
+              {
+                "id": "w2",
+                "label": "have"
+              },
+              {
+                "id": "w3",
+                "label": "a"
+              },
+              {
+                "id": "w4",
+                "label": "pen"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre lo que tienes en el trabajo o en casa. Usa have, has, don't have y doesn't have.",
+      "en": "Write 2 or 3 paragraphs about what you have at work or at home. Use have, has, don't have, and doesn't have."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "I have a laptop. Mia has a quiet desk. I don't have a meeting today.",
+      "en": "I have a laptop. Mia has a quiet desk. I don't have a meeting today."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Di tres cosas que tienes y una cosa que no tienes. Usa have o has.",
+      "en": "Say three things you have and one thing you do not have. Use have or has."
+    },
+    "prompts": [
+      {
+        "say": "Say I have and one thing.",
+        "tip": {
+          "es": "I have a laptop.",
+          "en": "I have a laptop."
+        },
+        "keywords": [
+          "have"
+        ]
+      },
+      {
+        "say": "Say she has or he has.",
+        "tip": {
+          "es": "She has a pink mug.",
+          "en": "She has a pink mug."
+        },
+        "keywords": [
+          "has"
+        ]
+      },
+      {
+        "say": "Say I don't have.",
+        "tip": {
+          "es": "I don't have a meeting today.",
+          "en": "I don't have a meeting today."
+        },
+        "keywords": [
+          "don't"
+        ]
+      },
+      {
+        "say": "Say he doesn't have.",
+        "tip": {
+          "es": "He doesn't have the report.",
+          "en": "He doesn't have the report."
+        },
+        "keywords": [
+          "doesn't"
+        ]
+      },
+      {
+        "say": "Ask Do you have...?",
+        "tip": {
+          "es": "Do you have a pen?",
+          "en": "Do you have a pen?"
+        },
+        "keywords": [
+          "do"
+        ]
+      },
+      {
+        "say": "Ask Does she have...?",
+        "tip": {
+          "es": "Does she have time?",
+          "en": "Does she have time?"
+        },
+        "keywords": [
+          "does"
+        ]
+      }
+    ]
+  }
+}

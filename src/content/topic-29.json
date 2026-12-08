@@ -1,0 +1,1950 @@
+{
+  "id": 29,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "base",
+      "title": {
+        "es": "El verbo solo",
+        "en": "The verb alone"
+      },
+      "highlight": "Open",
+      "lead": {
+        "es": "Una instrucción empieza con el verbo. No hay sujeto.",
+        "en": "An instruction starts with the verb. There is no subject."
+      },
+      "lina": {
+        "es": "**Open** the file. **Read** the ticket. **Check** the button. El sujeto eres tú, pero no lo decimos.",
+        "en": "**Open** the file. **Read** the ticket. **Check** the button. The subject is you, but we do not say it."
+      },
+      "rule": {
+        "text": {
+          "es": "Imperativo = verbo base al inicio: **Open, Read, Check, Wait, Listen**.",
+          "en": "Imperative = base verb at the start: **Open, Read, Check, Wait, Listen**."
+        },
+        "table": [
+          {
+            "left": "Open the file.",
+            "right": "instruction",
+            "klass": "am"
+          },
+          {
+            "left": "Read the note.",
+            "right": "instruction",
+            "klass": "am"
+          },
+          {
+            "left": "no You",
+            "right": "hidden",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "You open the file es presente simple, no una orden.",
+          "en": "You open the file is present simple, not an instruction."
+        },
+        "bad": "You open the file, as an order.",
+        "ok": "Open the file."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "Una instrucción.",
+          "en": "An instruction."
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "Open the file."
+          },
+          {
+            "id": "bad",
+            "label": "You open the file."
+          },
+          {
+            "id": "bad2",
+            "label": "Opens the file."
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "Open"
+        },
+        {
+          "text": "the file",
+          "klass": "am"
+        },
+        {
+          "text": "Read"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Laptop",
+          "before": "",
+          "verb": "Open",
+          "klass": "am",
+          "after": "the laptop.",
+          "es": "Abre la laptop."
+        },
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "",
+          "verb": "Read",
+          "klass": "am",
+          "after": "the ticket.",
+          "es": "Lee el ticket."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "verb first",
+          "to": "instruction"
+        },
+        {
+          "from": "no subject",
+          "to": "you is hidden"
+        }
+      ]
+    },
+    {
+      "id": "please",
+      "title": {
+        "es": "Please",
+        "en": "Please"
+      },
+      "highlight": "Please",
+      "lead": {
+        "es": "Please hace la instrucción amable. Puede ir al inicio o al final.",
+        "en": "Please makes the instruction polite. It can go at the start or at the end."
+      },
+      "lina": {
+        "es": "**Please wait.** **Sit down, please.** El verbo no cambia.",
+        "en": "**Please wait.** **Sit down, please.** The verb does not change."
+      },
+      "rule": {
+        "text": {
+          "es": "**Please** + imperativo, o imperativo + **please**.",
+          "en": "**Please** + imperative, or imperative + **please**."
+        },
+        "table": [
+          {
+            "left": "Please open the file.",
+            "right": "start",
+            "klass": "am"
+          },
+          {
+            "left": "Wait, please.",
+            "right": "end",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Please no reemplaza el verbo.",
+          "en": "Please does not replace the verb."
+        },
+        "bad": "Please the file.",
+        "ok": "Please open the file."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "____ wait a minute.",
+        "options": [
+          {
+            "id": "Please",
+            "label": "Please"
+          },
+          {
+            "id": "You",
+            "label": "You"
+          },
+          {
+            "id": "Waits",
+            "label": "Waits"
+          }
+        ],
+        "answer": "Please"
+      },
+      "formula": [
+        {
+          "text": "Please"
+        },
+        {
+          "text": "wait",
+          "klass": "am"
+        },
+        {
+          "text": "please"
+        }
+      ],
+      "examples": [
+        {
+          "image": "amigos",
+          "alt": "Ana",
+          "before": "Please",
+          "verb": "wait",
+          "klass": "am",
+          "after": "a minute.",
+          "es": "Espera un minuto, por favor."
+        },
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "",
+          "verb": "Listen",
+          "klass": "am",
+          "after": ", please.",
+          "es": "Escucha, por favor."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "Please + verb",
+          "to": "start"
+        },
+        {
+          "from": "verb, please",
+          "to": "end"
+        }
+      ]
+    },
+    {
+      "id": "dont",
+      "title": {
+        "es": "Don't + verbo",
+        "en": "Don't + verb"
+      },
+      "highlight": "Don't",
+      "lead": {
+        "es": "La instrucción negativa es don't más el verbo base.",
+        "en": "The negative instruction is don't plus the base verb."
+      },
+      "lina": {
+        "es": "**Don't close** the laptop. **Don't send** the email yet. Don't al inicio.",
+        "en": "**Don't close** the laptop. **Don't send** the email yet. Don't at the start."
+      },
+      "rule": {
+        "text": {
+          "es": "**Don't** + verbo base: **Don't wait. Don't open that file.**",
+          "en": "**Don't** + base verb: **Don't wait. Don't open that file.**"
+        },
+        "table": [
+          {
+            "left": "Don't close",
+            "right": "negative",
+            "klass": "am"
+          },
+          {
+            "left": "Don't send",
+            "right": "negative",
+            "klass": "am"
+          },
+          {
+            "left": "no s",
+            "right": "base",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas Don't to close o Don't closes.",
+          "en": "Do not say Don't to close or Don't closes."
+        },
+        "bad": "Don't to close the file.",
+        "ok": "Don't close the file."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "____ send the email yet.",
+        "options": [
+          {
+            "id": "Don't",
+            "label": "Don't"
+          },
+          {
+            "id": "Not",
+            "label": "Not"
+          },
+          {
+            "id": "No",
+            "label": "No"
+          }
+        ],
+        "answer": "Don't"
+      },
+      "formula": [
+        {
+          "text": "Don't"
+        },
+        {
+          "text": "close",
+          "klass": "am"
+        },
+        {
+          "text": "the file"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Laptop",
+          "before": "Don't",
+          "verb": "close",
+          "klass": "am",
+          "after": "the laptop.",
+          "es": "No cierres la laptop."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "Don't",
+          "verb": "send",
+          "klass": "am",
+          "after": "the email yet.",
+          "es": "No envíes el correo todavía."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "Don't",
+          "to": "negative"
+        },
+        {
+          "from": "base verb",
+          "to": "after don't"
+        }
+      ]
+    },
+    {
+      "id": "sequence",
+      "title": {
+        "es": "Varias instrucciones",
+        "en": "Several instructions"
+      },
+      "highlight": "then",
+      "lead": {
+        "es": "Puedes dar dos o tres instrucciones seguidas.",
+        "en": "You can give two or three instructions in a row."
+      },
+      "lina": {
+        "es": "**Open** the file, **read** the ticket, and **check** the button. Luego: **Don't** close it.",
+        "en": "**Open** the file, **read** the ticket, and **check** the button. Then: **Don't** close it."
+      },
+      "rule": {
+        "text": {
+          "es": "Varias órdenes: verbo, verbo, verbo. **Open, read, check.**",
+          "en": "Several orders: verb, verb, verb. **Open, read, check.**"
+        },
+        "table": [
+          {
+            "left": "Open the file.",
+            "right": "1",
+            "klass": "am"
+          },
+          {
+            "left": "Read the ticket.",
+            "right": "2",
+            "klass": "am"
+          },
+          {
+            "left": "Don't close it.",
+            "right": "3",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Cada orden sigue sin sujeto.",
+          "en": "Each order still has no subject."
+        },
+        "bad": "You open, you read, you check, as orders.",
+        "ok": "Open, read, and check."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "¿Cuál es una lista de órdenes?",
+          "en": "Which one is a list of orders?"
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "Open the file and read it."
+          },
+          {
+            "id": "bad",
+            "label": "You open the file and you read it."
+          },
+          {
+            "id": "bad2",
+            "label": "She opens the file and reads it."
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "Open"
+        },
+        {
+          "text": "read",
+          "klass": "am"
+        },
+        {
+          "text": "check"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Laptop",
+          "before": "",
+          "verb": "Save",
+          "klass": "am",
+          "after": "the file, then close it.",
+          "es": "Guarda el archivo y luego ciérralo."
+        },
+        {
+          "image": "amigos",
+          "alt": "Ana",
+          "before": "Please",
+          "verb": "ask",
+          "klass": "am",
+          "after": "Ana, and don't wait all day.",
+          "es": "Pregúntale a Ana y no esperes todo el día."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "then",
+          "to": "sequence"
+        },
+        {
+          "from": "and",
+          "to": "two orders"
+        },
+        {
+          "from": "Don't",
+          "to": "the stop"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": {
+        "es": "Una orden.",
+        "en": "An order."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Open the file."
+        },
+        {
+          "id": "bad",
+          "label": "You open the file."
+        },
+        {
+          "id": "bad2",
+          "label": "Opens the file."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": {
+        "es": "Otra orden.",
+        "en": "Another order."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Read the ticket."
+        },
+        {
+          "id": "bad",
+          "label": "Reads the ticket."
+        },
+        {
+          "id": "bad2",
+          "label": "To read the ticket."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "Por favor, espera.",
+        "en": "Please wait."
+      },
+      "sentence": "____ wait.",
+      "options": [
+        {
+          "id": "Please",
+          "label": "Please"
+        },
+        {
+          "id": "You",
+          "label": "You"
+        },
+        {
+          "id": "Waits",
+          "label": "Waits"
+        }
+      ],
+      "answer": "Please"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "No cierres la laptop.",
+        "en": "Don't close the laptop."
+      },
+      "sentence": "____ close the laptop.",
+      "options": [
+        {
+          "id": "Don't",
+          "label": "Don't"
+        },
+        {
+          "id": "Not",
+          "label": "Not"
+        },
+        {
+          "id": "No",
+          "label": "No"
+        }
+      ],
+      "answer": "Don't"
+    },
+    {
+      "id": "e5",
+      "type": "fill",
+      "prompt": {
+        "es": "No envíes el correo.",
+        "en": "Don't send the email."
+      },
+      "sentence": "Don't ____ the email yet.",
+      "options": [
+        {
+          "id": "send",
+          "label": "send"
+        },
+        {
+          "id": "sends",
+          "label": "sends"
+        },
+        {
+          "id": "to send",
+          "label": "to send"
+        }
+      ],
+      "answer": "send"
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Open"
+        },
+        {
+          "id": "w1",
+          "label": "the"
+        },
+        {
+          "id": "w2",
+          "label": "file"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Don't"
+        },
+        {
+          "id": "w1",
+          "label": "close"
+        },
+        {
+          "id": "w2",
+          "label": "the"
+        },
+        {
+          "id": "w3",
+          "label": "laptop"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": {
+        "es": "Amable.",
+        "en": "Polite."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Please read the note."
+        },
+        {
+          "id": "bad",
+          "label": "Please you read the note."
+        },
+        {
+          "id": "bad2",
+          "label": "Please reads the note."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e9",
+      "type": "fill",
+      "prompt": {
+        "es": "Revisa el botón.",
+        "en": "Check the button."
+      },
+      "sentence": "____ the button, please.",
+      "options": [
+        {
+          "id": "Check",
+          "label": "Check"
+        },
+        {
+          "id": "Checks",
+          "label": "Checks"
+        },
+        {
+          "id": "To check",
+          "label": "To check"
+        }
+      ],
+      "answer": "Check"
+    },
+    {
+      "id": "e10",
+      "type": "fill",
+      "prompt": {
+        "es": "Escucha.",
+        "en": "Listen."
+      },
+      "sentence": "____, please.",
+      "options": [
+        {
+          "id": "Listen",
+          "label": "Listen"
+        },
+        {
+          "id": "Listens",
+          "label": "Listens"
+        },
+        {
+          "id": "You listen",
+          "label": "You listen"
+        }
+      ],
+      "answer": "Listen"
+    },
+    {
+      "id": "e11",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Don't open that file."
+        },
+        {
+          "id": "bad",
+          "label": "Don't to open that file."
+        },
+        {
+          "id": "bad2",
+          "label": "Don't opens that file."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e12",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Please"
+        },
+        {
+          "id": "w1",
+          "label": "wait"
+        },
+        {
+          "id": "w2",
+          "label": "a"
+        },
+        {
+          "id": "w3",
+          "label": "minute"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "fill",
+      "prompt": {
+        "es": "Guarda el archivo.",
+        "en": "Save the file."
+      },
+      "sentence": "____ the file, then close it.",
+      "options": [
+        {
+          "id": "Save",
+          "label": "Save"
+        },
+        {
+          "id": "Saves",
+          "label": "Saves"
+        },
+        {
+          "id": "To save",
+          "label": "To save"
+        }
+      ],
+      "answer": "Save"
+    },
+    {
+      "id": "e14",
+      "type": "choice",
+      "prompt": {
+        "es": "Dos órdenes.",
+        "en": "Two orders."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Open the file and read it."
+        },
+        {
+          "id": "bad",
+          "label": "You open the file and you read it."
+        },
+        {
+          "id": "bad2",
+          "label": "She opens the file and reads it."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e15",
+      "type": "fill",
+      "prompt": {
+        "es": "No esperes.",
+        "en": "Don't wait."
+      },
+      "sentence": "____ wait all day.",
+      "options": [
+        {
+          "id": "Don't",
+          "label": "Don't"
+        },
+        {
+          "id": "Not",
+          "label": "Not"
+        },
+        {
+          "id": "No",
+          "label": "No"
+        }
+      ],
+      "answer": "Don't"
+    },
+    {
+      "id": "e16",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Check"
+        },
+        {
+          "id": "w1",
+          "label": "the"
+        },
+        {
+          "id": "w2",
+          "label": "button"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e17",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es una orden?",
+        "en": "Which one is an order?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Ask Ana."
+        },
+        {
+          "id": "bad",
+          "label": "You ask Ana."
+        },
+        {
+          "id": "bad2",
+          "label": "Asks Ana."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e18",
+      "type": "fill",
+      "prompt": {
+        "es": "Siéntate.",
+        "en": "Sit down."
+      },
+      "sentence": "____ down, please.",
+      "options": [
+        {
+          "id": "Sit",
+          "label": "Sit"
+        },
+        {
+          "id": "Sits",
+          "label": "Sits"
+        },
+        {
+          "id": "To sit",
+          "label": "To sit"
+        }
+      ],
+      "answer": "Sit"
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: can't.",
+        "en": "Review: can't."
+      },
+      "sentence": "I ____ drive.",
+      "options": [
+        {
+          "id": "can't",
+          "label": "can't"
+        },
+        {
+          "id": "don't can",
+          "label": "don't can"
+        },
+        {
+          "id": "not",
+          "label": "not"
+        }
+      ],
+      "answer": "can't",
+      "review": 28
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "Negativo amable.",
+        "en": "A polite negative."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Please don't close the file."
+        },
+        {
+          "id": "bad",
+          "label": "Please don't to close the file."
+        },
+        {
+          "id": "bad2",
+          "label": "Please no close the file."
+        }
+      ],
+      "answer": "ok"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "Instrucciones para el release",
+        "en": "Instructions for the release"
+      },
+      "paragraphs": [
+        {
+          "text": "Ana writes the release steps on the board. The verbs stand alone.",
+          "heading": {
+            "es": "La orden",
+            "en": "The instruction"
+          },
+          "image": "laptop-cafe",
+          "alt": "Laptop y café"
+        },
+        {
+          "text": "Open the laptop. Read the ticket. Check the pink button."
+        },
+        {
+          "text": "Please wait for the test. Don't click the button before the test is green."
+        },
+        {
+          "text": "Save the file, then close the old tab."
+        },
+        {
+          "text": "Don't send the email yet. Ask Lina first."
+        },
+        {
+          "text": "Listen to the client, and write the short notes."
+        },
+        {
+          "text": "Please sit near the window if you need light."
+        },
+        {
+          "text": "Don't talk over Ana. Wait, then ask."
+        },
+        {
+          "text": "Open the folder, find the report, and read the first page."
+        },
+        {
+          "text": "Check the time. The call starts at three."
+        },
+        {
+          "text": "Please bring a cup of water, and don't bring the loud music.",
+          "heading": {
+            "es": "Don't",
+            "en": "Don't"
+          }
+        },
+        {
+          "text": "Look at the screen. Tell Tom if the page can't open."
+        },
+        {
+          "text": "Don't use the old file. Use the new one on the desk."
+        },
+        {
+          "text": "Read the names, check the spelling, and save again."
+        },
+        {
+          "text": "Please ask questions. Don't stay quiet if the step is not clear."
+        },
+        {
+          "text": "These lines are orders. They do not start with you or she."
+        },
+        {
+          "text": "You open the file is a fact. Open the file is an order."
+        },
+        {
+          "text": "Don't to close is wrong. Don't close is the order."
+        },
+        {
+          "text": "Lina reads every line in a calm voice, and the team follows."
+        },
+        {
+          "text": "Open, read, check, save. Then stop, and don't send it yet."
+        }
+      ],
+      "glossary": {
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "writes": {
+          "es": "escribe",
+          "ipa": "/raɪts/"
+        },
+        "release": {
+          "es": "entrega",
+          "ipa": "/rɪˈliːs/"
+        },
+        "steps": {
+          "es": "pasos",
+          "ipa": "/steps/"
+        },
+        "board": {
+          "es": "pizarra",
+          "ipa": "/bɔːrd/"
+        },
+        "verb": {
+          "es": "verbo",
+          "ipa": "/vɜːrb/"
+        },
+        "stand": {
+          "es": "estar de pie",
+          "ipa": "/stænd/"
+        },
+        "alone": {
+          "es": "solo, sin sustantivo",
+          "ipa": "/əˈloʊn/"
+        },
+        "open": {
+          "es": "abrir / abierto",
+          "ipa": "/ˈoʊpən/"
+        },
+        "laptop": {
+          "es": "laptop, portátil",
+          "ipa": "/ˈlæptɑːp/"
+        },
+        "read": {
+          "es": "leer",
+          "ipa": "/riːd/"
+        },
+        "ticket": {
+          "es": "ticket",
+          "ipa": "/ˈtɪkɪt/"
+        },
+        "check": {
+          "es": "revisar",
+          "ipa": "/tʃek/"
+        },
+        "pink": {
+          "es": "rosa",
+          "ipa": "/pɪŋk/"
+        },
+        "button": {
+          "es": "botón",
+          "ipa": "/ˈbʌtən/"
+        },
+        "please": {
+          "es": "por favor",
+          "ipa": "/pliːz/"
+        },
+        "wait": {
+          "es": "esperar",
+          "ipa": "/weɪt/"
+        },
+        "test": {
+          "es": "prueba",
+          "ipa": "/test/"
+        },
+        "click": {
+          "es": "clic",
+          "ipa": "/klɪk/"
+        },
+        "before": {
+          "es": "antes",
+          "ipa": "/bɪˈfɔːr/"
+        },
+        "green": {
+          "es": "verde",
+          "ipa": "/ɡriːn/"
+        },
+        "save": {
+          "es": "guardar",
+          "ipa": "/seɪv/"
+        },
+        "file": {
+          "es": "archivo",
+          "ipa": "/faɪl/"
+        },
+        "then": {
+          "es": "entonces",
+          "ipa": "/ðen/"
+        },
+        "close": {
+          "es": "cerrar",
+          "ipa": "/kloʊz/"
+        },
+        "old": {
+          "es": "viejo",
+          "ipa": "/oʊld/"
+        },
+        "tab": {
+          "es": "pestaña",
+          "ipa": "/tæb/"
+        },
+        "send": {
+          "es": "enviar",
+          "ipa": "/send/"
+        },
+        "email": {
+          "es": "correo",
+          "ipa": "/ˈiːmeɪl/"
+        },
+        "yet": {
+          "es": "aún",
+          "ipa": "/jet/"
+        },
+        "ask": {
+          "es": "pedir, preguntar",
+          "ipa": "/æsk/"
+        },
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "listen": {
+          "es": "escucha",
+          "ipa": "/ˈlɪsən/"
+        },
+        "client": {
+          "es": "cliente",
+          "ipa": "/ˈklaɪənt/"
+        },
+        "write": {
+          "es": "escribir",
+          "ipa": "/raɪt/"
+        },
+        "short": {
+          "es": "corta",
+          "ipa": "/ʃɔːrt/"
+        },
+        "notes": {
+          "es": "notas",
+          "ipa": "/noʊts/"
+        },
+        "sit": {
+          "es": "sentarse",
+          "ipa": "/sɪt/"
+        },
+        "window": {
+          "es": "ventana",
+          "ipa": "/ˈwɪndoʊ/"
+        },
+        "if": {
+          "es": "si",
+          "ipa": "/ɪf/"
+        },
+        "need": {
+          "es": "necesitar",
+          "ipa": "/niːd/"
+        },
+        "light": {
+          "es": "ligero",
+          "ipa": "/laɪt/"
+        },
+        "talk": {
+          "es": "hablar",
+          "ipa": "/tɔːk/"
+        },
+        "over": {
+          "es": "sobre",
+          "ipa": "/ˈoʊvər/"
+        },
+        "folder": {
+          "es": "carpeta",
+          "ipa": "/ˈfoʊldər/"
+        },
+        "find": {
+          "es": "encontrar",
+          "ipa": "/faɪnd/"
+        },
+        "report": {
+          "es": "informe",
+          "ipa": "/rɪˈpɔːrt/"
+        },
+        "page": {
+          "es": "página",
+          "ipa": "/peɪdʒ/"
+        },
+        "time": {
+          "es": "vez",
+          "ipa": "/taɪm/"
+        },
+        "call": {
+          "es": "llamada",
+          "ipa": "/kɔːl/"
+        },
+        "starts": {
+          "es": "empieza",
+          "ipa": "/stɑːrts/"
+        },
+        "three": {
+          "es": "tres",
+          "ipa": "/θriː/"
+        },
+        "bring": {
+          "es": "traer",
+          "ipa": "/brɪŋ/"
+        },
+        "cup": {
+          "es": "taza",
+          "ipa": "/kʌp/"
+        },
+        "water": {
+          "es": "agua",
+          "ipa": "/ˈwɔːtər/"
+        },
+        "loud": {
+          "es": "fuerte",
+          "ipa": "/laʊd/"
+        },
+        "music": {
+          "es": "música",
+          "ipa": "/ˈmjuːzɪk/"
+        },
+        "look": {
+          "es": "mirar",
+          "ipa": "/lʊk/"
+        },
+        "screen": {
+          "es": "pantalla",
+          "ipa": "/skriːn/"
+        },
+        "tell": {
+          "es": "decir",
+          "ipa": "/tel/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "can't": {
+          "es": "no puede",
+          "ipa": "/kænt/"
+        },
+        "use": {
+          "es": "usar",
+          "ipa": "/juːz/"
+        },
+        "one": {
+          "es": "una",
+          "ipa": "/wʌn/"
+        },
+        "desk": {
+          "es": "escritorio",
+          "ipa": "/desk/"
+        },
+        "spelling": {
+          "es": "ortografía",
+          "ipa": "/ˈspelɪŋ/"
+        },
+        "again": {
+          "es": "otra vez",
+          "ipa": "/əˈɡen/"
+        },
+        "questions": {
+          "es": "preguntas",
+          "ipa": "/ˈkwestʃənz/"
+        },
+        "stay": {
+          "es": "quedarse",
+          "ipa": "/steɪ/"
+        },
+        "quiet": {
+          "es": "tranquilo",
+          "ipa": "/ˈkwaɪət/"
+        },
+        "step": {
+          "es": "paso",
+          "ipa": "/step/"
+        },
+        "clear": {
+          "es": "claro, clara",
+          "ipa": "/klɪr/"
+        },
+        "line": {
+          "es": "línea",
+          "ipa": "/laɪn/"
+        },
+        "orders": {
+          "es": "órdenes",
+          "ipa": "/ˈɔːrdərz/"
+        },
+        "start": {
+          "es": "empezar",
+          "ipa": "/stɑːrt/"
+        },
+        "fact": {
+          "es": "dato",
+          "ipa": "/fækt/"
+        },
+        "order": {
+          "es": "orden",
+          "ipa": "/ˈɔːrdər/"
+        },
+        "wrong": {
+          "es": "incorrecto",
+          "ipa": "/rɔːŋ/"
+        },
+        "every": {
+          "es": "cada",
+          "ipa": "/ˈevri/"
+        },
+        "calm": {
+          "es": "tranquilo",
+          "ipa": "/kɑːm/"
+        },
+        "voice": {
+          "es": "voz",
+          "ipa": "/vɔɪs/"
+        },
+        "team": {
+          "es": "equipo",
+          "ipa": "/tiːm/"
+        },
+        "follows": {
+          "es": "sigue",
+          "ipa": "/ˈfɑːloʊz/"
+        },
+        "stop": {
+          "es": "parar",
+          "ipa": "/stɑːp/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Imperativos",
+      "en": "Imperatives"
+    },
+    "tracks": [
+      {
+        "id": "orders",
+        "title": {
+          "es": "Órdenes",
+          "en": "Orders"
+        },
+        "sentences": [
+          "Ana gives the release instructions.",
+          "Open the laptop.",
+          "Read the ticket.",
+          "Check the pink button.",
+          "Save the file.",
+          "An instruction starts with the verb.",
+          "There is no you and no she at the start.",
+          "You open the file is a fact. Open the file is an order.",
+          "Look at the screen.",
+          "Find the report and read the first page.",
+          "Check the time. The call starts at three.",
+          "Tell Tom if the page can't open.",
+          "Use the new file on the desk.",
+          "The verbs stand alone.",
+          "One more time. Ana gives the release instructions.",
+          "One more time. Open the laptop.",
+          "One more time. Read the ticket.",
+          "One more time. Check the pink button.",
+          "One more time. Save the file.",
+          "One more time. An instruction starts with the verb.",
+          "One more time. There is no you and no she at the start.",
+          "One more time. You open the file is a fact. Open the file is an order.",
+          "One more time. Look at the screen.",
+          "One more time. Find the report and read the first page.",
+          "One more time. Check the time. The call starts at three.",
+          "One more time. Tell Tom if the page can't open.",
+          "One more time. Use the new file on the desk.",
+          "One more time. The verbs stand alone.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word."
+        ],
+        "questions": [
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Una orden.",
+              "en": "An order."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "Open the file."
+              },
+              {
+                "id": "bad",
+                "label": "You open the file."
+              },
+              {
+                "id": "bad2",
+                "label": "Opens the file."
+              }
+            ],
+            "answer": "ok",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "Read the ticket."
+              },
+              {
+                "id": "bad",
+                "label": "Reads the ticket."
+              },
+              {
+                "id": "bad2",
+                "label": "To read the ticket."
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Revisa.",
+              "en": "Check."
+            },
+            "sentence": "____ the button.",
+            "options": [
+              {
+                "id": "Check",
+                "label": "Check"
+              },
+              {
+                "id": "Checks",
+                "label": "Checks"
+              },
+              {
+                "id": "To check",
+                "label": "To check"
+              }
+            ],
+            "answer": "Check",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "Open"
+              },
+              {
+                "id": "w1",
+                "label": "the"
+              },
+              {
+                "id": "w2",
+                "label": "laptop"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "please-t",
+        "title": {
+          "es": "Please y don't",
+          "en": "Please and don't"
+        },
+        "sentences": [
+          "Please makes an order polite.",
+          "Please wait for the test.",
+          "Please sit near the window.",
+          "Please ask questions.",
+          "Please can go at the start or at the end.",
+          "Wait, please.",
+          "Don't is the negative order.",
+          "Don't click the button before the test is green.",
+          "Don't send the email yet.",
+          "Don't talk over Ana.",
+          "Don't use the old file.",
+          "Don't stay quiet if the step is not clear.",
+          "Don't close is correct. Don't to close is not.",
+          "Please don't send the email yet.",
+          "One more time. Please makes an order polite.",
+          "One more time. Please wait for the test.",
+          "One more time. Please sit near the window.",
+          "One more time. Please ask questions.",
+          "One more time. Please can go at the start or at the end.",
+          "One more time. Wait, please.",
+          "One more time. Don't is the negative order.",
+          "One more time. Don't click the button before the test is green.",
+          "One more time. Don't send the email yet.",
+          "One more time. Don't talk over Ana.",
+          "One more time. Don't use the old file.",
+          "One more time. Don't stay quiet if the step is not clear.",
+          "One more time. Don't close is correct. Don't to close is not.",
+          "One more time. Please don't send the email yet.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Por favor.",
+              "en": "Please."
+            },
+            "sentence": "____ wait.",
+            "options": [
+              {
+                "id": "Please",
+                "label": "Please"
+              },
+              {
+                "id": "You",
+                "label": "You"
+              },
+              {
+                "id": "Waits",
+                "label": "Waits"
+              }
+            ],
+            "answer": "Please",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "No envíes.",
+              "en": "Don't send."
+            },
+            "sentence": "____ send the email yet.",
+            "options": [
+              {
+                "id": "Don't",
+                "label": "Don't"
+              },
+              {
+                "id": "Not",
+                "label": "Not"
+              },
+              {
+                "id": "No",
+                "label": "No"
+              }
+            ],
+            "answer": "Don't",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "Don't open that file."
+              },
+              {
+                "id": "bad",
+                "label": "Don't to open that file."
+              },
+              {
+                "id": "bad2",
+                "label": "Don't opens that file."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "Please"
+              },
+              {
+                "id": "w1",
+                "label": "don't"
+              },
+              {
+                "id": "w2",
+                "label": "close"
+              },
+              {
+                "id": "w3",
+                "label": "the"
+              },
+              {
+                "id": "w4",
+                "label": "file"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "steps",
+        "title": {
+          "es": "La secuencia",
+          "en": "The sequence"
+        },
+        "sentences": [
+          "Ana reads the full sequence.",
+          "Open the laptop, read the ticket, and check the button.",
+          "Save the file, then close the old tab.",
+          "Ask Lina first.",
+          "The list is still a list of orders.",
+          "Listen to the client and write the notes.",
+          "Read the names, check the spelling, and save again.",
+          "Then stop.",
+          "Don't send it yet.",
+          "Each order has no subject.",
+          "Open, read, check, save.",
+          "Lina repeats the four verbs.",
+          "The team can follow a list when the verbs come first.",
+          "That is the release list for today.",
+          "One more time. Ana reads the full sequence.",
+          "One more time. Open the laptop, read the ticket, and check the button.",
+          "One more time. Save the file, then close the old tab.",
+          "One more time. Ask Lina first.",
+          "One more time. The list is still a list of orders.",
+          "One more time. Listen to the client and write the notes.",
+          "One more time. Read the names, check the spelling, and save again.",
+          "One more time. Then stop.",
+          "One more time. Don't send it yet.",
+          "One more time. Each order has no subject.",
+          "One more time. Open, read, check, save.",
+          "One more time. Lina repeats the four verbs.",
+          "One more time. The team can follow a list when the verbs come first.",
+          "One more time. That is the release list for today.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice."
+        ],
+        "questions": [
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Dos órdenes.",
+              "en": "Two orders."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "Open the file and read it."
+              },
+              {
+                "id": "bad",
+                "label": "You open the file and you read it."
+              },
+              {
+                "id": "bad2",
+                "label": "She opens the file and reads it."
+              }
+            ],
+            "answer": "ok",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Guarda.",
+              "en": "Save."
+            },
+            "sentence": "____ the file.",
+            "options": [
+              {
+                "id": "Save",
+                "label": "Save"
+              },
+              {
+                "id": "Saves",
+                "label": "Saves"
+              },
+              {
+                "id": "To save",
+                "label": "To save"
+              }
+            ],
+            "answer": "Save",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "No cierres.",
+              "en": "Don't close."
+            },
+            "sentence": "Don't ____ the laptop.",
+            "options": [
+              {
+                "id": "close",
+                "label": "close"
+              },
+              {
+                "id": "closes",
+                "label": "closes"
+              },
+              {
+                "id": "to close",
+                "label": "to close"
+              }
+            ],
+            "answer": "close",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "Open"
+              },
+              {
+                "id": "w1",
+                "label": "read"
+              },
+              {
+                "id": "w2",
+                "label": "check"
+              },
+              {
+                "id": "w3",
+                "label": "save"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos con instrucciones para un compañero nuevo. Usa imperativos y al menos dos frases con don't o please.",
+      "en": "Write 2 or 3 paragraphs with instructions for a new teammate. Use imperatives and at least two sentences with don't or please."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "Open the laptop. Read the ticket. Please wait. Don't close the file.",
+      "en": "Open the laptop. Read the ticket. Please wait. Don't close the file."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Da tres instrucciones: dos afirmativas y una con don't.",
+      "en": "Give three instructions: two affirmative ones and one with don't."
+    },
+    "prompts": [
+      {
+        "say": "Give an instruction.",
+        "tip": {
+          "es": "Open the file.",
+          "en": "Open the file."
+        },
+        "keywords": [
+          "open"
+        ]
+      },
+      {
+        "say": "Give another instruction.",
+        "tip": {
+          "es": "Read the ticket.",
+          "en": "Read the ticket."
+        },
+        "keywords": [
+          "read"
+        ]
+      },
+      {
+        "say": "Use please.",
+        "tip": {
+          "es": "Please wait.",
+          "en": "Please wait."
+        },
+        "keywords": [
+          "please"
+        ]
+      },
+      {
+        "say": "Use don't.",
+        "tip": {
+          "es": "Don't close the laptop.",
+          "en": "Don't close the laptop."
+        },
+        "keywords": [
+          "don't"
+        ]
+      },
+      {
+        "say": "Tell someone to check.",
+        "tip": {
+          "es": "Check the button.",
+          "en": "Check the button."
+        },
+        "keywords": [
+          "check"
+        ]
+      },
+      {
+        "say": "Give a negative instruction.",
+        "tip": {
+          "es": "Don't send the email yet.",
+          "en": "Don't send the email yet."
+        },
+        "keywords": [
+          "don't"
+        ]
+      }
+    ]
+  }
+}

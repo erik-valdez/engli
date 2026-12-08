@@ -1,0 +1,1894 @@
+{
+  "id": 27,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "many",
+      "title": {
+        "es": "Many",
+        "en": "Many"
+      },
+      "highlight": "many",
+      "lead": {
+        "es": "Many va con plurales que puedes contar.",
+        "en": "Many goes with plurals you can count."
+      },
+      "lina": {
+        "es": "There are **many files**. I have **many questions**. Files y questions se cuentan.",
+        "en": "There are **many files**. I have **many questions**. Files and questions can be counted."
+      },
+      "rule": {
+        "text": {
+          "es": "**many** + plural contable: **many bugs, many emails, many people**.",
+          "en": "**many** + countable plural: **many bugs, many emails, many people**."
+        },
+        "table": [
+          {
+            "left": "many files",
+            "right": "plural",
+            "klass": "am"
+          },
+          {
+            "left": "many cups",
+            "right": "plural",
+            "klass": "am"
+          },
+          {
+            "left": "much",
+            "right": "not here",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas many coffee. Coffee no es plural.",
+          "en": "Do not say many coffee. Coffee is not a plural."
+        },
+        "bad": "There is many coffee.",
+        "ok": "There are many cups."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "There are ____ files in the folder.",
+        "options": [
+          {
+            "id": "many",
+            "label": "many"
+          },
+          {
+            "id": "much",
+            "label": "much"
+          },
+          {
+            "id": "a",
+            "label": "a"
+          }
+        ],
+        "answer": "many"
+      },
+      "formula": [
+        {
+          "text": "many"
+        },
+        {
+          "text": "files",
+          "klass": "am"
+        },
+        {
+          "text": "many bugs"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Página",
+          "before": "There are",
+          "verb": "many",
+          "klass": "am",
+          "after": "buttons.",
+          "es": "Hay muchos botones."
+        },
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "She has",
+          "verb": "many",
+          "klass": "am",
+          "after": "tickets.",
+          "es": "Ella tiene muchos tickets."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "many",
+          "to": "countable plural"
+        },
+        {
+          "from": "files",
+          "to": "yes"
+        },
+        {
+          "from": "coffee",
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "much",
+      "title": {
+        "es": "Much",
+        "en": "Much"
+      },
+      "highlight": "much",
+      "lead": {
+        "es": "Much va con incontables, sobre todo en negativas y preguntas.",
+        "en": "Much goes with uncountable nouns, especially in negatives and questions."
+      },
+      "lina": {
+        "es": "I don't have **much time**. Is there **much coffee**? Time y coffee no se cuentan.",
+        "en": "I don't have **much time**. Is there **much coffee**? Time and coffee are not counted."
+      },
+      "rule": {
+        "text": {
+          "es": "**much** + incontable: **much time, much water, much information**.",
+          "en": "**much** + uncountable: **much time, much water, much information**."
+        },
+        "table": [
+          {
+            "left": "much time",
+            "right": "uncountable",
+            "klass": "am"
+          },
+          {
+            "left": "much coffee",
+            "right": "uncountable",
+            "klass": "am"
+          },
+          {
+            "left": "many",
+            "right": "countable",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas much files.",
+          "en": "Do not say much files."
+        },
+        "bad": "I don't have much files.",
+        "ok": "I don't have many files."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "I don't have ____ time.",
+        "options": [
+          {
+            "id": "much",
+            "label": "much"
+          },
+          {
+            "id": "many",
+            "label": "many"
+          },
+          {
+            "id": "a",
+            "label": "a"
+          }
+        ],
+        "answer": "much"
+      },
+      "formula": [
+        {
+          "text": "much"
+        },
+        {
+          "text": "time",
+          "klass": "am"
+        },
+        {
+          "text": "much coffee"
+        }
+      ],
+      "examples": [
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "We don't have",
+          "verb": "much",
+          "klass": "am",
+          "after": "time.",
+          "es": "No tenemos mucho tiempo."
+        },
+        {
+          "image": "laptop-cafe",
+          "alt": "Café",
+          "before": "There isn't",
+          "verb": "much",
+          "klass": "am",
+          "after": "milk.",
+          "es": "No hay mucha leche."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "much",
+          "to": "uncountable"
+        },
+        {
+          "from": "time",
+          "to": "yes"
+        },
+        {
+          "from": "files",
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "lot",
+      "title": {
+        "es": "A lot of",
+        "en": "A lot of"
+      },
+      "highlight": "lot",
+      "lead": {
+        "es": "A lot of sirve para los dos: plural e incontable.",
+        "en": "A lot of works for both: plurals and uncountable nouns."
+      },
+      "lina": {
+        "es": "There are **a lot of files**. There is **a lot of coffee**. Una frase, dos tipos.",
+        "en": "There are **a lot of files**. There is **a lot of coffee**. One phrase, two types."
+      },
+      "rule": {
+        "text": {
+          "es": "**a lot of** + plural o incontable. Es la opción fácil en afirmativo.",
+          "en": "**a lot of** + plural or uncountable. It is the easy choice in affirmatives."
+        },
+        "table": [
+          {
+            "left": "a lot of bugs",
+            "right": "plural",
+            "klass": "am"
+          },
+          {
+            "left": "a lot of time",
+            "right": "uncountable",
+            "klass": "am"
+          },
+          {
+            "left": "a lot of",
+            "right": "both",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "El verbo mira el sustantivo, no lot. A lot of files are. A lot of coffee is.",
+          "en": "The verb looks at the noun, not at lot. A lot of files are. A lot of coffee is."
+        },
+        "bad": "There are a lot of coffee.",
+        "ok": "There is a lot of coffee."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "There is a ____ of coffee.",
+        "options": [
+          {
+            "id": "lot",
+            "label": "lot"
+          },
+          {
+            "id": "many",
+            "label": "many"
+          },
+          {
+            "id": "much",
+            "label": "much"
+          }
+        ],
+        "answer": "lot"
+      },
+      "formula": [
+        {
+          "text": "a lot of"
+        },
+        {
+          "text": "files",
+          "klass": "am"
+        },
+        {
+          "text": "a lot of coffee"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "She has",
+          "verb": "a lot of",
+          "klass": "am",
+          "after": "work.",
+          "es": "Ella tiene mucho trabajo."
+        },
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "There are",
+          "verb": "a lot of",
+          "klass": "am",
+          "after": "people.",
+          "es": "Hay mucha gente."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "a lot of files",
+          "to": "plural"
+        },
+        {
+          "from": "a lot of coffee",
+          "to": "uncountable"
+        }
+      ]
+    },
+    {
+      "id": "how",
+      "title": {
+        "es": "How many / How much",
+        "en": "How many / How much"
+      },
+      "highlight": "How",
+      "lead": {
+        "es": "How many pregunta por un plural. How much pregunta por un incontable.",
+        "en": "How many asks about a plural. How much asks about an uncountable noun."
+      },
+      "lina": {
+        "es": "**How many files** are there? **How much time** do we have? La pregunta elige many o much.",
+        "en": "**How many files** are there? **How much time** do we have? The question chooses many or much."
+      },
+      "rule": {
+        "text": {
+          "es": "**How many** + plural. **How much** + incontable.",
+          "en": "**How many** + plural. **How much** + uncountable."
+        },
+        "table": [
+          {
+            "left": "How many tickets?",
+            "right": "plural",
+            "klass": "am"
+          },
+          {
+            "left": "How much water?",
+            "right": "uncountable",
+            "klass": "am"
+          },
+          {
+            "left": "How much time?",
+            "right": "uncountable",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No cambies las dos preguntas.",
+          "en": "Do not swap the two questions."
+        },
+        "bad": "How much files are there?",
+        "ok": "How many files are there?"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "How ____ time do we have?",
+        "options": [
+          {
+            "id": "much",
+            "label": "much"
+          },
+          {
+            "id": "many",
+            "label": "many"
+          },
+          {
+            "id": "lot",
+            "label": "lot"
+          }
+        ],
+        "answer": "much"
+      },
+      "formula": [
+        {
+          "text": "How many"
+        },
+        {
+          "text": "files",
+          "klass": "am"
+        },
+        {
+          "text": "How much time"
+        }
+      ],
+      "examples": [
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "How many",
+          "verb": "bugs",
+          "klass": "am",
+          "after": "are there?",
+          "es": "¿Cuántos errores hay?"
+        },
+        {
+          "image": "laptop-cafe",
+          "alt": "Café",
+          "before": "How much",
+          "verb": "coffee",
+          "klass": "am",
+          "after": "is there?",
+          "es": "¿Cuánto café hay?"
+        }
+      ],
+      "pairs": [
+        {
+          "from": "How many",
+          "to": "countable"
+        },
+        {
+          "from": "How much",
+          "to": "uncountable"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Muchos archivos.",
+        "en": "Many files."
+      },
+      "sentence": "There are ____ files.",
+      "options": [
+        {
+          "id": "many",
+          "label": "many"
+        },
+        {
+          "id": "much",
+          "label": "much"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        }
+      ],
+      "answer": "many"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Muchos errores.",
+        "en": "Many bugs."
+      },
+      "sentence": "Tom fixes ____ bugs.",
+      "options": [
+        {
+          "id": "many",
+          "label": "many"
+        },
+        {
+          "id": "much",
+          "label": "much"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        }
+      ],
+      "answer": "many"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "No mucho tiempo.",
+        "en": "Not much time."
+      },
+      "sentence": "We don't have ____ time.",
+      "options": [
+        {
+          "id": "much",
+          "label": "much"
+        },
+        {
+          "id": "many",
+          "label": "many"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        }
+      ],
+      "answer": "much"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "No mucha leche.",
+        "en": "Not much milk."
+      },
+      "sentence": "There isn't ____ milk.",
+      "options": [
+        {
+          "id": "much",
+          "label": "much"
+        },
+        {
+          "id": "many",
+          "label": "many"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        }
+      ],
+      "answer": "much"
+    },
+    {
+      "id": "e5",
+      "type": "fill",
+      "prompt": {
+        "es": "Mucho café.",
+        "en": "A lot of coffee."
+      },
+      "sentence": "There is a lot ____ coffee.",
+      "options": [
+        {
+          "id": "of",
+          "label": "of"
+        },
+        {
+          "id": "for",
+          "label": "for"
+        },
+        {
+          "id": "many",
+          "label": "many"
+        }
+      ],
+      "answer": "of"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "Muchos tickets.",
+        "en": "A lot of tickets."
+      },
+      "sentence": "She has a ____ of tickets.",
+      "options": [
+        {
+          "id": "lot",
+          "label": "lot"
+        },
+        {
+          "id": "many",
+          "label": "many"
+        },
+        {
+          "id": "much",
+          "label": "much"
+        }
+      ],
+      "answer": "lot"
+    },
+    {
+      "id": "e7",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Cuántos archivos?",
+        "en": "How many files?"
+      },
+      "sentence": "How ____ files are there?",
+      "options": [
+        {
+          "id": "many",
+          "label": "many"
+        },
+        {
+          "id": "much",
+          "label": "much"
+        },
+        {
+          "id": "lot",
+          "label": "lot"
+        }
+      ],
+      "answer": "many"
+    },
+    {
+      "id": "e8",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Cuánto tiempo?",
+        "en": "How much time?"
+      },
+      "sentence": "How ____ time do we have?",
+      "options": [
+        {
+          "id": "much",
+          "label": "much"
+        },
+        {
+          "id": "many",
+          "label": "many"
+        },
+        {
+          "id": "lot",
+          "label": "lot"
+        }
+      ],
+      "answer": "much"
+    },
+    {
+      "id": "e9",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "many people"
+        },
+        {
+          "id": "bad",
+          "label": "much people"
+        },
+        {
+          "id": "bad2",
+          "label": "many information"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e10",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "There is a lot of coffee."
+        },
+        {
+          "id": "bad",
+          "label": "There are a lot of coffee."
+        },
+        {
+          "id": "bad2",
+          "label": "There is many coffee."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e11",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "How"
+        },
+        {
+          "id": "w1",
+          "label": "many"
+        },
+        {
+          "id": "w2",
+          "label": "bugs"
+        },
+        {
+          "id": "w3",
+          "label": "are"
+        },
+        {
+          "id": "w4",
+          "label": "there"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "How"
+        },
+        {
+          "id": "w1",
+          "label": "much"
+        },
+        {
+          "id": "w2",
+          "label": "time"
+        },
+        {
+          "id": "w3",
+          "label": "do"
+        },
+        {
+          "id": "w4",
+          "label": "we"
+        },
+        {
+          "id": "w5",
+          "label": "have"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "fill",
+      "prompt": {
+        "es": "Mucha información.",
+        "en": "A lot of information."
+      },
+      "sentence": "There is a lot of ____.",
+      "options": [
+        {
+          "id": "information",
+          "label": "information"
+        },
+        {
+          "id": "informations",
+          "label": "informations"
+        },
+        {
+          "id": "file",
+          "label": "file"
+        }
+      ],
+      "answer": "information"
+    },
+    {
+      "id": "e14",
+      "type": "choice",
+      "prompt": {
+        "es": "Pregunta por agua.",
+        "en": "A question about water."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "How much water is there?"
+        },
+        {
+          "id": "bad",
+          "label": "How many water is there?"
+        },
+        {
+          "id": "bad2",
+          "label": "How much cups are there?"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e15",
+      "type": "fill",
+      "prompt": {
+        "es": "No muchos errores.",
+        "en": "Not many bugs."
+      },
+      "sentence": "There aren't ____ bugs.",
+      "options": [
+        {
+          "id": "many",
+          "label": "many"
+        },
+        {
+          "id": "much",
+          "label": "much"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        }
+      ],
+      "answer": "many"
+    },
+    {
+      "id": "e16",
+      "type": "fill",
+      "prompt": {
+        "es": "Mucho trabajo.",
+        "en": "A lot of work."
+      },
+      "sentence": "Ana has a lot of ____.",
+      "options": [
+        {
+          "id": "work",
+          "label": "work"
+        },
+        {
+          "id": "works",
+          "label": "works"
+        },
+        {
+          "id": "tickets only",
+          "label": "tickets only"
+        }
+      ],
+      "answer": "work"
+    },
+    {
+      "id": "e17",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "I don't have much time."
+        },
+        {
+          "id": "bad",
+          "label": "I don't have many time."
+        },
+        {
+          "id": "bad2",
+          "label": "I don't have much minutes."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e18",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "a"
+        },
+        {
+          "id": "w1",
+          "label": "lot"
+        },
+        {
+          "id": "w2",
+          "label": "of"
+        },
+        {
+          "id": "w3",
+          "label": "files"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: any.",
+        "en": "Review: any."
+      },
+      "sentence": "There aren't ____ questions.",
+      "options": [
+        {
+          "id": "any",
+          "label": "any"
+        },
+        {
+          "id": "some",
+          "label": "some"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        }
+      ],
+      "answer": "any",
+      "review": 26
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "Afirmativo fácil.",
+        "en": "An easy affirmative."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "a lot of emails"
+        },
+        {
+          "id": "bad",
+          "label": "much emails"
+        },
+        {
+          "id": "bad2",
+          "label": "many coffee"
+        }
+      ],
+      "answer": "ok"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "Cuántos archivos, cuánto café",
+        "en": "How many files, how much coffee"
+      },
+      "paragraphs": [
+        {
+          "text": "Monday is busy. There are many tickets on the board.",
+          "heading": {
+            "es": "Many y much",
+            "en": "Many and much"
+          },
+          "image": "oficina",
+          "alt": "La oficina"
+        },
+        {
+          "text": "Lina doesn't have much time before the meeting."
+        },
+        {
+          "text": "There is a lot of coffee in the kitchen, so the team is fine."
+        },
+        {
+          "text": "How many files are in the folder? Sam asks. There are many files."
+        },
+        {
+          "text": "How much time do we have? Ana asks. We don't have much time."
+        },
+        {
+          "text": "Tom fixes many bugs, but he doesn't drink much coffee."
+        },
+        {
+          "text": "Mia has a lot of ideas and a lot of colors on the page."
+        },
+        {
+          "text": "There are a lot of people in the room, and there isn't much quiet."
+        },
+        {
+          "text": "How many chairs do we need? We need many chairs today."
+        },
+        {
+          "text": "How much water is there? There isn't much water, but there is a lot of coffee."
+        },
+        {
+          "text": "I have many questions, Lina says, and I don't have much information yet.",
+          "heading": {
+            "es": "How many / how much",
+            "en": "How many / how much"
+          }
+        },
+        {
+          "text": "A lot of information arrives in one email. Information takes much, not many."
+        },
+        {
+          "text": "There aren't many problems. There is one big bug and many small notes."
+        },
+        {
+          "text": "Do not say much files. Files are countable, so say many files or a lot of files."
+        },
+        {
+          "text": "Do not say many time. Time is uncountable, so say much time or a lot of time."
+        },
+        {
+          "text": "How many emails does the client send? The client sends a lot of emails."
+        },
+        {
+          "text": "How much work is left? There is a lot of work, but the plan is clear."
+        },
+        {
+          "text": "Many, much, and a lot of answer the same idea: a large number or a large amount."
+        },
+        {
+          "text": "How many and how much are the questions that match them."
+        },
+        {
+          "text": "At lunch there are many smiles and there is a lot of quiet at last."
+        }
+      ],
+      "glossary": {
+        "monday": {
+          "es": "lunes",
+          "ipa": "/ˈmʌndeɪ/"
+        },
+        "busy": {
+          "es": "ocupado",
+          "ipa": "/ˈbɪzi/"
+        },
+        "many": {
+          "es": "muchos",
+          "ipa": "/ˈmeni/"
+        },
+        "ticket": {
+          "es": "ticket",
+          "ipa": "/ˈtɪkɪt/"
+        },
+        "board": {
+          "es": "pizarra",
+          "ipa": "/bɔːrd/"
+        },
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "doesn't": {
+          "es": "no",
+          "ipa": "/ˈdʌzənt/"
+        },
+        "much": {
+          "es": "mucho",
+          "ipa": "/mʌtʃ/"
+        },
+        "time": {
+          "es": "vez",
+          "ipa": "/taɪm/"
+        },
+        "before": {
+          "es": "antes",
+          "ipa": "/bɪˈfɔːr/"
+        },
+        "meeting": {
+          "es": "reunión",
+          "ipa": "/ˈmiːtɪŋ/"
+        },
+        "lot": {
+          "es": "mucho",
+          "ipa": "/lɑːt/"
+        },
+        "coffee": {
+          "es": "café",
+          "ipa": "/ˈkɒfi/"
+        },
+        "kitchen": {
+          "es": "cocina",
+          "ipa": "/ˈkɪtʃən/"
+        },
+        "so": {
+          "es": "por eso",
+          "ipa": "/soʊ/"
+        },
+        "team": {
+          "es": "equipo",
+          "ipa": "/tiːm/"
+        },
+        "fine": {
+          "es": "bien",
+          "ipa": "/faɪn/"
+        },
+        "files": {
+          "es": "archivos",
+          "ipa": "/faɪlz/"
+        },
+        "folder": {
+          "es": "carpeta",
+          "ipa": "/ˈfoʊldər/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "asks": {
+          "es": "pregunta",
+          "ipa": "/æsks/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "fixes": {
+          "es": "corrige",
+          "ipa": "/ˈfɪksɪz/"
+        },
+        "bugs": {
+          "es": "errores",
+          "ipa": "/bʌɡz/"
+        },
+        "drink": {
+          "es": "beber",
+          "ipa": "/drɪŋk/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "idea": {
+          "es": "idea",
+          "ipa": "/aɪˈdɪə/"
+        },
+        "colors": {
+          "es": "colores",
+          "ipa": "/ˈkʌlərz/"
+        },
+        "page": {
+          "es": "página",
+          "ipa": "/peɪdʒ/"
+        },
+        "people": {
+          "es": "gente",
+          "ipa": "/ˈpiːpəl/"
+        },
+        "room": {
+          "es": "cuarto",
+          "ipa": "/ruːm/"
+        },
+        "quiet": {
+          "es": "tranquilo",
+          "ipa": "/ˈkwaɪət/"
+        },
+        "chair": {
+          "es": "silla",
+          "ipa": "/tʃer/"
+        },
+        "need": {
+          "es": "necesitar",
+          "ipa": "/niːd/"
+        },
+        "water": {
+          "es": "agua",
+          "ipa": "/ˈwɔːtər/"
+        },
+        "questions": {
+          "es": "preguntas",
+          "ipa": "/ˈkwestʃənz/"
+        },
+        "information": {
+          "es": "información",
+          "ipa": "/ˌɪnfərˈmeɪʃən/"
+        },
+        "yet": {
+          "es": "aún",
+          "ipa": "/jet/"
+        },
+        "arrives": {
+          "es": "llega",
+          "ipa": "/əˈraɪvz/"
+        },
+        "one": {
+          "es": "una",
+          "ipa": "/wʌn/"
+        },
+        "email": {
+          "es": "correo",
+          "ipa": "/ˈiːmeɪl/"
+        },
+        "takes": {
+          "es": "toma",
+          "ipa": "/teɪks/"
+        },
+        "problem": {
+          "es": "problema",
+          "ipa": "/ˈprɑːbləm/"
+        },
+        "big": {
+          "es": "grande",
+          "ipa": "/bɪɡ/"
+        },
+        "bug": {
+          "es": "fallo",
+          "ipa": "/bʌɡ/"
+        },
+        "small": {
+          "es": "pequeño",
+          "ipa": "/smɔːl/"
+        },
+        "notes": {
+          "es": "notas",
+          "ipa": "/noʊts/"
+        },
+        "countable": {
+          "es": "contable",
+          "ipa": "/ˈkaʊntəbəl/"
+        },
+        "uncountable": {
+          "es": "incontable",
+          "ipa": "/ʌnˈkaʊntəbəl/"
+        },
+        "client": {
+          "es": "cliente",
+          "ipa": "/ˈklaɪənt/"
+        },
+        "send": {
+          "es": "enviar",
+          "ipa": "/send/"
+        },
+        "work": {
+          "es": "trabajo",
+          "ipa": "/wɜːrk/"
+        },
+        "left": {
+          "es": "izquierda",
+          "ipa": "/left/"
+        },
+        "plan": {
+          "es": "plan",
+          "ipa": "/plæn/"
+        },
+        "clear": {
+          "es": "claro, clara",
+          "ipa": "/klɪr/"
+        },
+        "answer": {
+          "es": "respuesta",
+          "ipa": "/ˈænsər/"
+        },
+        "large": {
+          "es": "grande",
+          "ipa": "/lɑːrdʒ/"
+        },
+        "number": {
+          "es": "número",
+          "ipa": "/ˈnʌmbər/"
+        },
+        "amount": {
+          "es": "cantidad",
+          "ipa": "/əˈmaʊnt/"
+        },
+        "match": {
+          "es": "corresponder",
+          "ipa": "/mætʃ/"
+        },
+        "them": {
+          "es": "los, les",
+          "ipa": "/ðem/"
+        },
+        "lunch": {
+          "es": "almuerzo",
+          "ipa": "/lʌntʃ/"
+        },
+        "smiles": {
+          "es": "sonríe",
+          "ipa": "/smaɪlz/"
+        },
+        "last": {
+          "es": "última",
+          "ipa": "/læst/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Much, many, a lot of",
+      "en": "Much, many, a lot of"
+    },
+    "tracks": [
+      {
+        "id": "many-t",
+        "title": {
+          "es": "Many",
+          "en": "Many"
+        },
+        "sentences": [
+          "Many goes with nouns you can count.",
+          "There are many tickets on the board.",
+          "There are many files in the folder.",
+          "Tom fixes many bugs.",
+          "Lina has many questions.",
+          "We need many chairs today.",
+          "There aren't many problems.",
+          "There is one big bug and many small notes.",
+          "The client sends a lot of emails, and emails use many too.",
+          "Do not say many coffee. Coffee is not a plural.",
+          "Do not say many time.",
+          "Say many files, many people, many chairs.",
+          "Ana repeats, There are many tickets.",
+          "Count them, then use many.",
+          "One more time. Many goes with nouns you can count.",
+          "One more time. There are many tickets on the board.",
+          "One more time. There are many files in the folder.",
+          "One more time. Tom fixes many bugs.",
+          "One more time. Lina has many questions.",
+          "One more time. We need many chairs today.",
+          "One more time. There aren't many problems.",
+          "One more time. There is one big bug and many small notes.",
+          "One more time. The client sends a lot of emails, and emails use many too.",
+          "One more time. Do not say many coffee. Coffee is not a plural.",
+          "One more time. Do not say many time.",
+          "One more time. Say many files, many people, many chairs.",
+          "One more time. Ana repeats, There are many tickets.",
+          "One more time. Count them, then use many.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Muchos archivos.",
+              "en": "Many files."
+            },
+            "sentence": "There are ____ files.",
+            "options": [
+              {
+                "id": "many",
+                "label": "many"
+              },
+              {
+                "id": "much",
+                "label": "much"
+              },
+              {
+                "id": "a",
+                "label": "a"
+              }
+            ],
+            "answer": "many",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "many people"
+              },
+              {
+                "id": "bad",
+                "label": "much people"
+              },
+              {
+                "id": "bad2",
+                "label": "many time"
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "No muchos problemas.",
+              "en": "Not many problems."
+            },
+            "sentence": "There aren't ____ problems.",
+            "options": [
+              {
+                "id": "many",
+                "label": "many"
+              },
+              {
+                "id": "much",
+                "label": "much"
+              },
+              {
+                "id": "a",
+                "label": "a"
+              }
+            ],
+            "answer": "many",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "There"
+              },
+              {
+                "id": "w1",
+                "label": "are"
+              },
+              {
+                "id": "w2",
+                "label": "many"
+              },
+              {
+                "id": "w3",
+                "label": "tickets"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "much-t",
+        "title": {
+          "es": "Much",
+          "en": "Much"
+        },
+        "sentences": [
+          "Much goes with nouns you do not count.",
+          "Lina doesn't have much time.",
+          "We don't have much time before the meeting.",
+          "Tom doesn't drink much coffee.",
+          "There isn't much water.",
+          "There isn't much quiet in the room.",
+          "Lina doesn't have much information yet.",
+          "Much is common in negatives and questions.",
+          "Is there much coffee? There is a lot, actually.",
+          "Do not say much files. Say many files.",
+          "Do not say much chairs.",
+          "Say much time, much water, much information.",
+          "Ana repeats, We don't have much time.",
+          "If you cannot count it, much is possible.",
+          "One more time. Much goes with nouns you do not count.",
+          "One more time. Lina doesn't have much time.",
+          "One more time. We don't have much time before the meeting.",
+          "One more time. Tom doesn't drink much coffee.",
+          "One more time. There isn't much water.",
+          "One more time. There isn't much quiet in the room.",
+          "One more time. Lina doesn't have much information yet.",
+          "One more time. Much is common in negatives and questions.",
+          "One more time. Is there much coffee? There is a lot, actually.",
+          "One more time. Do not say much files. Say many files.",
+          "One more time. Do not say much chairs.",
+          "One more time. Say much time, much water, much information.",
+          "One more time. Ana repeats, We don't have much time.",
+          "One more time. If you cannot count it, much is possible.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "No mucho tiempo.",
+              "en": "Not much time."
+            },
+            "sentence": "We don't have ____ time.",
+            "options": [
+              {
+                "id": "much",
+                "label": "much"
+              },
+              {
+                "id": "many",
+                "label": "many"
+              },
+              {
+                "id": "a",
+                "label": "a"
+              }
+            ],
+            "answer": "much",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "I don't have much time."
+              },
+              {
+                "id": "bad",
+                "label": "I don't have many time."
+              },
+              {
+                "id": "bad2",
+                "label": "I don't have much minutes."
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "No mucha agua.",
+              "en": "Not much water."
+            },
+            "sentence": "There isn't ____ water.",
+            "options": [
+              {
+                "id": "much",
+                "label": "much"
+              },
+              {
+                "id": "many",
+                "label": "many"
+              },
+              {
+                "id": "a",
+                "label": "a"
+              }
+            ],
+            "answer": "much",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "not"
+              },
+              {
+                "id": "w1",
+                "label": "much"
+              },
+              {
+                "id": "w2",
+                "label": "time"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "how-t",
+        "title": {
+          "es": "How many y how much",
+          "en": "How many and how much"
+        },
+        "sentences": [
+          "Questions use how many or how much.",
+          "How many files are in the folder?",
+          "How many chairs do we need?",
+          "How many emails does the client send?",
+          "How much time do we have?",
+          "How much water is there?",
+          "How much work is left?",
+          "How many is for plurals. How much is for uncountable nouns.",
+          "A lot of works with both.",
+          "There are a lot of people. There is a lot of coffee.",
+          "The verb follows the noun. A lot of files are. A lot of coffee is.",
+          "There is a lot of work, and the plan is clear.",
+          "At lunch there are many smiles.",
+          "Ana asks one last question: How much coffee is there?",
+          "One more time. Questions use how many or how much.",
+          "One more time. How many files are in the folder?",
+          "One more time. How many chairs do we need?",
+          "One more time. How many emails does the client send?",
+          "One more time. How much time do we have?",
+          "One more time. How much water is there?",
+          "One more time. How much work is left?",
+          "One more time. How many is for plurals. How much is for uncountable nouns.",
+          "One more time. A lot of works with both.",
+          "One more time. There are a lot of people. There is a lot of coffee.",
+          "One more time. The verb follows the noun. A lot of files are. A lot of coffee is.",
+          "One more time. There is a lot of work, and the plan is clear.",
+          "One more time. At lunch there are many smiles.",
+          "One more time. Ana asks one last question: How much coffee is there?",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "¿Cuántos archivos?",
+              "en": "How many files?"
+            },
+            "sentence": "How ____ files are there?",
+            "options": [
+              {
+                "id": "many",
+                "label": "many"
+              },
+              {
+                "id": "much",
+                "label": "much"
+              },
+              {
+                "id": "lot",
+                "label": "lot"
+              }
+            ],
+            "answer": "many",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "¿Cuánto tiempo?",
+              "en": "How much time?"
+            },
+            "sentence": "How ____ time do we have?",
+            "options": [
+              {
+                "id": "much",
+                "label": "much"
+              },
+              {
+                "id": "many",
+                "label": "many"
+              },
+              {
+                "id": "lot",
+                "label": "lot"
+              }
+            ],
+            "answer": "much",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "There is a lot of coffee."
+              },
+              {
+                "id": "bad",
+                "label": "There are a lot of coffee."
+              },
+              {
+                "id": "bad2",
+                "label": "There is many coffee."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "How"
+              },
+              {
+                "id": "w1",
+                "label": "much"
+              },
+              {
+                "id": "w2",
+                "label": "coffee"
+              },
+              {
+                "id": "w3",
+                "label": "is"
+              },
+              {
+                "id": "w4",
+                "label": "there"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre una semana ocupada. Usa many, much, a lot of, how many y how much.",
+      "en": "Write 2 or 3 paragraphs about a busy week. Use many, much, a lot of, how many, and how much."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "I have many tickets. I don't have much time. There is a lot of coffee. How many files are there?",
+      "en": "I have many tickets. I don't have much time. There is a lot of coffee. How many files are there?"
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Pregunta how many sobre algo que cuentas y how much sobre café o tiempo.",
+      "en": "Ask how many about something you count and how much about coffee or time."
+    },
+    "prompts": [
+      {
+        "say": "Say many with a plural.",
+        "tip": {
+          "es": "There are many files.",
+          "en": "There are many files."
+        },
+        "keywords": [
+          "many"
+        ]
+      },
+      {
+        "say": "Say much with an uncountable noun.",
+        "tip": {
+          "es": "I don't have much time.",
+          "en": "I don't have much time."
+        },
+        "keywords": [
+          "much"
+        ]
+      },
+      {
+        "say": "Say a lot of with a plural.",
+        "tip": {
+          "es": "She has a lot of tickets.",
+          "en": "She has a lot of tickets."
+        },
+        "keywords": [
+          "lot"
+        ]
+      },
+      {
+        "say": "Say a lot of with coffee or work.",
+        "tip": {
+          "es": "There is a lot of coffee.",
+          "en": "There is a lot of coffee."
+        },
+        "keywords": [
+          "lot"
+        ]
+      },
+      {
+        "say": "Ask how many.",
+        "tip": {
+          "es": "How many bugs are there?",
+          "en": "How many bugs are there?"
+        },
+        "keywords": [
+          "many"
+        ]
+      },
+      {
+        "say": "Ask how much.",
+        "tip": {
+          "es": "How much time do we have?",
+          "en": "How much time do we have?"
+        },
+        "keywords": [
+          "much"
+        ]
+      }
+    ]
+  }
+}

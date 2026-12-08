@@ -1,0 +1,1881 @@
+{
+  "id": 30,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "color",
+      "title": {
+        "es": "El color",
+        "en": "Color"
+      },
+      "highlight": "pink",
+      "lead": {
+        "es": "El color va antes del sustantivo, o después de is.",
+        "en": "The color goes before the noun, or after is."
+      },
+      "lina": {
+        "es": "It is **a pink button**. **The button is pink.** Las dos frases son correctas.",
+        "en": "It is **a pink button**. **The button is pink.** Both sentences are correct."
+      },
+      "rule": {
+        "text": {
+          "es": "**The button is pink. A pink button.** El adjetivo no lleva s.",
+          "en": "**The button is pink. A pink button.** The adjective has no s."
+        },
+        "table": [
+          {
+            "left": "pink",
+            "right": "color",
+            "klass": "am"
+          },
+          {
+            "left": "blue",
+            "right": "color",
+            "klass": "am"
+          },
+          {
+            "left": "black",
+            "right": "color",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas pinks buttons.",
+          "en": "Do not say pinks buttons."
+        },
+        "bad": "The buttons are pinks.",
+        "ok": "The buttons are pink."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "The folder is ____.",
+        "options": [
+          {
+            "id": "blue",
+            "label": "blue"
+          },
+          {
+            "id": "blues",
+            "label": "blues"
+          },
+          {
+            "id": "a blue",
+            "label": "a blue"
+          }
+        ],
+        "answer": "blue"
+      },
+      "formula": [
+        {
+          "text": "a"
+        },
+        {
+          "text": "pink",
+          "klass": "am"
+        },
+        {
+          "text": "button"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Taza",
+          "before": "The mug is",
+          "verb": "pink",
+          "klass": "am",
+          "after": ".",
+          "es": "La taza es rosa."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "Tom has a",
+          "verb": "black",
+          "klass": "am",
+          "after": "laptop.",
+          "es": "Tom tiene una laptop negra."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "is pink",
+          "to": "after be"
+        },
+        {
+          "from": "a pink mug",
+          "to": "before the noun"
+        }
+      ]
+    },
+    {
+      "id": "size",
+      "title": {
+        "es": "El tamaño",
+        "en": "Size"
+      },
+      "highlight": "small",
+      "lead": {
+        "es": "Big, small, long y short dicen el tamaño.",
+        "en": "Big, small, long, and short say the size."
+      },
+      "lina": {
+        "es": "**A big screen. A small note. A long report. A short email.** Tamaño antes del sustantivo también.",
+        "en": "**A big screen. A small note. A long report. A short email.** Size comes before the noun too."
+      },
+      "rule": {
+        "text": {
+          "es": "**big, small, long, short** funcionan como los colores: antes del sustantivo o después de is.",
+          "en": "**big, small, long, short** work like colors: before the noun or after is."
+        },
+        "table": [
+          {
+            "left": "a big box",
+            "right": "before",
+            "klass": "am"
+          },
+          {
+            "left": "The box is big.",
+            "right": "after be",
+            "klass": "am"
+          },
+          {
+            "left": "a short email",
+            "right": "before",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Long es largo. A long day, a long cable. Short es lo contrario.",
+          "en": "Long means not short. A long day, a long cable. Short is the opposite."
+        },
+        "bad": "The email is small long.",
+        "ok": "The email is short."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "The report is ____.",
+        "options": [
+          {
+            "id": "long",
+            "label": "long"
+          },
+          {
+            "id": "longs",
+            "label": "longs"
+          },
+          {
+            "id": "a long",
+            "label": "a long"
+          }
+        ],
+        "answer": "long"
+      },
+      "formula": [
+        {
+          "text": "a"
+        },
+        {
+          "text": "small",
+          "klass": "am"
+        },
+        {
+          "text": "note"
+        }
+      ],
+      "examples": [
+        {
+          "image": "amigos",
+          "alt": "Caja",
+          "before": "The box is",
+          "verb": "big",
+          "klass": "am",
+          "after": ".",
+          "es": "La caja es grande."
+        },
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "This email is",
+          "verb": "short",
+          "klass": "am",
+          "after": ".",
+          "es": "Este correo es corto."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "big / small",
+          "to": "size"
+        },
+        {
+          "from": "long / short",
+          "to": "length"
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "title": {
+        "es": "Tamaño antes del color",
+        "en": "Size before color"
+      },
+      "highlight": "small",
+      "lead": {
+        "es": "Si hay dos adjetivos, el tamaño va primero y el color después.",
+        "en": "If there are two adjectives, size comes first and color comes second."
+      },
+      "lina": {
+        "es": "**A small pink mug. A big blue folder. A long black cable.** No al revés.",
+        "en": "**A small pink mug. A big blue folder. A long black cable.** Not the other way around."
+      },
+      "rule": {
+        "text": {
+          "es": "Orden: **tamaño + color + sustantivo**. **a small blue button**.",
+          "en": "Order: **size + color + noun**. **a small blue button**."
+        },
+        "table": [
+          {
+            "left": "small pink mug",
+            "right": "correct",
+            "klass": "am"
+          },
+          {
+            "left": "pink small mug",
+            "right": "wrong",
+            "klass": "am"
+          },
+          {
+            "left": "big blue folder",
+            "right": "correct",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No pongas el color antes del tamaño.",
+          "en": "Do not put the color before the size."
+        },
+        "bad": "a pink small mug",
+        "ok": "a small pink mug"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "¿Cuál es correcta?",
+          "en": "Which one is correct?"
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "a big blue box"
+          },
+          {
+            "id": "bad",
+            "label": "a blue big box"
+          },
+          {
+            "id": "bad2",
+            "label": "a box big blue"
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "small"
+        },
+        {
+          "text": "pink",
+          "klass": "am"
+        },
+        {
+          "text": "mug"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Taza",
+          "before": "She has a",
+          "verb": "small pink",
+          "klass": "am",
+          "after": "mug.",
+          "es": "Ella tiene una taza rosa pequeña."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "He has a",
+          "verb": "long black",
+          "klass": "am",
+          "after": "cable.",
+          "es": "Él tiene un cable negro largo."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "size",
+          "to": "first"
+        },
+        {
+          "from": "color",
+          "to": "second"
+        }
+      ]
+    },
+    {
+      "id": "what-color",
+      "title": {
+        "es": "What color",
+        "en": "What color"
+      },
+      "highlight": "color",
+      "lead": {
+        "es": "What color pregunta el color. What size no es la frase de esta lección; usamos big or small.",
+        "en": "What color asks the color. For size we say big or small in the answer."
+      },
+      "lina": {
+        "es": "**What color is the folder?** It is blue. **Is the box big?** Yes, it is.",
+        "en": "**What color is the folder?** It is blue. **Is the box big?** Yes, it is."
+      },
+      "rule": {
+        "text": {
+          "es": "**What color is** + singular. **What color are** + plural. El adjetivo no cambia.",
+          "en": "**What color is** + singular. **What color are** + plural. The adjective does not change."
+        },
+        "table": [
+          {
+            "left": "What color is the mug?",
+            "right": "one",
+            "klass": "am"
+          },
+          {
+            "left": "What color are the buttons?",
+            "right": "plural",
+            "klass": "am"
+          },
+          {
+            "left": "They are pink.",
+            "right": "no s",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Los botones son pink, no pinks.",
+          "en": "The buttons are pink, not pinks."
+        },
+        "bad": "What color are the buttons? They are pinks.",
+        "ok": "They are pink."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "What color ____ the buttons?",
+        "options": [
+          {
+            "id": "are",
+            "label": "are"
+          },
+          {
+            "id": "is",
+            "label": "is"
+          },
+          {
+            "id": "do",
+            "label": "do"
+          }
+        ],
+        "answer": "are"
+      },
+      "formula": [
+        {
+          "text": "What color"
+        },
+        {
+          "text": "is",
+          "klass": "am"
+        },
+        {
+          "text": "the mug?"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Botón",
+          "before": "What color",
+          "verb": "is",
+          "klass": "am",
+          "after": "the button?",
+          "es": "¿De qué color es el botón?"
+        },
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "It",
+          "verb": "is",
+          "klass": "am",
+          "after": "a small green light.",
+          "es": "Es una luz verde pequeña."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "What color is...?",
+          "to": "question"
+        },
+        {
+          "from": "It is pink.",
+          "to": "answer"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "El botón es rosa.",
+        "en": "The button is pink."
+      },
+      "sentence": "The button is ____.",
+      "options": [
+        {
+          "id": "pink",
+          "label": "pink"
+        },
+        {
+          "id": "pinks",
+          "label": "pinks"
+        },
+        {
+          "id": "a pink",
+          "label": "a pink"
+        }
+      ],
+      "answer": "pink"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Una carpeta azul.",
+        "en": "A blue folder."
+      },
+      "sentence": "It is a ____ folder.",
+      "options": [
+        {
+          "id": "blue",
+          "label": "blue"
+        },
+        {
+          "id": "blues",
+          "label": "blues"
+        },
+        {
+          "id": "blue a",
+          "label": "blue a"
+        }
+      ],
+      "answer": "blue"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "La caja es grande.",
+        "en": "The box is big."
+      },
+      "sentence": "The box is ____.",
+      "options": [
+        {
+          "id": "big",
+          "label": "big"
+        },
+        {
+          "id": "bigs",
+          "label": "bigs"
+        },
+        {
+          "id": "a big",
+          "label": "a big"
+        }
+      ],
+      "answer": "big"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "El correo es corto.",
+        "en": "The email is short."
+      },
+      "sentence": "The email is ____.",
+      "options": [
+        {
+          "id": "short",
+          "label": "short"
+        },
+        {
+          "id": "smalls",
+          "label": "smalls"
+        },
+        {
+          "id": "a short",
+          "label": "a short"
+        }
+      ],
+      "answer": "short"
+    },
+    {
+      "id": "e5",
+      "type": "fill",
+      "prompt": {
+        "es": "Una taza rosa pequeña.",
+        "en": "A small pink mug."
+      },
+      "sentence": "She has a ____ pink mug.",
+      "options": [
+        {
+          "id": "small",
+          "label": "small"
+        },
+        {
+          "id": "pink",
+          "label": "pink"
+        },
+        {
+          "id": "mug",
+          "label": "mug"
+        }
+      ],
+      "answer": "small"
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": {
+        "es": "Orden de adjetivos.",
+        "en": "Adjective order."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "a big blue box"
+        },
+        {
+          "id": "bad",
+          "label": "a blue big box"
+        },
+        {
+          "id": "bad2",
+          "label": "a box big blue"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "a long black cable"
+        },
+        {
+          "id": "bad",
+          "label": "a black long cable"
+        },
+        {
+          "id": "bad2",
+          "label": "a cable long black"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e8",
+      "type": "fill",
+      "prompt": {
+        "es": "¿De qué color es?",
+        "en": "What color is it?"
+      },
+      "sentence": "What ____ is the folder?",
+      "options": [
+        {
+          "id": "color",
+          "label": "color"
+        },
+        {
+          "id": "size",
+          "label": "size"
+        },
+        {
+          "id": "pink",
+          "label": "pink"
+        }
+      ],
+      "answer": "color"
+    },
+    {
+      "id": "e9",
+      "type": "fill",
+      "prompt": {
+        "es": "Los botones son rosa.",
+        "en": "The buttons are pink."
+      },
+      "sentence": "The buttons are ____.",
+      "options": [
+        {
+          "id": "pink",
+          "label": "pink"
+        },
+        {
+          "id": "pinks",
+          "label": "pinks"
+        },
+        {
+          "id": "pinkes",
+          "label": "pinkes"
+        }
+      ],
+      "answer": "pink"
+    },
+    {
+      "id": "e10",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "a"
+        },
+        {
+          "id": "w1",
+          "label": "small"
+        },
+        {
+          "id": "w2",
+          "label": "pink"
+        },
+        {
+          "id": "w3",
+          "label": "mug"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "What"
+        },
+        {
+          "id": "w1",
+          "label": "color"
+        },
+        {
+          "id": "w2",
+          "label": "is"
+        },
+        {
+          "id": "w3",
+          "label": "the"
+        },
+        {
+          "id": "w4",
+          "label": "folder"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "fill",
+      "prompt": {
+        "es": "Una luz verde pequeña.",
+        "en": "A small green light."
+      },
+      "sentence": "It is a small ____ light.",
+      "options": [
+        {
+          "id": "green",
+          "label": "green"
+        },
+        {
+          "id": "greens",
+          "label": "greens"
+        },
+        {
+          "id": "big",
+          "label": "big"
+        }
+      ],
+      "answer": "green"
+    },
+    {
+      "id": "e13",
+      "type": "choice",
+      "prompt": {
+        "es": "Plural.",
+        "en": "Plural."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "The mugs are black."
+        },
+        {
+          "id": "bad",
+          "label": "The mugs are blacks."
+        },
+        {
+          "id": "bad2",
+          "label": "The mugs are a black."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e14",
+      "type": "fill",
+      "prompt": {
+        "es": "El informe es largo.",
+        "en": "The report is long."
+      },
+      "sentence": "The report is ____.",
+      "options": [
+        {
+          "id": "long",
+          "label": "long"
+        },
+        {
+          "id": "big color",
+          "label": "big color"
+        },
+        {
+          "id": "longs",
+          "label": "longs"
+        }
+      ],
+      "answer": "long"
+    },
+    {
+      "id": "e15",
+      "type": "choice",
+      "prompt": {
+        "es": "Tamaño y color.",
+        "en": "Size and color."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "a small white box"
+        },
+        {
+          "id": "bad",
+          "label": "a white small box"
+        },
+        {
+          "id": "bad2",
+          "label": "a small box white"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e16",
+      "type": "fill",
+      "prompt": {
+        "es": "¿De qué color son?",
+        "en": "What color are they?"
+      },
+      "sentence": "What color ____ the buttons?",
+      "options": [
+        {
+          "id": "are",
+          "label": "are"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "do",
+          "label": "do"
+        }
+      ],
+      "answer": "are"
+    },
+    {
+      "id": "e17",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "The"
+        },
+        {
+          "id": "w1",
+          "label": "folder"
+        },
+        {
+          "id": "w2",
+          "label": "is"
+        },
+        {
+          "id": "w3",
+          "label": "blue"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e18",
+      "type": "choice",
+      "prompt": {
+        "es": "Después de is.",
+        "en": "After is."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "The note is short."
+        },
+        {
+          "id": "bad",
+          "label": "The note short is."
+        },
+        {
+          "id": "bad2",
+          "label": "Short the note is."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: orden.",
+        "en": "Review: an order."
+      },
+      "sentence": "____ the file, please.",
+      "options": [
+        {
+          "id": "Open",
+          "label": "Open"
+        },
+        {
+          "id": "Opens",
+          "label": "Opens"
+        },
+        {
+          "id": "To open",
+          "label": "To open"
+        }
+      ],
+      "answer": "Open",
+      "review": 29
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "Dos adjetivos.",
+        "en": "Two adjectives."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "a big red button"
+        },
+        {
+          "id": "bad",
+          "label": "a red big button"
+        },
+        {
+          "id": "bad2",
+          "label": "a button red big"
+        }
+      ],
+      "answer": "ok"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "Botones, tazas y cajas",
+        "en": "Buttons, mugs, and boxes"
+      },
+      "paragraphs": [
+        {
+          "text": "Mia designs the new page, and color is her first question.",
+          "heading": {
+            "es": "El color",
+            "en": "The color"
+          },
+          "image": "amigos",
+          "alt": "El equipo"
+        },
+        {
+          "text": "The main button is pink. It is a big pink button, easy to see."
+        },
+        {
+          "text": "The second button is blue. It is a small blue button, next to the pink one."
+        },
+        {
+          "text": "Tom's laptop is black. He also has a long black cable under the desk."
+        },
+        {
+          "text": "Lina's mug is pink and small. She calls it her small pink mug."
+        },
+        {
+          "text": "The folder on Ana's desk is big and blue. The notes inside are short."
+        },
+        {
+          "text": "What color is the report folder? It is white. It is a big white folder."
+        },
+        {
+          "text": "What color are the new lights? They are green. A green light means the test is fine."
+        },
+        {
+          "text": "The box for the client is big. It is a big red box, and it is near the door."
+        },
+        {
+          "text": "Sam has a small black phone and a short white cable."
+        },
+        {
+          "text": "Size comes first. Say a small pink mug, not a pink small mug.",
+          "heading": {
+            "es": "El tamaño",
+            "en": "The size"
+          }
+        },
+        {
+          "text": "Color comes second. A long black cable, a big blue folder, a small green light."
+        },
+        {
+          "text": "Adjectives do not take s. The buttons are pink, not pinks. The boxes are big, not bigs."
+        },
+        {
+          "text": "The email is short, but the report is long. Short and long are sizes too."
+        },
+        {
+          "text": "This page is clean. Those icons are small, and the title is big."
+        },
+        {
+          "text": "Please use a dark color for the text and a light color for the page."
+        },
+        {
+          "text": "Ana asks, What color is the client's logo? It is blue and white."
+        },
+        {
+          "text": "Don't make the button small. Make it big, and make it pink."
+        },
+        {
+          "text": "Lina looks at the screen. The big pink button is clear, and the small blue one is clear too."
+        },
+        {
+          "text": "A size, then a color, then the noun. That is the order for today."
+        }
+      ],
+      "glossary": {
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "designs": {
+          "es": "diseña",
+          "ipa": "/dɪˈzaɪnz/"
+        },
+        "page": {
+          "es": "página",
+          "ipa": "/peɪdʒ/"
+        },
+        "color": {
+          "es": "color",
+          "ipa": "/ˈkʌlər/"
+        },
+        "question": {
+          "es": "pregunta",
+          "ipa": "/ˈkwestʃən/"
+        },
+        "main": {
+          "es": "principal",
+          "ipa": "/meɪn/"
+        },
+        "button": {
+          "es": "botón",
+          "ipa": "/ˈbʌtən/"
+        },
+        "pink": {
+          "es": "rosa",
+          "ipa": "/pɪŋk/"
+        },
+        "big": {
+          "es": "grande",
+          "ipa": "/bɪɡ/"
+        },
+        "easy": {
+          "es": "fácil",
+          "ipa": "/ˈiːzi/"
+        },
+        "see": {
+          "es": "ver",
+          "ipa": "/siː/"
+        },
+        "second": {
+          "es": "segundo",
+          "ipa": "/ˈsekənd/"
+        },
+        "blue": {
+          "es": "azul",
+          "ipa": "/bluː/"
+        },
+        "small": {
+          "es": "pequeño",
+          "ipa": "/smɔːl/"
+        },
+        "one": {
+          "es": "una",
+          "ipa": "/wʌn/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "laptop": {
+          "es": "laptop, portátil",
+          "ipa": "/ˈlæptɑːp/"
+        },
+        "black": {
+          "es": "negro",
+          "ipa": "/blæk/"
+        },
+        "also": {
+          "es": "también",
+          "ipa": "/ˈɔːlsoʊ/"
+        },
+        "long": {
+          "es": "largo",
+          "ipa": "/lɔːŋ/"
+        },
+        "cable": {
+          "es": "cable",
+          "ipa": "/ˈkeɪbəl/"
+        },
+        "under": {
+          "es": "debajo",
+          "ipa": "/ˈʌndər/"
+        },
+        "desk": {
+          "es": "escritorio",
+          "ipa": "/desk/"
+        },
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "mug": {
+          "es": "taza",
+          "ipa": "/mʌɡ/"
+        },
+        "calls": {
+          "es": "llama",
+          "ipa": "/kɔːlz/"
+        },
+        "folder": {
+          "es": "carpeta",
+          "ipa": "/ˈfoʊldər/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "notes": {
+          "es": "notas",
+          "ipa": "/noʊts/"
+        },
+        "short": {
+          "es": "corta",
+          "ipa": "/ʃɔːrt/"
+        },
+        "report": {
+          "es": "informe",
+          "ipa": "/rɪˈpɔːrt/"
+        },
+        "white": {
+          "es": "blanco",
+          "ipa": "/waɪt/"
+        },
+        "light": {
+          "es": "ligero",
+          "ipa": "/laɪt/"
+        },
+        "green": {
+          "es": "verde",
+          "ipa": "/ɡriːn/"
+        },
+        "means": {
+          "es": "significa",
+          "ipa": "/miːnz/"
+        },
+        "test": {
+          "es": "prueba",
+          "ipa": "/test/"
+        },
+        "fine": {
+          "es": "bien",
+          "ipa": "/faɪn/"
+        },
+        "box": {
+          "es": "caja",
+          "ipa": "/bɑːks/"
+        },
+        "client": {
+          "es": "cliente",
+          "ipa": "/ˈklaɪənt/"
+        },
+        "red": {
+          "es": "rojo",
+          "ipa": "/red/"
+        },
+        "door": {
+          "es": "puerta",
+          "ipa": "/dɔːr/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "phone": {
+          "es": "teléfono",
+          "ipa": "/foʊn/"
+        },
+        "size": {
+          "es": "tamaño",
+          "ipa": "/saɪz/"
+        },
+        "comes": {
+          "es": "viene",
+          "ipa": "/kʌmz/"
+        },
+        "adjectives": {
+          "es": "adjetivos",
+          "ipa": "/ˈædʒɪktɪvz/"
+        },
+        "take": {
+          "es": "tomar",
+          "ipa": "/teɪk/"
+        },
+        "s": {
+          "es": "ese de plural",
+          "ipa": "/es/"
+        },
+        "boxes": {
+          "es": "cajas",
+          "ipa": "/ˈbɑːksɪz/"
+        },
+        "email": {
+          "es": "correo",
+          "ipa": "/ˈiːmeɪl/"
+        },
+        "clean": {
+          "es": "limpio",
+          "ipa": "/kliːn/"
+        },
+        "those": {
+          "es": "esos, esas",
+          "ipa": "/ðoʊz/"
+        },
+        "icons": {
+          "es": "iconos",
+          "ipa": "/ˈaɪkɑːnz/"
+        },
+        "title": {
+          "es": "título",
+          "ipa": "/ˈtaɪtəl/"
+        },
+        "please": {
+          "es": "por favor",
+          "ipa": "/pliːz/"
+        },
+        "use": {
+          "es": "usar",
+          "ipa": "/juːz/"
+        },
+        "dark": {
+          "es": "oscuro",
+          "ipa": "/dɑːrk/"
+        },
+        "text": {
+          "es": "texto",
+          "ipa": "/tekst/"
+        },
+        "asks": {
+          "es": "pregunta",
+          "ipa": "/æsks/"
+        },
+        "logo": {
+          "es": "logotipo",
+          "ipa": "/ˈloʊɡoʊ/"
+        },
+        "make": {
+          "es": "hacer",
+          "ipa": "/meɪk/"
+        },
+        "looks": {
+          "es": "mira",
+          "ipa": "/lʊks/"
+        },
+        "screen": {
+          "es": "pantalla",
+          "ipa": "/skriːn/"
+        },
+        "clear": {
+          "es": "claro, clara",
+          "ipa": "/klɪr/"
+        },
+        "then": {
+          "es": "entonces",
+          "ipa": "/ðen/"
+        },
+        "noun": {
+          "es": "sustantivo",
+          "ipa": "/naʊn/"
+        },
+        "order": {
+          "es": "orden",
+          "ipa": "/ˈɔːrdər/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Color y tamaño",
+      "en": "Color and size"
+    },
+    "tracks": [
+      {
+        "id": "colors",
+        "title": {
+          "es": "Colores",
+          "en": "Colors"
+        },
+        "sentences": [
+          "Mia starts with color.",
+          "The main button is pink.",
+          "The second button is blue.",
+          "Tom's laptop is black.",
+          "The report folder is white.",
+          "The new lights are green.",
+          "The client's box is red.",
+          "You can say The button is pink.",
+          "You can also say a pink button.",
+          "The adjective does not take s.",
+          "The buttons are pink, not pinks.",
+          "What color is the folder? It is white.",
+          "What color are the lights? They are green.",
+          "Color can come after is or before the noun.",
+          "One more time. Mia starts with color.",
+          "One more time. The main button is pink.",
+          "One more time. The second button is blue.",
+          "One more time. Tom's laptop is black.",
+          "One more time. The report folder is white.",
+          "One more time. The new lights are green.",
+          "One more time. The client's box is red.",
+          "One more time. You can say The button is pink.",
+          "One more time. You can also say a pink button.",
+          "One more time. The adjective does not take s.",
+          "One more time. The buttons are pink, not pinks.",
+          "One more time. What color is the folder? It is white.",
+          "One more time. What color are the lights? They are green.",
+          "One more time. Color can come after is or before the noun.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "El botón es rosa.",
+              "en": "The button is pink."
+            },
+            "sentence": "The button is ____.",
+            "options": [
+              {
+                "id": "pink",
+                "label": "pink"
+              },
+              {
+                "id": "pinks",
+                "label": "pinks"
+              },
+              {
+                "id": "a pink",
+                "label": "a pink"
+              }
+            ],
+            "answer": "pink",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "¿De qué color son?",
+              "en": "What color are they?"
+            },
+            "sentence": "What color ____ the lights?",
+            "options": [
+              {
+                "id": "are",
+                "label": "are"
+              },
+              {
+                "id": "is",
+                "label": "is"
+              },
+              {
+                "id": "do",
+                "label": "do"
+              }
+            ],
+            "answer": "are",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "The mugs are black."
+              },
+              {
+                "id": "bad",
+                "label": "The mugs are blacks."
+              },
+              {
+                "id": "bad2",
+                "label": "The mugs are a black."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "The"
+              },
+              {
+                "id": "w1",
+                "label": "folder"
+              },
+              {
+                "id": "w2",
+                "label": "is"
+              },
+              {
+                "id": "w3",
+                "label": "white"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "sizes",
+        "title": {
+          "es": "Tamaños",
+          "en": "Sizes"
+        },
+        "sentences": [
+          "Size words are big, small, long, and short.",
+          "The pink button is big.",
+          "The blue button is small.",
+          "The report is long.",
+          "The email is short.",
+          "The client box is big.",
+          "Sam's phone is small.",
+          "The cable under the desk is long.",
+          "A big screen, a small note, a long report, a short email.",
+          "These words also go before the noun or after is.",
+          "The box is big. It is a big box.",
+          "The note is short. It is a short note.",
+          "Do not add s. The boxes are big, not bigs.",
+          "Mia repeats big, small, long, and short.",
+          "One more time. Size words are big, small, long, and short.",
+          "One more time. The pink button is big.",
+          "One more time. The blue button is small.",
+          "One more time. The report is long.",
+          "One more time. The email is short.",
+          "One more time. The client box is big.",
+          "One more time. Sam's phone is small.",
+          "One more time. The cable under the desk is long.",
+          "One more time. A big screen, a small note, a long report, a short email.",
+          "One more time. These words also go before the noun or after is.",
+          "One more time. The box is big. It is a big box.",
+          "One more time. The note is short. It is a short note.",
+          "One more time. Do not add s. The boxes are big, not bigs.",
+          "One more time. Mia repeats big, small, long, and short.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "La caja es grande.",
+              "en": "The box is big."
+            },
+            "sentence": "The box is ____.",
+            "options": [
+              {
+                "id": "big",
+                "label": "big"
+              },
+              {
+                "id": "bigs",
+                "label": "bigs"
+              },
+              {
+                "id": "a big",
+                "label": "a big"
+              }
+            ],
+            "answer": "big",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "El correo es corto.",
+              "en": "The email is short."
+            },
+            "sentence": "The email is ____.",
+            "options": [
+              {
+                "id": "short",
+                "label": "short"
+              },
+              {
+                "id": "longs",
+                "label": "longs"
+              },
+              {
+                "id": "a short",
+                "label": "a short"
+              }
+            ],
+            "answer": "short",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "The boxes are big."
+              },
+              {
+                "id": "bad",
+                "label": "The boxes are bigs."
+              },
+              {
+                "id": "bad2",
+                "label": "The boxes are a big."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "a"
+              },
+              {
+                "id": "w1",
+                "label": "long"
+              },
+              {
+                "id": "w2",
+                "label": "report"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "both",
+        "title": {
+          "es": "Tamaño y color",
+          "en": "Size and color"
+        },
+        "sentences": [
+          "When a noun has two adjectives, size comes first.",
+          "Lina has a small pink mug.",
+          "Tom has a long black cable.",
+          "Ana has a big blue folder.",
+          "The client has a big red box.",
+          "Sam has a small black phone.",
+          "There is a small green light on the page.",
+          "Do not say a pink small mug.",
+          "Say a small pink mug.",
+          "Do not say a blue big folder.",
+          "Say a big blue folder.",
+          "What color is the logo? It is blue and white.",
+          "Don't make the button small. Make it big, and make it pink.",
+          "Size, then color, then the noun.",
+          "One more time. When a noun has two adjectives, size comes first.",
+          "One more time. Lina has a small pink mug.",
+          "One more time. Tom has a long black cable.",
+          "One more time. Ana has a big blue folder.",
+          "One more time. The client has a big red box.",
+          "One more time. Sam has a small black phone.",
+          "One more time. There is a small green light on the page.",
+          "One more time. Do not say a pink small mug.",
+          "One more time. Say a small pink mug.",
+          "One more time. Do not say a blue big folder.",
+          "One more time. Say a big blue folder.",
+          "One more time. What color is the logo? It is blue and white.",
+          "One more time. Don't make the button small. Make it big, and make it pink.",
+          "One more time. Size, then color, then the noun.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time."
+        ],
+        "questions": [
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Orden.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "a small pink mug"
+              },
+              {
+                "id": "bad",
+                "label": "a pink small mug"
+              },
+              {
+                "id": "bad2",
+                "label": "a mug small pink"
+              }
+            ],
+            "answer": "ok",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Otra frase.",
+              "en": "Another phrase."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "a big blue folder"
+              },
+              {
+                "id": "bad",
+                "label": "a blue big folder"
+              },
+              {
+                "id": "bad2",
+                "label": "a folder big blue"
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Un cable.",
+              "en": "A cable."
+            },
+            "sentence": "He has a long ____ cable.",
+            "options": [
+              {
+                "id": "black",
+                "label": "black"
+              },
+              {
+                "id": "big",
+                "label": "big"
+              },
+              {
+                "id": "blacks",
+                "label": "blacks"
+              }
+            ],
+            "answer": "black",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "a"
+              },
+              {
+                "id": "w1",
+                "label": "big"
+              },
+              {
+                "id": "w2",
+                "label": "red"
+              },
+              {
+                "id": "w3",
+                "label": "box"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre tu escritorio o tu ropa de hoy. Usa colores y tamaños, y pon el tamaño antes del color.",
+      "en": "Write 2 or 3 paragraphs about your desk or the clothes you have on today. Use colors and sizes, and put the size before the color."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "I have a small pink mug. The folder is big and blue. The note is short.",
+      "en": "I have a small pink mug. The folder is big and blue. The note is short."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Describe tres objetos con un tamaño y un color. El tamaño va primero.",
+      "en": "Describe three objects with a size and a color. Size comes first."
+    },
+    "prompts": [
+      {
+        "say": "Say a color.",
+        "tip": {
+          "es": "The button is pink.",
+          "en": "The button is pink."
+        },
+        "keywords": [
+          "pink"
+        ]
+      },
+      {
+        "say": "Say a size.",
+        "tip": {
+          "es": "The report is long.",
+          "en": "The report is long."
+        },
+        "keywords": [
+          "long"
+        ]
+      },
+      {
+        "say": "Say size then color.",
+        "tip": {
+          "es": "It is a small blue mug.",
+          "en": "It is a small blue mug."
+        },
+        "keywords": [
+          "small"
+        ]
+      },
+      {
+        "say": "Ask what color.",
+        "tip": {
+          "es": "What color is the folder?",
+          "en": "What color is the folder?"
+        },
+        "keywords": [
+          "color"
+        ]
+      },
+      {
+        "say": "Say big or small.",
+        "tip": {
+          "es": "The box is big.",
+          "en": "The box is big."
+        },
+        "keywords": [
+          "big"
+        ]
+      },
+      {
+        "say": "Say two adjectives.",
+        "tip": {
+          "es": "She has a long black cable.",
+          "en": "She has a long black cable."
+        },
+        "keywords": [
+          "black"
+        ]
+      }
+    ]
+  }
+}

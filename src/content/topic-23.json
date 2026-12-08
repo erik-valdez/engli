@@ -1,0 +1,1845 @@
+{
+  "id": 23,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "this-that",
+      "title": {
+        "es": "This y that",
+        "en": "This and that"
+      },
+      "highlight": "this",
+      "lead": {
+        "es": "This es para una cosa cerca. That es para una cosa lejos.",
+        "en": "This is for one thing near you. That is for one thing far from you."
+      },
+      "lina": {
+        "es": "**This mug** is in my hand. **That screen** is on Tom's desk.",
+        "en": "**This mug** is in my hand. **That screen** is on Tom's desk."
+      },
+      "rule": {
+        "text": {
+          "es": "**this** + singular cerca. **that** + singular lejos.",
+          "en": "**this** + singular near. **that** + singular far."
+        },
+        "table": [
+          {
+            "left": "this mug",
+            "right": "near",
+            "klass": "am"
+          },
+          {
+            "left": "that screen",
+            "right": "far",
+            "klass": "am"
+          },
+          {
+            "left": "one thing",
+            "right": "singular",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "This y that son para una cosa, no para un plural.",
+          "en": "This and that are for one thing, not for a plural."
+        },
+        "bad": "This files are new.",
+        "ok": "These files are new."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "____ mug is in my hand.",
+        "options": [
+          {
+            "id": "This",
+            "label": "This"
+          },
+          {
+            "id": "These",
+            "label": "These"
+          },
+          {
+            "id": "Those",
+            "label": "Those"
+          }
+        ],
+        "answer": "This"
+      },
+      "formula": [
+        {
+          "text": "this"
+        },
+        {
+          "text": "mug",
+          "klass": "am"
+        },
+        {
+          "text": "that screen"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Taza",
+          "before": "This",
+          "verb": "mug",
+          "klass": "am",
+          "after": "is pink.",
+          "es": "Esta taza es rosa."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "That",
+          "verb": "screen",
+          "klass": "am",
+          "after": "is far.",
+          "es": "Esa pantalla está lejos."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "this",
+          "to": "near, one"
+        },
+        {
+          "from": "that",
+          "to": "far, one"
+        }
+      ]
+    },
+    {
+      "id": "these-those",
+      "title": {
+        "es": "These y those",
+        "en": "These and those"
+      },
+      "highlight": "these",
+      "lead": {
+        "es": "These es el plural de this. Those es el plural de that.",
+        "en": "These is the plural of this. Those is the plural of that."
+      },
+      "lina": {
+        "es": "**These files** are on my desk. **Those cups** are in the kitchen.",
+        "en": "**These files** are on my desk. **Those cups** are in the kitchen."
+      },
+      "rule": {
+        "text": {
+          "es": "**these** + plural cerca. **those** + plural lejos.",
+          "en": "**these** + plural near. **those** + plural far."
+        },
+        "table": [
+          {
+            "left": "this → these",
+            "right": "near",
+            "klass": "am"
+          },
+          {
+            "left": "that → those",
+            "right": "far",
+            "klass": "am"
+          },
+          {
+            "left": "files",
+            "right": "plural",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No uses this con un plural.",
+          "en": "Do not use this with a plural."
+        },
+        "bad": "This notes are mine.",
+        "ok": "These notes are mine."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "____ files are on my desk.",
+        "options": [
+          {
+            "id": "These",
+            "label": "These"
+          },
+          {
+            "id": "This",
+            "label": "This"
+          },
+          {
+            "id": "That",
+            "label": "That"
+          }
+        ],
+        "answer": "These"
+      },
+      "formula": [
+        {
+          "text": "these"
+        },
+        {
+          "text": "files",
+          "klass": "am"
+        },
+        {
+          "text": "those cups"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Archivos",
+          "before": "These",
+          "verb": "files",
+          "klass": "am",
+          "after": "are new.",
+          "es": "Estos archivos son nuevos."
+        },
+        {
+          "image": "amigos",
+          "alt": "Cocina",
+          "before": "Those",
+          "verb": "cups",
+          "klass": "am",
+          "after": "are in the kitchen.",
+          "es": "Esas tazas están en la cocina."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "these",
+          "to": "near, plural"
+        },
+        {
+          "from": "those",
+          "to": "far, plural"
+        }
+      ]
+    },
+    {
+      "id": "is-are",
+      "title": {
+        "es": "This is / These are",
+        "en": "This is / These are"
+      },
+      "highlight": "is",
+      "lead": {
+        "es": "This y that van con is. These y those van con are.",
+        "en": "This and that go with is. These and those go with are."
+      },
+      "lina": {
+        "es": "**This is** my laptop. **These are** my notes. El verbo sigue el número.",
+        "en": "**This is** my laptop. **These are** my notes. The verb follows the number."
+      },
+      "rule": {
+        "text": {
+          "es": "**This is / That is** + singular. **These are / Those are** + plural.",
+          "en": "**This is / That is** + singular. **These are / Those are** + plural."
+        },
+        "table": [
+          {
+            "left": "This is",
+            "right": "one",
+            "klass": "am"
+          },
+          {
+            "left": "These are",
+            "right": "plural",
+            "klass": "am"
+          },
+          {
+            "left": "That is",
+            "right": "one far",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas these is o this are.",
+          "en": "Do not say these is or this are."
+        },
+        "bad": "These is my notes.",
+        "ok": "These are my notes."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "Those ____ Tom's files.",
+        "options": [
+          {
+            "id": "are",
+            "label": "are"
+          },
+          {
+            "id": "is",
+            "label": "is"
+          },
+          {
+            "id": "am",
+            "label": "am"
+          }
+        ],
+        "answer": "are"
+      },
+      "formula": [
+        {
+          "text": "This"
+        },
+        {
+          "text": "is",
+          "klass": "am"
+        },
+        {
+          "text": "my laptop"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "This",
+          "verb": "is",
+          "klass": "am",
+          "after": "my laptop.",
+          "es": "Esta es mi laptop."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "Those",
+          "verb": "are",
+          "klass": "am",
+          "after": "Tom's files.",
+          "es": "Esos son los archivos de Tom."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "this is / that is",
+          "to": "singular"
+        },
+        {
+          "from": "these are / those are",
+          "to": "plural"
+        }
+      ]
+    },
+    {
+      "id": "noun",
+      "title": {
+        "es": "Con o sin sustantivo",
+        "en": "With or without a noun"
+      },
+      "highlight": "this",
+      "lead": {
+        "es": "Puedes decir this laptop o solo this. El número no cambia.",
+        "en": "You can say this laptop or only this. The number does not change."
+      },
+      "lina": {
+        "es": "**This laptop** is new. **This** is new. **These files** are short. **These** are short.",
+        "en": "**This laptop** is new. **This** is new. **These files** are short. **These** are short."
+      },
+      "rule": {
+        "text": {
+          "es": "Con sustantivo o sin él: **this bug / this**, **those cups / those**.",
+          "en": "With a noun or without it: **this bug / this**, **those cups / those**."
+        },
+        "table": [
+          {
+            "left": "this bug",
+            "right": "near",
+            "klass": "am"
+          },
+          {
+            "left": "those cups",
+            "right": "far",
+            "klass": "am"
+          },
+          {
+            "left": "these",
+            "right": "plural",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "El plural sigue en plural aunque no digas el sustantivo.",
+          "en": "The plural stays plural even when you do not say the noun."
+        },
+        "bad": "Those is far.",
+        "ok": "Those are far."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "¿Cuál es correcta?",
+          "en": "Which one is correct?"
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "That is the screen."
+          },
+          {
+            "id": "bad",
+            "label": "Those is the screen."
+          },
+          {
+            "id": "bad2",
+            "label": "These is the screen."
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "This"
+        },
+        {
+          "text": "laptop",
+          "klass": "am"
+        },
+        {
+          "text": "is new"
+        }
+      ],
+      "examples": [
+        {
+          "image": "amigos",
+          "alt": "Cocina",
+          "before": "That",
+          "verb": "is",
+          "klass": "am",
+          "after": "the kitchen.",
+          "es": "Eso es la cocina."
+        },
+        {
+          "image": "laptop-cafe",
+          "alt": "Botones",
+          "before": "These",
+          "verb": "are",
+          "klass": "am",
+          "after": "the new buttons.",
+          "es": "Estos son los botones nuevos."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "this + noun",
+          "to": "this laptop"
+        },
+        {
+          "from": "this alone",
+          "to": "This is new"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Esta taza, cerca.",
+        "en": "This mug, near."
+      },
+      "sentence": "____ mug is pink.",
+      "options": [
+        {
+          "id": "This",
+          "label": "This"
+        },
+        {
+          "id": "These",
+          "label": "These"
+        },
+        {
+          "id": "Those",
+          "label": "Those"
+        }
+      ],
+      "answer": "This"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Esa pantalla, lejos.",
+        "en": "That screen, far."
+      },
+      "sentence": "____ screen is Tom's.",
+      "options": [
+        {
+          "id": "That",
+          "label": "That"
+        },
+        {
+          "id": "Those",
+          "label": "Those"
+        },
+        {
+          "id": "These",
+          "label": "These"
+        }
+      ],
+      "answer": "That"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "Estos archivos, cerca.",
+        "en": "These files, near."
+      },
+      "sentence": "____ files are new.",
+      "options": [
+        {
+          "id": "These",
+          "label": "These"
+        },
+        {
+          "id": "This",
+          "label": "This"
+        },
+        {
+          "id": "That",
+          "label": "That"
+        }
+      ],
+      "answer": "These"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "Esas tazas, lejos.",
+        "en": "Those cups, far."
+      },
+      "sentence": "____ cups are in the kitchen.",
+      "options": [
+        {
+          "id": "Those",
+          "label": "Those"
+        },
+        {
+          "id": "This",
+          "label": "This"
+        },
+        {
+          "id": "That",
+          "label": "That"
+        }
+      ],
+      "answer": "Those"
+    },
+    {
+      "id": "e5",
+      "type": "fill",
+      "prompt": {
+        "es": "Esta es mi laptop.",
+        "en": "This is my laptop."
+      },
+      "sentence": "This ____ my laptop.",
+      "options": [
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "are",
+          "label": "are"
+        },
+        {
+          "id": "am",
+          "label": "am"
+        }
+      ],
+      "answer": "is"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "Estas son mis notas.",
+        "en": "These are my notes."
+      },
+      "sentence": "These ____ my notes.",
+      "options": [
+        {
+          "id": "are",
+          "label": "are"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "am",
+          "label": "am"
+        }
+      ],
+      "answer": "are"
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": {
+        "es": "Una cosa cerca.",
+        "en": "One thing near."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "this pen"
+        },
+        {
+          "id": "bad",
+          "label": "these pen"
+        },
+        {
+          "id": "bad2",
+          "label": "those pen"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": {
+        "es": "Varias cosas lejos.",
+        "en": "Several things far."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "those chairs"
+        },
+        {
+          "id": "bad",
+          "label": "that chairs"
+        },
+        {
+          "id": "bad2",
+          "label": "this chairs"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e9",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "This"
+        },
+        {
+          "id": "w1",
+          "label": "is"
+        },
+        {
+          "id": "w2",
+          "label": "my"
+        },
+        {
+          "id": "w3",
+          "label": "laptop"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Those"
+        },
+        {
+          "id": "w1",
+          "label": "are"
+        },
+        {
+          "id": "w2",
+          "label": "Tom's"
+        },
+        {
+          "id": "w3",
+          "label": "files"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "fill",
+      "prompt": {
+        "es": "Ese es el problema.",
+        "en": "That is the problem."
+      },
+      "sentence": "____ is the problem, over there.",
+      "options": [
+        {
+          "id": "That",
+          "label": "That"
+        },
+        {
+          "id": "These",
+          "label": "These"
+        },
+        {
+          "id": "Those",
+          "label": "Those"
+        }
+      ],
+      "answer": "That"
+    },
+    {
+      "id": "e12",
+      "type": "fill",
+      "prompt": {
+        "es": "Estas notas.",
+        "en": "These notes."
+      },
+      "sentence": "____ notes are on this desk.",
+      "options": [
+        {
+          "id": "These",
+          "label": "These"
+        },
+        {
+          "id": "This",
+          "label": "This"
+        },
+        {
+          "id": "That",
+          "label": "That"
+        }
+      ],
+      "answer": "These"
+    },
+    {
+      "id": "e13",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "These are the buttons."
+        },
+        {
+          "id": "bad",
+          "label": "These is the buttons."
+        },
+        {
+          "id": "bad2",
+          "label": "This are the buttons."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e14",
+      "type": "fill",
+      "prompt": {
+        "es": "Esos archivos son viejos.",
+        "en": "Those files are old."
+      },
+      "sentence": "Those files ____ old.",
+      "options": [
+        {
+          "id": "are",
+          "label": "are"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "am",
+          "label": "am"
+        }
+      ],
+      "answer": "are"
+    },
+    {
+      "id": "e15",
+      "type": "choice",
+      "prompt": {
+        "es": "Cerca, una.",
+        "en": "Near, one."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "This ticket is new."
+        },
+        {
+          "id": "bad",
+          "label": "These ticket is new."
+        },
+        {
+          "id": "bad2",
+          "label": "Those ticket is new."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e16",
+      "type": "fill",
+      "prompt": {
+        "es": "Lejos, varias.",
+        "en": "Far, plural."
+      },
+      "sentence": "____ plants are near the far window.",
+      "options": [
+        {
+          "id": "Those",
+          "label": "Those"
+        },
+        {
+          "id": "This",
+          "label": "This"
+        },
+        {
+          "id": "That",
+          "label": "That"
+        }
+      ],
+      "answer": "Those"
+    },
+    {
+      "id": "e17",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "These"
+        },
+        {
+          "id": "w1",
+          "label": "files"
+        },
+        {
+          "id": "w2",
+          "label": "are"
+        },
+        {
+          "id": "w3",
+          "label": "new"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e18",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: on.",
+        "en": "Review: on."
+      },
+      "sentence": "This mug is ____ the desk.",
+      "options": [
+        {
+          "id": "on",
+          "label": "on"
+        },
+        {
+          "id": "under",
+          "label": "under"
+        },
+        {
+          "id": "between",
+          "label": "between"
+        }
+      ],
+      "answer": "on",
+      "review": 22
+    },
+    {
+      "id": "e19",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "That is Ana's chair."
+        },
+        {
+          "id": "bad",
+          "label": "Those is Ana's chair."
+        },
+        {
+          "id": "bad2",
+          "label": "These is Ana's chair."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e20",
+      "type": "fill",
+      "prompt": {
+        "es": "Este botón.",
+        "en": "This button."
+      },
+      "sentence": "____ button is pink.",
+      "options": [
+        {
+          "id": "This",
+          "label": "This"
+        },
+        {
+          "id": "These",
+          "label": "These"
+        },
+        {
+          "id": "Those",
+          "label": "Those"
+        }
+      ],
+      "answer": "This"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "Esto y aquello en el escritorio",
+        "en": "This and that on the desk"
+      },
+      "paragraphs": [
+        {
+          "text": "Lina holds a pink mug. This mug is warm, and it is in her hand.",
+          "heading": {
+            "es": "This y that",
+            "en": "This and that"
+          },
+          "image": "amigos",
+          "alt": "El equipo"
+        },
+        {
+          "text": "This laptop is on her desk. This is her work computer."
+        },
+        {
+          "text": "These files are new. These notes are short, and they are next to the laptop."
+        },
+        {
+          "text": "Tom is not next to her. That screen is his, and it is far."
+        },
+        {
+          "text": "That chair is empty. That is Tom's chair, near the window."
+        },
+        {
+          "text": "Those cups are in the kitchen. Lina can see them, but they are not near her."
+        },
+        {
+          "text": "Those plants are behind Mia. They are far from this desk."
+        },
+        {
+          "text": "Ana points. This ticket is for today. That ticket is for Friday."
+        },
+        {
+          "text": "These buttons are pink. Those buttons, on the far page, are blue."
+        },
+        {
+          "text": "This is the folder. These are the files inside it."
+        },
+        {
+          "text": "Sam asks, Is this your pen? Yes, this pen is mine.",
+          "heading": {
+            "es": "These y those",
+            "en": "These and those"
+          }
+        },
+        {
+          "text": "Is that your bag? No, that bag is under Tom's chair."
+        },
+        {
+          "text": "Are these the new reports? Yes, these reports are for Ana."
+        },
+        {
+          "text": "Are those the old notes? Yes, those notes are in the blue box."
+        },
+        {
+          "text": "This problem is small. That problem, on the other screen, is big."
+        },
+        {
+          "text": "Mia says, These colors are soft. Those colors on the wall are strong."
+        },
+        {
+          "text": "Do not say this files. Say these files."
+        },
+        {
+          "text": "Do not say those is the chair. Say that is the chair."
+        },
+        {
+          "text": "Lina smiles at this calm desk and at those busy people in the kitchen."
+        },
+        {
+          "text": "Near or far, one or many: this, that, these, those."
+        }
+      ],
+      "glossary": {
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "holds": {
+          "es": "sostiene",
+          "ipa": "/hoʊldz/"
+        },
+        "pink": {
+          "es": "rosa",
+          "ipa": "/pɪŋk/"
+        },
+        "mug": {
+          "es": "taza",
+          "ipa": "/mʌɡ/"
+        },
+        "warm": {
+          "es": "cálido",
+          "ipa": "/wɔːrm/"
+        },
+        "hand": {
+          "es": "mano",
+          "ipa": "/hænd/"
+        },
+        "laptop": {
+          "es": "laptop, portátil",
+          "ipa": "/ˈlæptɑːp/"
+        },
+        "desk": {
+          "es": "escritorio",
+          "ipa": "/desk/"
+        },
+        "work": {
+          "es": "trabajo",
+          "ipa": "/wɜːrk/"
+        },
+        "computer": {
+          "es": "computadora",
+          "ipa": "/kəmˈpjuːtər/"
+        },
+        "files": {
+          "es": "archivos",
+          "ipa": "/faɪlz/"
+        },
+        "notes": {
+          "es": "notas",
+          "ipa": "/noʊts/"
+        },
+        "short": {
+          "es": "corta",
+          "ipa": "/ʃɔːrt/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "screen": {
+          "es": "pantalla",
+          "ipa": "/skriːn/"
+        },
+        "far": {
+          "es": "lejos",
+          "ipa": "/fɑːr/"
+        },
+        "chair": {
+          "es": "silla",
+          "ipa": "/tʃer/"
+        },
+        "empty": {
+          "es": "vacío",
+          "ipa": "/ˈempti/"
+        },
+        "window": {
+          "es": "ventana",
+          "ipa": "/ˈwɪndoʊ/"
+        },
+        "those": {
+          "es": "esos, esas",
+          "ipa": "/ðoʊz/"
+        },
+        "cup": {
+          "es": "taza",
+          "ipa": "/kʌp/"
+        },
+        "kitchen": {
+          "es": "cocina",
+          "ipa": "/ˈkɪtʃən/"
+        },
+        "see": {
+          "es": "ver",
+          "ipa": "/siː/"
+        },
+        "them": {
+          "es": "los, les",
+          "ipa": "/ðem/"
+        },
+        "plants": {
+          "es": "plantas",
+          "ipa": "/plænts/"
+        },
+        "behind": {
+          "es": "detrás de",
+          "ipa": "/bɪˈhaɪnd/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "points": {
+          "es": "señala",
+          "ipa": "/pɔɪnts/"
+        },
+        "ticket": {
+          "es": "ticket",
+          "ipa": "/ˈtɪkɪt/"
+        },
+        "friday": {
+          "es": "viernes",
+          "ipa": "/ˈfraɪdeɪ/"
+        },
+        "button": {
+          "es": "botón",
+          "ipa": "/ˈbʌtən/"
+        },
+        "page": {
+          "es": "página",
+          "ipa": "/peɪdʒ/"
+        },
+        "blue": {
+          "es": "azul",
+          "ipa": "/bluː/"
+        },
+        "folder": {
+          "es": "carpeta",
+          "ipa": "/ˈfoʊldər/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "asks": {
+          "es": "pregunta",
+          "ipa": "/æsks/"
+        },
+        "pen": {
+          "es": "pluma",
+          "ipa": "/pen/"
+        },
+        "mine": {
+          "es": "mío, mía",
+          "ipa": "/maɪn/"
+        },
+        "bag": {
+          "es": "bolsa",
+          "ipa": "/bæɡ/"
+        },
+        "under": {
+          "es": "debajo",
+          "ipa": "/ˈʌndər/"
+        },
+        "report": {
+          "es": "informe",
+          "ipa": "/rɪˈpɔːrt/"
+        },
+        "old": {
+          "es": "viejo",
+          "ipa": "/oʊld/"
+        },
+        "box": {
+          "es": "caja",
+          "ipa": "/bɑːks/"
+        },
+        "problem": {
+          "es": "problema",
+          "ipa": "/ˈprɑːbləm/"
+        },
+        "small": {
+          "es": "pequeño",
+          "ipa": "/smɔːl/"
+        },
+        "other": {
+          "es": "otro",
+          "ipa": "/ˈʌðər/"
+        },
+        "big": {
+          "es": "grande",
+          "ipa": "/bɪɡ/"
+        },
+        "colors": {
+          "es": "colores",
+          "ipa": "/ˈkʌlərz/"
+        },
+        "soft": {
+          "es": "suave",
+          "ipa": "/sɔːft/"
+        },
+        "wall": {
+          "es": "pared",
+          "ipa": "/wɔːl/"
+        },
+        "strong": {
+          "es": "fuerte",
+          "ipa": "/strɔːŋ/"
+        },
+        "smiles": {
+          "es": "sonríe",
+          "ipa": "/smaɪlz/"
+        },
+        "calm": {
+          "es": "tranquilo",
+          "ipa": "/kɑːm/"
+        },
+        "busy": {
+          "es": "ocupado",
+          "ipa": "/ˈbɪzi/"
+        },
+        "people": {
+          "es": "gente",
+          "ipa": "/ˈpiːpəl/"
+        },
+        "one": {
+          "es": "una",
+          "ipa": "/wʌn/"
+        },
+        "many": {
+          "es": "muchos",
+          "ipa": "/ˈmeni/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Demostrativos",
+      "en": "Demonstratives"
+    },
+    "tracks": [
+      {
+        "id": "near",
+        "title": {
+          "es": "Cerca",
+          "en": "Near"
+        },
+        "sentences": [
+          "Lina talks about things near her.",
+          "This mug is in her hand.",
+          "This laptop is on her desk.",
+          "This ticket is for today.",
+          "This pen is hers.",
+          "These files are new.",
+          "These notes are short.",
+          "These buttons are pink.",
+          "Use this for one near thing. Use these for many near things.",
+          "This is my folder. These are my files.",
+          "Do not say this files. Say these files.",
+          "This problem is small.",
+          "The near desk uses this and these.",
+          "Lina repeats, This is my laptop.",
+          "One more time. Lina talks about things near her.",
+          "One more time. This mug is in her hand.",
+          "One more time. This laptop is on her desk.",
+          "One more time. This ticket is for today.",
+          "One more time. This pen is hers.",
+          "One more time. These files are new.",
+          "One more time. These notes are short.",
+          "One more time. These buttons are pink.",
+          "One more time. Use this for one near thing. Use these for many near things.",
+          "One more time. This is my folder. These are my files.",
+          "One more time. Do not say this files. Say these files.",
+          "One more time. This problem is small.",
+          "One more time. The near desk uses this and these.",
+          "One more time. Lina repeats, This is my laptop.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Esta taza.",
+              "en": "This mug."
+            },
+            "sentence": "____ mug is in her hand.",
+            "options": [
+              {
+                "id": "This",
+                "label": "This"
+              },
+              {
+                "id": "These",
+                "label": "These"
+              },
+              {
+                "id": "Those",
+                "label": "Those"
+              }
+            ],
+            "answer": "This",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Estos archivos.",
+              "en": "These files."
+            },
+            "sentence": "____ files are new.",
+            "options": [
+              {
+                "id": "These",
+                "label": "These"
+              },
+              {
+                "id": "This",
+                "label": "This"
+              },
+              {
+                "id": "That",
+                "label": "That"
+              }
+            ],
+            "answer": "These",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "These are my files."
+              },
+              {
+                "id": "bad",
+                "label": "This are my files."
+              },
+              {
+                "id": "bad2",
+                "label": "These is my files."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "This"
+              },
+              {
+                "id": "w1",
+                "label": "is"
+              },
+              {
+                "id": "w2",
+                "label": "my"
+              },
+              {
+                "id": "w3",
+                "label": "laptop"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "far",
+        "title": {
+          "es": "Lejos",
+          "en": "Far"
+        },
+        "sentences": [
+          "Now she looks across the room.",
+          "That screen is Tom's.",
+          "That chair is empty.",
+          "That ticket is for Friday.",
+          "That bag is under Tom's chair.",
+          "Those cups are in the kitchen.",
+          "Those plants are behind Mia.",
+          "Those buttons are blue.",
+          "Use that for one far thing. Use those for many far things.",
+          "That problem is big.",
+          "Those notes are old, and they are in a blue box.",
+          "Do not say those is the chair. Say that is the chair.",
+          "Far things use that and those.",
+          "Tom repeats, That screen is mine.",
+          "One more time. Now she looks across the room.",
+          "One more time. That screen is Tom's.",
+          "One more time. That chair is empty.",
+          "One more time. That ticket is for Friday.",
+          "One more time. That bag is under Tom's chair.",
+          "One more time. Those cups are in the kitchen.",
+          "One more time. Those plants are behind Mia.",
+          "One more time. Those buttons are blue.",
+          "One more time. Use that for one far thing. Use those for many far things.",
+          "One more time. That problem is big.",
+          "One more time. Those notes are old, and they are in a blue box.",
+          "One more time. Do not say those is the chair. Say that is the chair.",
+          "One more time. Far things use that and those.",
+          "One more time. Tom repeats, That screen is mine.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Esa pantalla.",
+              "en": "That screen."
+            },
+            "sentence": "____ screen is Tom's.",
+            "options": [
+              {
+                "id": "That",
+                "label": "That"
+              },
+              {
+                "id": "Those",
+                "label": "Those"
+              },
+              {
+                "id": "These",
+                "label": "These"
+              }
+            ],
+            "answer": "That",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Esas tazas.",
+              "en": "Those cups."
+            },
+            "sentence": "____ cups are in the kitchen.",
+            "options": [
+              {
+                "id": "Those",
+                "label": "Those"
+              },
+              {
+                "id": "This",
+                "label": "This"
+              },
+              {
+                "id": "That",
+                "label": "That"
+              }
+            ],
+            "answer": "Those",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "That is the chair."
+              },
+              {
+                "id": "bad",
+                "label": "Those is the chair."
+              },
+              {
+                "id": "bad2",
+                "label": "These is the chair."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "Those"
+              },
+              {
+                "id": "w1",
+                "label": "cups"
+              },
+              {
+                "id": "w2",
+                "label": "are"
+              },
+              {
+                "id": "w3",
+                "label": "far"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "verb",
+        "title": {
+          "es": "Is y are",
+          "en": "Is and are"
+        },
+        "sentences": [
+          "The verb matches the number.",
+          "This is my laptop. That is Tom's screen.",
+          "These are my notes. Those are the old files.",
+          "This is singular, so the verb is is.",
+          "These means more than one, so the verb is are.",
+          "Those are Tom's files, not those is.",
+          "Ana asks, Is this your pen? Yes.",
+          "Is that your bag? No, that bag is Tom's.",
+          "Are these the new reports? Yes, these reports are for Ana.",
+          "Are those the old notes? Yes.",
+          "This ticket is for today. That ticket is for Friday.",
+          "These colors are soft. Those colors are strong.",
+          "Near or far, the verb still follows the number.",
+          "Lina says the four words: this, that, these, those.",
+          "One more time. The verb matches the number.",
+          "One more time. This is my laptop. That is Tom's screen.",
+          "One more time. These are my notes. Those are the old files.",
+          "One more time. This is singular, so the verb is is.",
+          "One more time. These means more than one, so the verb is are.",
+          "One more time. Those are Tom's files, not those is.",
+          "One more time. Ana asks, Is this your pen? Yes.",
+          "One more time. Is that your bag? No, that bag is Tom's.",
+          "One more time. Are these the new reports? Yes, these reports are for Ana.",
+          "One more time. Are those the old notes? Yes.",
+          "One more time. This ticket is for today. That ticket is for Friday.",
+          "One more time. These colors are soft. Those colors are strong.",
+          "One more time. Near or far, the verb still follows the number.",
+          "One more time. Lina says the four words: this, that, these, those.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Esta es mi laptop.",
+              "en": "This is my laptop."
+            },
+            "sentence": "This ____ my laptop.",
+            "options": [
+              {
+                "id": "is",
+                "label": "is"
+              },
+              {
+                "id": "are",
+                "label": "are"
+              },
+              {
+                "id": "am",
+                "label": "am"
+              }
+            ],
+            "answer": "is",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Esas son las notas.",
+              "en": "Those are the notes."
+            },
+            "sentence": "Those ____ the old notes.",
+            "options": [
+              {
+                "id": "are",
+                "label": "are"
+              },
+              {
+                "id": "is",
+                "label": "is"
+              },
+              {
+                "id": "am",
+                "label": "am"
+              }
+            ],
+            "answer": "are",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "These are the buttons."
+              },
+              {
+                "id": "bad",
+                "label": "These is the buttons."
+              },
+              {
+                "id": "bad2",
+                "label": "This are the buttons."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "That"
+              },
+              {
+                "id": "w1",
+                "label": "is"
+              },
+              {
+                "id": "w2",
+                "label": "Tom's"
+              },
+              {
+                "id": "w3",
+                "label": "screen"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre cosas cerca de ti y cosas lejos. Usa this, that, these y those.",
+      "en": "Write 2 or 3 paragraphs about things near you and things far away. Use this, that, these, and those."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "This laptop is mine. That screen is Tom's. These files are new. Those cups are in the kitchen.",
+      "en": "This laptop is mine. That screen is Tom's. These files are new. Those cups are in the kitchen."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Señala algo cerca con this y algo lejos con that. Luego usa these y those.",
+      "en": "Point at something near with this and something far with that. Then use these and those."
+    },
+    "prompts": [
+      {
+        "say": "Say this and one near thing.",
+        "tip": {
+          "es": "This mug is mine.",
+          "en": "This mug is mine."
+        },
+        "keywords": [
+          "this"
+        ]
+      },
+      {
+        "say": "Say that and one far thing.",
+        "tip": {
+          "es": "That screen is Tom's.",
+          "en": "That screen is Tom's."
+        },
+        "keywords": [
+          "that"
+        ]
+      },
+      {
+        "say": "Say these and a plural near you.",
+        "tip": {
+          "es": "These files are new.",
+          "en": "These files are new."
+        },
+        "keywords": [
+          "these"
+        ]
+      },
+      {
+        "say": "Say those and a plural far away.",
+        "tip": {
+          "es": "Those cups are in the kitchen.",
+          "en": "Those cups are in the kitchen."
+        },
+        "keywords": [
+          "those"
+        ]
+      },
+      {
+        "say": "Use this is.",
+        "tip": {
+          "es": "This is my laptop.",
+          "en": "This is my laptop."
+        },
+        "keywords": [
+          "this"
+        ]
+      },
+      {
+        "say": "Use these are.",
+        "tip": {
+          "es": "These are my notes.",
+          "en": "These are my notes."
+        },
+        "keywords": [
+          "these"
+        ]
+      }
+    ]
+  }
+}
