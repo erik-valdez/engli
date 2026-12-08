@@ -78,10 +78,10 @@ function readyLesson(id, extra = []) {
   ]);
 }
 
-for (const id of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]) readyLesson(id);
+for (let id = 1; id <= 20; id += 1) readyLesson(id);
 need(4, [[Boolean((byId[4]?.readings?.[0]?.paragraphs || []).some((p) => p.image === "oficina")), "falta oficina.jpg en la lectura"]]);
 
-for (const id of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]) {
+for (let id = 1; id <= 20; id += 1) {
   const topic = byId[id];
   if (!topic) continue;
   (topic.grammar || []).forEach((step) => checkItem(step.quiz, `Tema ${id} gramática ${step.id}`));

@@ -1,0 +1,1842 @@
+{
+  "id": 18,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "oclock",
+      "title": {
+        "es": "En punto",
+        "en": "O'clock"
+      },
+      "highlight": "o'clock",
+      "lead": {
+        "es": "Cuando la hora es exacta, di el número y o'clock.",
+        "en": "When the hour is exact, say the number and o'clock."
+      },
+      "lina": {
+        "es": "**It is nine o'clock.** La reunión empieza a las nueve en punto.",
+        "en": "**It is nine o'clock.** The meeting starts at nine o'clock."
+      },
+      "rule": {
+        "text": {
+          "es": "Hora exacta: **It is nine o'clock.** Con at: **at nine o'clock**.",
+          "en": "Exact hour: **It is nine o'clock.** With at: **at nine o'clock**."
+        },
+        "table": [
+          {
+            "left": "9:00",
+            "right": "nine o'clock",
+            "klass": "am"
+          },
+          {
+            "left": "at 9:00",
+            "right": "at nine o'clock",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "O'clock solo con la hora en punto.",
+          "en": "O'clock only with the exact hour."
+        },
+        "bad": "It is nine thirty o'clock.",
+        "ok": "It is nine o'clock."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "It is nine ____.",
+        "options": [
+          {
+            "id": "o'clock",
+            "label": "o'clock"
+          },
+          {
+            "id": "half",
+            "label": "half"
+          },
+          {
+            "id": "quarter",
+            "label": "quarter"
+          }
+        ],
+        "answer": "o'clock"
+      },
+      "formula": [
+        {
+          "text": "It is"
+        },
+        {
+          "text": "nine",
+          "klass": "am"
+        },
+        {
+          "text": "o'clock"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "It is",
+          "verb": "nine",
+          "klass": "am",
+          "after": "o'clock.",
+          "es": "Son las nueve en punto."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "We start",
+          "verb": "at",
+          "klass": "am",
+          "after": "nine o'clock.",
+          "es": "Empezamos a las nueve en punto."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "9:00",
+          "to": "nine o'clock"
+        },
+        {
+          "from": "1:00",
+          "to": "one o'clock"
+        },
+        {
+          "from": "6:00",
+          "to": "six o'clock"
+        }
+      ]
+    },
+    {
+      "id": "half",
+      "title": {
+        "es": "Y media",
+        "en": "Half past"
+      },
+      "highlight": "half",
+      "lead": {
+        "es": "Half past significa treinta minutos después de la hora.",
+        "en": "Half past means thirty minutes after the hour."
+      },
+      "lina": {
+        "es": "**Half past one** es la una y media. El almuerzo es a esa hora.",
+        "en": "**Half past one** is one thirty. Lunch is at that time."
+      },
+      "rule": {
+        "text": {
+          "es": "**half past** + hora: **half past one**. También puedes decir **one thirty** o **five thirty**.",
+          "en": "**half past** + hour: **half past one**. You can also say **one thirty** or **five thirty**."
+        },
+        "table": [
+          {
+            "left": "1:30",
+            "right": "half past one",
+            "klass": "am"
+          },
+          {
+            "left": "5:30",
+            "right": "five thirty",
+            "klass": "am"
+          },
+          {
+            "left": "9:30",
+            "right": "half past nine",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Past aquí significa después, no el pasado.",
+          "en": "Past here means after, not the past tense."
+        },
+        "bad": "It is half to one.",
+        "ok": "It is half past one."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "Lunch is at ____ past one.",
+        "options": [
+          {
+            "id": "half",
+            "label": "half"
+          },
+          {
+            "id": "quarter",
+            "label": "quarter"
+          },
+          {
+            "id": "to",
+            "label": "to"
+          }
+        ],
+        "answer": "half"
+      },
+      "formula": [
+        {
+          "text": "half"
+        },
+        {
+          "text": "past",
+          "klass": "am"
+        },
+        {
+          "text": "one"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Café",
+          "before": "Lunch is at",
+          "verb": "half past",
+          "klass": "am",
+          "after": "one.",
+          "es": "El almuerzo es a la una y media."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "It is",
+          "verb": "half past",
+          "klass": "am",
+          "after": "nine.",
+          "es": "Son las nueve y media."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "1:30",
+          "to": "half past one"
+        },
+        {
+          "from": "9:30",
+          "to": "half past nine"
+        },
+        {
+          "from": "5:30",
+          "to": "five thirty"
+        }
+      ]
+    },
+    {
+      "id": "quarter",
+      "title": {
+        "es": "Y cuarto y menos cuarto",
+        "en": "Quarter past and quarter to"
+      },
+      "highlight": "quarter",
+      "lead": {
+        "es": "Quarter past son quince minutos después. Quarter to son quince minutos antes de la hora siguiente.",
+        "en": "Quarter past is fifteen minutes after. Quarter to is fifteen minutes before the next hour."
+      },
+      "lina": {
+        "es": "**Quarter past three** es las tres y cuarto. **Quarter to six** es las seis menos cuarto.",
+        "en": "**Quarter past three** is three fifteen. **Quarter to six** is five forty-five."
+      },
+      "rule": {
+        "text": {
+          "es": "**quarter past** + hora actual. **quarter to** + la hora que viene.",
+          "en": "**quarter past** + the current hour. **quarter to** + the next hour."
+        },
+        "table": [
+          {
+            "left": "3:15",
+            "right": "quarter past three",
+            "klass": "am"
+          },
+          {
+            "left": "5:45",
+            "right": "quarter to six",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "To mira hacia la hora siguiente. Past mira la hora que ya pasó quince minutos.",
+          "en": "To looks toward the next hour. Past looks at the hour that is already fifteen minutes old."
+        },
+        "bad": "It is quarter past six for 5:45.",
+        "ok": "It is quarter to six."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "5:45 es…",
+          "en": "5:45 is…"
+        },
+        "options": [
+          {
+            "id": "to",
+            "label": "quarter to six"
+          },
+          {
+            "id": "past",
+            "label": "quarter past six"
+          },
+          {
+            "id": "half",
+            "label": "half past five"
+          }
+        ],
+        "answer": "to"
+      },
+      "formula": [
+        {
+          "text": "quarter"
+        },
+        {
+          "text": "past",
+          "klass": "am"
+        },
+        {
+          "text": "three"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "The call is at",
+          "verb": "quarter past",
+          "klass": "am",
+          "after": "three.",
+          "es": "La llamada es a las tres y cuarto."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "The bus is at",
+          "verb": "quarter to",
+          "klass": "am",
+          "after": "six.",
+          "es": "El autobús es a las seis menos cuarto."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "3:15",
+          "to": "quarter past three"
+        },
+        {
+          "from": "5:45",
+          "to": "quarter to six"
+        },
+        {
+          "from": "9:15",
+          "to": "quarter past nine"
+        }
+      ]
+    },
+    {
+      "id": "at",
+      "title": {
+        "es": "At + la hora",
+        "en": "At + the time"
+      },
+      "highlight": "at",
+      "lead": {
+        "es": "Antes de la hora, la preposición es at.",
+        "en": "Before a clock time, the preposition is at."
+      },
+      "lina": {
+        "es": "We start **at nine**. Lunch is **at half past one**. The bus is **at quarter to six**.",
+        "en": "We start **at nine**. Lunch is **at half past one**. The bus is **at quarter to six**."
+      },
+      "rule": {
+        "text": {
+          "es": "**at** + hora: **at nine, at half past one, at quarter to six**.",
+          "en": "**at** + time: **at nine, at half past one, at quarter to six**."
+        },
+        "table": [
+          {
+            "left": "at 9:00",
+            "right": "at nine",
+            "klass": "am"
+          },
+          {
+            "left": "at 1:30",
+            "right": "at half past one",
+            "klass": "am"
+          },
+          {
+            "left": "at 5:45",
+            "right": "at quarter to six",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No uses on o in para la hora del reloj.",
+          "en": "Do not use on or in for a clock time."
+        },
+        "bad": "We start on nine.",
+        "ok": "We start at nine."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "We start ____ nine.",
+        "options": [
+          {
+            "id": "at",
+            "label": "at"
+          },
+          {
+            "id": "on",
+            "label": "on"
+          },
+          {
+            "id": "in",
+            "label": "in"
+          }
+        ],
+        "answer": "at"
+      },
+      "formula": [
+        {
+          "text": "at"
+        },
+        {
+          "text": "nine",
+          "klass": "am"
+        },
+        {
+          "text": "o'clock"
+        }
+      ],
+      "examples": [
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "We start",
+          "verb": "at",
+          "klass": "am",
+          "after": "nine.",
+          "es": "Empezamos a las nueve."
+        },
+        {
+          "image": "laptop-cafe",
+          "alt": "Laptop",
+          "before": "The call is",
+          "verb": "at",
+          "klass": "am",
+          "after": "quarter past three.",
+          "es": "La llamada es a las tres y cuarto."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "at nine",
+          "to": "clock"
+        },
+        {
+          "from": "at half past one",
+          "to": "clock"
+        },
+        {
+          "from": "at night",
+          "to": "part of day"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Son las nueve en punto.",
+        "en": "It is nine o'clock."
+      },
+      "sentence": "It is nine ____.",
+      "options": [
+        {
+          "id": "o'clock",
+          "label": "o'clock"
+        },
+        {
+          "id": "half",
+          "label": "half"
+        },
+        {
+          "id": "quarter",
+          "label": "quarter"
+        }
+      ],
+      "answer": "o'clock"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "La una y media.",
+        "en": "Half past one."
+      },
+      "sentence": "Lunch is at ____ past one.",
+      "options": [
+        {
+          "id": "half",
+          "label": "half"
+        },
+        {
+          "id": "quarter",
+          "label": "quarter"
+        },
+        {
+          "id": "to",
+          "label": "to"
+        }
+      ],
+      "answer": "half"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "Las tres y cuarto.",
+        "en": "Quarter past three."
+      },
+      "sentence": "The call is at quarter ____ three.",
+      "options": [
+        {
+          "id": "past",
+          "label": "past"
+        },
+        {
+          "id": "to",
+          "label": "to"
+        },
+        {
+          "id": "half",
+          "label": "half"
+        }
+      ],
+      "answer": "past"
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": {
+        "es": "Las seis menos cuarto.",
+        "en": "Quarter to six."
+      },
+      "options": [
+        {
+          "id": "to",
+          "label": "quarter to six"
+        },
+        {
+          "id": "past",
+          "label": "quarter past six"
+        },
+        {
+          "id": "half",
+          "label": "half past six"
+        }
+      ],
+      "answer": "to"
+    },
+    {
+      "id": "e5",
+      "type": "fill",
+      "prompt": {
+        "es": "Empezamos a las nueve.",
+        "en": "We start at nine."
+      },
+      "sentence": "We start ____ nine.",
+      "options": [
+        {
+          "id": "at",
+          "label": "at"
+        },
+        {
+          "id": "on",
+          "label": "on"
+        },
+        {
+          "id": "in",
+          "label": "in"
+        }
+      ],
+      "answer": "at"
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": {
+        "es": "9:00.",
+        "en": "9:00."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "nine o'clock"
+        },
+        {
+          "id": "bad",
+          "label": "nine thirty"
+        },
+        {
+          "id": "bad2",
+          "label": "half past nine"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": {
+        "es": "1:30.",
+        "en": "1:30."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "half past one"
+        },
+        {
+          "id": "bad",
+          "label": "quarter past one"
+        },
+        {
+          "id": "bad2",
+          "label": "one o'clock"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": {
+        "es": "5:30 también se dice…",
+        "en": "5:30 is also…"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "five thirty"
+        },
+        {
+          "id": "bad",
+          "label": "five o'clock"
+        },
+        {
+          "id": "bad2",
+          "label": "quarter to five"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e9",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "It"
+        },
+        {
+          "id": "w1",
+          "label": "is"
+        },
+        {
+          "id": "w2",
+          "label": "nine"
+        },
+        {
+          "id": "w3",
+          "label": "o'clock"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "half"
+        },
+        {
+          "id": "w1",
+          "label": "past"
+        },
+        {
+          "id": "w2",
+          "label": "one"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "fill",
+      "prompt": {
+        "es": "El autobús es a las seis menos cuarto.",
+        "en": "The bus is at quarter to six."
+      },
+      "sentence": "The bus is at quarter ____ six.",
+      "options": [
+        {
+          "id": "to",
+          "label": "to"
+        },
+        {
+          "id": "past",
+          "label": "past"
+        },
+        {
+          "id": "half",
+          "label": "half"
+        }
+      ],
+      "answer": "to"
+    },
+    {
+      "id": "e12",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "at nine o'clock"
+        },
+        {
+          "id": "bad",
+          "label": "on nine o'clock"
+        },
+        {
+          "id": "bad2",
+          "label": "in nine o'clock"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e13",
+      "type": "fill",
+      "prompt": {
+        "es": "Son las cinco y media.",
+        "en": "It is half past five."
+      },
+      "sentence": "It is ____ past five.",
+      "options": [
+        {
+          "id": "half",
+          "label": "half"
+        },
+        {
+          "id": "quarter",
+          "label": "quarter"
+        },
+        {
+          "id": "to",
+          "label": "to"
+        }
+      ],
+      "answer": "half"
+    },
+    {
+      "id": "e14",
+      "type": "choice",
+      "prompt": {
+        "es": "3:15.",
+        "en": "3:15."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "quarter past three"
+        },
+        {
+          "id": "bad",
+          "label": "quarter to three"
+        },
+        {
+          "id": "bad2",
+          "label": "half past three"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e15",
+      "type": "fill",
+      "prompt": {
+        "es": "La llamada es a las tres y cuarto.",
+        "en": "The call is at quarter past three."
+      },
+      "sentence": "The call is ____ quarter past three.",
+      "options": [
+        {
+          "id": "at",
+          "label": "at"
+        },
+        {
+          "id": "on",
+          "label": "on"
+        },
+        {
+          "id": "in",
+          "label": "in"
+        }
+      ],
+      "answer": "at"
+    },
+    {
+      "id": "e16",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "quarter"
+        },
+        {
+          "id": "w1",
+          "label": "to"
+        },
+        {
+          "id": "w2",
+          "label": "six"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e17",
+      "type": "choice",
+      "prompt": {
+        "es": "O'clock no va con y media.",
+        "en": "O'clock does not go with half past."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "half past nine"
+        },
+        {
+          "id": "bad",
+          "label": "half past nine o'clock"
+        },
+        {
+          "id": "bad2",
+          "label": "nine thirty o'clock"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e18",
+      "type": "fill",
+      "prompt": {
+        "es": "Son las seis en punto.",
+        "en": "It is six o'clock."
+      },
+      "sentence": "It is six ____.",
+      "options": [
+        {
+          "id": "o'clock",
+          "label": "o'clock"
+        },
+        {
+          "id": "half",
+          "label": "half"
+        },
+        {
+          "id": "to",
+          "label": "to"
+        }
+      ],
+      "answer": "o'clock"
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: el viernes.",
+        "en": "Review: on Friday."
+      },
+      "sentence": "The meeting is ____ Friday.",
+      "options": [
+        {
+          "id": "on",
+          "label": "on"
+        },
+        {
+          "id": "at",
+          "label": "at"
+        },
+        {
+          "id": "in",
+          "label": "in"
+        }
+      ],
+      "answer": "on",
+      "review": 17
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "We start at nine."
+        },
+        {
+          "id": "bad",
+          "label": "We start on nine."
+        },
+        {
+          "id": "bad2",
+          "label": "We start in nine."
+        }
+      ],
+      "answer": "ok"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "El reloj de la oficina",
+        "en": "The office clock"
+      },
+      "paragraphs": [
+        {
+          "text": "The clock on the office wall says nine. It is nine o'clock, Ana says.",
+          "heading": {
+            "es": "En punto",
+            "en": "O'clock"
+          },
+          "image": "laptop-cafe",
+          "alt": "Laptop y café"
+        },
+        {
+          "text": "We start at nine o'clock. Please be here at nine, not at half past nine."
+        },
+        {
+          "text": "Tom is usually early. He is at his desk at quarter to nine."
+        },
+        {
+          "text": "The morning meeting is short. It ends at quarter past nine."
+        },
+        {
+          "text": "Lina codes from nine to twelve. At twelve she looks at the clock."
+        },
+        {
+          "text": "Lunch is at half past one. Not at one o'clock, and not at two."
+        },
+        {
+          "text": "Mia says, Half past one is one thirty. I like that way too."
+        },
+        {
+          "text": "After lunch, a client calls at quarter past three."
+        },
+        {
+          "text": "Quarter past three is three fifteen. Lina writes it in her notes."
+        },
+        {
+          "text": "The call is short, and it ends at four o'clock."
+        },
+        {
+          "text": "In the afternoon, Sam checks the tests at half past four.",
+          "heading": {
+            "es": "Y media, y cuarto",
+            "en": "Half and quarter"
+          }
+        },
+        {
+          "text": "Five thirty is half past five. Tom says both forms."
+        },
+        {
+          "text": "The bus is at quarter to six. Quarter to six is five forty-five."
+        },
+        {
+          "text": "Lina sometimes leaves at quarter to six, and she sometimes leaves at six o'clock."
+        },
+        {
+          "text": "We don't start on nine. We start at nine. At is the word for clock time."
+        },
+        {
+          "text": "It is not nine thirty o'clock. It is half past nine, or nine thirty."
+        },
+        {
+          "text": "Ana draws a clock. She shows twelve, three, six, and nine."
+        },
+        {
+          "text": "Quarter past points at three. Half past points at six. Quarter to points at nine."
+        },
+        {
+          "text": "At night, Lina studies at eight o'clock for thirty minutes."
+        },
+        {
+          "text": "The day has many times, but at always comes before the hour."
+        }
+      ],
+      "glossary": {
+        "clock": {
+          "es": "reloj",
+          "ipa": "/klɑːk/"
+        },
+        "office": {
+          "es": "oficina",
+          "ipa": "/ˈɒfɪs/"
+        },
+        "wall": {
+          "es": "pared",
+          "ipa": "/wɔːl/"
+        },
+        "nine": {
+          "es": "nueve",
+          "ipa": "/naɪn/"
+        },
+        "o'clock": {
+          "es": "en punto",
+          "ipa": "/əˈklɑːk/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "start": {
+          "es": "empezar",
+          "ipa": "/stɑːrt/"
+        },
+        "please": {
+          "es": "por favor",
+          "ipa": "/pliːz/"
+        },
+        "be": {
+          "es": "ser, estar",
+          "ipa": "/biː/"
+        },
+        "half": {
+          "es": "media",
+          "ipa": "/hæf/"
+        },
+        "past": {
+          "es": "y cuarto, y media",
+          "ipa": "/pæst/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "usually": {
+          "es": "normalmente",
+          "ipa": "/ˈjuːʒuəli/"
+        },
+        "early": {
+          "es": "temprano",
+          "ipa": "/ˈɜːrli/"
+        },
+        "desk": {
+          "es": "escritorio",
+          "ipa": "/desk/"
+        },
+        "quarter": {
+          "es": "cuarto",
+          "ipa": "/ˈkwɔːrtər/"
+        },
+        "morning": {
+          "es": "mañana",
+          "ipa": "/ˈmɔːrnɪŋ/"
+        },
+        "meeting": {
+          "es": "reunión",
+          "ipa": "/ˈmiːtɪŋ/"
+        },
+        "short": {
+          "es": "corta",
+          "ipa": "/ʃɔːrt/"
+        },
+        "ends": {
+          "es": "termina",
+          "ipa": "/endz/"
+        },
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "codes": {
+          "es": "programa",
+          "ipa": "/koʊdz/"
+        },
+        "twelve": {
+          "es": "doce",
+          "ipa": "/twelv/"
+        },
+        "looks": {
+          "es": "mira",
+          "ipa": "/lʊks/"
+        },
+        "lunch": {
+          "es": "almuerzo",
+          "ipa": "/lʌntʃ/"
+        },
+        "one": {
+          "es": "una",
+          "ipa": "/wʌn/"
+        },
+        "two": {
+          "es": "dos",
+          "ipa": "/tuː/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "thirty": {
+          "es": "treinta",
+          "ipa": "/ˈθɜːrti/"
+        },
+        "way": {
+          "es": "manera",
+          "ipa": "/weɪ/"
+        },
+        "after": {
+          "es": "después",
+          "ipa": "/ˈæftər/"
+        },
+        "client": {
+          "es": "cliente",
+          "ipa": "/ˈklaɪənt/"
+        },
+        "calls": {
+          "es": "llama",
+          "ipa": "/kɔːlz/"
+        },
+        "three": {
+          "es": "tres",
+          "ipa": "/θriː/"
+        },
+        "fifteen": {
+          "es": "quince",
+          "ipa": "/ˌfɪfˈtiːn/"
+        },
+        "writes": {
+          "es": "escribe",
+          "ipa": "/raɪts/"
+        },
+        "notes": {
+          "es": "notas",
+          "ipa": "/noʊts/"
+        },
+        "call": {
+          "es": "llamada",
+          "ipa": "/kɔːl/"
+        },
+        "four": {
+          "es": "cuatro",
+          "ipa": "/fɔːr/"
+        },
+        "afternoon": {
+          "es": "tarde",
+          "ipa": "/ˌæftərˈnuːn/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "checks": {
+          "es": "revisa",
+          "ipa": "/tʃeks/"
+        },
+        "tests": {
+          "es": "pruebas",
+          "ipa": "/tests/"
+        },
+        "five": {
+          "es": "cinco",
+          "ipa": "/faɪv/"
+        },
+        "both": {
+          "es": "ambos",
+          "ipa": "/boʊθ/"
+        },
+        "form": {
+          "es": "forma",
+          "ipa": "/fɔːrm/"
+        },
+        "bus": {
+          "es": "autobús",
+          "ipa": "/bʌs/"
+        },
+        "six": {
+          "es": "seis",
+          "ipa": "/sɪks/"
+        },
+        "forty-five": {
+          "es": "cuarenta y cinco",
+          "ipa": "/ˌfɔːrtiˈfaɪv/"
+        },
+        "sometimes": {
+          "es": "a veces",
+          "ipa": "/ˈsʌmtaɪmz/"
+        },
+        "leaves": {
+          "es": "se va",
+          "ipa": "/liːvz/"
+        },
+        "word": {
+          "es": "palabra",
+          "ipa": "/wɜːrd/"
+        },
+        "time": {
+          "es": "vez",
+          "ipa": "/taɪm/"
+        },
+        "draws": {
+          "es": "dibuja",
+          "ipa": "/drɔːz/"
+        },
+        "shows": {
+          "es": "muestra",
+          "ipa": "/ʃoʊz/"
+        },
+        "points": {
+          "es": "señala",
+          "ipa": "/pɔɪnts/"
+        },
+        "night": {
+          "es": "noche",
+          "ipa": "/naɪt/"
+        },
+        "studies": {
+          "es": "estudia",
+          "ipa": "/ˈstʌdiz/"
+        },
+        "eight": {
+          "es": "ocho",
+          "ipa": "/eɪt/"
+        },
+        "minutes": {
+          "es": "minutos",
+          "ipa": "/ˈmɪnɪts/"
+        },
+        "many": {
+          "es": "muchos",
+          "ipa": "/ˈmeni/"
+        },
+        "always": {
+          "es": "siempre",
+          "ipa": "/ˈɔːlweɪz/"
+        },
+        "comes": {
+          "es": "viene",
+          "ipa": "/kʌmz/"
+        },
+        "before": {
+          "es": "antes",
+          "ipa": "/bɪˈfɔːr/"
+        },
+        "hour": {
+          "es": "hora",
+          "ipa": "/aʊər/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "La hora",
+      "en": "The time"
+    },
+    "tracks": [
+      {
+        "id": "exact",
+        "title": {
+          "es": "En punto",
+          "en": "O'clock"
+        },
+        "sentences": [
+          "The office clock says nine, and Ana says, It is nine o'clock.",
+          "We start at nine o'clock every morning.",
+          "Please be here at nine, not at half past nine.",
+          "O'clock is only for the exact hour.",
+          "One o'clock, four o'clock, and six o'clock are exact.",
+          "Do not say nine thirty o'clock.",
+          "Tom is at his desk at nine o'clock.",
+          "The afternoon call ends at four o'clock.",
+          "Lina sometimes leaves at six o'clock.",
+          "At night she studies at eight o'clock.",
+          "At comes before the time: at nine o'clock.",
+          "Do not say on nine or in nine for the clock.",
+          "The team repeats, It is nine o'clock. We start at nine.",
+          "The exact hour is the easy one.",
+          "One more time. The office clock says nine, and Ana says, It is nine o'clock.",
+          "One more time. We start at nine o'clock every morning.",
+          "One more time. Please be here at nine, not at half past nine.",
+          "One more time. O'clock is only for the exact hour.",
+          "One more time. One o'clock, four o'clock, and six o'clock are exact.",
+          "One more time. Do not say nine thirty o'clock.",
+          "One more time. Tom is at his desk at nine o'clock.",
+          "One more time. The afternoon call ends at four o'clock.",
+          "One more time. Lina sometimes leaves at six o'clock.",
+          "One more time. At night she studies at eight o'clock.",
+          "One more time. At comes before the time: at nine o'clock.",
+          "One more time. Do not say on nine or in nine for the clock.",
+          "One more time. The team repeats, It is nine o'clock. We start at nine.",
+          "One more time. The exact hour is the easy one.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Son las nueve en punto.",
+              "en": "It is nine o'clock."
+            },
+            "sentence": "It is nine ____.",
+            "options": [
+              {
+                "id": "o'clock",
+                "label": "o'clock"
+              },
+              {
+                "id": "half",
+                "label": "half"
+              },
+              {
+                "id": "quarter",
+                "label": "quarter"
+              }
+            ],
+            "answer": "o'clock",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Empezamos a las nueve.",
+              "en": "We start at nine."
+            },
+            "sentence": "We start ____ nine.",
+            "options": [
+              {
+                "id": "at",
+                "label": "at"
+              },
+              {
+                "id": "on",
+                "label": "on"
+              },
+              {
+                "id": "in",
+                "label": "in"
+              }
+            ],
+            "answer": "at",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "nine o'clock"
+              },
+              {
+                "id": "bad",
+                "label": "nine thirty o'clock"
+              },
+              {
+                "id": "bad2",
+                "label": "on nine o'clock"
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "It"
+              },
+              {
+                "id": "w1",
+                "label": "is"
+              },
+              {
+                "id": "w2",
+                "label": "nine"
+              },
+              {
+                "id": "w3",
+                "label": "o'clock"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "half-q",
+        "title": {
+          "es": "Y media",
+          "en": "Half past"
+        },
+        "sentences": [
+          "Lunch is at half past one.",
+          "Half past one is one thirty.",
+          "Mia likes both forms, half past one and one thirty.",
+          "Half past means thirty minutes after the hour.",
+          "Half past nine is nine thirty.",
+          "Half past four is four thirty.",
+          "Half past five is five thirty.",
+          "Sam checks the tests at half past four.",
+          "Do not say half to one. Say half past one.",
+          "Do not add o'clock after half past.",
+          "It is half past nine, not half past nine o'clock.",
+          "Tom says five thirty, and Lina says half past five.",
+          "The two forms mean the same time.",
+          "Lunch stays at half past one every day.",
+          "One more time. Lunch is at half past one.",
+          "One more time. Half past one is one thirty.",
+          "One more time. Mia likes both forms, half past one and one thirty.",
+          "One more time. Half past means thirty minutes after the hour.",
+          "One more time. Half past nine is nine thirty.",
+          "One more time. Half past four is four thirty.",
+          "One more time. Half past five is five thirty.",
+          "One more time. Sam checks the tests at half past four.",
+          "One more time. Do not say half to one. Say half past one.",
+          "One more time. Do not add o'clock after half past.",
+          "One more time. It is half past nine, not half past nine o'clock.",
+          "One more time. Tom says five thirty, and Lina says half past five.",
+          "One more time. The two forms mean the same time.",
+          "One more time. Lunch stays at half past one every day.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "La una y media.",
+              "en": "Half past one."
+            },
+            "sentence": "Lunch is at ____ past one.",
+            "options": [
+              {
+                "id": "half",
+                "label": "half"
+              },
+              {
+                "id": "quarter",
+                "label": "quarter"
+              },
+              {
+                "id": "to",
+                "label": "to"
+              }
+            ],
+            "answer": "half",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "1:30 es…",
+              "en": "1:30 is…"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "half past one"
+              },
+              {
+                "id": "bad",
+                "label": "quarter past one"
+              },
+              {
+                "id": "bad2",
+                "label": "one o'clock"
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "half past nine"
+              },
+              {
+                "id": "bad",
+                "label": "half past nine o'clock"
+              },
+              {
+                "id": "bad2",
+                "label": "half to nine"
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "half"
+              },
+              {
+                "id": "w1",
+                "label": "past"
+              },
+              {
+                "id": "w2",
+                "label": "one"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "quarter-q",
+        "title": {
+          "es": "Y cuarto",
+          "en": "Quarter"
+        },
+        "sentences": [
+          "A client calls at quarter past three.",
+          "Quarter past three is three fifteen.",
+          "The morning meeting ends at quarter past nine.",
+          "Quarter past means fifteen minutes after the hour.",
+          "The bus is at quarter to six.",
+          "Quarter to six is five forty-five.",
+          "Quarter to looks at the next hour.",
+          "Quarter past looks at the hour that already started.",
+          "Tom is sometimes here at quarter to nine.",
+          "Lina sometimes leaves at quarter to six.",
+          "Do not say quarter past six for five forty-five.",
+          "Five forty-five is quarter to six.",
+          "At still comes first: at quarter past three, at quarter to six.",
+          "The team repeats both forms until they feel easy.",
+          "One more time. A client calls at quarter past three.",
+          "One more time. Quarter past three is three fifteen.",
+          "One more time. The morning meeting ends at quarter past nine.",
+          "One more time. Quarter past means fifteen minutes after the hour.",
+          "One more time. The bus is at quarter to six.",
+          "One more time. Quarter to six is five forty-five.",
+          "One more time. Quarter to looks at the next hour.",
+          "One more time. Quarter past looks at the hour that already started.",
+          "One more time. Tom is sometimes here at quarter to nine.",
+          "One more time. Lina sometimes leaves at quarter to six.",
+          "One more time. Do not say quarter past six for five forty-five.",
+          "One more time. Five forty-five is quarter to six.",
+          "One more time. At still comes first: at quarter past three, at quarter to six.",
+          "One more time. The team repeats both forms until they feel easy.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice."
+        ],
+        "questions": [
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "3:15 es…",
+              "en": "3:15 is…"
+            },
+            "options": [
+              {
+                "id": "past",
+                "label": "quarter past three"
+              },
+              {
+                "id": "to",
+                "label": "quarter to three"
+              },
+              {
+                "id": "half",
+                "label": "half past three"
+              }
+            ],
+            "answer": "past",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "5:45 es…",
+              "en": "5:45 is…"
+            },
+            "options": [
+              {
+                "id": "to",
+                "label": "quarter to six"
+              },
+              {
+                "id": "past",
+                "label": "quarter past six"
+              },
+              {
+                "id": "half",
+                "label": "half past five"
+              }
+            ],
+            "answer": "to",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "La llamada.",
+              "en": "The call."
+            },
+            "sentence": "The call is ____ quarter past three.",
+            "options": [
+              {
+                "id": "at",
+                "label": "at"
+              },
+              {
+                "id": "on",
+                "label": "on"
+              },
+              {
+                "id": "in",
+                "label": "in"
+              }
+            ],
+            "answer": "at",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "quarter"
+              },
+              {
+                "id": "w1",
+                "label": "to"
+              },
+              {
+                "id": "w2",
+                "label": "six"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre tu horario. Usa o'clock, half past, quarter past o quarter to, y at antes de la hora.",
+      "en": "Write 2 or 3 paragraphs about your schedule. Use o'clock, half past, quarter past or quarter to, and at before the time."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "I start at nine o'clock. Lunch is at half past one. The bus is at quarter to six.",
+      "en": "I start at nine o'clock. Lunch is at half past one. The bus is at quarter to six."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Di tres horas: en punto, y media, y cuarto.",
+      "en": "Say three times: o'clock, half past, and quarter past or quarter to."
+    },
+    "prompts": [
+      {
+        "say": "Say a time with o'clock.",
+        "tip": {
+          "es": "It is nine o'clock.",
+          "en": "It is nine o'clock."
+        },
+        "keywords": [
+          "o'clock"
+        ]
+      },
+      {
+        "say": "Say half past.",
+        "tip": {
+          "es": "Lunch is at half past one.",
+          "en": "Lunch is at half past one."
+        },
+        "keywords": [
+          "half"
+        ]
+      },
+      {
+        "say": "Say quarter past.",
+        "tip": {
+          "es": "The call is at quarter past three.",
+          "en": "The call is at quarter past three."
+        },
+        "keywords": [
+          "quarter"
+        ]
+      },
+      {
+        "say": "Say quarter to.",
+        "tip": {
+          "es": "The bus is at quarter to six.",
+          "en": "The bus is at quarter to six."
+        },
+        "keywords": [
+          "quarter"
+        ]
+      },
+      {
+        "say": "Say a digital time, like five thirty.",
+        "tip": {
+          "es": "It is five thirty.",
+          "en": "It is five thirty."
+        },
+        "keywords": [
+          "thirty"
+        ]
+      },
+      {
+        "say": "Use at before a time.",
+        "tip": {
+          "es": "We start at nine.",
+          "en": "We start at nine."
+        },
+        "keywords": [
+          "at"
+        ]
+      }
+    ]
+  }
+}

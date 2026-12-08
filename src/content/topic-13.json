@@ -1,0 +1,1884 @@
+{
+  "id": 13,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "dont",
+      "title": {
+        "es": "Don't",
+        "en": "Don't"
+      },
+      "highlight": "don't",
+      "lead": {
+        "es": "Con I, you, we y they, la negación es don't + verbo base.",
+        "en": "With I, you, we, and they, the negative is don't plus the base verb."
+      },
+      "lina": {
+        "es": "**I don't work** on Sunday. El verbo después de don't no lleva -s.",
+        "en": "**I don't work** on Sunday. The verb after don't has no -s."
+      },
+      "rule": {
+        "text": {
+          "es": "**don't** + verbo base. No hay -s: **I don't work, they don't go**.",
+          "en": "**don't** + base verb. There is no -s: **I don't work, they don't go**."
+        },
+        "table": [
+          {
+            "left": "I work",
+            "right": "I don't work",
+            "klass": "am"
+          },
+          {
+            "left": "we start",
+            "right": "we don't start",
+            "klass": "am"
+          },
+          {
+            "left": "they go",
+            "right": "they don't go",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Don't ya significa no. No sumes not otra vez.",
+          "en": "Don't already means not. Do not add not again."
+        },
+        "bad": "I don't works.",
+        "ok": "I don't work."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "I ____ work on Sunday.",
+        "options": [
+          {
+            "id": "don't",
+            "label": "don't"
+          },
+          {
+            "id": "doesn't",
+            "label": "doesn't"
+          },
+          {
+            "id": "not",
+            "label": "not"
+          }
+        ],
+        "answer": "don't"
+      },
+      "formula": [
+        {
+          "text": "I"
+        },
+        {
+          "text": "don't",
+          "klass": "am"
+        },
+        {
+          "text": "work"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "I",
+          "verb": "don't",
+          "klass": "am",
+          "after": "work on Sunday.",
+          "es": "Yo no trabajo el domingo."
+        },
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "They",
+          "verb": "don't",
+          "klass": "am",
+          "after": "code at night.",
+          "es": "Ellos no programan de noche."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "I work",
+          "to": "I don't work"
+        },
+        {
+          "from": "they code",
+          "to": "they don't code"
+        }
+      ]
+    },
+    {
+      "id": "doesnt",
+      "title": {
+        "es": "Doesn't",
+        "en": "Doesn't"
+      },
+      "highlight": "doesn't",
+      "lead": {
+        "es": "Con he, she e it, la negación es doesn't + verbo base.",
+        "en": "With he, she, and it, the negative is doesn't plus the base verb."
+      },
+      "lina": {
+        "es": "La -s vive dentro de **doesn't**. Por eso decimos **She doesn't work**, no doesn't works.",
+        "en": "The -s lives inside **doesn't**. So we say **She doesn't work**, not doesn't works."
+      },
+      "rule": {
+        "text": {
+          "es": "**doesn't** + verbo base, sin -s: **She doesn't work. He doesn't fix.**",
+          "en": "**doesn't** + base verb, with no -s: **She doesn't work. He doesn't fix.**"
+        },
+        "table": [
+          {
+            "left": "works",
+            "right": "doesn't work",
+            "klass": "am"
+          },
+          {
+            "left": "fixes",
+            "right": "doesn't fix",
+            "klass": "am"
+          },
+          {
+            "left": "goes",
+            "right": "doesn't go",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "She don't es un error. Con ella es doesn't.",
+          "en": "She don't is a mistake. With she, use doesn't."
+        },
+        "bad": "She don't work.",
+        "ok": "She doesn't work."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "She ____ work on Sunday.",
+        "options": [
+          {
+            "id": "doesn't",
+            "label": "doesn't"
+          },
+          {
+            "id": "don't",
+            "label": "don't"
+          },
+          {
+            "id": "not",
+            "label": "not"
+          }
+        ],
+        "answer": "doesn't"
+      },
+      "formula": [
+        {
+          "text": "She"
+        },
+        {
+          "text": "doesn't",
+          "klass": "am"
+        },
+        {
+          "text": "work"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "She",
+          "verb": "doesn't",
+          "klass": "am",
+          "after": "work on Sunday.",
+          "es": "Ella no trabaja el domingo."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "He",
+          "verb": "doesn't",
+          "klass": "am",
+          "after": "code at night.",
+          "es": "Él no programa de noche."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "she works",
+          "to": "she doesn't work"
+        },
+        {
+          "from": "he fixes",
+          "to": "he doesn't fix"
+        },
+        {
+          "from": "it starts",
+          "to": "it doesn't start"
+        }
+      ]
+    },
+    {
+      "id": "do-you",
+      "title": {
+        "es": "Do you…?",
+        "en": "Do you…?"
+      },
+      "highlight": "Do",
+      "lead": {
+        "es": "Para preguntar a I, you, we o they, empieza con Do.",
+        "en": "To ask about I, you, we, or they, start with Do."
+      },
+      "lina": {
+        "es": "**Do you work** here? **Yes, I do. No, I don't.**",
+        "en": "**Do you work** here? **Yes, I do. No, I don't.**"
+      },
+      "rule": {
+        "text": {
+          "es": "**Do** + sujeto + verbo base. Respuesta corta: **Yes, I do. / No, they don't.**",
+          "en": "**Do** + subject + base verb. Short answer: **Yes, I do. / No, they don't.**"
+        },
+        "table": [
+          {
+            "left": "Do you work?",
+            "right": "Yes, I do.",
+            "klass": "am"
+          },
+          {
+            "left": "Do they go?",
+            "right": "No, they don't.",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "En la respuesta corta no repitas el verbo principal.",
+          "en": "In the short answer, do not repeat the main verb."
+        },
+        "bad": "Yes, I work.",
+        "ok": "Yes, I do."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "¿Cuál es la respuesta corta?",
+          "en": "Which one is the short answer?"
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "Yes, I do."
+          },
+          {
+            "id": "bad",
+            "label": "Yes, I work."
+          },
+          {
+            "id": "bad2",
+            "label": "Yes, I does."
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "Do"
+        },
+        {
+          "text": "you",
+          "klass": "am"
+        },
+        {
+          "text": "work"
+        }
+      ],
+      "examples": [
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "Do you",
+          "verb": "work",
+          "klass": "am",
+          "after": "here?",
+          "es": "¿Trabajas aquí?"
+        },
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "Do they",
+          "verb": "start",
+          "klass": "am",
+          "after": "at nine?",
+          "es": "¿Empiezan a las nueve?"
+        }
+      ],
+      "pairs": [
+        {
+          "from": "Do you work?",
+          "to": "Yes, I do."
+        },
+        {
+          "from": "Do they code?",
+          "to": "No, they don't."
+        }
+      ]
+    },
+    {
+      "id": "does-she",
+      "title": {
+        "es": "Does she…?",
+        "en": "Does she…?"
+      },
+      "highlight": "Does",
+      "lead": {
+        "es": "Para he, she e it, la pregunta empieza con Does.",
+        "en": "For he, she, and it, the question starts with Does."
+      },
+      "lina": {
+        "es": "**Does she code** on Sunday? **No, she doesn't.** El verbo queda en base.",
+        "en": "**Does she code** on Sunday? **No, she doesn't.** The verb stays in the base form."
+      },
+      "rule": {
+        "text": {
+          "es": "**Does** + he/she/it + verbo base. **Does she work?** No: Does she works?",
+          "en": "**Does** + he/she/it + base verb. **Does she work?** Not: Does she works?"
+        },
+        "table": [
+          {
+            "left": "Does she work?",
+            "right": "Yes, she does.",
+            "klass": "am"
+          },
+          {
+            "left": "Does it start?",
+            "right": "No, it doesn't.",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "La -s está en does, no en el verbo.",
+          "en": "The -s is in does, not in the main verb."
+        },
+        "bad": "Does she works?",
+        "ok": "Does she work?"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "____ she work on Sunday?",
+        "options": [
+          {
+            "id": "Does",
+            "label": "Does"
+          },
+          {
+            "id": "Do",
+            "label": "Do"
+          },
+          {
+            "id": "Is",
+            "label": "Is"
+          }
+        ],
+        "answer": "Does"
+      },
+      "formula": [
+        {
+          "text": "Does"
+        },
+        {
+          "text": "she",
+          "klass": "am"
+        },
+        {
+          "text": "code"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Does she",
+          "verb": "work",
+          "klass": "am",
+          "after": "on Sunday?",
+          "es": "¿Ella trabaja el domingo?"
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "Does he",
+          "verb": "fix",
+          "klass": "am",
+          "after": "bugs at home?",
+          "es": "¿Él arregla errores en casa?"
+        }
+      ],
+      "pairs": [
+        {
+          "from": "Does she work?",
+          "to": "Yes, she does."
+        },
+        {
+          "from": "Does he code?",
+          "to": "No, he doesn't."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Yo no trabajo el domingo.",
+        "en": "I don't work on Sunday."
+      },
+      "sentence": "I ____ work on Sunday.",
+      "options": [
+        {
+          "id": "don't",
+          "label": "don't"
+        },
+        {
+          "id": "doesn't",
+          "label": "doesn't"
+        },
+        {
+          "id": "not",
+          "label": "not"
+        }
+      ],
+      "answer": "don't"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Ellos no programan de noche.",
+        "en": "They don't code at night."
+      },
+      "sentence": "They ____ code at night.",
+      "options": [
+        {
+          "id": "don't",
+          "label": "don't"
+        },
+        {
+          "id": "doesn't",
+          "label": "doesn't"
+        },
+        {
+          "id": "no",
+          "label": "no"
+        }
+      ],
+      "answer": "don't"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "Ella no trabaja el domingo.",
+        "en": "She doesn't work on Sunday."
+      },
+      "sentence": "She ____ work on Sunday.",
+      "options": [
+        {
+          "id": "doesn't",
+          "label": "doesn't"
+        },
+        {
+          "id": "don't",
+          "label": "don't"
+        },
+        {
+          "id": "not",
+          "label": "not"
+        }
+      ],
+      "answer": "doesn't"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "Él no arregla errores en casa.",
+        "en": "He doesn't fix bugs at home."
+      },
+      "sentence": "He ____ fix bugs at home.",
+      "options": [
+        {
+          "id": "doesn't",
+          "label": "doesn't"
+        },
+        {
+          "id": "don't",
+          "label": "don't"
+        },
+        {
+          "id": "not",
+          "label": "not"
+        }
+      ],
+      "answer": "doesn't"
+    },
+    {
+      "id": "e5",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Tú trabajas aquí?",
+        "en": "Do you work here?"
+      },
+      "sentence": "____ you work here?",
+      "options": [
+        {
+          "id": "Do",
+          "label": "Do"
+        },
+        {
+          "id": "Does",
+          "label": "Does"
+        },
+        {
+          "id": "Are",
+          "label": "Are"
+        }
+      ],
+      "answer": "Do"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Ella programa el domingo?",
+        "en": "Does she code on Sunday?"
+      },
+      "sentence": "____ she code on Sunday?",
+      "options": [
+        {
+          "id": "Does",
+          "label": "Does"
+        },
+        {
+          "id": "Do",
+          "label": "Do"
+        },
+        {
+          "id": "Is",
+          "label": "Is"
+        }
+      ],
+      "answer": "Does"
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": {
+        "es": "Respuesta corta de sí.",
+        "en": "Short yes."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Yes, I do."
+        },
+        {
+          "id": "bad",
+          "label": "Yes, I work."
+        },
+        {
+          "id": "bad2",
+          "label": "Yes, I does."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": {
+        "es": "Respuesta corta de no, ella.",
+        "en": "Short no for she."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "No, she doesn't."
+        },
+        {
+          "id": "bad",
+          "label": "No, she don't."
+        },
+        {
+          "id": "bad2",
+          "label": "No, she not."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e9",
+      "type": "fill",
+      "prompt": {
+        "es": "Nosotros no empezamos a las seis.",
+        "en": "We don't start at six."
+      },
+      "sentence": "We ____ start at six.",
+      "options": [
+        {
+          "id": "don't",
+          "label": "don't"
+        },
+        {
+          "id": "doesn't",
+          "label": "doesn't"
+        },
+        {
+          "id": "not",
+          "label": "not"
+        }
+      ],
+      "answer": "don't"
+    },
+    {
+      "id": "e10",
+      "type": "fill",
+      "prompt": {
+        "es": "Eso no empieza el domingo.",
+        "en": "It doesn't start on Sunday."
+      },
+      "sentence": "It ____ start on Sunday.",
+      "options": [
+        {
+          "id": "doesn't",
+          "label": "doesn't"
+        },
+        {
+          "id": "don't",
+          "label": "don't"
+        },
+        {
+          "id": "not",
+          "label": "not"
+        }
+      ],
+      "answer": "doesn't"
+    },
+    {
+      "id": "e11",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Do"
+        },
+        {
+          "id": "w1",
+          "label": "you"
+        },
+        {
+          "id": "w2",
+          "label": "work"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Does"
+        },
+        {
+          "id": "w1",
+          "label": "she"
+        },
+        {
+          "id": "w2",
+          "label": "code"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "She doesn't work."
+        },
+        {
+          "id": "bad",
+          "label": "She don't work."
+        },
+        {
+          "id": "bad2",
+          "label": "She doesn't works."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e14",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Él va a la oficina?",
+        "en": "Does he go to the office?"
+      },
+      "sentence": "____ he go to the office?",
+      "options": [
+        {
+          "id": "Does",
+          "label": "Does"
+        },
+        {
+          "id": "Do",
+          "label": "Do"
+        },
+        {
+          "id": "Is",
+          "label": "Is"
+        }
+      ],
+      "answer": "Does"
+    },
+    {
+      "id": "e15",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Ellos programan?",
+        "en": "Do they code?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Yes, they do."
+        },
+        {
+          "id": "bad",
+          "label": "Yes, they does."
+        },
+        {
+          "id": "bad2",
+          "label": "Yes, they work."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e16",
+      "type": "fill",
+      "prompt": {
+        "es": "Tú no lees eso.",
+        "en": "You don't read that."
+      },
+      "sentence": "You ____ read that.",
+      "options": [
+        {
+          "id": "don't",
+          "label": "don't"
+        },
+        {
+          "id": "doesn't",
+          "label": "doesn't"
+        },
+        {
+          "id": "not",
+          "label": "not"
+        }
+      ],
+      "answer": "don't"
+    },
+    {
+      "id": "e17",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "No"
+        },
+        {
+          "id": "w1",
+          "label": "she"
+        },
+        {
+          "id": "w2",
+          "label": "doesn't"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e18",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Does she work?"
+        },
+        {
+          "id": "bad",
+          "label": "Does she works?"
+        },
+        {
+          "id": "bad2",
+          "label": "Do she work?"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: ella trabaja.",
+        "en": "Review: she works."
+      },
+      "sentence": "On Monday she ____.",
+      "options": [
+        {
+          "id": "works",
+          "label": "works"
+        },
+        {
+          "id": "work",
+          "label": "work"
+        },
+        {
+          "id": "working",
+          "label": "working"
+        }
+      ],
+      "answer": "works",
+      "review": 12
+    },
+    {
+      "id": "e20",
+      "type": "fill",
+      "prompt": {
+        "es": "Yo no estudio el domingo.",
+        "en": "I don't study on Sunday."
+      },
+      "sentence": "I ____ study on Sunday.",
+      "options": [
+        {
+          "id": "don't",
+          "label": "don't"
+        },
+        {
+          "id": "doesn't",
+          "label": "doesn't"
+        },
+        {
+          "id": "not",
+          "label": "not"
+        }
+      ],
+      "answer": "don't"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "Domingo en casa",
+        "en": "Sunday at home"
+      },
+      "paragraphs": [
+        {
+          "text": "Sunday is a free day for Lina. She doesn't work, and she doesn't code.",
+          "heading": {
+            "es": "No el domingo",
+            "en": "Not on Sunday"
+          },
+          "image": "amigos",
+          "alt": "El equipo"
+        },
+        {
+          "text": "I don't go to the office on Sunday, she says. I rest at home."
+        },
+        {
+          "text": "Tom doesn't work on Sunday either. He reads a book and he drinks tea."
+        },
+        {
+          "text": "Do you work on Sunday? Ana asks the team on Friday."
+        },
+        {
+          "text": "No, I don't, Lina says. No, I don't, Tom says too."
+        },
+        {
+          "text": "Sam and Mia don't code at night. They rest, and they walk in the park."
+        },
+        {
+          "text": "Does Mia design on Sunday? No, she doesn't. She cooks and she calls her family."
+        },
+        {
+          "text": "Does Tom fix bugs at home? No, he doesn't. He only fixes bugs at the office."
+        },
+        {
+          "text": "We don't start meetings on Sunday. The week starts on Monday."
+        },
+        {
+          "text": "It doesn't rain today, so Lina walks to the park with a small notebook."
+        },
+        {
+          "text": "In the park she sees a friend. Do you study English? the friend asks.",
+          "heading": {
+            "es": "¿Tú trabajas?",
+            "en": "Do you work?"
+          }
+        },
+        {
+          "text": "Yes, I do, Lina says. I study a little every evening, but not on Sunday morning."
+        },
+        {
+          "text": "Does your manager call you? the friend asks. No, she doesn't. Ana rests too."
+        },
+        {
+          "text": "They don't talk about tickets. They talk about food, music, and the sunny day."
+        },
+        {
+          "text": "Lina doesn't open her laptop. The laptop stays at home, on the desk."
+        },
+        {
+          "text": "Do they play a game? Yes, they do. They play for twenty minutes and then they stop."
+        },
+        {
+          "text": "He doesn't watch the work screen. She doesn't check the tests. Sunday stays free."
+        },
+        {
+          "text": "At six Lina goes home. She doesn't take the bus. She walks."
+        },
+        {
+          "text": "Ana sends one short note: Rest well. We don't work today."
+        },
+        {
+          "text": "Lina smiles. Don't and doesn't keep Sunday quiet. On Monday, she works again."
+        }
+      ],
+      "glossary": {
+        "sunday": {
+          "es": "domingo",
+          "ipa": "/ˈsʌndeɪ/"
+        },
+        "free": {
+          "es": "libre",
+          "ipa": "/friː/"
+        },
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "doesn't": {
+          "es": "no",
+          "ipa": "/ˈdʌzənt/"
+        },
+        "work": {
+          "es": "trabajo",
+          "ipa": "/wɜːrk/"
+        },
+        "code": {
+          "es": "código / programar",
+          "ipa": "/koʊd/"
+        },
+        "go": {
+          "es": "ir",
+          "ipa": "/ɡoʊ/"
+        },
+        "office": {
+          "es": "oficina",
+          "ipa": "/ˈɒfɪs/"
+        },
+        "rest": {
+          "es": "descansar",
+          "ipa": "/rest/"
+        },
+        "home": {
+          "es": "casa",
+          "ipa": "/hoʊm/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "either": {
+          "es": "tampoco",
+          "ipa": "/ˈaɪðər/"
+        },
+        "reads": {
+          "es": "lee",
+          "ipa": "/riːdz/"
+        },
+        "book": {
+          "es": "libro",
+          "ipa": "/bʊk/"
+        },
+        "drinks": {
+          "es": "bebe",
+          "ipa": "/drɪŋks/"
+        },
+        "tea": {
+          "es": "té",
+          "ipa": "/tiː/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "asks": {
+          "es": "pregunta",
+          "ipa": "/æsks/"
+        },
+        "team": {
+          "es": "equipo",
+          "ipa": "/tiːm/"
+        },
+        "friday": {
+          "es": "viernes",
+          "ipa": "/ˈfraɪdeɪ/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "night": {
+          "es": "noche",
+          "ipa": "/naɪt/"
+        },
+        "walk": {
+          "es": "caminar",
+          "ipa": "/wɔːk/"
+        },
+        "park": {
+          "es": "parque",
+          "ipa": "/pɑːrk/"
+        },
+        "design": {
+          "es": "diseñar / diseño",
+          "ipa": "/dɪˈzaɪn/"
+        },
+        "cooks": {
+          "es": "cocina",
+          "ipa": "/kʊks/"
+        },
+        "calls": {
+          "es": "llama",
+          "ipa": "/kɔːlz/"
+        },
+        "family": {
+          "es": "familia",
+          "ipa": "/ˈfæməli/"
+        },
+        "fix": {
+          "es": "arreglar",
+          "ipa": "/fɪks/"
+        },
+        "bugs": {
+          "es": "errores",
+          "ipa": "/bʌɡz/"
+        },
+        "only": {
+          "es": "solamente",
+          "ipa": "/ˈoʊnli/"
+        },
+        "fixes": {
+          "es": "corrige",
+          "ipa": "/ˈfɪksɪz/"
+        },
+        "start": {
+          "es": "empezar",
+          "ipa": "/stɑːrt/"
+        },
+        "meetings": {
+          "es": "reuniones",
+          "ipa": "/ˈmiːtɪŋz/"
+        },
+        "week": {
+          "es": "semana",
+          "ipa": "/wiːk/"
+        },
+        "monday": {
+          "es": "lunes",
+          "ipa": "/ˈmʌndeɪ/"
+        },
+        "rain": {
+          "es": "lluvia",
+          "ipa": "/reɪn/"
+        },
+        "so": {
+          "es": "por eso",
+          "ipa": "/soʊ/"
+        },
+        "small": {
+          "es": "pequeño",
+          "ipa": "/smɔːl/"
+        },
+        "notebook": {
+          "es": "cuaderno",
+          "ipa": "/ˈnoʊtbʊk/"
+        },
+        "sees": {
+          "es": "ve",
+          "ipa": "/siːz/"
+        },
+        "friend": {
+          "es": "amigo",
+          "ipa": "/frend/"
+        },
+        "study": {
+          "es": "estudiar",
+          "ipa": "/ˈstʌdi/"
+        },
+        "english": {
+          "es": "inglés",
+          "ipa": "/ˈɪŋɡlɪʃ/"
+        },
+        "every": {
+          "es": "cada",
+          "ipa": "/ˈevri/"
+        },
+        "evening": {
+          "es": "atardecer",
+          "ipa": "/ˈiːvnɪŋ/"
+        },
+        "morning": {
+          "es": "mañana",
+          "ipa": "/ˈmɔːrnɪŋ/"
+        },
+        "manager": {
+          "es": "jefa, gerente",
+          "ipa": "/ˈmænɪdʒər/"
+        },
+        "call": {
+          "es": "llamada",
+          "ipa": "/kɔːl/"
+        },
+        "talk": {
+          "es": "hablar",
+          "ipa": "/tɔːk/"
+        },
+        "about": {
+          "es": "alrededor de",
+          "ipa": "/əˈbaʊt/"
+        },
+        "ticket": {
+          "es": "ticket",
+          "ipa": "/ˈtɪkɪt/"
+        },
+        "food": {
+          "es": "comida",
+          "ipa": "/fuːd/"
+        },
+        "music": {
+          "es": "música",
+          "ipa": "/ˈmjuːzɪk/"
+        },
+        "sunny": {
+          "es": "soleado",
+          "ipa": "/ˈsʌni/"
+        },
+        "open": {
+          "es": "abrir / abierto",
+          "ipa": "/ˈoʊpən/"
+        },
+        "laptop": {
+          "es": "laptop, portátil",
+          "ipa": "/ˈlæptɑːp/"
+        },
+        "stays": {
+          "es": "sigue",
+          "ipa": "/steɪz/"
+        },
+        "desk": {
+          "es": "escritorio",
+          "ipa": "/desk/"
+        },
+        "play": {
+          "es": "jugar",
+          "ipa": "/pleɪ/"
+        },
+        "game": {
+          "es": "juego",
+          "ipa": "/ɡeɪm/"
+        },
+        "twenty": {
+          "es": "veinte",
+          "ipa": "/ˈtwenti/"
+        },
+        "minutes": {
+          "es": "minutos",
+          "ipa": "/ˈmɪnɪts/"
+        },
+        "then": {
+          "es": "entonces",
+          "ipa": "/ðen/"
+        },
+        "stop": {
+          "es": "parar",
+          "ipa": "/stɑːp/"
+        },
+        "watch": {
+          "es": "mirar",
+          "ipa": "/wɑːtʃ/"
+        },
+        "screen": {
+          "es": "pantalla",
+          "ipa": "/skriːn/"
+        },
+        "check": {
+          "es": "revisar",
+          "ipa": "/tʃek/"
+        },
+        "tests": {
+          "es": "pruebas",
+          "ipa": "/tests/"
+        },
+        "six": {
+          "es": "seis",
+          "ipa": "/sɪks/"
+        },
+        "goes": {
+          "es": "va",
+          "ipa": "/ɡoʊz/"
+        },
+        "take": {
+          "es": "tomar",
+          "ipa": "/teɪk/"
+        },
+        "bus": {
+          "es": "autobús",
+          "ipa": "/bʌs/"
+        },
+        "sends": {
+          "es": "envía",
+          "ipa": "/sendz/"
+        },
+        "one": {
+          "es": "una",
+          "ipa": "/wʌn/"
+        },
+        "short": {
+          "es": "corta",
+          "ipa": "/ʃɔːrt/"
+        },
+        "note": {
+          "es": "nota",
+          "ipa": "/noʊt/"
+        },
+        "well": {
+          "es": "bien",
+          "ipa": "/wel/"
+        },
+        "smiles": {
+          "es": "sonríe",
+          "ipa": "/smaɪlz/"
+        },
+        "keep": {
+          "es": "mantener",
+          "ipa": "/kiːp/"
+        },
+        "quiet": {
+          "es": "tranquilo",
+          "ipa": "/ˈkwaɪət/"
+        },
+        "again": {
+          "es": "otra vez",
+          "ipa": "/əˈɡen/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "No y preguntas",
+      "en": "Negatives and questions"
+    },
+    "tracks": [
+      {
+        "id": "sunday",
+        "title": {
+          "es": "El domingo",
+          "en": "Sunday"
+        },
+        "sentences": [
+          "Sunday is quiet, and Lina doesn't work.",
+          "She doesn't code, and she doesn't open the laptop.",
+          "I don't go to the office on Sunday, she tells Tom.",
+          "Tom doesn't work either. He reads a book at home.",
+          "They don't talk about bugs or tickets.",
+          "Sam and Mia don't code at night on Sunday.",
+          "They walk in the park and they rest.",
+          "Ana doesn't call the team. She rests too.",
+          "We don't start meetings on Sunday, Lina says.",
+          "The week starts on Monday, not today.",
+          "The laptop stays on the desk at home.",
+          "Lina doesn't check the tests, and Tom doesn't fix bugs.",
+          "Sunday is a free day for the whole team.",
+          "They don't work, and that is the plan.",
+          "One more time. Sunday is quiet, and Lina doesn't work.",
+          "One more time. She doesn't code, and she doesn't open the laptop.",
+          "One more time. I don't go to the office on Sunday, she tells Tom.",
+          "One more time. Tom doesn't work either. He reads a book at home.",
+          "One more time. They don't talk about bugs or tickets.",
+          "One more time. Sam and Mia don't code at night on Sunday.",
+          "One more time. They walk in the park and they rest.",
+          "One more time. Ana doesn't call the team. She rests too.",
+          "One more time. We don't start meetings on Sunday, Lina says.",
+          "One more time. The week starts on Monday, not today.",
+          "One more time. The laptop stays on the desk at home.",
+          "One more time. Lina doesn't check the tests, and Tom doesn't fix bugs.",
+          "One more time. Sunday is a free day for the whole team.",
+          "One more time. They don't work, and that is the plan.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Lina no trabaja.",
+              "en": "Lina doesn't work."
+            },
+            "sentence": "She ____ work on Sunday.",
+            "options": [
+              {
+                "id": "doesn't",
+                "label": "doesn't"
+              },
+              {
+                "id": "don't",
+                "label": "don't"
+              },
+              {
+                "id": "not",
+                "label": "not"
+              }
+            ],
+            "answer": "doesn't",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Yo no voy.",
+              "en": "I don't go."
+            },
+            "sentence": "I ____ go to the office.",
+            "options": [
+              {
+                "id": "don't",
+                "label": "don't"
+              },
+              {
+                "id": "doesn't",
+                "label": "doesn't"
+              },
+              {
+                "id": "not",
+                "label": "not"
+              }
+            ],
+            "answer": "don't",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Ana llama al equipo?",
+              "en": "Does Ana call the team?"
+            },
+            "options": [
+              {
+                "id": "no",
+                "label": "No, she doesn't."
+              },
+              {
+                "id": "yes",
+                "label": "Yes, she does."
+              },
+              {
+                "id": "work",
+                "label": "Yes, she works."
+              }
+            ],
+            "answer": "no",
+            "id": "q3"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuándo empieza la semana?",
+              "en": "When does the week start?"
+            },
+            "options": [
+              {
+                "id": "mon",
+                "label": "on Monday"
+              },
+              {
+                "id": "sun",
+                "label": "on Sunday"
+              },
+              {
+                "id": "night",
+                "label": "at night"
+              }
+            ],
+            "answer": "mon",
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "questions",
+        "title": {
+          "es": "Las preguntas",
+          "en": "The questions"
+        },
+        "sentences": [
+          "On Friday, Ana asks the team about Sunday.",
+          "Do you work on Sunday? she asks Lina.",
+          "No, I don't, Lina says.",
+          "Do you code at home? Ana asks Tom.",
+          "No, I don't, Tom says. I read and I rest.",
+          "Do they walk in the park? Yes, they do.",
+          "Sam and Mia walk, and they don't open their laptops.",
+          "Does Mia design on Sunday? No, she doesn't.",
+          "She cooks and she calls her family.",
+          "Does Tom fix bugs at home? No, he doesn't.",
+          "The short answers use do, don't, does, and doesn't.",
+          "Yes, I do. No, I don't. Yes, she does. No, she doesn't.",
+          "Ana says, Do not answer Yes, I work. Answer Yes, I do.",
+          "The team repeats the four short answers.",
+          "One more time. On Friday, Ana asks the team about Sunday.",
+          "One more time. Do you work on Sunday? she asks Lina.",
+          "One more time. No, I don't, Lina says.",
+          "One more time. Do you code at home? Ana asks Tom.",
+          "One more time. No, I don't, Tom says. I read and I rest.",
+          "One more time. Do they walk in the park? Yes, they do.",
+          "One more time. Sam and Mia walk, and they don't open their laptops.",
+          "One more time. Does Mia design on Sunday? No, she doesn't.",
+          "One more time. She cooks and she calls her family.",
+          "One more time. Does Tom fix bugs at home? No, he doesn't.",
+          "One more time. The short answers use do, don't, does, and doesn't.",
+          "One more time. Yes, I do. No, I don't. Yes, she does. No, she doesn't.",
+          "One more time. Ana says, Do not answer Yes, I work. Answer Yes, I do.",
+          "One more time. The team repeats the four short answers.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time."
+        ],
+        "questions": [
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Lina trabaja el domingo?",
+              "en": "Does Lina work on Sunday?"
+            },
+            "options": [
+              {
+                "id": "no",
+                "label": "No, I don't."
+              },
+              {
+                "id": "yes",
+                "label": "Yes, I do."
+              },
+              {
+                "id": "works",
+                "label": "Yes, I work."
+              }
+            ],
+            "answer": "no",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "¿Tú trabajas?",
+              "en": "Do you work?"
+            },
+            "sentence": "____ you work on Sunday?",
+            "options": [
+              {
+                "id": "Do",
+                "label": "Do"
+              },
+              {
+                "id": "Does",
+                "label": "Does"
+              },
+              {
+                "id": "Are",
+                "label": "Are"
+              }
+            ],
+            "answer": "Do",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "¿Ella diseña?",
+              "en": "Does she design?"
+            },
+            "sentence": "____ Mia design on Sunday?",
+            "options": [
+              {
+                "id": "Does",
+                "label": "Does"
+              },
+              {
+                "id": "Do",
+                "label": "Do"
+              },
+              {
+                "id": "Is",
+                "label": "Is"
+              }
+            ],
+            "answer": "Does",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "Yes"
+              },
+              {
+                "id": "w1",
+                "label": "they"
+              },
+              {
+                "id": "w2",
+                "label": "do"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "forms",
+        "title": {
+          "es": "Don't y doesn't",
+          "en": "Don't and doesn't"
+        },
+        "sentences": [
+          "Ana writes two negative forms on the board.",
+          "For I, you, we, and they, the word is don't.",
+          "I don't work. You don't code. We don't go. They don't start.",
+          "The verb after don't stays in the base form.",
+          "For he, she, and it, the word is doesn't.",
+          "She doesn't work. He doesn't fix. It doesn't start.",
+          "The s is inside doesn't, so the next verb has no s.",
+          "She doesn't works is wrong. She doesn't work is right.",
+          "She don't work is also wrong.",
+          "Questions use the same helpers.",
+          "Do you work? Does she work? The main verb has no s.",
+          "Does she works is wrong. Does she work is right.",
+          "Short answers do not repeat the main verb.",
+          "Yes, I do. No, she doesn't. That is enough.",
+          "One more time. Ana writes two negative forms on the board.",
+          "One more time. For I, you, we, and they, the word is don't.",
+          "One more time. I don't work. You don't code. We don't go. They don't start.",
+          "One more time. The verb after don't stays in the base form.",
+          "One more time. For he, she, and it, the word is doesn't.",
+          "One more time. She doesn't work. He doesn't fix. It doesn't start.",
+          "One more time. The s is inside doesn't, so the next verb has no s.",
+          "One more time. She doesn't works is wrong. She doesn't work is right.",
+          "One more time. She don't work is also wrong.",
+          "One more time. Questions use the same helpers.",
+          "One more time. Do you work? Does she work? The main verb has no s.",
+          "One more time. Does she works is wrong. Does she work is right.",
+          "One more time. Short answers do not repeat the main verb.",
+          "One more time. Yes, I do. No, she doesn't. That is enough.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice."
+        ],
+        "questions": [
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "She doesn't work."
+              },
+              {
+                "id": "bad",
+                "label": "She doesn't works."
+              },
+              {
+                "id": "bad2",
+                "label": "She don't work."
+              }
+            ],
+            "answer": "ok",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Ellos no empiezan.",
+              "en": "They don't start."
+            },
+            "sentence": "They ____ start.",
+            "options": [
+              {
+                "id": "don't",
+                "label": "don't"
+              },
+              {
+                "id": "doesn't",
+                "label": "doesn't"
+              },
+              {
+                "id": "not",
+                "label": "not"
+              }
+            ],
+            "answer": "don't",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál pregunta es correcta?",
+              "en": "Which question is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "Does she work?"
+              },
+              {
+                "id": "bad",
+                "label": "Does she works?"
+              },
+              {
+                "id": "bad2",
+                "label": "Do she work?"
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "No"
+              },
+              {
+                "id": "w1",
+                "label": "I"
+              },
+              {
+                "id": "w2",
+                "label": "don't"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre un día libre. Usa don't y doesn't, y una pregunta con Do you o Does she. Incluye una respuesta corta: Yes, I do o No, she doesn't.",
+      "en": "Write 2 or 3 paragraphs about a free day. Use don't and doesn't, and a question with Do you or Does she. Include a short answer: Yes, I do or No, she doesn't."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "I don't work on Sunday. Does she code? No, she doesn't.",
+      "en": "I don't work on Sunday. Does she code? No, she doesn't."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Di lo que no haces y haz dos preguntas con do o does.",
+      "en": "Say what you do not do, and ask two questions with do or does."
+    },
+    "prompts": [
+      {
+        "say": "Say something you do not do. Use don't.",
+        "tip": {
+          "es": "I don't work on Sunday.",
+          "en": "I don't work on Sunday."
+        },
+        "keywords": [
+          "don't"
+        ]
+      },
+      {
+        "say": "Say something she does not do. Use doesn't.",
+        "tip": {
+          "es": "She doesn't code on Sunday.",
+          "en": "She doesn't code on Sunday."
+        },
+        "keywords": [
+          "doesn't"
+        ]
+      },
+      {
+        "say": "Ask a classmate: Do you work here?",
+        "tip": {
+          "es": "Do you work here?",
+          "en": "Do you work here?"
+        },
+        "keywords": [
+          "do"
+        ]
+      },
+      {
+        "say": "Answer: Yes, I do. or No, I don't.",
+        "tip": {
+          "es": "Yes, I do.",
+          "en": "Yes, I do."
+        },
+        "keywords": [
+          "do"
+        ]
+      },
+      {
+        "say": "Ask about Lina: Does she work on Sunday?",
+        "tip": {
+          "es": "Does she work on Sunday?",
+          "en": "Does she work on Sunday?"
+        },
+        "keywords": [
+          "does"
+        ]
+      },
+      {
+        "say": "Give the short answer: No, she doesn't.",
+        "tip": {
+          "es": "No, she doesn't.",
+          "en": "No, she doesn't."
+        },
+        "keywords": [
+          "doesn't"
+        ]
+      }
+    ]
+  }
+}

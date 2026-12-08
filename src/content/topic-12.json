@@ -1,0 +1,2010 @@
+{
+  "id": 12,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "base",
+      "title": {
+        "es": "I, you, we, they",
+        "en": "I, you, we, they"
+      },
+      "highlight": "work",
+      "lead": {
+        "es": "Con I, you, we y they, el verbo no cambia. Es la forma base.",
+        "en": "With I, you, we, and they, the verb does not change. It is the base form."
+      },
+      "lina": {
+        "es": "**I work. You work. We work. They work.** El verbo se queda igual.",
+        "en": "**I work. You work. We work. They work.** The verb stays the same."
+      },
+      "rule": {
+        "text": {
+          "es": "I / you / we / they + verbo base: **I code, you test, we share, they design.**",
+          "en": "I / you / we / they + base verb: **I code, you test, we share, they design.**"
+        },
+        "table": [
+          {
+            "left": "I",
+            "right": "work",
+            "klass": "am"
+          },
+          {
+            "left": "you",
+            "right": "work",
+            "klass": "am"
+          },
+          {
+            "left": "we",
+            "right": "work",
+            "klass": "am"
+          },
+          {
+            "left": "they",
+            "right": "work",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No pongas -s con I o they.",
+          "en": "Do not add -s with I or they."
+        },
+        "bad": "They works here.",
+        "ok": "They work here."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "They ____ in the office.",
+        "options": [
+          {
+            "id": "work",
+            "label": "work"
+          },
+          {
+            "id": "works",
+            "label": "works"
+          },
+          {
+            "id": "working",
+            "label": "working"
+          }
+        ],
+        "answer": "work"
+      },
+      "formula": [
+        {
+          "text": "I"
+        },
+        {
+          "text": "work",
+          "klass": "am"
+        },
+        {
+          "text": "here"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "I",
+          "verb": "work",
+          "klass": "am",
+          "after": "in the office.",
+          "es": "Yo trabajo en la oficina."
+        },
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "They",
+          "verb": "design",
+          "klass": "am",
+          "after": "the new page.",
+          "es": "Ellos diseñan la página nueva."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "I work",
+          "to": "base"
+        },
+        {
+          "from": "you work",
+          "to": "base"
+        },
+        {
+          "from": "we work",
+          "to": "base"
+        },
+        {
+          "from": "they work",
+          "to": "base"
+        }
+      ],
+      "interactive": {
+        "type": "subjects",
+        "start": "I",
+        "items": [
+          {
+            "subject": "I",
+            "verb": "am",
+            "label": "work"
+          },
+          {
+            "subject": "You",
+            "verb": "am",
+            "label": "work"
+          },
+          {
+            "subject": "We",
+            "verb": "am",
+            "label": "work"
+          },
+          {
+            "subject": "They",
+            "verb": "am",
+            "label": "work"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s",
+      "title": {
+        "es": "He, she, it + s",
+        "en": "He, she, it + s"
+      },
+      "highlight": "works",
+      "lead": {
+        "es": "Con he, she e it, el verbo suma -s.",
+        "en": "With he, she, and it, the verb adds -s."
+      },
+      "lina": {
+        "es": "**She works. He codes. It starts.** Una sola persona, una -s.",
+        "en": "**She works. He codes. It starts.** One person, one -s."
+      },
+      "rule": {
+        "text": {
+          "es": "He / she / it + verbo + **s**: **works, codes, starts, reads**.",
+          "en": "He / she / it + verb + **s**: **works, codes, starts, reads**."
+        },
+        "table": [
+          {
+            "left": "work",
+            "right": "works",
+            "klass": "am"
+          },
+          {
+            "left": "code",
+            "right": "codes",
+            "klass": "am"
+          },
+          {
+            "left": "start",
+            "right": "starts",
+            "klass": "am"
+          },
+          {
+            "left": "read",
+            "right": "reads",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "La -s es de él, ella o eso. No de yo.",
+          "en": "The -s is for he, she, or it. Not for I."
+        },
+        "bad": "She work here.",
+        "ok": "She works here."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "She ____ every day.",
+        "options": [
+          {
+            "id": "works",
+            "label": "works"
+          },
+          {
+            "id": "work",
+            "label": "work"
+          },
+          {
+            "id": "working",
+            "label": "working"
+          }
+        ],
+        "answer": "works"
+      },
+      "formula": [
+        {
+          "text": "She"
+        },
+        {
+          "text": "works",
+          "klass": "am"
+        },
+        {
+          "text": "here"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "She",
+          "verb": "works",
+          "klass": "am",
+          "after": "every day.",
+          "es": "Ella trabaja cada día."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "He",
+          "verb": "codes",
+          "klass": "am",
+          "after": "in the morning.",
+          "es": "Él programa en la mañana."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "I work",
+          "to": "she works"
+        },
+        {
+          "from": "they code",
+          "to": "he codes"
+        },
+        {
+          "from": "we start",
+          "to": "it starts"
+        }
+      ]
+    },
+    {
+      "id": "es",
+      "title": {
+        "es": "Verbos con -es",
+        "en": "Verbs with -es"
+      },
+      "highlight": "-es",
+      "lead": {
+        "es": "Si el verbo termina en ch, sh, s, x u o, suma -es.",
+        "en": "If the verb ends in ch, sh, s, x, or o, add -es."
+      },
+      "lina": {
+        "es": "**Fix** termina en x, así que Tom **fixes** el bug. **Go** termina en o: she **goes**.",
+        "en": "**Fix** ends in x, so Tom **fixes** the bug. **Go** ends in o: she **goes**."
+      },
+      "rule": {
+        "text": {
+          "es": "ch, sh, s, x, o → **-es**: **watches, fixes, goes, passes**.",
+          "en": "ch, sh, s, x, o → **-es**: **watches, fixes, goes, passes**."
+        },
+        "table": [
+          {
+            "left": "fix",
+            "right": "fixes",
+            "klass": "am"
+          },
+          {
+            "left": "go",
+            "right": "goes",
+            "klass": "am"
+          },
+          {
+            "left": "watch",
+            "right": "watches",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas fixs ni gos.",
+          "en": "Do not say fixs or gos."
+        },
+        "bad": "He fixs the test.",
+        "ok": "He fixes the test."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "He ____ the bug.",
+        "options": [
+          {
+            "id": "fixes",
+            "label": "fixes"
+          },
+          {
+            "id": "fix",
+            "label": "fix"
+          },
+          {
+            "id": "fixs",
+            "label": "fixs"
+          }
+        ],
+        "answer": "fixes"
+      },
+      "formula": [
+        {
+          "text": "He"
+        },
+        {
+          "text": "fixes",
+          "klass": "am"
+        },
+        {
+          "text": "the bug"
+        }
+      ],
+      "examples": [
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "He",
+          "verb": "fixes",
+          "klass": "am",
+          "after": "the bug.",
+          "es": "Él arregla el error."
+        },
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "She",
+          "verb": "goes",
+          "klass": "am",
+          "after": "to the office.",
+          "es": "Ella va a la oficina."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "fix",
+          "to": "fixes"
+        },
+        {
+          "from": "watch",
+          "to": "watches"
+        },
+        {
+          "from": "go",
+          "to": "goes"
+        },
+        {
+          "from": "pass",
+          "to": "passes"
+        }
+      ]
+    },
+    {
+      "id": "ies",
+      "title": {
+        "es": "Y cambia a -ies",
+        "en": "Y changes to -ies"
+      },
+      "highlight": "studies",
+      "lead": {
+        "es": "Consonante + y cambia a -ies. Vocal + y solo suma -s.",
+        "en": "A consonant plus y changes to -ies. A vowel plus y only adds -s."
+      },
+      "lina": {
+        "es": "**Study** tiene consonante antes de y: she **studies**. **Play** tiene vocal: he **plays**.",
+        "en": "**Study** has a consonant before y: she **studies**. **Play** has a vowel: he **plays**."
+      },
+      "rule": {
+        "text": {
+          "es": "Consonante + y → **-ies**: study → **studies**, try → **tries**. Vocal + y → **-s**: play → **plays**.",
+          "en": "Consonant + y → **-ies**: study → **studies**, try → **tries**. Vowel + y → **-s**: play → **plays**."
+        },
+        "table": [
+          {
+            "left": "study",
+            "right": "studies",
+            "klass": "am"
+          },
+          {
+            "left": "try",
+            "right": "tries",
+            "klass": "am"
+          },
+          {
+            "left": "play",
+            "right": "plays",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No escribas studys.",
+          "en": "Do not write studys."
+        },
+        "bad": "She studys English.",
+        "ok": "She studies English."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "Lina ____ English.",
+        "options": [
+          {
+            "id": "studies",
+            "label": "studies"
+          },
+          {
+            "id": "study",
+            "label": "study"
+          },
+          {
+            "id": "studys",
+            "label": "studys"
+          }
+        ],
+        "answer": "studies"
+      },
+      "formula": [
+        {
+          "text": "She"
+        },
+        {
+          "text": "studies",
+          "klass": "am"
+        },
+        {
+          "text": "English"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "She",
+          "verb": "studies",
+          "klass": "am",
+          "after": "English.",
+          "es": "Ella estudia inglés."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "He",
+          "verb": "plays",
+          "klass": "am",
+          "after": "a short game.",
+          "es": "Él juega un juego corto."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "study",
+          "to": "studies"
+        },
+        {
+          "from": "try",
+          "to": "tries"
+        },
+        {
+          "from": "play",
+          "to": "plays"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Yo trabajo aquí.",
+        "en": "I work here."
+      },
+      "sentence": "I ____ here.",
+      "options": [
+        {
+          "id": "work",
+          "label": "work"
+        },
+        {
+          "id": "works",
+          "label": "works"
+        },
+        {
+          "id": "working",
+          "label": "working"
+        }
+      ],
+      "answer": "work"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Ellos diseñan.",
+        "en": "They design."
+      },
+      "sentence": "They ____ the page.",
+      "options": [
+        {
+          "id": "design",
+          "label": "design"
+        },
+        {
+          "id": "designs",
+          "label": "designs"
+        },
+        {
+          "id": "designing",
+          "label": "designing"
+        }
+      ],
+      "answer": "design"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "Ella trabaja.",
+        "en": "She works."
+      },
+      "sentence": "She ____ every day.",
+      "options": [
+        {
+          "id": "works",
+          "label": "works"
+        },
+        {
+          "id": "work",
+          "label": "work"
+        },
+        {
+          "id": "working",
+          "label": "working"
+        }
+      ],
+      "answer": "works"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "Él programa.",
+        "en": "He codes."
+      },
+      "sentence": "He ____ in the morning.",
+      "options": [
+        {
+          "id": "codes",
+          "label": "codes"
+        },
+        {
+          "id": "code",
+          "label": "code"
+        },
+        {
+          "id": "coding",
+          "label": "coding"
+        }
+      ],
+      "answer": "codes"
+    },
+    {
+      "id": "e5",
+      "type": "fill",
+      "prompt": {
+        "es": "Él arregla el error.",
+        "en": "He fixes the bug."
+      },
+      "sentence": "He ____ the bug.",
+      "options": [
+        {
+          "id": "fixes",
+          "label": "fixes"
+        },
+        {
+          "id": "fix",
+          "label": "fix"
+        },
+        {
+          "id": "fixs",
+          "label": "fixs"
+        }
+      ],
+      "answer": "fixes"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "Ella va a la oficina.",
+        "en": "She goes to the office."
+      },
+      "sentence": "She ____ to the office.",
+      "options": [
+        {
+          "id": "goes",
+          "label": "goes"
+        },
+        {
+          "id": "go",
+          "label": "go"
+        },
+        {
+          "id": "gos",
+          "label": "gos"
+        }
+      ],
+      "answer": "goes"
+    },
+    {
+      "id": "e7",
+      "type": "fill",
+      "prompt": {
+        "es": "Ella estudia.",
+        "en": "She studies."
+      },
+      "sentence": "She ____ English.",
+      "options": [
+        {
+          "id": "studies",
+          "label": "studies"
+        },
+        {
+          "id": "study",
+          "label": "study"
+        },
+        {
+          "id": "studys",
+          "label": "studys"
+        }
+      ],
+      "answer": "studies"
+    },
+    {
+      "id": "e8",
+      "type": "fill",
+      "prompt": {
+        "es": "Él juega.",
+        "en": "He plays."
+      },
+      "sentence": "He ____ a game.",
+      "options": [
+        {
+          "id": "plays",
+          "label": "plays"
+        },
+        {
+          "id": "play",
+          "label": "play"
+        },
+        {
+          "id": "plaies",
+          "label": "plaies"
+        }
+      ],
+      "answer": "plays"
+    },
+    {
+      "id": "e9",
+      "type": "fill",
+      "prompt": {
+        "es": "Nosotros compartimos archivos.",
+        "en": "We share files."
+      },
+      "sentence": "We ____ files.",
+      "options": [
+        {
+          "id": "share",
+          "label": "share"
+        },
+        {
+          "id": "shares",
+          "label": "shares"
+        },
+        {
+          "id": "sharing",
+          "label": "sharing"
+        }
+      ],
+      "answer": "share"
+    },
+    {
+      "id": "e10",
+      "type": "fill",
+      "prompt": {
+        "es": "Eso empieza a las nueve.",
+        "en": "It starts at nine."
+      },
+      "sentence": "It ____ at nine.",
+      "options": [
+        {
+          "id": "starts",
+          "label": "starts"
+        },
+        {
+          "id": "start",
+          "label": "start"
+        },
+        {
+          "id": "starting",
+          "label": "starting"
+        }
+      ],
+      "answer": "starts"
+    },
+    {
+      "id": "e11",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "She"
+        },
+        {
+          "id": "w1",
+          "label": "works"
+        },
+        {
+          "id": "w2",
+          "label": "here"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "They"
+        },
+        {
+          "id": "w1",
+          "label": "work"
+        },
+        {
+          "id": "w2",
+          "label": "here"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "He fixes the test."
+        },
+        {
+          "id": "bad",
+          "label": "He fix the test."
+        },
+        {
+          "id": "bad2",
+          "label": "They fixes the test."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e14",
+      "type": "fill",
+      "prompt": {
+        "es": "Ella mira la pantalla.",
+        "en": "She watches the screen."
+      },
+      "sentence": "She ____ the screen.",
+      "options": [
+        {
+          "id": "watches",
+          "label": "watches"
+        },
+        {
+          "id": "watch",
+          "label": "watch"
+        },
+        {
+          "id": "watchs",
+          "label": "watchs"
+        }
+      ],
+      "answer": "watches"
+    },
+    {
+      "id": "e15",
+      "type": "fill",
+      "prompt": {
+        "es": "Él intenta otra vez.",
+        "en": "He tries again."
+      },
+      "sentence": "He ____ again.",
+      "options": [
+        {
+          "id": "tries",
+          "label": "tries"
+        },
+        {
+          "id": "try",
+          "label": "try"
+        },
+        {
+          "id": "trys",
+          "label": "trys"
+        }
+      ],
+      "answer": "tries"
+    },
+    {
+      "id": "e16",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: yo soy.",
+        "en": "Review: I am."
+      },
+      "sentence": "I ____ a developer.",
+      "options": [
+        {
+          "id": "am",
+          "label": "am"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "are",
+          "label": "are"
+        }
+      ],
+      "answer": "am",
+      "review": 4
+    },
+    {
+      "id": "e17",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "She studies every day."
+        },
+        {
+          "id": "bad",
+          "label": "She study every day."
+        },
+        {
+          "id": "bad2",
+          "label": "I studies every day."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e18",
+      "type": "fill",
+      "prompt": {
+        "es": "Mia diseña.",
+        "en": "Mia designs."
+      },
+      "sentence": "Mia ____ the page.",
+      "options": [
+        {
+          "id": "designs",
+          "label": "designs"
+        },
+        {
+          "id": "design",
+          "label": "design"
+        },
+        {
+          "id": "designing",
+          "label": "designing"
+        }
+      ],
+      "answer": "designs"
+    },
+    {
+      "id": "e19",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Lina"
+        },
+        {
+          "id": "w1",
+          "label": "studies"
+        },
+        {
+          "id": "w2",
+          "label": "English"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e20",
+      "type": "fill",
+      "prompt": {
+        "es": "Tú lees el correo.",
+        "en": "You read the email."
+      },
+      "sentence": "You ____ the email.",
+      "options": [
+        {
+          "id": "read",
+          "label": "read"
+        },
+        {
+          "id": "reads",
+          "label": "reads"
+        },
+        {
+          "id": "reading",
+          "label": "reading"
+        }
+      ],
+      "answer": "read"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "Un día en el código",
+        "en": "A day in the code"
+      },
+      "paragraphs": [
+        {
+          "text": "Every morning Lina comes into the office and opens her laptop. She works on the new app.",
+          "heading": {
+            "es": "El día de trabajo",
+            "en": "The work day"
+          },
+          "image": "laptop-cafe",
+          "alt": "Laptop y café"
+        },
+        {
+          "text": "I work with her, Tom says. We work on the same project. We share files."
+        },
+        {
+          "text": "You work fast, Ana tells the team. They work together near the window."
+        },
+        {
+          "text": "Sam and Mia design the pages. They design slowly and they check every button."
+        },
+        {
+          "text": "The day starts at nine. It starts with a short meeting and a cup of coffee."
+        },
+        {
+          "text": "Lina reads the tickets one by one. She reads them and she writes notes."
+        },
+        {
+          "text": "Tom codes in the morning. He codes for two hours and then he tests the page."
+        },
+        {
+          "text": "Mia designs the home page. She designs a clean screen with a pink button."
+        },
+        {
+          "text": "The app needs a small fix. Tom fixes the bug before lunch."
+        },
+        {
+          "text": "Ana watches the test on her screen. She watches it and she smiles."
+        },
+        {
+          "text": "After lunch, Lina goes back to her desk. She goes online and she opens the next file.",
+          "heading": {
+            "es": "Ella y él",
+            "en": "She and he"
+          }
+        },
+        {
+          "text": "The bus goes at six, but the team stays a little more."
+        },
+        {
+          "text": "Sam passes the report to Ana. He passes it with a short note."
+        },
+        {
+          "text": "Lina studies English for twenty minutes. She studies new words from the meeting."
+        },
+        {
+          "text": "Tom tries a new idea. He tries it on his laptop and the test passes."
+        },
+        {
+          "text": "Mia plays a short sound on the page. She plays it once and the team likes it."
+        },
+        {
+          "text": "I study at night too, Lina says. They study different things, but they help each other."
+        },
+        {
+          "text": "He fixes one more bug. She checks the result. They finish the task."
+        },
+        {
+          "text": "We work here, Tom says. She works here too. The office feels calm."
+        },
+        {
+          "text": "At the end of the day Lina closes the laptop. The code is ready, and the team goes home."
+        }
+      ],
+      "glossary": {
+        "every": {
+          "es": "cada",
+          "ipa": "/ˈevri/"
+        },
+        "morning": {
+          "es": "mañana",
+          "ipa": "/ˈmɔːrnɪŋ/"
+        },
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "comes": {
+          "es": "viene",
+          "ipa": "/kʌmz/"
+        },
+        "into": {
+          "es": "hacia dentro",
+          "ipa": "/ˈɪntuː/"
+        },
+        "office": {
+          "es": "oficina",
+          "ipa": "/ˈɒfɪs/"
+        },
+        "opens": {
+          "es": "abre",
+          "ipa": "/ˈoʊpənz/"
+        },
+        "laptop": {
+          "es": "laptop, portátil",
+          "ipa": "/ˈlæptɑːp/"
+        },
+        "works": {
+          "es": "trabaja",
+          "ipa": "/wɜːrks/"
+        },
+        "app": {
+          "es": "aplicación",
+          "ipa": "/æp/"
+        },
+        "work": {
+          "es": "trabajo",
+          "ipa": "/wɜːrk/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "project": {
+          "es": "proyecto",
+          "ipa": "/ˈprɑːdʒekt/"
+        },
+        "share": {
+          "es": "compartir",
+          "ipa": "/ʃer/"
+        },
+        "files": {
+          "es": "archivos",
+          "ipa": "/faɪlz/"
+        },
+        "fast": {
+          "es": "rápido",
+          "ipa": "/fæst/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "tells": {
+          "es": "dice",
+          "ipa": "/telz/"
+        },
+        "team": {
+          "es": "equipo",
+          "ipa": "/tiːm/"
+        },
+        "together": {
+          "es": "juntos",
+          "ipa": "/təˈɡeðər/"
+        },
+        "window": {
+          "es": "ventana",
+          "ipa": "/ˈwɪndoʊ/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "design": {
+          "es": "diseñar / diseño",
+          "ipa": "/dɪˈzaɪn/"
+        },
+        "page": {
+          "es": "página",
+          "ipa": "/peɪdʒ/"
+        },
+        "slowly": {
+          "es": "despacio",
+          "ipa": "/ˈsloʊli/"
+        },
+        "check": {
+          "es": "revisar",
+          "ipa": "/tʃek/"
+        },
+        "button": {
+          "es": "botón",
+          "ipa": "/ˈbʌtən/"
+        },
+        "starts": {
+          "es": "empieza",
+          "ipa": "/stɑːrts/"
+        },
+        "nine": {
+          "es": "nueve",
+          "ipa": "/naɪn/"
+        },
+        "short": {
+          "es": "corta",
+          "ipa": "/ʃɔːrt/"
+        },
+        "meeting": {
+          "es": "reunión",
+          "ipa": "/ˈmiːtɪŋ/"
+        },
+        "cup": {
+          "es": "taza",
+          "ipa": "/kʌp/"
+        },
+        "coffee": {
+          "es": "café",
+          "ipa": "/ˈkɒfi/"
+        },
+        "reads": {
+          "es": "lee",
+          "ipa": "/riːdz/"
+        },
+        "ticket": {
+          "es": "ticket",
+          "ipa": "/ˈtɪkɪt/"
+        },
+        "one": {
+          "es": "una",
+          "ipa": "/wʌn/"
+        },
+        "by": {
+          "es": "junto a",
+          "ipa": "/baɪ/"
+        },
+        "them": {
+          "es": "los, les",
+          "ipa": "/ðem/"
+        },
+        "writes": {
+          "es": "escribe",
+          "ipa": "/raɪts/"
+        },
+        "notes": {
+          "es": "notas",
+          "ipa": "/noʊts/"
+        },
+        "codes": {
+          "es": "programa",
+          "ipa": "/koʊdz/"
+        },
+        "two": {
+          "es": "dos",
+          "ipa": "/tuː/"
+        },
+        "hours": {
+          "es": "horas",
+          "ipa": "/aʊrz/"
+        },
+        "then": {
+          "es": "entonces",
+          "ipa": "/ðen/"
+        },
+        "tests": {
+          "es": "pruebas",
+          "ipa": "/tests/"
+        },
+        "home": {
+          "es": "casa",
+          "ipa": "/hoʊm/"
+        },
+        "clean": {
+          "es": "limpio",
+          "ipa": "/kliːn/"
+        },
+        "screen": {
+          "es": "pantalla",
+          "ipa": "/skriːn/"
+        },
+        "pink": {
+          "es": "rosa",
+          "ipa": "/pɪŋk/"
+        },
+        "needs": {
+          "es": "necesita",
+          "ipa": "/niːdz/"
+        },
+        "small": {
+          "es": "pequeño",
+          "ipa": "/smɔːl/"
+        },
+        "fix": {
+          "es": "arreglar",
+          "ipa": "/fɪks/"
+        },
+        "fixes": {
+          "es": "corrige",
+          "ipa": "/ˈfɪksɪz/"
+        },
+        "bug": {
+          "es": "fallo",
+          "ipa": "/bʌɡ/"
+        },
+        "before": {
+          "es": "antes",
+          "ipa": "/bɪˈfɔːr/"
+        },
+        "lunch": {
+          "es": "almuerzo",
+          "ipa": "/lʌntʃ/"
+        },
+        "watches": {
+          "es": "mira",
+          "ipa": "/ˈwɑːtʃɪz/"
+        },
+        "test": {
+          "es": "prueba",
+          "ipa": "/test/"
+        },
+        "smiles": {
+          "es": "sonríe",
+          "ipa": "/smaɪlz/"
+        },
+        "after": {
+          "es": "después",
+          "ipa": "/ˈæftər/"
+        },
+        "goes": {
+          "es": "va",
+          "ipa": "/ɡoʊz/"
+        },
+        "back": {
+          "es": "atrás",
+          "ipa": "/bæk/"
+        },
+        "desk": {
+          "es": "escritorio",
+          "ipa": "/desk/"
+        },
+        "online": {
+          "es": "en línea",
+          "ipa": "/ˌɑːnˈlaɪn/"
+        },
+        "file": {
+          "es": "archivo",
+          "ipa": "/faɪl/"
+        },
+        "bus": {
+          "es": "autobús",
+          "ipa": "/bʌs/"
+        },
+        "six": {
+          "es": "seis",
+          "ipa": "/sɪks/"
+        },
+        "stays": {
+          "es": "sigue",
+          "ipa": "/steɪz/"
+        },
+        "more": {
+          "es": "más",
+          "ipa": "/mɔːr/"
+        },
+        "passes": {
+          "es": "aprueba",
+          "ipa": "/ˈpæsɪz/"
+        },
+        "report": {
+          "es": "informe",
+          "ipa": "/rɪˈpɔːrt/"
+        },
+        "note": {
+          "es": "nota",
+          "ipa": "/noʊt/"
+        },
+        "studies": {
+          "es": "estudia",
+          "ipa": "/ˈstʌdiz/"
+        },
+        "english": {
+          "es": "inglés",
+          "ipa": "/ˈɪŋɡlɪʃ/"
+        },
+        "twenty": {
+          "es": "veinte",
+          "ipa": "/ˈtwenti/"
+        },
+        "minutes": {
+          "es": "minutos",
+          "ipa": "/ˈmɪnɪts/"
+        },
+        "words": {
+          "es": "palabras",
+          "ipa": "/wɜːrdz/"
+        },
+        "tries": {
+          "es": "intenta",
+          "ipa": "/traɪz/"
+        },
+        "idea": {
+          "es": "idea",
+          "ipa": "/aɪˈdɪə/"
+        },
+        "plays": {
+          "es": "juega",
+          "ipa": "/pleɪz/"
+        },
+        "sound": {
+          "es": "sonido",
+          "ipa": "/saʊnd/"
+        },
+        "once": {
+          "es": "una vez",
+          "ipa": "/wʌns/"
+        },
+        "study": {
+          "es": "estudiar",
+          "ipa": "/ˈstʌdi/"
+        },
+        "night": {
+          "es": "noche",
+          "ipa": "/naɪt/"
+        },
+        "different": {
+          "es": "diferente",
+          "ipa": "/ˈdɪfrənt/"
+        },
+        "things": {
+          "es": "cosas",
+          "ipa": "/θɪŋz/"
+        },
+        "help": {
+          "es": "ayuda / ayudar",
+          "ipa": "/help/"
+        },
+        "each": {
+          "es": "cada uno",
+          "ipa": "/iːtʃ/"
+        },
+        "other": {
+          "es": "otro",
+          "ipa": "/ˈʌðər/"
+        },
+        "result": {
+          "es": "resultado",
+          "ipa": "/rɪˈzʌlt/"
+        },
+        "finish": {
+          "es": "terminar",
+          "ipa": "/ˈfɪnɪʃ/"
+        },
+        "task": {
+          "es": "tarea",
+          "ipa": "/tæsk/"
+        },
+        "feels": {
+          "es": "siente",
+          "ipa": "/fiːlz/"
+        },
+        "calm": {
+          "es": "tranquilo",
+          "ipa": "/kɑːm/"
+        },
+        "end": {
+          "es": "fin",
+          "ipa": "/end/"
+        },
+        "closes": {
+          "es": "cierra",
+          "ipa": "/ˈkloʊzɪz/"
+        },
+        "code": {
+          "es": "código / programar",
+          "ipa": "/koʊd/"
+        },
+        "ready": {
+          "es": "listo, lista",
+          "ipa": "/ˈredi/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Presente simple",
+      "en": "Present simple"
+    },
+    "tracks": [
+      {
+        "id": "base",
+        "title": {
+          "es": "Yo y ellos",
+          "en": "I and they"
+        },
+        "sentences": [
+          "In the office, Lina talks about the work day.",
+          "I work on the app every morning, she says.",
+          "You work with me, she tells Tom, and we work on the same files.",
+          "They work near the window. Sam and Mia design the pages.",
+          "They design slowly, and they check every button.",
+          "We share notes, and we start at nine.",
+          "The meeting starts, and the team listens.",
+          "I read the tickets, Lina says, and you read them too.",
+          "They do not add an s, Ana says. I work, you work, we work, they work.",
+          "The verb stays in the base form for those people.",
+          "Tom says, I code, and they test. That is our morning.",
+          "Lina smiles. The base form is easy when the subject is I, you, we, or they.",
+          "Ana writes the rule on the board: no s for they.",
+          "The team repeats, They work here.",
+          "One more time. In the office, Lina talks about the work day.",
+          "One more time. I work on the app every morning, she says.",
+          "One more time. You work with me, she tells Tom, and we work on the same files.",
+          "One more time. They work near the window. Sam and Mia design the pages.",
+          "One more time. They design slowly, and they check every button.",
+          "One more time. We share notes, and we start at nine.",
+          "One more time. The meeting starts, and the team listens.",
+          "One more time. I read the tickets, Lina says, and you read them too.",
+          "One more time. They do not add an s, Ana says. I work, you work, we work, they work.",
+          "One more time. The verb stays in the base form for those people.",
+          "One more time. Tom says, I code, and they test. That is our morning.",
+          "One more time. Lina smiles. The base form is easy when the subject is I, you, we, or they.",
+          "One more time. Ana writes the rule on the board: no s for they.",
+          "One more time. The team repeats, They work here.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Ellos trabajan.",
+              "en": "They work."
+            },
+            "sentence": "They ____ here.",
+            "options": [
+              {
+                "id": "work",
+                "label": "work"
+              },
+              {
+                "id": "works",
+                "label": "works"
+              },
+              {
+                "id": "working",
+                "label": "working"
+              }
+            ],
+            "answer": "work",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Quién diseña las páginas?",
+              "en": "Who designs the pages?"
+            },
+            "options": [
+              {
+                "id": "sam",
+                "label": "Sam and Mia"
+              },
+              {
+                "id": "ana",
+                "label": "only Ana"
+              },
+              {
+                "id": "client",
+                "label": "the client"
+              }
+            ],
+            "answer": "sam",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Yo trabajo.",
+              "en": "I work."
+            },
+            "sentence": "I ____ on the app.",
+            "options": [
+              {
+                "id": "work",
+                "label": "work"
+              },
+              {
+                "id": "works",
+                "label": "works"
+              },
+              {
+                "id": "working",
+                "label": "working"
+              }
+            ],
+            "answer": "work",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "They"
+              },
+              {
+                "id": "w1",
+                "label": "work"
+              },
+              {
+                "id": "w2",
+                "label": "here"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "third",
+        "title": {
+          "es": "Ella y él",
+          "en": "She and he"
+        },
+        "sentences": [
+          "After the meeting, Ana points at the verbs with s.",
+          "Lina works every day, and she reads the new tickets.",
+          "Tom codes in the morning, and he tests the page.",
+          "Mia designs the home page with a pink button.",
+          "The day starts at nine with coffee.",
+          "She works, he codes, it starts. That is the s rule.",
+          "Ana says, One person, he, she, or it, takes an s.",
+          "Lina reads a note and writes a short answer.",
+          "Tom checks the screen and the test passes.",
+          "The app needs a fix, so he fixes it before lunch.",
+          "Do not say she work, Ana says. Say she works.",
+          "Tom repeats, He codes. Mia repeats, She designs.",
+          "The team hears the same pattern again.",
+          "I work, but she works. They design, but he designs.",
+          "One more time. After the meeting, Ana points at the verbs with s.",
+          "One more time. Lina works every day, and she reads the new tickets.",
+          "One more time. Tom codes in the morning, and he tests the page.",
+          "One more time. Mia designs the home page with a pink button.",
+          "One more time. The day starts at nine with coffee.",
+          "One more time. She works, he codes, it starts. That is the s rule.",
+          "One more time. Ana says, One person, he, she, or it, takes an s.",
+          "One more time. Lina reads a note and writes a short answer.",
+          "One more time. Tom checks the screen and the test passes.",
+          "One more time. The app needs a fix, so he fixes it before lunch.",
+          "One more time. Do not say she work, Ana says. Say she works.",
+          "One more time. Tom repeats, He codes. Mia repeats, She designs.",
+          "One more time. The team hears the same pattern again.",
+          "One more time. I work, but she works. They design, but he designs.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Ella trabaja.",
+              "en": "She works."
+            },
+            "sentence": "She ____ every day.",
+            "options": [
+              {
+                "id": "works",
+                "label": "works"
+              },
+              {
+                "id": "work",
+                "label": "work"
+              },
+              {
+                "id": "working",
+                "label": "working"
+              }
+            ],
+            "answer": "works",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Él programa.",
+              "en": "He codes."
+            },
+            "sentence": "He ____ in the morning.",
+            "options": [
+              {
+                "id": "codes",
+                "label": "codes"
+              },
+              {
+                "id": "code",
+                "label": "code"
+              },
+              {
+                "id": "coding",
+                "label": "coding"
+              }
+            ],
+            "answer": "codes",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿A qué hora empieza el día?",
+              "en": "What time does the day start?"
+            },
+            "options": [
+              {
+                "id": "nine",
+                "label": "at nine"
+              },
+              {
+                "id": "six",
+                "label": "at six"
+              },
+              {
+                "id": "noon",
+                "label": "at noon"
+              }
+            ],
+            "answer": "nine",
+            "id": "q3"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "She works here."
+              },
+              {
+                "id": "bad",
+                "label": "She work here."
+              },
+              {
+                "id": "bad2",
+                "label": "They works here."
+              }
+            ],
+            "answer": "ok",
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "spelling",
+        "title": {
+          "es": "La ortografía",
+          "en": "The spelling"
+        },
+        "sentences": [
+          "Ana writes three special verbs on the board.",
+          "Fix ends in x, so Tom fixes the bug.",
+          "Go ends in o, so Lina goes back to her desk after lunch.",
+          "Watch ends in ch, so Ana watches the test.",
+          "Pass ends in s, so Sam passes the report to Ana.",
+          "Those verbs take es, not only s.",
+          "Then Ana writes study and play.",
+          "Study has a consonant before y, so Lina studies English.",
+          "Try has a consonant before y, so Tom tries a new idea.",
+          "Play has a vowel before y, so Mia plays a short sound.",
+          "Vowel plus y only adds s: plays.",
+          "Consonant plus y changes to ies: studies, tries.",
+          "Do not write studys or fixs, Ana says.",
+          "The team repeats the four forms: fixes, goes, studies, plays.",
+          "One more time. Ana writes three special verbs on the board.",
+          "One more time. Fix ends in x, so Tom fixes the bug.",
+          "One more time. Go ends in o, so Lina goes back to her desk after lunch.",
+          "One more time. Watch ends in ch, so Ana watches the test.",
+          "One more time. Pass ends in s, so Sam passes the report to Ana.",
+          "One more time. Those verbs take es, not only s.",
+          "One more time. Then Ana writes study and play.",
+          "One more time. Study has a consonant before y, so Lina studies English.",
+          "One more time. Try has a consonant before y, so Tom tries a new idea.",
+          "One more time. Play has a vowel before y, so Mia plays a short sound.",
+          "One more time. Vowel plus y only adds s: plays.",
+          "One more time. Consonant plus y changes to ies: studies, tries.",
+          "One more time. Do not write studys or fixs, Ana says.",
+          "One more time. The team repeats the four forms: fixes, goes, studies, plays.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Él arregla.",
+              "en": "He fixes."
+            },
+            "sentence": "He ____ the bug.",
+            "options": [
+              {
+                "id": "fixes",
+                "label": "fixes"
+              },
+              {
+                "id": "fix",
+                "label": "fix"
+              },
+              {
+                "id": "fixs",
+                "label": "fixs"
+              }
+            ],
+            "answer": "fixes",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Ella estudia.",
+              "en": "She studies."
+            },
+            "sentence": "She ____ English.",
+            "options": [
+              {
+                "id": "studies",
+                "label": "studies"
+              },
+              {
+                "id": "study",
+                "label": "study"
+              },
+              {
+                "id": "studys",
+                "label": "studys"
+              }
+            ],
+            "answer": "studies",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Play con he es…",
+              "en": "Play with he is…"
+            },
+            "options": [
+              {
+                "id": "plays",
+                "label": "plays"
+              },
+              {
+                "id": "plaies",
+                "label": "plaies"
+              },
+              {
+                "id": "playes",
+                "label": "playes"
+              }
+            ],
+            "answer": "plays",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "She"
+              },
+              {
+                "id": "w1",
+                "label": "goes"
+              },
+              {
+                "id": "w2",
+                "label": "home"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre tu rutina de trabajo o de estudio. Usa I work y she works o he studies. Incluye un verbo con -es, como fixes o goes.",
+      "en": "Write 2 or 3 paragraphs about your work or study routine. Use I work and she works or he studies. Include a verb with -es, like fixes or goes."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "I work in an office. Lina fixes bugs. Tom studies English.",
+      "en": "I work in an office. Lina fixes bugs. Tom studies English."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Di lo que haces y lo que hace una persona de tu equipo.",
+      "en": "Say what you do and what one person on your team does."
+    },
+    "prompts": [
+      {
+        "say": "Say what you do every day. Use I and a verb.",
+        "tip": {
+          "es": "I work every day.",
+          "en": "I work every day."
+        },
+        "keywords": [
+          "work"
+        ]
+      },
+      {
+        "say": "Say what they do. Use they.",
+        "tip": {
+          "es": "They design pages.",
+          "en": "They design pages."
+        },
+        "keywords": [
+          "they"
+        ]
+      },
+      {
+        "say": "Say what she does. Use works or fixes.",
+        "tip": {
+          "es": "She works here.",
+          "en": "She works here."
+        },
+        "keywords": [
+          "works"
+        ]
+      },
+      {
+        "say": "Say a verb with -es: goes, fixes, or watches.",
+        "tip": {
+          "es": "He fixes bugs.",
+          "en": "He fixes bugs."
+        },
+        "keywords": [
+          "fixes"
+        ]
+      },
+      {
+        "say": "Say a verb with -ies, like studies.",
+        "tip": {
+          "es": "She studies English.",
+          "en": "She studies English."
+        },
+        "keywords": [
+          "studies"
+        ]
+      },
+      {
+        "say": "Say one sentence about Tom and one about Lina.",
+        "tip": {
+          "es": "Tom codes. Lina tests.",
+          "en": "Tom codes. Lina tests."
+        },
+        "keywords": [
+          "codes"
+        ]
+      }
+    ]
+  }
+}

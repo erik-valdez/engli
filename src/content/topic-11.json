@@ -1,0 +1,1929 @@
+{
+  "id": 11,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "object",
+      "title": {
+        "es": "Me, him, her, us, them",
+        "en": "Me, him, her, us, them"
+      },
+      "highlight": "me",
+      "lead": {
+        "es": "Después del verbo, la persona es me, him, her, us o them.",
+        "en": "After the verb, the person is me, him, her, us, or them."
+      },
+      "lina": {
+        "es": "Yo soy **I**. Cuando Ana me ayuda, soy **me**. Ana helps me.",
+        "en": "I am **I**. When Ana helps me, I am **me**. Ana helps me."
+      },
+      "rule": {
+        "text": {
+          "es": "El pronombre de objeto va después del verbo o de una preposición: **help me**, **for him**, **with them**.",
+          "en": "The object pronoun comes after the verb or a preposition: **help me**, **for him**, **with them**."
+        },
+        "table": [
+          {
+            "left": "I",
+            "right": "me",
+            "klass": "am"
+          },
+          {
+            "left": "he",
+            "right": "him",
+            "klass": "am"
+          },
+          {
+            "left": "she",
+            "right": "her",
+            "klass": "am"
+          },
+          {
+            "left": "we",
+            "right": "us",
+            "klass": "am"
+          },
+          {
+            "left": "they",
+            "right": "them",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "You no cambia: I see you.",
+          "en": "You does not change: I see you."
+        },
+        "bad": "Ana helps I.",
+        "ok": "Ana helps me."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "Ana helps ____.",
+        "options": [
+          {
+            "id": "me",
+            "label": "me"
+          },
+          {
+            "id": "I",
+            "label": "I"
+          },
+          {
+            "id": "my",
+            "label": "my"
+          }
+        ],
+        "answer": "me"
+      },
+      "formula": [
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "helps",
+          "klass": "am"
+        },
+        {
+          "text": "me"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Ana",
+          "verb": "helps",
+          "klass": "am",
+          "after": "me.",
+          "es": "Ana me ayuda."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "Lina",
+          "verb": "sees",
+          "klass": "am",
+          "after": "him.",
+          "es": "Lina lo ve."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "I",
+          "to": "me"
+        },
+        {
+          "from": "he",
+          "to": "him"
+        },
+        {
+          "from": "she",
+          "to": "her"
+        },
+        {
+          "from": "we",
+          "to": "us"
+        },
+        {
+          "from": "they",
+          "to": "them"
+        }
+      ],
+      "interactive": {
+        "type": "subjects",
+        "start": "I",
+        "items": [
+          {
+            "subject": "I",
+            "verb": "am",
+            "label": "me"
+          },
+          {
+            "subject": "You",
+            "verb": "am",
+            "label": "you"
+          },
+          {
+            "subject": "He",
+            "verb": "am",
+            "label": "him"
+          },
+          {
+            "subject": "She",
+            "verb": "am",
+            "label": "her"
+          },
+          {
+            "subject": "We",
+            "verb": "am",
+            "label": "us"
+          },
+          {
+            "subject": "They",
+            "verb": "am",
+            "label": "them"
+          }
+        ]
+      }
+    },
+    {
+      "id": "not-subject",
+      "title": {
+        "es": "No al inicio",
+        "en": "Not at the start"
+      },
+      "highlight": "him",
+      "lead": {
+        "es": "Him, her y them no empiezan la oración. Empieza con he, she o they.",
+        "en": "Him, her, and them do not start the sentence. Start with he, she, or they."
+      },
+      "lina": {
+        "es": "**He** is Tom. I see **him**. Las dos formas viven juntas.",
+        "en": "**He** is Tom. I see **him**. The two forms live together."
+      },
+      "rule": {
+        "text": {
+          "es": "Sujeto + verbo + objeto. **He is kind. I know him.**",
+          "en": "Subject + verb + object. **He is kind. I know him.**"
+        },
+        "table": [
+          {
+            "left": "He is",
+            "right": "I see him",
+            "klass": "am"
+          },
+          {
+            "left": "She is",
+            "right": "I call her",
+            "klass": "am"
+          },
+          {
+            "left": "They are",
+            "right": "I know them",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas Him is here.",
+          "en": "Do not say Him is here."
+        },
+        "bad": "Him is my friend.",
+        "ok": "He is my friend. I know him."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "¿Cuál es correcta?",
+          "en": "Which one is correct?"
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "I know him."
+          },
+          {
+            "id": "bad1",
+            "label": "Him is my friend."
+          },
+          {
+            "id": "bad2",
+            "label": "I know he."
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "I"
+        },
+        {
+          "text": "see",
+          "klass": "am"
+        },
+        {
+          "text": "him"
+        }
+      ],
+      "examples": [
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "I",
+          "verb": "see",
+          "klass": "am",
+          "after": "him.",
+          "es": "Yo lo veo."
+        },
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "She",
+          "verb": "calls",
+          "klass": "am",
+          "after": "them.",
+          "es": "Ella los llama."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "He is here.",
+          "to": "I see him."
+        },
+        {
+          "from": "They are ready.",
+          "to": "I know them."
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "title": {
+        "es": "Mine, yours, hers",
+        "en": "Mine, yours, hers"
+      },
+      "highlight": "mine",
+      "lead": {
+        "es": "Mine, yours, his, hers, ours y theirs van solos. No llevan sustantivo después.",
+        "en": "Mine, yours, his, hers, ours, and theirs stand alone. No noun comes after them."
+      },
+      "lina": {
+        "es": "This mug is **mine**. No digo mine mug.",
+        "en": "This mug is **mine**. I do not say mine mug."
+      },
+      "rule": {
+        "text": {
+          "es": "Sin sustantivo: **The mug is mine. The bag is hers.** His es igual para las dos ideas: his mug / the mug is his.",
+          "en": "With no noun: **The mug is mine. The bag is hers.** His is the same for both ideas: his mug / the mug is his."
+        },
+        "table": [
+          {
+            "left": "my",
+            "right": "mine",
+            "klass": "am"
+          },
+          {
+            "left": "your",
+            "right": "yours",
+            "klass": "am"
+          },
+          {
+            "left": "her",
+            "right": "hers",
+            "klass": "am"
+          },
+          {
+            "left": "our",
+            "right": "ours",
+            "klass": "am"
+          },
+          {
+            "left": "their",
+            "right": "theirs",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Mine no va delante del sustantivo.",
+          "en": "Mine does not go before the noun."
+        },
+        "bad": "This is mine mug.",
+        "ok": "This mug is mine."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "This mug is ____.",
+        "options": [
+          {
+            "id": "mine",
+            "label": "mine"
+          },
+          {
+            "id": "my",
+            "label": "my"
+          },
+          {
+            "id": "me",
+            "label": "me"
+          }
+        ],
+        "answer": "mine"
+      },
+      "formula": [
+        {
+          "text": "The mug"
+        },
+        {
+          "text": "is",
+          "klass": "am"
+        },
+        {
+          "text": "mine"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "La laptop",
+          "before": "The mug",
+          "verb": "is",
+          "klass": "am",
+          "after": "mine.",
+          "es": "La taza es mía."
+        },
+        {
+          "image": "maletin",
+          "alt": "La bolsa",
+          "before": "The bag",
+          "verb": "is",
+          "klass": "am",
+          "after": "hers.",
+          "es": "La bolsa es de ella."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "my mug",
+          "to": "mine"
+        },
+        {
+          "from": "your desk",
+          "to": "yours"
+        },
+        {
+          "from": "her bag",
+          "to": "hers"
+        },
+        {
+          "from": "our table",
+          "to": "ours"
+        },
+        {
+          "from": "their laptops",
+          "to": "theirs"
+        }
+      ]
+    },
+    {
+      "id": "my-mine",
+      "title": {
+        "es": "My o mine",
+        "en": "My or mine"
+      },
+      "highlight": "my",
+      "lead": {
+        "es": "My va con un sustantivo. Mine va solo, después de be.",
+        "en": "My goes with a noun. Mine stands alone, after be."
+      },
+      "lina": {
+        "es": "**My** laptop. The laptop is **mine**. Las dos dicen lo mismo.",
+        "en": "**My** laptop. The laptop is **mine**. Both say the same thing."
+      },
+      "rule": {
+        "text": {
+          "es": "**my / your / her / our / their** + sustantivo. **mine / yours / hers / ours / theirs** solos.",
+          "en": "**my / your / her / our / their** + noun. **mine / yours / hers / ours / theirs** alone."
+        },
+        "table": [
+          {
+            "left": "my laptop",
+            "right": "mine",
+            "klass": "am"
+          },
+          {
+            "left": "her bag",
+            "right": "hers",
+            "klass": "am"
+          },
+          {
+            "left": "our table",
+            "right": "ours",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No mezcles: my no cierra la oración solo.",
+          "en": "Do not mix them: my does not end the sentence alone."
+        },
+        "bad": "The laptop is my.",
+        "ok": "The laptop is mine."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "It is ____ laptop.",
+        "options": [
+          {
+            "id": "my",
+            "label": "my"
+          },
+          {
+            "id": "mine",
+            "label": "mine"
+          },
+          {
+            "id": "me",
+            "label": "me"
+          }
+        ],
+        "answer": "my"
+      },
+      "formula": [
+        {
+          "text": "my"
+        },
+        {
+          "text": "laptop",
+          "klass": "am"
+        },
+        {
+          "text": "mine"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Laptop",
+          "before": "It is",
+          "verb": "my",
+          "klass": "am",
+          "after": "laptop.",
+          "es": "Es mi laptop."
+        },
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "The laptop",
+          "verb": "is",
+          "klass": "am",
+          "after": "mine.",
+          "es": "La laptop es mía."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "my laptop",
+          "to": "The laptop is mine."
+        },
+        {
+          "from": "your desk",
+          "to": "The desk is yours."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Ana me ayuda.",
+        "en": "Ana helps me."
+      },
+      "sentence": "Ana helps ____.",
+      "options": [
+        {
+          "id": "me",
+          "label": "me"
+        },
+        {
+          "id": "I",
+          "label": "I"
+        },
+        {
+          "id": "my",
+          "label": "my"
+        }
+      ],
+      "answer": "me"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Lina ve a Tom.",
+        "en": "Lina sees Tom."
+      },
+      "sentence": "Lina sees ____.",
+      "options": [
+        {
+          "id": "him",
+          "label": "him"
+        },
+        {
+          "id": "he",
+          "label": "he"
+        },
+        {
+          "id": "his",
+          "label": "his"
+        }
+      ],
+      "answer": "him"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "Tom llama a Lina.",
+        "en": "Tom calls Lina."
+      },
+      "sentence": "Tom calls ____.",
+      "options": [
+        {
+          "id": "her",
+          "label": "her"
+        },
+        {
+          "id": "she",
+          "label": "she"
+        },
+        {
+          "id": "hers",
+          "label": "hers"
+        }
+      ],
+      "answer": "her"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "El correo es para nosotros.",
+        "en": "The email is for us."
+      },
+      "sentence": "The email is for ____.",
+      "options": [
+        {
+          "id": "us",
+          "label": "us"
+        },
+        {
+          "id": "we",
+          "label": "we"
+        },
+        {
+          "id": "our",
+          "label": "our"
+        }
+      ],
+      "answer": "us"
+    },
+    {
+      "id": "e5",
+      "type": "fill",
+      "prompt": {
+        "es": "Lina conoce a Sam y a Mia.",
+        "en": "Lina knows Sam and Mia."
+      },
+      "sentence": "Lina knows ____.",
+      "options": [
+        {
+          "id": "them",
+          "label": "them"
+        },
+        {
+          "id": "they",
+          "label": "they"
+        },
+        {
+          "id": "their",
+          "label": "their"
+        }
+      ],
+      "answer": "them"
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "I"
+        },
+        {
+          "id": "w1",
+          "label": "see"
+        },
+        {
+          "id": "w2",
+          "label": "him"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "fill",
+      "prompt": {
+        "es": "Esta taza es mía.",
+        "en": "This mug is mine."
+      },
+      "sentence": "This mug is ____.",
+      "options": [
+        {
+          "id": "mine",
+          "label": "mine"
+        },
+        {
+          "id": "my",
+          "label": "my"
+        },
+        {
+          "id": "me",
+          "label": "me"
+        }
+      ],
+      "answer": "mine"
+    },
+    {
+      "id": "e8",
+      "type": "fill",
+      "prompt": {
+        "es": "El escritorio es tuyo.",
+        "en": "The desk is yours."
+      },
+      "sentence": "The desk is ____.",
+      "options": [
+        {
+          "id": "yours",
+          "label": "yours"
+        },
+        {
+          "id": "your",
+          "label": "your"
+        },
+        {
+          "id": "you",
+          "label": "you"
+        }
+      ],
+      "answer": "yours"
+    },
+    {
+      "id": "e9",
+      "type": "fill",
+      "prompt": {
+        "es": "La bolsa es de ella.",
+        "en": "The bag is hers."
+      },
+      "sentence": "The bag is ____.",
+      "options": [
+        {
+          "id": "hers",
+          "label": "hers"
+        },
+        {
+          "id": "her",
+          "label": "her"
+        },
+        {
+          "id": "she",
+          "label": "she"
+        }
+      ],
+      "answer": "hers"
+    },
+    {
+      "id": "e10",
+      "type": "fill",
+      "prompt": {
+        "es": "La mesa es nuestra.",
+        "en": "The table is ours."
+      },
+      "sentence": "The table is ____.",
+      "options": [
+        {
+          "id": "ours",
+          "label": "ours"
+        },
+        {
+          "id": "our",
+          "label": "our"
+        },
+        {
+          "id": "we",
+          "label": "we"
+        }
+      ],
+      "answer": "ours"
+    },
+    {
+      "id": "e11",
+      "type": "fill",
+      "prompt": {
+        "es": "Esas laptops son de ellos.",
+        "en": "Those laptops are theirs."
+      },
+      "sentence": "Those laptops are ____.",
+      "options": [
+        {
+          "id": "theirs",
+          "label": "theirs"
+        },
+        {
+          "id": "their",
+          "label": "their"
+        },
+        {
+          "id": "them",
+          "label": "them"
+        }
+      ],
+      "answer": "theirs"
+    },
+    {
+      "id": "e12",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: es mi laptop.",
+        "en": "Review: it is my laptop."
+      },
+      "sentence": "It is ____ laptop.",
+      "options": [
+        {
+          "id": "my",
+          "label": "my"
+        },
+        {
+          "id": "mine",
+          "label": "mine"
+        },
+        {
+          "id": "me",
+          "label": "me"
+        }
+      ],
+      "answer": "my",
+      "review": 10
+    },
+    {
+      "id": "e13",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "This"
+        },
+        {
+          "id": "w1",
+          "label": "bag"
+        },
+        {
+          "id": "w2",
+          "label": "is"
+        },
+        {
+          "id": "w3",
+          "label": "mine"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e14",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "I know him."
+        },
+        {
+          "id": "bad",
+          "label": "Him is my friend."
+        },
+        {
+          "id": "bad2",
+          "label": "I know he."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e15",
+      "type": "fill",
+      "prompt": {
+        "es": "Por favor, mándame un correo.",
+        "en": "Please email me."
+      },
+      "sentence": "Please email ____.",
+      "options": [
+        {
+          "id": "me",
+          "label": "me"
+        },
+        {
+          "id": "I",
+          "label": "I"
+        },
+        {
+          "id": "my",
+          "label": "my"
+        }
+      ],
+      "answer": "me"
+    },
+    {
+      "id": "e16",
+      "type": "fill",
+      "prompt": {
+        "es": "La idea es de él.",
+        "en": "The idea is his."
+      },
+      "sentence": "The idea is ____.",
+      "options": [
+        {
+          "id": "his",
+          "label": "his"
+        },
+        {
+          "id": "he",
+          "label": "he"
+        },
+        {
+          "id": "him",
+          "label": "him"
+        }
+      ],
+      "answer": "his"
+    },
+    {
+      "id": "e17",
+      "type": "fill",
+      "prompt": {
+        "es": "Sam se sienta con ellos.",
+        "en": "Sam sits with them."
+      },
+      "sentence": "Sam sits with ____.",
+      "options": [
+        {
+          "id": "them",
+          "label": "them"
+        },
+        {
+          "id": "they",
+          "label": "they"
+        },
+        {
+          "id": "their",
+          "label": "their"
+        }
+      ],
+      "answer": "them"
+    },
+    {
+      "id": "e18",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "The"
+        },
+        {
+          "id": "w1",
+          "label": "notebook"
+        },
+        {
+          "id": "w2",
+          "label": "is"
+        },
+        {
+          "id": "w3",
+          "label": "hers"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e19",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "She calls me."
+        },
+        {
+          "id": "bad",
+          "label": "She calls I."
+        },
+        {
+          "id": "bad2",
+          "label": "Me calls she."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e20",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso del sujeto.",
+        "en": "Subject review."
+      },
+      "sentence": "____ am a developer.",
+      "options": [
+        {
+          "id": "I",
+          "label": "I"
+        },
+        {
+          "id": "me",
+          "label": "me"
+        },
+        {
+          "id": "my",
+          "label": "my"
+        }
+      ],
+      "answer": "I",
+      "review": 3
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "El correo de Lina",
+        "en": "Lina's email"
+      },
+      "paragraphs": [
+        {
+          "text": "Monday is email day at the office. Lina opens her laptop and reads the new messages.",
+          "heading": {
+            "es": "El correo",
+            "en": "The email"
+          },
+          "image": "oficina",
+          "alt": "La oficina"
+        },
+        {
+          "text": "Ana calls Lina. Lina hears her. Ana says, I need you today."
+        },
+        {
+          "text": "The first email is for Lina. It is for her. She reads it slowly."
+        },
+        {
+          "text": "Tom writes to Lina too. She sees him in the next message. He asks for help."
+        },
+        {
+          "text": "Lina helps him. She sends a short answer. The answer is for him."
+        },
+        {
+          "text": "Sam and Mia sit near the window. Lina knows them. She waves to them."
+        },
+        {
+          "text": "Ana looks at the team. She trusts us, Lina says. We are ready."
+        },
+        {
+          "text": "A client writes to the team. The message is for them. Lina reads it out loud."
+        },
+        {
+          "text": "Please call me, the client says. Lina writes the number and calls him."
+        },
+        {
+          "text": "The call is short. Lina thanks him and closes the laptop for a minute."
+        },
+        {
+          "text": "After the call, the team talks about bags and mugs. This pink mug is mine, Lina says.",
+          "heading": {
+            "es": "Mío y tuyo",
+            "en": "Mine and yours"
+          }
+        },
+        {
+          "text": "Tom lifts a blue mug. This one is mine, he says. No, Lina says. The blue mug is yours."
+        },
+        {
+          "text": "Ana's bag is brown. It is hers. Tom's notebook is black. It is his."
+        },
+        {
+          "text": "The big table is for the team. It is ours. We share it every day."
+        },
+        {
+          "text": "The laptops on the left are for Sam and Mia. Those laptops are theirs."
+        },
+        {
+          "text": "Lina points at her laptop. My laptop is new. The laptop is mine."
+        },
+        {
+          "text": "Your desk is near the window, she tells Tom. The desk is yours."
+        },
+        {
+          "text": "His mug is blue and her bag is brown. Ours is the table. Theirs are the laptops."
+        },
+        {
+          "text": "Ana asks, Is this pen yours? Tom says, No. It is hers. It is Ana's pen."
+        },
+        {
+          "text": "Lina smiles. The labels are clear: me and mine, him and his, her and hers, us and ours, them and theirs."
+        }
+      ],
+      "glossary": {
+        "monday": {
+          "es": "lunes",
+          "ipa": "/ˈmʌndeɪ/"
+        },
+        "email": {
+          "es": "correo",
+          "ipa": "/ˈiːmeɪl/"
+        },
+        "office": {
+          "es": "oficina",
+          "ipa": "/ˈɒfɪs/"
+        },
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "opens": {
+          "es": "abre",
+          "ipa": "/ˈoʊpənz/"
+        },
+        "laptop": {
+          "es": "laptop, portátil",
+          "ipa": "/ˈlæptɑːp/"
+        },
+        "reads": {
+          "es": "lee",
+          "ipa": "/riːdz/"
+        },
+        "messages": {
+          "es": "mensajes",
+          "ipa": "/ˈmesɪdʒɪz/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "calls": {
+          "es": "llama",
+          "ipa": "/kɔːlz/"
+        },
+        "hears": {
+          "es": "oye",
+          "ipa": "/hɪrz/"
+        },
+        "need": {
+          "es": "necesitar",
+          "ipa": "/niːd/"
+        },
+        "slowly": {
+          "es": "despacio",
+          "ipa": "/ˈsloʊli/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "writes": {
+          "es": "escribe",
+          "ipa": "/raɪts/"
+        },
+        "sees": {
+          "es": "ve",
+          "ipa": "/siːz/"
+        },
+        "him": {
+          "es": "lo, le (a él)",
+          "ipa": "/hɪm/"
+        },
+        "message": {
+          "es": "mensaje",
+          "ipa": "/ˈmesɪdʒ/"
+        },
+        "asks": {
+          "es": "pregunta",
+          "ipa": "/æsks/"
+        },
+        "help": {
+          "es": "ayuda / ayudar",
+          "ipa": "/help/"
+        },
+        "sends": {
+          "es": "envía",
+          "ipa": "/sendz/"
+        },
+        "short": {
+          "es": "corta",
+          "ipa": "/ʃɔːrt/"
+        },
+        "answer": {
+          "es": "respuesta",
+          "ipa": "/ˈænsər/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "sit": {
+          "es": "sentarse",
+          "ipa": "/sɪt/"
+        },
+        "window": {
+          "es": "ventana",
+          "ipa": "/ˈwɪndoʊ/"
+        },
+        "knows": {
+          "es": "sabe",
+          "ipa": "/noʊz/"
+        },
+        "them": {
+          "es": "los, les",
+          "ipa": "/ðem/"
+        },
+        "waves": {
+          "es": "saluda con la mano",
+          "ipa": "/weɪvz/"
+        },
+        "looks": {
+          "es": "mira",
+          "ipa": "/lʊks/"
+        },
+        "team": {
+          "es": "equipo",
+          "ipa": "/tiːm/"
+        },
+        "trusts": {
+          "es": "confía",
+          "ipa": "/trʌsts/"
+        },
+        "us": {
+          "es": "nos",
+          "ipa": "/ʌs/"
+        },
+        "ready": {
+          "es": "listo, lista",
+          "ipa": "/ˈredi/"
+        },
+        "client": {
+          "es": "cliente",
+          "ipa": "/ˈklaɪənt/"
+        },
+        "out": {
+          "es": "fuera",
+          "ipa": "/aʊt/"
+        },
+        "loud": {
+          "es": "fuerte",
+          "ipa": "/laʊd/"
+        },
+        "please": {
+          "es": "por favor",
+          "ipa": "/pliːz/"
+        },
+        "call": {
+          "es": "llamada",
+          "ipa": "/kɔːl/"
+        },
+        "me": {
+          "es": "me (objeto)",
+          "ipa": "/miː/"
+        },
+        "number": {
+          "es": "número",
+          "ipa": "/ˈnʌmbər/"
+        },
+        "thanks": {
+          "es": "gracias",
+          "ipa": "/θæŋks/"
+        },
+        "closes": {
+          "es": "cierra",
+          "ipa": "/ˈkloʊzɪz/"
+        },
+        "minute": {
+          "es": "minuto",
+          "ipa": "/ˈmɪnɪt/"
+        },
+        "after": {
+          "es": "después",
+          "ipa": "/ˈæftər/"
+        },
+        "talks": {
+          "es": "habla",
+          "ipa": "/tɔːks/"
+        },
+        "about": {
+          "es": "alrededor de",
+          "ipa": "/əˈbaʊt/"
+        },
+        "bag": {
+          "es": "bolsa",
+          "ipa": "/bæɡ/"
+        },
+        "mugs": {
+          "es": "tazas",
+          "ipa": "/mʌɡz/"
+        },
+        "pink": {
+          "es": "rosa",
+          "ipa": "/pɪŋk/"
+        },
+        "mug": {
+          "es": "taza",
+          "ipa": "/mʌɡ/"
+        },
+        "mine": {
+          "es": "mío, mía",
+          "ipa": "/maɪn/"
+        },
+        "lifts": {
+          "es": "levanta",
+          "ipa": "/lɪfts/"
+        },
+        "blue": {
+          "es": "azul",
+          "ipa": "/bluː/"
+        },
+        "one": {
+          "es": "una",
+          "ipa": "/wʌn/"
+        },
+        "brown": {
+          "es": "café, marrón",
+          "ipa": "/braʊn/"
+        },
+        "notebook": {
+          "es": "cuaderno",
+          "ipa": "/ˈnoʊtbʊk/"
+        },
+        "black": {
+          "es": "negro",
+          "ipa": "/blæk/"
+        },
+        "big": {
+          "es": "grande",
+          "ipa": "/bɪɡ/"
+        },
+        "table": {
+          "es": "mesa",
+          "ipa": "/ˈteɪbəl/"
+        },
+        "share": {
+          "es": "compartir",
+          "ipa": "/ʃer/"
+        },
+        "every": {
+          "es": "cada",
+          "ipa": "/ˈevri/"
+        },
+        "left": {
+          "es": "izquierda",
+          "ipa": "/left/"
+        },
+        "those": {
+          "es": "esos, esas",
+          "ipa": "/ðoʊz/"
+        },
+        "points": {
+          "es": "señala",
+          "ipa": "/pɔɪnts/"
+        },
+        "desk": {
+          "es": "escritorio",
+          "ipa": "/desk/"
+        },
+        "tells": {
+          "es": "dice",
+          "ipa": "/telz/"
+        },
+        "pen": {
+          "es": "pluma",
+          "ipa": "/pen/"
+        },
+        "smiles": {
+          "es": "sonríe",
+          "ipa": "/smaɪlz/"
+        },
+        "labels": {
+          "es": "etiquetas",
+          "ipa": "/ˈleɪbəlz/"
+        },
+        "clear": {
+          "es": "claro, clara",
+          "ipa": "/klɪr/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Pronombres",
+      "en": "Pronouns"
+    },
+    "tracks": [
+      {
+        "id": "call",
+        "title": {
+          "es": "La llamada",
+          "en": "The call"
+        },
+        "sentences": [
+          "Monday morning at the office, Ana calls Lina on the phone.",
+          "Lina hears her and says, Good morning, I am here.",
+          "Ana says, I need you for a new client email.",
+          "The email is for Lina, so it is for her.",
+          "Tom also writes a short message, and Lina sees him in the text.",
+          "He asks for help with a bug, and Lina helps him.",
+          "She sends the answer to him before lunch.",
+          "Sam and Mia sit near the window, and Lina knows them well.",
+          "She waves to them and they smile back.",
+          "A client says, Please call me at three.",
+          "Lina writes the number and calls him after the meeting.",
+          "The call is short, and Lina thanks him.",
+          "Ana looks at the team and says, I trust us.",
+          "The message from the client is for them, and Lina reads it out loud.",
+          "One more time. Monday morning at the office, Ana calls Lina on the phone.",
+          "One more time. Lina hears her and says, Good morning, I am here.",
+          "One more time. Ana says, I need you for a new client email.",
+          "One more time. The email is for Lina, so it is for her.",
+          "One more time. Tom also writes a short message, and Lina sees him in the text.",
+          "One more time. He asks for help with a bug, and Lina helps him.",
+          "One more time. She sends the answer to him before lunch.",
+          "One more time. Sam and Mia sit near the window, and Lina knows them well.",
+          "One more time. She waves to them and they smile back.",
+          "One more time. A client says, Please call me at three.",
+          "One more time. Lina writes the number and calls him after the meeting.",
+          "One more time. The call is short, and Lina thanks him.",
+          "One more time. Ana looks at the team and says, I trust us.",
+          "One more time. The message from the client is for them, and Lina reads it out loud.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Ana ayuda a Lina.",
+              "en": "Ana helps Lina."
+            },
+            "sentence": "Ana helps ____.",
+            "options": [
+              {
+                "id": "her",
+                "label": "her"
+              },
+              {
+                "id": "she",
+                "label": "she"
+              },
+              {
+                "id": "hers",
+                "label": "hers"
+              }
+            ],
+            "answer": "her",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿A quién llama Lina?",
+              "en": "Who does Lina call?"
+            },
+            "options": [
+              {
+                "id": "client",
+                "label": "the client"
+              },
+              {
+                "id": "ana",
+                "label": "only Ana"
+              },
+              {
+                "id": "mia",
+                "label": "only Mia"
+              }
+            ],
+            "answer": "client",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Lina ayuda a Tom.",
+              "en": "Lina helps Tom."
+            },
+            "sentence": "Lina helps ____.",
+            "options": [
+              {
+                "id": "him",
+                "label": "him"
+              },
+              {
+                "id": "he",
+                "label": "he"
+              },
+              {
+                "id": "his",
+                "label": "his"
+              }
+            ],
+            "answer": "him",
+            "id": "q3"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "El mensaje del cliente es para…",
+              "en": "The client's message is for…"
+            },
+            "options": [
+              {
+                "id": "them",
+                "label": "them, the team"
+              },
+              {
+                "id": "mine",
+                "label": "mine"
+              },
+              {
+                "id": "yours",
+                "label": "yours"
+              }
+            ],
+            "answer": "them",
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "mugs",
+        "title": {
+          "es": "Tazas y bolsas",
+          "en": "Mugs and bags"
+        },
+        "sentences": [
+          "After the call, the team talks about mugs and bags.",
+          "Lina holds a pink mug and says, This mug is mine.",
+          "Tom holds a blue mug and says, This one is mine.",
+          "Lina smiles and says, No, the blue mug is yours.",
+          "Ana's bag is brown, and it is hers.",
+          "Tom's notebook is black, and it is his.",
+          "The big table in the room is for the whole team.",
+          "Lina says, The table is ours, and we share it every day.",
+          "The laptops on the left belong to Sam and Mia.",
+          "Those laptops are theirs, not ours.",
+          "Lina points and says, My laptop is new, so the laptop is mine.",
+          "She tells Tom, Your desk is near the window, so the desk is yours.",
+          "Ana asks, Is this pen yours?",
+          "Tom says, No, it is hers. It is Ana's pen.",
+          "One more time. After the call, the team talks about mugs and bags.",
+          "One more time. Lina holds a pink mug and says, This mug is mine.",
+          "One more time. Tom holds a blue mug and says, This one is mine.",
+          "One more time. Lina smiles and says, No, the blue mug is yours.",
+          "One more time. Ana's bag is brown, and it is hers.",
+          "One more time. Tom's notebook is black, and it is his.",
+          "One more time. The big table in the room is for the whole team.",
+          "One more time. Lina says, The table is ours, and we share it every day.",
+          "One more time. The laptops on the left belong to Sam and Mia.",
+          "One more time. Those laptops are theirs, not ours.",
+          "One more time. Lina points and says, My laptop is new, so the laptop is mine.",
+          "One more time. She tells Tom, Your desk is near the window, so the desk is yours.",
+          "One more time. Ana asks, Is this pen yours?",
+          "One more time. Tom says, No, it is hers. It is Ana's pen.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "La taza rosa es de Lina.",
+              "en": "The pink mug is Lina's."
+            },
+            "sentence": "The pink mug is ____.",
+            "options": [
+              {
+                "id": "mine",
+                "label": "mine"
+              },
+              {
+                "id": "my",
+                "label": "my"
+              },
+              {
+                "id": "me",
+                "label": "me"
+              }
+            ],
+            "answer": "mine",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "La taza azul es de Tom.",
+              "en": "The blue mug is Tom's."
+            },
+            "sentence": "For Tom, the blue mug is ____.",
+            "options": [
+              {
+                "id": "yours",
+                "label": "yours"
+              },
+              {
+                "id": "your",
+                "label": "your"
+              },
+              {
+                "id": "you",
+                "label": "you"
+              }
+            ],
+            "answer": "yours",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "La bolsa café es…",
+              "en": "The brown bag is…"
+            },
+            "options": [
+              {
+                "id": "hers",
+                "label": "hers, Ana's"
+              },
+              {
+                "id": "ours",
+                "label": "ours"
+              },
+              {
+                "id": "theirs",
+                "label": "theirs"
+              }
+            ],
+            "answer": "hers",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "The"
+              },
+              {
+                "id": "w1",
+                "label": "table"
+              },
+              {
+                "id": "w2",
+                "label": "is"
+              },
+              {
+                "id": "w3",
+                "label": "ours"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "labels",
+        "title": {
+          "es": "Las etiquetas",
+          "en": "The labels"
+        },
+        "sentences": [
+          "Lina wants the team to hear the labels one by one.",
+          "I is the subject, and me is the object, she says.",
+          "Ana helps me, but I am the developer.",
+          "He is Tom, and I see him near the window.",
+          "She is Mia, and Tom calls her about the design.",
+          "We are the team, and the client writes to us.",
+          "They are Sam and Mia, and Lina knows them.",
+          "My laptop has a name, and the laptop is mine.",
+          "Your desk is near the light, and the desk is yours.",
+          "Her bag is brown, and the bag is hers.",
+          "His notebook is black, and the notebook is his.",
+          "Our table is big, and the table is ours.",
+          "Their laptops are on the left, and the laptops are theirs.",
+          "Ana says, Do not say mine laptop. Say my laptop, or the laptop is mine.",
+          "One more time. Lina wants the team to hear the labels one by one.",
+          "One more time. I is the subject, and me is the object, she says.",
+          "One more time. Ana helps me, but I am the developer.",
+          "One more time. He is Tom, and I see him near the window.",
+          "One more time. She is Mia, and Tom calls her about the design.",
+          "One more time. We are the team, and the client writes to us.",
+          "One more time. They are Sam and Mia, and Lina knows them.",
+          "One more time. My laptop has a name, and the laptop is mine.",
+          "One more time. Your desk is near the light, and the desk is yours.",
+          "One more time. Her bag is brown, and the bag is hers.",
+          "One more time. His notebook is black, and the notebook is his.",
+          "One more time. Our table is big, and the table is ours.",
+          "One more time. Their laptops are on the left, and the laptops are theirs.",
+          "One more time. Ana says, Do not say mine laptop. Say my laptop, or the laptop is mine.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time."
+        ],
+        "questions": [
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "The laptop is mine."
+              },
+              {
+                "id": "bad",
+                "label": "This is mine laptop."
+              },
+              {
+                "id": "bad2",
+                "label": "The laptop is my."
+              }
+            ],
+            "answer": "ok",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Veo a Tom.",
+              "en": "I see Tom."
+            },
+            "sentence": "I see ____.",
+            "options": [
+              {
+                "id": "him",
+                "label": "him"
+              },
+              {
+                "id": "he",
+                "label": "he"
+              },
+              {
+                "id": "his",
+                "label": "his"
+              }
+            ],
+            "answer": "him",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Conozco a Sam y a Mia.",
+              "en": "I know Sam and Mia."
+            },
+            "sentence": "I know ____.",
+            "options": [
+              {
+                "id": "them",
+                "label": "them"
+              },
+              {
+                "id": "they",
+                "label": "they"
+              },
+              {
+                "id": "their",
+                "label": "their"
+              }
+            ],
+            "answer": "them",
+            "id": "q3"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Our table significa…",
+              "en": "Our table means…"
+            },
+            "options": [
+              {
+                "id": "ours",
+                "label": "the table is ours"
+              },
+              {
+                "id": "theirs",
+                "label": "the table is theirs"
+              },
+              {
+                "id": "mine",
+                "label": "the table is mine"
+              }
+            ],
+            "answer": "ours",
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre tu equipo o tu familia. Usa me, him o her, them, y dos pronombres como mine o yours.",
+      "en": "Write 2 or 3 paragraphs about your team or your family. Use me, him or her, them, and two pronouns like mine or yours."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "Ana helps me. The mug is mine. The bag is hers.",
+      "en": "Ana helps me. The mug is mine. The bag is hers."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Habla de personas y de cosas con me, him, mine y yours.",
+      "en": "Talk about people and things with me, him, mine, and yours."
+    },
+    "prompts": [
+      {
+        "say": "Say three object pronouns: me, him, and them.",
+        "tip": {
+          "es": "Ana helps me.",
+          "en": "Ana helps me."
+        },
+        "keywords": [
+          "me"
+        ]
+      },
+      {
+        "say": "Point to a person and say I see him or I see her.",
+        "tip": {
+          "es": "I see him.",
+          "en": "I see him."
+        },
+        "keywords": [
+          "him"
+        ]
+      },
+      {
+        "say": "Say a sentence with us or them.",
+        "tip": {
+          "es": "The email is for us.",
+          "en": "The email is for us."
+        },
+        "keywords": [
+          "us"
+        ]
+      },
+      {
+        "say": "Hold a thing and say This is mine.",
+        "tip": {
+          "es": "This is mine.",
+          "en": "This is mine."
+        },
+        "keywords": [
+          "mine"
+        ]
+      },
+      {
+        "say": "Ask: Is this yours?",
+        "tip": {
+          "es": "Is this yours?",
+          "en": "Is this yours?"
+        },
+        "keywords": [
+          "yours"
+        ]
+      },
+      {
+        "say": "Say hers and ours in two short sentences.",
+        "tip": {
+          "es": "The bag is hers.",
+          "en": "The bag is hers."
+        },
+        "keywords": [
+          "hers"
+        ]
+      }
+    ]
+  }
+}

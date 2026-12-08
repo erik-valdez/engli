@@ -1,0 +1,1911 @@
+{
+  "id": 15,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "words",
+      "title": {
+        "es": "What, where, who",
+        "en": "What, where, who"
+      },
+      "highlight": "What",
+      "lead": {
+        "es": "What pregunta una cosa o un trabajo. Where pregunta un lugar. Who pregunta una persona.",
+        "en": "What asks about a thing or a job. Where asks about a place. Who asks about a person."
+      },
+      "lina": {
+        "es": "**What** do you do? I code. **Where** do you work? Here. **Who** is the manager? Ana.",
+        "en": "**What** do you do? I code. **Where** do you work? Here. **Who** is the manager? Ana."
+      },
+      "rule": {
+        "text": {
+          "es": "**What / Where / Who** + do/does + sujeto + verbo. Con be: **Who is Ana? Where is the mug?**",
+          "en": "**What / Where / Who** + do/does + subject + verb. With be: **Who is Ana? Where is the mug?**"
+        },
+        "table": [
+          {
+            "left": "What",
+            "right": "thing or job",
+            "klass": "am"
+          },
+          {
+            "left": "Where",
+            "right": "place",
+            "klass": "am"
+          },
+          {
+            "left": "Who",
+            "right": "person",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Who para personas. What para cosas.",
+          "en": "Who is for people. What is for things."
+        },
+        "bad": "What is the manager?",
+        "ok": "Who is the manager?"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "____ do you do?",
+        "options": [
+          {
+            "id": "What",
+            "label": "What"
+          },
+          {
+            "id": "Where",
+            "label": "Where"
+          },
+          {
+            "id": "Who",
+            "label": "Who"
+          }
+        ],
+        "answer": "What"
+      },
+      "formula": [
+        {
+          "text": "What"
+        },
+        {
+          "text": "do",
+          "klass": "am"
+        },
+        {
+          "text": "you do"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "What do you",
+          "verb": "do",
+          "klass": "am",
+          "after": "?",
+          "es": "¿A qué te dedicas?"
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "Where does she",
+          "verb": "work",
+          "klass": "am",
+          "after": "?",
+          "es": "¿Dónde trabaja ella?"
+        }
+      ],
+      "pairs": [
+        {
+          "from": "What",
+          "to": "a thing"
+        },
+        {
+          "from": "Where",
+          "to": "a place"
+        },
+        {
+          "from": "Who",
+          "to": "a person"
+        }
+      ]
+    },
+    {
+      "id": "when-why-how",
+      "title": {
+        "es": "When, why, how",
+        "en": "When, why, how"
+      },
+      "highlight": "Why",
+      "lead": {
+        "es": "When pregunta el tiempo. Why pregunta la razón. How pregunta la manera.",
+        "en": "When asks about time. Why asks about the reason. How asks about the way."
+      },
+      "lina": {
+        "es": "**When** do you start? At nine. **Why** does Tom code? He likes it. **How** do you open the file? I click it.",
+        "en": "**When** do you start? At nine. **Why** does Tom code? He likes it. **How** do you open the file? I click it."
+      },
+      "rule": {
+        "text": {
+          "es": "**When / Why / How** + do/does + sujeto + verbo base.",
+          "en": "**When / Why / How** + do/does + subject + base verb."
+        },
+        "table": [
+          {
+            "left": "When",
+            "right": "time",
+            "klass": "am"
+          },
+          {
+            "left": "Why",
+            "right": "because",
+            "klass": "am"
+          },
+          {
+            "left": "How",
+            "right": "the way",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "La respuesta de why usa because.",
+          "en": "The answer to why uses because."
+        },
+        "bad": "Why she works here?",
+        "ok": "Why does she work here?"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "____ do you start?",
+        "options": [
+          {
+            "id": "When",
+            "label": "When"
+          },
+          {
+            "id": "Why",
+            "label": "Why"
+          },
+          {
+            "id": "What",
+            "label": "What"
+          }
+        ],
+        "answer": "When"
+      },
+      "formula": [
+        {
+          "text": "Why"
+        },
+        {
+          "text": "does",
+          "klass": "am"
+        },
+        {
+          "text": "she work"
+        }
+      ],
+      "examples": [
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "When do they",
+          "verb": "start",
+          "klass": "am",
+          "after": "?",
+          "es": "¿Cuándo empiezan?"
+        },
+        {
+          "image": "laptop-cafe",
+          "alt": "Laptop",
+          "before": "How do you",
+          "verb": "open",
+          "klass": "am",
+          "after": "the file?",
+          "es": "¿Cómo abres el archivo?"
+        }
+      ],
+      "pairs": [
+        {
+          "from": "When",
+          "to": "time"
+        },
+        {
+          "from": "Why",
+          "to": "reason"
+        },
+        {
+          "from": "How",
+          "to": "way"
+        }
+      ]
+    },
+    {
+      "id": "do-does",
+      "title": {
+        "es": "Do o does",
+        "en": "Do or does"
+      },
+      "highlight": "does",
+      "lead": {
+        "es": "Después de la palabra Wh-, do va con I, you, we, they. Does va con he, she, it.",
+        "en": "After the Wh- word, do goes with I, you, we, they. Does goes with he, she, it."
+      },
+      "lina": {
+        "es": "**Where do you** work? **Where does she** work? El verbo no lleva -s en la pregunta.",
+        "en": "**Where do you** work? **Where does she** work? The verb has no -s in the question."
+      },
+      "rule": {
+        "text": {
+          "es": "Wh- + **do** + you/they. Wh- + **does** + he/she/it. Luego el verbo base.",
+          "en": "Wh- + **do** + you/they. Wh- + **does** + he/she/it. Then the base verb."
+        },
+        "table": [
+          {
+            "left": "Where do you work?",
+            "right": "you",
+            "klass": "am"
+          },
+          {
+            "left": "Where does she work?",
+            "right": "she",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas Where she works? en la pregunta.",
+          "en": "Do not say Where she works? as the question."
+        },
+        "bad": "Where she works?",
+        "ok": "Where does she work?"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "Where ____ she work?",
+        "options": [
+          {
+            "id": "does",
+            "label": "does"
+          },
+          {
+            "id": "do",
+            "label": "do"
+          },
+          {
+            "id": "is",
+            "label": "is"
+          }
+        ],
+        "answer": "does"
+      },
+      "formula": [
+        {
+          "text": "Where"
+        },
+        {
+          "text": "does",
+          "klass": "am"
+        },
+        {
+          "text": "she work"
+        }
+      ],
+      "examples": [
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "Where do they",
+          "verb": "sit",
+          "klass": "am",
+          "after": "?",
+          "es": "¿Dónde se sientan?"
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "What does he",
+          "verb": "fix",
+          "klass": "am",
+          "after": "?",
+          "es": "¿Qué arregla él?"
+        }
+      ],
+      "pairs": [
+        {
+          "from": "do you",
+          "to": "you"
+        },
+        {
+          "from": "does she",
+          "to": "she"
+        },
+        {
+          "from": "does it",
+          "to": "it"
+        }
+      ]
+    },
+    {
+      "id": "be",
+      "title": {
+        "es": "Con be",
+        "en": "With be"
+      },
+      "highlight": "is",
+      "lead": {
+        "es": "Si el verbo es be, no uses do. La palabra Wh- va con am, is o are.",
+        "en": "If the verb is be, do not use do. The Wh- word goes with am, is, or are."
+      },
+      "lina": {
+        "es": "**Who is** the manager? **Where is** the mug? **How are** you?",
+        "en": "**Who is** the manager? **Where is** the mug? **How are** you?"
+      },
+      "rule": {
+        "text": {
+          "es": "Con **be** no hay do/does: **Who is she? Where are the files? What is this?**",
+          "en": "With **be** there is no do/does: **Who is she? Where are the files? What is this?**"
+        },
+        "table": [
+          {
+            "left": "Who is Ana?",
+            "right": "be",
+            "klass": "am"
+          },
+          {
+            "left": "Where is the mug?",
+            "right": "be",
+            "klass": "am"
+          },
+          {
+            "left": "How are you?",
+            "right": "be",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Who does be no existe.",
+          "en": "Who does be does not exist."
+        },
+        "bad": "Who does the manager?",
+        "ok": "Who is the manager?"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "Who ____ the manager?",
+        "options": [
+          {
+            "id": "is",
+            "label": "is"
+          },
+          {
+            "id": "does",
+            "label": "does"
+          },
+          {
+            "id": "do",
+            "label": "do"
+          }
+        ],
+        "answer": "is"
+      },
+      "formula": [
+        {
+          "text": "Who"
+        },
+        {
+          "text": "is",
+          "klass": "am"
+        },
+        {
+          "text": "Ana"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Who",
+          "verb": "is",
+          "klass": "am",
+          "after": "the manager?",
+          "es": "¿Quién es la jefa?"
+        },
+        {
+          "image": "laptop-cafe",
+          "alt": "Café",
+          "before": "Where",
+          "verb": "is",
+          "klass": "am",
+          "after": "the blue mug?",
+          "es": "¿Dónde está la taza azul?"
+        }
+      ],
+      "pairs": [
+        {
+          "from": "Who is…?",
+          "to": "be"
+        },
+        {
+          "from": "Where are…?",
+          "to": "be"
+        },
+        {
+          "from": "How are you?",
+          "to": "be"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "¿A qué te dedicas?",
+        "en": "What do you do?"
+      },
+      "sentence": "____ do you do?",
+      "options": [
+        {
+          "id": "What",
+          "label": "What"
+        },
+        {
+          "id": "Where",
+          "label": "Where"
+        },
+        {
+          "id": "When",
+          "label": "When"
+        }
+      ],
+      "answer": "What"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Dónde trabajas?",
+        "en": "Where do you work?"
+      },
+      "sentence": "____ do you work?",
+      "options": [
+        {
+          "id": "Where",
+          "label": "Where"
+        },
+        {
+          "id": "What",
+          "label": "What"
+        },
+        {
+          "id": "Who",
+          "label": "Who"
+        }
+      ],
+      "answer": "Where"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Quién es la jefa?",
+        "en": "Who is the manager?"
+      },
+      "sentence": "____ is the manager?",
+      "options": [
+        {
+          "id": "Who",
+          "label": "Who"
+        },
+        {
+          "id": "What",
+          "label": "What"
+        },
+        {
+          "id": "Where",
+          "label": "Where"
+        }
+      ],
+      "answer": "Who"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Cuándo empiezas?",
+        "en": "When do you start?"
+      },
+      "sentence": "____ do you start?",
+      "options": [
+        {
+          "id": "When",
+          "label": "When"
+        },
+        {
+          "id": "Why",
+          "label": "Why"
+        },
+        {
+          "id": "Where",
+          "label": "Where"
+        }
+      ],
+      "answer": "When"
+    },
+    {
+      "id": "e5",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Por qué programa Tom?",
+        "en": "Why does Tom code?"
+      },
+      "sentence": "____ does Tom code?",
+      "options": [
+        {
+          "id": "Why",
+          "label": "Why"
+        },
+        {
+          "id": "When",
+          "label": "When"
+        },
+        {
+          "id": "Who",
+          "label": "Who"
+        }
+      ],
+      "answer": "Why"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Cómo abres el archivo?",
+        "en": "How do you open the file?"
+      },
+      "sentence": "____ do you open the file?",
+      "options": [
+        {
+          "id": "How",
+          "label": "How"
+        },
+        {
+          "id": "What",
+          "label": "What"
+        },
+        {
+          "id": "Where",
+          "label": "Where"
+        }
+      ],
+      "answer": "How"
+    },
+    {
+      "id": "e7",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Dónde trabaja ella?",
+        "en": "Where does she work?"
+      },
+      "sentence": "Where ____ she work?",
+      "options": [
+        {
+          "id": "does",
+          "label": "does"
+        },
+        {
+          "id": "do",
+          "label": "do"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        }
+      ],
+      "answer": "does"
+    },
+    {
+      "id": "e8",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Dónde trabajan ellos?",
+        "en": "Where do they work?"
+      },
+      "sentence": "Where ____ they work?",
+      "options": [
+        {
+          "id": "do",
+          "label": "do"
+        },
+        {
+          "id": "does",
+          "label": "does"
+        },
+        {
+          "id": "are",
+          "label": "are"
+        }
+      ],
+      "answer": "do"
+    },
+    {
+      "id": "e9",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Dónde está la taza?",
+        "en": "Where is the mug?"
+      },
+      "sentence": "Where ____ the mug?",
+      "options": [
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "does",
+          "label": "does"
+        },
+        {
+          "id": "do",
+          "label": "do"
+        }
+      ],
+      "answer": "is"
+    },
+    {
+      "id": "e10",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Where does she work?"
+        },
+        {
+          "id": "bad",
+          "label": "Where she works?"
+        },
+        {
+          "id": "bad2",
+          "label": "Where does she works?"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e11",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "What"
+        },
+        {
+          "id": "w1",
+          "label": "do"
+        },
+        {
+          "id": "w2",
+          "label": "you"
+        },
+        {
+          "id": "w3",
+          "label": "do"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Who"
+        },
+        {
+          "id": "w1",
+          "label": "is"
+        },
+        {
+          "id": "w2",
+          "label": "the"
+        },
+        {
+          "id": "w3",
+          "label": "manager"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "choice",
+      "prompt": {
+        "es": "Persona.",
+        "en": "A person."
+      },
+      "options": [
+        {
+          "id": "who",
+          "label": "Who is Ana?"
+        },
+        {
+          "id": "what",
+          "label": "What is Ana?"
+        },
+        {
+          "id": "where",
+          "label": "Where is Ana does?"
+        }
+      ],
+      "answer": "who"
+    },
+    {
+      "id": "e14",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Por qué trabaja ella aquí?",
+        "en": "Why does she work here?"
+      },
+      "sentence": "Why ____ she work here?",
+      "options": [
+        {
+          "id": "does",
+          "label": "does"
+        },
+        {
+          "id": "do",
+          "label": "do"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        }
+      ],
+      "answer": "does"
+    },
+    {
+      "id": "e15",
+      "type": "choice",
+      "prompt": {
+        "es": "Respuesta de why.",
+        "en": "An answer to why."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Because she likes the team."
+        },
+        {
+          "id": "bad",
+          "label": "At nine."
+        },
+        {
+          "id": "bad2",
+          "label": "In the office."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e16",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Cómo estás?",
+        "en": "How are you?"
+      },
+      "sentence": "How ____ you?",
+      "options": [
+        {
+          "id": "are",
+          "label": "are"
+        },
+        {
+          "id": "do",
+          "label": "do"
+        },
+        {
+          "id": "does",
+          "label": "does"
+        }
+      ],
+      "answer": "are"
+    },
+    {
+      "id": "e17",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Where"
+        },
+        {
+          "id": "w1",
+          "label": "is"
+        },
+        {
+          "id": "w2",
+          "label": "the"
+        },
+        {
+          "id": "w3",
+          "label": "mug"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e18",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "When do they start?"
+        },
+        {
+          "id": "bad",
+          "label": "When they start?"
+        },
+        {
+          "id": "bad2",
+          "label": "When does they start?"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: ella trabaja.",
+        "en": "Review: she works."
+      },
+      "sentence": "She ____ here.",
+      "options": [
+        {
+          "id": "works",
+          "label": "works"
+        },
+        {
+          "id": "work",
+          "label": "work"
+        },
+        {
+          "id": "working",
+          "label": "working"
+        }
+      ],
+      "answer": "works",
+      "review": 12
+    },
+    {
+      "id": "e20",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Qué arregla él?",
+        "en": "What does he fix?"
+      },
+      "sentence": "What ____ he fix?",
+      "options": [
+        {
+          "id": "does",
+          "label": "does"
+        },
+        {
+          "id": "do",
+          "label": "do"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        }
+      ],
+      "answer": "does"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "Preguntas en la reunión",
+        "en": "Questions in the meeting"
+      },
+      "paragraphs": [
+        {
+          "text": "Monday's meeting is full of questions. Ana stands by the window and starts with what.",
+          "heading": {
+            "es": "Qué, dónde, quién",
+            "en": "What, where, who"
+          },
+          "image": "oficina",
+          "alt": "La oficina"
+        },
+        {
+          "text": "What do you do? she asks a new client on the call. I write reports, he says."
+        },
+        {
+          "text": "Where do you work? Lina asks him. I work in a small office in the city, he says."
+        },
+        {
+          "text": "Who is the manager here? the client asks. Ana smiles. I am the manager."
+        },
+        {
+          "text": "Who is the developer? Tom points at Lina. She is the developer. She codes the app."
+        },
+        {
+          "text": "When do you start? Ana asks the team. We start at nine, they say."
+        },
+        {
+          "text": "When does the bus come? It comes at six. Lina sometimes takes it."
+        },
+        {
+          "text": "Why does Tom code every morning? Because he likes the work, and the tests pass."
+        },
+        {
+          "text": "Why do you study English? a friend asks Lina. Because I use it at work."
+        },
+        {
+          "text": "How do you open the file? Tom asks. I click the blue button, Lina says."
+        },
+        {
+          "text": "After the break, the questions use be. Where is the blue mug? It is on Tom's desk.",
+          "heading": {
+            "es": "Cuándo, por qué, cómo",
+            "en": "When, why, how"
+          }
+        },
+        {
+          "text": "Where are the files? They are on the shared screen."
+        },
+        {
+          "text": "Who is ready? We are ready, Sam says. Mia is ready too."
+        },
+        {
+          "text": "What is this note? It is the plan for Friday."
+        },
+        {
+          "text": "How are you today? Ana asks. I am fine, Lina says. I am a little tired, Tom says."
+        },
+        {
+          "text": "Where does Mia sit? She sits near the window, next to Sam."
+        },
+        {
+          "text": "What does she design? She designs the home page."
+        },
+        {
+          "text": "Why is the test red? Because one button fails. Tom fixes it."
+        },
+        {
+          "text": "When is the next meeting? It is on Thursday, at ten."
+        },
+        {
+          "text": "How do they finish? They check the page, they save the file, and they go home."
+        }
+      ],
+      "glossary": {
+        "monday": {
+          "es": "lunes",
+          "ipa": "/ˈmʌndeɪ/"
+        },
+        "meeting": {
+          "es": "reunión",
+          "ipa": "/ˈmiːtɪŋ/"
+        },
+        "full": {
+          "es": "lleno",
+          "ipa": "/fʊl/"
+        },
+        "questions": {
+          "es": "preguntas",
+          "ipa": "/ˈkwestʃənz/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "stands": {
+          "es": "está de pie",
+          "ipa": "/stændz/"
+        },
+        "by": {
+          "es": "junto a",
+          "ipa": "/baɪ/"
+        },
+        "window": {
+          "es": "ventana",
+          "ipa": "/ˈwɪndoʊ/"
+        },
+        "starts": {
+          "es": "empieza",
+          "ipa": "/stɑːrts/"
+        },
+        "asks": {
+          "es": "pregunta",
+          "ipa": "/æsks/"
+        },
+        "client": {
+          "es": "cliente",
+          "ipa": "/ˈklaɪənt/"
+        },
+        "call": {
+          "es": "llamada",
+          "ipa": "/kɔːl/"
+        },
+        "write": {
+          "es": "escribir",
+          "ipa": "/raɪt/"
+        },
+        "report": {
+          "es": "informe",
+          "ipa": "/rɪˈpɔːrt/"
+        },
+        "where": {
+          "es": "dónde",
+          "ipa": "/wer/"
+        },
+        "work": {
+          "es": "trabajo",
+          "ipa": "/wɜːrk/"
+        },
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "him": {
+          "es": "lo, le (a él)",
+          "ipa": "/hɪm/"
+        },
+        "small": {
+          "es": "pequeño",
+          "ipa": "/smɔːl/"
+        },
+        "office": {
+          "es": "oficina",
+          "ipa": "/ˈɒfɪs/"
+        },
+        "city": {
+          "es": "ciudad",
+          "ipa": "/ˈsɪti/"
+        },
+        "manager": {
+          "es": "jefa, gerente",
+          "ipa": "/ˈmænɪdʒər/"
+        },
+        "smiles": {
+          "es": "sonríe",
+          "ipa": "/smaɪlz/"
+        },
+        "developer": {
+          "es": "desarrollador",
+          "ipa": "/dɪˈveləpər/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "points": {
+          "es": "señala",
+          "ipa": "/pɔɪnts/"
+        },
+        "codes": {
+          "es": "programa",
+          "ipa": "/koʊdz/"
+        },
+        "app": {
+          "es": "aplicación",
+          "ipa": "/æp/"
+        },
+        "when": {
+          "es": "cuando",
+          "ipa": "/wen/"
+        },
+        "start": {
+          "es": "empezar",
+          "ipa": "/stɑːrt/"
+        },
+        "team": {
+          "es": "equipo",
+          "ipa": "/tiːm/"
+        },
+        "nine": {
+          "es": "nueve",
+          "ipa": "/naɪn/"
+        },
+        "bus": {
+          "es": "autobús",
+          "ipa": "/bʌs/"
+        },
+        "come": {
+          "es": "venir",
+          "ipa": "/kʌm/"
+        },
+        "six": {
+          "es": "seis",
+          "ipa": "/sɪks/"
+        },
+        "sometimes": {
+          "es": "a veces",
+          "ipa": "/ˈsʌmtaɪmz/"
+        },
+        "takes": {
+          "es": "toma",
+          "ipa": "/teɪks/"
+        },
+        "why": {
+          "es": "por qué",
+          "ipa": "/waɪ/"
+        },
+        "code": {
+          "es": "código / programar",
+          "ipa": "/koʊd/"
+        },
+        "every": {
+          "es": "cada",
+          "ipa": "/ˈevri/"
+        },
+        "morning": {
+          "es": "mañana",
+          "ipa": "/ˈmɔːrnɪŋ/"
+        },
+        "tests": {
+          "es": "pruebas",
+          "ipa": "/tests/"
+        },
+        "pass": {
+          "es": "pasar",
+          "ipa": "/pæs/"
+        },
+        "study": {
+          "es": "estudiar",
+          "ipa": "/ˈstʌdi/"
+        },
+        "english": {
+          "es": "inglés",
+          "ipa": "/ˈɪŋɡlɪʃ/"
+        },
+        "friend": {
+          "es": "amigo",
+          "ipa": "/frend/"
+        },
+        "use": {
+          "es": "usar",
+          "ipa": "/juːz/"
+        },
+        "open": {
+          "es": "abrir / abierto",
+          "ipa": "/ˈoʊpən/"
+        },
+        "file": {
+          "es": "archivo",
+          "ipa": "/faɪl/"
+        },
+        "click": {
+          "es": "clic",
+          "ipa": "/klɪk/"
+        },
+        "blue": {
+          "es": "azul",
+          "ipa": "/bluː/"
+        },
+        "button": {
+          "es": "botón",
+          "ipa": "/ˈbʌtən/"
+        },
+        "after": {
+          "es": "después",
+          "ipa": "/ˈæftər/"
+        },
+        "break": {
+          "es": "descanso",
+          "ipa": "/breɪk/"
+        },
+        "be": {
+          "es": "ser, estar",
+          "ipa": "/biː/"
+        },
+        "mug": {
+          "es": "taza",
+          "ipa": "/mʌɡ/"
+        },
+        "desk": {
+          "es": "escritorio",
+          "ipa": "/desk/"
+        },
+        "shared": {
+          "es": "compartido",
+          "ipa": "/ʃerd/"
+        },
+        "screen": {
+          "es": "pantalla",
+          "ipa": "/skriːn/"
+        },
+        "ready": {
+          "es": "listo, lista",
+          "ipa": "/ˈredi/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "note": {
+          "es": "nota",
+          "ipa": "/noʊt/"
+        },
+        "plan": {
+          "es": "plan",
+          "ipa": "/plæn/"
+        },
+        "friday": {
+          "es": "viernes",
+          "ipa": "/ˈfraɪdeɪ/"
+        },
+        "fine": {
+          "es": "bien",
+          "ipa": "/faɪn/"
+        },
+        "tired": {
+          "es": "cansado",
+          "ipa": "/ˈtaɪərd/"
+        },
+        "sit": {
+          "es": "sentarse",
+          "ipa": "/sɪt/"
+        },
+        "design": {
+          "es": "diseñar / diseño",
+          "ipa": "/dɪˈzaɪn/"
+        },
+        "home": {
+          "es": "casa",
+          "ipa": "/hoʊm/"
+        },
+        "page": {
+          "es": "página",
+          "ipa": "/peɪdʒ/"
+        },
+        "test": {
+          "es": "prueba",
+          "ipa": "/test/"
+        },
+        "red": {
+          "es": "rojo",
+          "ipa": "/red/"
+        },
+        "one": {
+          "es": "una",
+          "ipa": "/wʌn/"
+        },
+        "fails": {
+          "es": "falla",
+          "ipa": "/feɪlz/"
+        },
+        "fixes": {
+          "es": "corrige",
+          "ipa": "/ˈfɪksɪz/"
+        },
+        "thursday": {
+          "es": "jueves",
+          "ipa": "/ˈθɜːrzdeɪ/"
+        },
+        "ten": {
+          "es": "diez",
+          "ipa": "/ten/"
+        },
+        "finish": {
+          "es": "terminar",
+          "ipa": "/ˈfɪnɪʃ/"
+        },
+        "check": {
+          "es": "revisar",
+          "ipa": "/tʃek/"
+        },
+        "save": {
+          "es": "guardar",
+          "ipa": "/seɪv/"
+        },
+        "go": {
+          "es": "ir",
+          "ipa": "/ɡoʊ/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Preguntas Wh-",
+      "en": "Wh- questions"
+    },
+    "tracks": [
+      {
+        "id": "what-where",
+        "title": {
+          "es": "Qué y dónde",
+          "en": "What and where"
+        },
+        "sentences": [
+          "In the Monday meeting, Ana asks questions with what, where, and who.",
+          "What do you do? she asks the client. I write reports, he says.",
+          "Where do you work? Lina asks. I work in a small office in the city.",
+          "Who is the manager? The client asks, and Ana says, I am the manager.",
+          "Who is the developer? Tom points at Lina. She codes the app.",
+          "Where do they sit? Sam and Mia sit near the window.",
+          "Where does Lina work? She works here, in this office.",
+          "What does Tom fix? He fixes bugs in the code.",
+          "What and where need do or does when the verb is not be.",
+          "Where do you work? Where does she work?",
+          "Who with be is different: Who is the manager?",
+          "Do not say What is the manager when you mean the person.",
+          "Say Who is the manager?",
+          "The team repeats the three question words.",
+          "One more time. In the Monday meeting, Ana asks questions with what, where, and who.",
+          "One more time. What do you do? she asks the client. I write reports, he says.",
+          "One more time. Where do you work? Lina asks. I work in a small office in the city.",
+          "One more time. Who is the manager? The client asks, and Ana says, I am the manager.",
+          "One more time. Who is the developer? Tom points at Lina. She codes the app.",
+          "One more time. Where do they sit? Sam and Mia sit near the window.",
+          "One more time. Where does Lina work? She works here, in this office.",
+          "One more time. What does Tom fix? He fixes bugs in the code.",
+          "One more time. What and where need do or does when the verb is not be.",
+          "One more time. Where do you work? Where does she work?",
+          "One more time. Who with be is different: Who is the manager?",
+          "One more time. Do not say What is the manager when you mean the person.",
+          "One more time. Say Who is the manager?",
+          "One more time. The team repeats the three question words.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "¿A qué te dedicas?",
+              "en": "What do you do?"
+            },
+            "sentence": "____ do you do?",
+            "options": [
+              {
+                "id": "What",
+                "label": "What"
+              },
+              {
+                "id": "Where",
+                "label": "Where"
+              },
+              {
+                "id": "Who",
+                "label": "Who"
+              }
+            ],
+            "answer": "What",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "¿Quién es la jefa?",
+              "en": "Who is the manager?"
+            },
+            "sentence": "____ is the manager?",
+            "options": [
+              {
+                "id": "Who",
+                "label": "Who"
+              },
+              {
+                "id": "What",
+                "label": "What"
+              },
+              {
+                "id": "Where",
+                "label": "Where"
+              }
+            ],
+            "answer": "Who",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Lina trabaja…",
+              "en": "Lina works…"
+            },
+            "options": [
+              {
+                "id": "here",
+                "label": "here, in this office"
+              },
+              {
+                "id": "home",
+                "label": "only at home"
+              },
+              {
+                "id": "sunday",
+                "label": "on Sunday"
+              }
+            ],
+            "answer": "here",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "Where"
+              },
+              {
+                "id": "w1",
+                "label": "does"
+              },
+              {
+                "id": "w2",
+                "label": "she"
+              },
+              {
+                "id": "w3",
+                "label": "work"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "why-how",
+        "title": {
+          "es": "Por qué y cómo",
+          "en": "Why and how"
+        },
+        "sentences": [
+          "Ana continues with when, why, and how.",
+          "When do you start? We start at nine.",
+          "When does the bus come? It comes at six.",
+          "Why does Tom code every morning? Because he likes the work.",
+          "Why do you study English? Because Lina uses it at work.",
+          "How do you open the file? I click the blue button.",
+          "How does Mia design? She designs slowly and she checks the page.",
+          "Why and because are a pair. The question is why, and the answer is because.",
+          "When asks about time. How asks about the way.",
+          "The word order is When do you start, not When you start.",
+          "Why does she work, not Why she works.",
+          "The main verb stays in the base form after do or does.",
+          "Lina repeats, Because I use it at work.",
+          "Tom repeats, Because the tests pass when the code is clean.",
+          "One more time. Ana continues with when, why, and how.",
+          "One more time. When do you start? We start at nine.",
+          "One more time. When does the bus come? It comes at six.",
+          "One more time. Why does Tom code every morning? Because he likes the work.",
+          "One more time. Why do you study English? Because Lina uses it at work.",
+          "One more time. How do you open the file? I click the blue button.",
+          "One more time. How does Mia design? She designs slowly and she checks the page.",
+          "One more time. Why and because are a pair. The question is why, and the answer is because.",
+          "One more time. When asks about time. How asks about the way.",
+          "One more time. The word order is When do you start, not When you start.",
+          "One more time. Why does she work, not Why she works.",
+          "One more time. The main verb stays in the base form after do or does.",
+          "One more time. Lina repeats, Because I use it at work.",
+          "One more time. Tom repeats, Because the tests pass when the code is clean.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "¿Cuándo empiezas?",
+              "en": "When do you start?"
+            },
+            "sentence": "____ do you start?",
+            "options": [
+              {
+                "id": "When",
+                "label": "When"
+              },
+              {
+                "id": "Why",
+                "label": "Why"
+              },
+              {
+                "id": "How",
+                "label": "How"
+              }
+            ],
+            "answer": "When",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Por qué estudia Lina inglés?",
+              "en": "Why does Lina study English?"
+            },
+            "options": [
+              {
+                "id": "because",
+                "label": "Because she uses it at work."
+              },
+              {
+                "id": "nine",
+                "label": "At nine."
+              },
+              {
+                "id": "bus",
+                "label": "On the bus."
+              }
+            ],
+            "answer": "because",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "¿Cómo abres el archivo?",
+              "en": "How do you open the file?"
+            },
+            "sentence": "____ do you open the file?",
+            "options": [
+              {
+                "id": "How",
+                "label": "How"
+              },
+              {
+                "id": "Why",
+                "label": "Why"
+              },
+              {
+                "id": "When",
+                "label": "When"
+              }
+            ],
+            "answer": "How",
+            "id": "q3"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "Why does she work?"
+              },
+              {
+                "id": "bad",
+                "label": "Why she works?"
+              },
+              {
+                "id": "bad2",
+                "label": "Why does she works?"
+              }
+            ],
+            "answer": "ok",
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "with-be",
+        "title": {
+          "es": "Con be",
+          "en": "With be"
+        },
+        "sentences": [
+          "After the break, Ana asks questions with be.",
+          "Where is the blue mug? It is on Tom's desk.",
+          "Where are the files? They are on the shared screen.",
+          "Who is ready? Sam is ready, and Mia is ready too.",
+          "What is this note? It is the plan for Friday.",
+          "How are you today? I am fine, Lina says.",
+          "Tom says, I am a little tired, but I am here.",
+          "With be, do not use do or does.",
+          "Who is the manager? Not Who does the manager?",
+          "Where is the mug? Not Where does the mug?",
+          "How are you? Not How do you be?",
+          "If the sentence uses work, code, or sit, then use do or does.",
+          "Where does she sit? She sits near the window.",
+          "The team hears both patterns and repeats them slowly.",
+          "One more time. After the break, Ana asks questions with be.",
+          "One more time. Where is the blue mug? It is on Tom's desk.",
+          "One more time. Where are the files? They are on the shared screen.",
+          "One more time. Who is ready? Sam is ready, and Mia is ready too.",
+          "One more time. What is this note? It is the plan for Friday.",
+          "One more time. How are you today? I am fine, Lina says.",
+          "One more time. Tom says, I am a little tired, but I am here.",
+          "One more time. With be, do not use do or does.",
+          "One more time. Who is the manager? Not Who does the manager?",
+          "One more time. Where is the mug? Not Where does the mug?",
+          "One more time. How are you? Not How do you be?",
+          "One more time. If the sentence uses work, code, or sit, then use do or does.",
+          "One more time. Where does she sit? She sits near the window.",
+          "One more time. The team hears both patterns and repeats them slowly.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "¿Dónde está la taza?",
+              "en": "Where is the mug?"
+            },
+            "sentence": "Where ____ the mug?",
+            "options": [
+              {
+                "id": "is",
+                "label": "is"
+              },
+              {
+                "id": "does",
+                "label": "does"
+              },
+              {
+                "id": "do",
+                "label": "do"
+              }
+            ],
+            "answer": "is",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "Who is the manager?"
+              },
+              {
+                "id": "bad",
+                "label": "Who does the manager?"
+              },
+              {
+                "id": "bad2",
+                "label": "Who does is the manager?"
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "¿Cómo estás?",
+              "en": "How are you?"
+            },
+            "sentence": "How ____ you?",
+            "options": [
+              {
+                "id": "are",
+                "label": "are"
+              },
+              {
+                "id": "do",
+                "label": "do"
+              },
+              {
+                "id": "does",
+                "label": "does"
+              }
+            ],
+            "answer": "are",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "Where"
+              },
+              {
+                "id": "w1",
+                "label": "are"
+              },
+              {
+                "id": "w2",
+                "label": "the"
+              },
+              {
+                "id": "w3",
+                "label": "files"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre tu trabajo o tu día. Incluye cuatro preguntas Wh-: what, where, when y why o how. Responde cada una.",
+      "en": "Write 2 or 3 paragraphs about your work or your day. Include four Wh- questions: what, where, when, and why or how. Answer each one."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "What do you do? I code. Where does she work? She works here.",
+      "en": "What do you do? I code. Where does she work? She works here."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Haz seis preguntas: what, where, who, when, why y how.",
+      "en": "Ask six questions: what, where, who, when, why, and how."
+    },
+    "prompts": [
+      {
+        "say": "Ask: What do you do?",
+        "tip": {
+          "es": "What do you do?",
+          "en": "What do you do?"
+        },
+        "keywords": [
+          "what"
+        ]
+      },
+      {
+        "say": "Ask: Where do you work?",
+        "tip": {
+          "es": "Where do you work?",
+          "en": "Where do you work?"
+        },
+        "keywords": [
+          "where"
+        ]
+      },
+      {
+        "say": "Ask: Who is your manager?",
+        "tip": {
+          "es": "Who is the manager?",
+          "en": "Who is the manager?"
+        },
+        "keywords": [
+          "who"
+        ]
+      },
+      {
+        "say": "Ask: When do you start?",
+        "tip": {
+          "es": "When do you start?",
+          "en": "When do you start?"
+        },
+        "keywords": [
+          "when"
+        ]
+      },
+      {
+        "say": "Ask: Why do you like the job?",
+        "tip": {
+          "es": "Why do you like it?",
+          "en": "Why do you like it?"
+        },
+        "keywords": [
+          "why"
+        ]
+      },
+      {
+        "say": "Ask: How do you open the file?",
+        "tip": {
+          "es": "How do you open it?",
+          "en": "How do you open it?"
+        },
+        "keywords": [
+          "how"
+        ]
+      }
+    ]
+  }
+}
