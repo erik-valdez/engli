@@ -1,0 +1,1868 @@
+{
+  "id": 31,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "be-look-body",
+      "title": {
+        "es": "Be y el cuerpo",
+        "en": "Be and the body"
+      },
+      "highlight": "is",
+      "lead": {
+        "es": "Be describe la altura, la edad o el cuerpo en general.",
+        "en": "Be describes height, age, or the body in general."
+      },
+      "lina": {
+        "es": "Tom **is tall**. Mia **is young**. The baby in the photo **is small**. Be + adjetivo.",
+        "en": "Tom **is tall**. Mia **is young**. The baby in the photo **is small**. Be + adjective."
+      },
+      "rule": {
+        "text": {
+          "es": "**be** + adjetivo: **is tall, is short, is young**. El adjetivo no lleva s.",
+          "en": "**be** + adjective: **is tall, is short, is young**. The adjective has no s."
+        },
+        "table": [
+          {
+            "left": "is tall",
+            "right": "one",
+            "klass": "am"
+          },
+          {
+            "left": "are young",
+            "right": "plural",
+            "klass": "am"
+          },
+          {
+            "left": "no s",
+            "right": "adjective",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas he tall. Necesitas is.",
+          "en": "Do not say he tall. You need is."
+        },
+        "bad": "Tom tall.",
+        "ok": "Tom is tall."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "Tom ____ tall.",
+        "options": [
+          {
+            "id": "is",
+            "label": "is"
+          },
+          {
+            "id": "has",
+            "label": "has"
+          },
+          {
+            "id": "are",
+            "label": "are"
+          }
+        ],
+        "answer": "is"
+      },
+      "formula": [
+        {
+          "text": "Tom"
+        },
+        {
+          "text": "is",
+          "klass": "am"
+        },
+        {
+          "text": "tall"
+        }
+      ],
+      "examples": [
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "Tom",
+          "verb": "is",
+          "klass": "am",
+          "after": "tall.",
+          "es": "Tom es alto."
+        },
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Mia",
+          "verb": "is",
+          "klass": "am",
+          "after": "young.",
+          "es": "Mia es joven."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "tall / short",
+          "to": "height"
+        },
+        {
+          "from": "young / old",
+          "to": "age"
+        }
+      ]
+    },
+    {
+      "id": "have",
+      "title": {
+        "es": "Have para el pelo y los ojos",
+        "en": "Have for hair and eyes"
+      },
+      "highlight": "has",
+      "lead": {
+        "es": "Have habla de las partes: pelo y ojos. Hair no lleva s.",
+        "en": "Have talks about the parts: hair and eyes. Hair has no s."
+      },
+      "lina": {
+        "es": "She **has long dark hair**. He **has brown eyes**. Has con he y she.",
+        "en": "She **has long dark hair**. He **has brown eyes**. Has with he and she."
+      },
+      "rule": {
+        "text": {
+          "es": "**have / has** + pelo u ojos. **I have short hair. She has green eyes.**",
+          "en": "**have / has** + hair or eyes. **I have short hair. She has green eyes.**"
+        },
+        "table": [
+          {
+            "left": "I have",
+            "right": "have",
+            "klass": "am"
+          },
+          {
+            "left": "she has",
+            "right": "has",
+            "klass": "am"
+          },
+          {
+            "left": "hair",
+            "right": "uncountable",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas she have long hair.",
+          "en": "Do not say she have long hair."
+        },
+        "bad": "She have long hair.",
+        "ok": "She has long hair."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "She ____ long dark hair.",
+        "options": [
+          {
+            "id": "has",
+            "label": "has"
+          },
+          {
+            "id": "have",
+            "label": "have"
+          },
+          {
+            "id": "is",
+            "label": "is"
+          }
+        ],
+        "answer": "has"
+      },
+      "formula": [
+        {
+          "text": "She"
+        },
+        {
+          "text": "has",
+          "klass": "am"
+        },
+        {
+          "text": "long hair"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Lina",
+          "verb": "has",
+          "klass": "am",
+          "after": "long dark hair.",
+          "es": "Lina tiene el pelo largo y oscuro."
+        },
+        {
+          "image": "amigos",
+          "alt": "Sam",
+          "before": "Sam",
+          "verb": "has",
+          "klass": "am",
+          "after": "brown eyes.",
+          "es": "Sam tiene ojos cafés."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "hair",
+          "to": "no plural"
+        },
+        {
+          "from": "eyes",
+          "to": "plural"
+        },
+        {
+          "from": "has",
+          "to": "he / she"
+        }
+      ]
+    },
+    {
+      "id": "personality",
+      "title": {
+        "es": "La personalidad",
+        "en": "Personality"
+      },
+      "highlight": "kind",
+      "lead": {
+        "es": "Kind, calm, friendly, funny y quiet dicen cómo es la persona.",
+        "en": "Kind, calm, friendly, funny, and quiet say what a person is like."
+      },
+      "lina": {
+        "es": "Ana **is kind**. Lina **is calm**. Sam **is funny**. Mia **is quiet** and **friendly**.",
+        "en": "Ana **is kind**. Lina **is calm**. Sam **is funny**. Mia **is quiet** and **friendly**."
+      },
+      "rule": {
+        "text": {
+          "es": "Personalidad con **be**, no con have. **She is kind. She is not has kind.**",
+          "en": "Personality uses **be**, not have. **She is kind. Not she has kind.**"
+        },
+        "table": [
+          {
+            "left": "is kind",
+            "right": "be",
+            "klass": "am"
+          },
+          {
+            "left": "is funny",
+            "right": "be",
+            "klass": "am"
+          },
+          {
+            "left": "is friendly",
+            "right": "be",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Have no describe la personalidad.",
+          "en": "Have does not describe personality."
+        },
+        "bad": "She has kind.",
+        "ok": "She is kind."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "Sam ____ funny.",
+        "options": [
+          {
+            "id": "is",
+            "label": "is"
+          },
+          {
+            "id": "has",
+            "label": "has"
+          },
+          {
+            "id": "are",
+            "label": "are"
+          }
+        ],
+        "answer": "is"
+      },
+      "formula": [
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "is",
+          "klass": "am"
+        },
+        {
+          "text": "kind"
+        }
+      ],
+      "examples": [
+        {
+          "image": "amigos",
+          "alt": "Ana",
+          "before": "Ana",
+          "verb": "is",
+          "klass": "am",
+          "after": "kind and calm.",
+          "es": "Ana es amable y tranquila."
+        },
+        {
+          "image": "tom",
+          "alt": "Sam",
+          "before": "Sam",
+          "verb": "is",
+          "klass": "am",
+          "after": "funny.",
+          "es": "Sam es gracioso."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "kind",
+          "to": "personality"
+        },
+        {
+          "from": "funny",
+          "to": "personality"
+        },
+        {
+          "from": "quiet",
+          "to": "personality"
+        }
+      ]
+    },
+    {
+      "id": "look",
+      "title": {
+        "es": "Look",
+        "en": "Look"
+      },
+      "highlight": "looks",
+      "lead": {
+        "es": "Look + adjetivo dice la impresión de hoy, no un hecho fijo.",
+        "en": "Look + adjective says today's impression, not a fixed fact."
+      },
+      "lina": {
+        "es": "She **looks tired** today. He **looks happy**. Look va con adjetivo, no con adverbio.",
+        "en": "She **looks tired** today. He **looks happy**. Look goes with an adjective, not an adverb."
+      },
+      "rule": {
+        "text": {
+          "es": "**look** + adjetivo: **looks tired, look happy**. Con he/she es looks.",
+          "en": "**look** + adjective: **looks tired, look happy**. With he/she it is looks."
+        },
+        "table": [
+          {
+            "left": "she looks",
+            "right": "looks",
+            "klass": "am"
+          },
+          {
+            "left": "they look",
+            "right": "look",
+            "klass": "am"
+          },
+          {
+            "left": "tired",
+            "right": "adjective",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas she looks tiredly.",
+          "en": "Do not say she looks tiredly."
+        },
+        "bad": "She looks tiredly.",
+        "ok": "She looks tired."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "She ____ tired today.",
+        "options": [
+          {
+            "id": "looks",
+            "label": "looks"
+          },
+          {
+            "id": "look",
+            "label": "look"
+          },
+          {
+            "id": "is look",
+            "label": "is look"
+          }
+        ],
+        "answer": "looks"
+      },
+      "formula": [
+        {
+          "text": "She"
+        },
+        {
+          "text": "looks",
+          "klass": "am"
+        },
+        {
+          "text": "tired"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Lina",
+          "verb": "looks",
+          "klass": "am",
+          "after": "tired today.",
+          "es": "Lina se ve cansada hoy."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "Tom",
+          "verb": "looks",
+          "klass": "am",
+          "after": "happy.",
+          "es": "Tom se ve feliz."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "looks tired",
+          "to": "today"
+        },
+        {
+          "from": "is kind",
+          "to": "always the person"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Tom es alto.",
+        "en": "Tom is tall."
+      },
+      "sentence": "Tom ____ tall.",
+      "options": [
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "has",
+          "label": "has"
+        },
+        {
+          "id": "are",
+          "label": "are"
+        }
+      ],
+      "answer": "is"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Mia es joven.",
+        "en": "Mia is young."
+      },
+      "sentence": "Mia ____ young.",
+      "options": [
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "has",
+          "label": "has"
+        },
+        {
+          "id": "are",
+          "label": "are"
+        }
+      ],
+      "answer": "is"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "Ella tiene el pelo largo.",
+        "en": "She has long hair."
+      },
+      "sentence": "She ____ long dark hair.",
+      "options": [
+        {
+          "id": "has",
+          "label": "has"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "have",
+          "label": "have"
+        }
+      ],
+      "answer": "has"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "Él tiene ojos cafés.",
+        "en": "He has brown eyes."
+      },
+      "sentence": "He ____ brown eyes.",
+      "options": [
+        {
+          "id": "has",
+          "label": "has"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "have",
+          "label": "have"
+        }
+      ],
+      "answer": "has"
+    },
+    {
+      "id": "e5",
+      "type": "fill",
+      "prompt": {
+        "es": "Yo tengo el pelo corto.",
+        "en": "I have short hair."
+      },
+      "sentence": "I ____ short hair.",
+      "options": [
+        {
+          "id": "have",
+          "label": "have"
+        },
+        {
+          "id": "has",
+          "label": "has"
+        },
+        {
+          "id": "am",
+          "label": "am"
+        }
+      ],
+      "answer": "have"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "Ana es amable.",
+        "en": "Ana is kind."
+      },
+      "sentence": "Ana ____ kind.",
+      "options": [
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "has",
+          "label": "has"
+        },
+        {
+          "id": "looks has",
+          "label": "looks has"
+        }
+      ],
+      "answer": "is"
+    },
+    {
+      "id": "e7",
+      "type": "fill",
+      "prompt": {
+        "es": "Sam es gracioso.",
+        "en": "Sam is funny."
+      },
+      "sentence": "Sam is ____.",
+      "options": [
+        {
+          "id": "funny",
+          "label": "funny"
+        },
+        {
+          "id": "funnily",
+          "label": "funnily"
+        },
+        {
+          "id": "hair",
+          "label": "hair"
+        }
+      ],
+      "answer": "funny"
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": {
+        "es": "Personalidad.",
+        "en": "Personality."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "She is friendly."
+        },
+        {
+          "id": "bad",
+          "label": "She has friendly."
+        },
+        {
+          "id": "bad2",
+          "label": "She friendly."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e9",
+      "type": "fill",
+      "prompt": {
+        "es": "Se ve cansada.",
+        "en": "She looks tired."
+      },
+      "sentence": "She ____ tired today.",
+      "options": [
+        {
+          "id": "looks",
+          "label": "looks"
+        },
+        {
+          "id": "look",
+          "label": "look"
+        },
+        {
+          "id": "is look",
+          "label": "is look"
+        }
+      ],
+      "answer": "looks"
+    },
+    {
+      "id": "e10",
+      "type": "fill",
+      "prompt": {
+        "es": "Ellos se ven felices.",
+        "en": "They look happy."
+      },
+      "sentence": "They ____ happy.",
+      "options": [
+        {
+          "id": "look",
+          "label": "look"
+        },
+        {
+          "id": "looks",
+          "label": "looks"
+        },
+        {
+          "id": "has",
+          "label": "has"
+        }
+      ],
+      "answer": "look"
+    },
+    {
+      "id": "e11",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "She"
+        },
+        {
+          "id": "w1",
+          "label": "has"
+        },
+        {
+          "id": "w2",
+          "label": "long"
+        },
+        {
+          "id": "w3",
+          "label": "dark"
+        },
+        {
+          "id": "w4",
+          "label": "hair"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Tom"
+        },
+        {
+          "id": "w1",
+          "label": "is"
+        },
+        {
+          "id": "w2",
+          "label": "tall"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "She looks tired."
+        },
+        {
+          "id": "bad",
+          "label": "She looks tiredly."
+        },
+        {
+          "id": "bad2",
+          "label": "She look tired."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e14",
+      "type": "fill",
+      "prompt": {
+        "es": "Mia es callada.",
+        "en": "Mia is quiet."
+      },
+      "sentence": "Mia is quiet and ____.",
+      "options": [
+        {
+          "id": "friendly",
+          "label": "friendly"
+        },
+        {
+          "id": "friend",
+          "label": "friend"
+        },
+        {
+          "id": "hair",
+          "label": "hair"
+        }
+      ],
+      "answer": "friendly"
+    },
+    {
+      "id": "e15",
+      "type": "choice",
+      "prompt": {
+        "es": "Pelo.",
+        "en": "Hair."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "long dark hair"
+        },
+        {
+          "id": "bad",
+          "label": "long dark hairs"
+        },
+        {
+          "id": "bad2",
+          "label": "a long dark hairs"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e16",
+      "type": "fill",
+      "prompt": {
+        "es": "Lina es tranquila.",
+        "en": "Lina is calm."
+      },
+      "sentence": "Lina ____ calm.",
+      "options": [
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "has",
+          "label": "has"
+        },
+        {
+          "id": "looks is",
+          "label": "looks is"
+        }
+      ],
+      "answer": "is"
+    },
+    {
+      "id": "e17",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "He"
+        },
+        {
+          "id": "w1",
+          "label": "has"
+        },
+        {
+          "id": "w2",
+          "label": "brown"
+        },
+        {
+          "id": "w3",
+          "label": "eyes"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e18",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "They are young."
+        },
+        {
+          "id": "bad",
+          "label": "They is young."
+        },
+        {
+          "id": "bad2",
+          "label": "They has young."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: tamaño y color.",
+        "en": "Review: size and color."
+      },
+      "sentence": "She has a ____ pink mug.",
+      "options": [
+        {
+          "id": "small",
+          "label": "small"
+        },
+        {
+          "id": "pink",
+          "label": "pink"
+        },
+        {
+          "id": "mug",
+          "label": "mug"
+        }
+      ],
+      "answer": "small",
+      "review": 30
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "Impresión de hoy.",
+        "en": "Today's impression."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "He looks happy."
+        },
+        {
+          "id": "bad",
+          "label": "He looks happily."
+        },
+        {
+          "id": "bad2",
+          "label": "He look happy."
+        }
+      ],
+      "answer": "ok"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "El equipo, de cerca",
+        "en": "The team, up close"
+      },
+      "paragraphs": [
+        {
+          "text": "The team sits together, and Lina looks at each person.",
+          "heading": {
+            "es": "Cómo se ven",
+            "en": "How they look"
+          },
+          "image": "amigos",
+          "alt": "El equipo"
+        },
+        {
+          "text": "Tom is tall. He has short brown hair and brown eyes."
+        },
+        {
+          "text": "Mia is young. She has long black hair and a small smile."
+        },
+        {
+          "text": "Ana is not very tall. She has dark hair and kind eyes."
+        },
+        {
+          "text": "Sam is short and strong. He has dark eyes and a friendly face."
+        },
+        {
+          "text": "Lina has long dark hair. She is calm, and she is kind."
+        },
+        {
+          "text": "Ana is kind to every person. She is also calm in a long meeting."
+        },
+        {
+          "text": "Sam is funny. He tells a short joke, and Mia smiles."
+        },
+        {
+          "text": "Mia is quiet, but she is friendly. She listens more than she talks."
+        },
+        {
+          "text": "Tom is busy, but he is not unkind. He helps when the test fails."
+        },
+        {
+          "text": "Today Lina looks tired. Her eyes are a little red, but she is still calm.",
+          "heading": {
+            "es": "Cómo son",
+            "en": "What they are like"
+          }
+        },
+        {
+          "text": "Tom looks happy. The big bug is not there now, and the button works."
+        },
+        {
+          "text": "Do not say Tom tall. Say Tom is tall."
+        },
+        {
+          "text": "Do not say she has kind. Say she is kind."
+        },
+        {
+          "text": "Hair is one word for all of it. She has long hair, not long hairs."
+        },
+        {
+          "text": "Eyes are plural. He has brown eyes."
+        },
+        {
+          "text": "Look is for today. She is kind every day, and she looks tired this morning."
+        },
+        {
+          "text": "They are young, they are kind, and they look ready for work."
+        },
+        {
+          "text": "A new client looks nervous. Ana is friendly, so the client looks calm after a minute."
+        },
+        {
+          "text": "Tall or short, quiet or funny, the team is one group."
+        }
+      ],
+      "glossary": {
+        "team": {
+          "es": "equipo",
+          "ipa": "/tiːm/"
+        },
+        "sits": {
+          "es": "se sienta",
+          "ipa": "/sɪts/"
+        },
+        "together": {
+          "es": "juntos",
+          "ipa": "/təˈɡeðər/"
+        },
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "looks": {
+          "es": "mira",
+          "ipa": "/lʊks/"
+        },
+        "each": {
+          "es": "cada uno",
+          "ipa": "/iːtʃ/"
+        },
+        "person": {
+          "es": "persona",
+          "ipa": "/ˈpɜːrsən/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "tall": {
+          "es": "alto",
+          "ipa": "/tɔːl/"
+        },
+        "short": {
+          "es": "corta",
+          "ipa": "/ʃɔːrt/"
+        },
+        "brown": {
+          "es": "café, marrón",
+          "ipa": "/braʊn/"
+        },
+        "hair": {
+          "es": "pelo, cabello",
+          "ipa": "/her/"
+        },
+        "eyes": {
+          "es": "ojos",
+          "ipa": "/aɪz/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "young": {
+          "es": "joven",
+          "ipa": "/jʌŋ/"
+        },
+        "long": {
+          "es": "largo",
+          "ipa": "/lɔːŋ/"
+        },
+        "black": {
+          "es": "negro",
+          "ipa": "/blæk/"
+        },
+        "small": {
+          "es": "pequeño",
+          "ipa": "/smɔːl/"
+        },
+        "smile": {
+          "es": "sonreír",
+          "ipa": "/smaɪl/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "dark": {
+          "es": "oscuro",
+          "ipa": "/dɑːrk/"
+        },
+        "kind": {
+          "es": "amable",
+          "ipa": "/kaɪnd/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "strong": {
+          "es": "fuerte",
+          "ipa": "/strɔːŋ/"
+        },
+        "friendly": {
+          "es": "amable, simpático",
+          "ipa": "/ˈfrendli/"
+        },
+        "face": {
+          "es": "cara",
+          "ipa": "/feɪs/"
+        },
+        "calm": {
+          "es": "tranquilo",
+          "ipa": "/kɑːm/"
+        },
+        "every": {
+          "es": "cada",
+          "ipa": "/ˈevri/"
+        },
+        "also": {
+          "es": "también",
+          "ipa": "/ˈɔːlsoʊ/"
+        },
+        "meeting": {
+          "es": "reunión",
+          "ipa": "/ˈmiːtɪŋ/"
+        },
+        "funny": {
+          "es": "divertido",
+          "ipa": "/ˈfʌni/"
+        },
+        "tells": {
+          "es": "dice",
+          "ipa": "/telz/"
+        },
+        "joke": {
+          "es": "broma",
+          "ipa": "/dʒoʊk/"
+        },
+        "quiet": {
+          "es": "tranquilo",
+          "ipa": "/ˈkwaɪət/"
+        },
+        "listen": {
+          "es": "escucha",
+          "ipa": "/ˈlɪsən/"
+        },
+        "more": {
+          "es": "más",
+          "ipa": "/mɔːr/"
+        },
+        "than": {
+          "es": "que",
+          "ipa": "/ðæn/"
+        },
+        "talks": {
+          "es": "habla",
+          "ipa": "/tɔːks/"
+        },
+        "busy": {
+          "es": "ocupado",
+          "ipa": "/ˈbɪzi/"
+        },
+        "unkind": {
+          "es": "poco amable",
+          "ipa": "/ʌnˈkaɪnd/"
+        },
+        "helps": {
+          "es": "ayuda",
+          "ipa": "/helps/"
+        },
+        "when": {
+          "es": "cuando",
+          "ipa": "/wen/"
+        },
+        "test": {
+          "es": "prueba",
+          "ipa": "/test/"
+        },
+        "fails": {
+          "es": "falla",
+          "ipa": "/feɪlz/"
+        },
+        "tired": {
+          "es": "cansado",
+          "ipa": "/ˈtaɪərd/"
+        },
+        "red": {
+          "es": "rojo",
+          "ipa": "/red/"
+        },
+        "still": {
+          "es": "todavía",
+          "ipa": "/stɪl/"
+        },
+        "big": {
+          "es": "grande",
+          "ipa": "/bɪɡ/"
+        },
+        "bug": {
+          "es": "fallo",
+          "ipa": "/bʌɡ/"
+        },
+        "button": {
+          "es": "botón",
+          "ipa": "/ˈbʌtən/"
+        },
+        "works": {
+          "es": "trabaja",
+          "ipa": "/wɜːrks/"
+        },
+        "one": {
+          "es": "una",
+          "ipa": "/wʌn/"
+        },
+        "word": {
+          "es": "palabra",
+          "ipa": "/wɜːrd/"
+        },
+        "all": {
+          "es": "todos",
+          "ipa": "/ɔːl/"
+        },
+        "plural": {
+          "es": "plural",
+          "ipa": "/ˈplʊrəl/"
+        },
+        "look": {
+          "es": "mirar",
+          "ipa": "/lʊk/"
+        },
+        "morning": {
+          "es": "mañana",
+          "ipa": "/ˈmɔːrnɪŋ/"
+        },
+        "ready": {
+          "es": "listo, lista",
+          "ipa": "/ˈredi/"
+        },
+        "work": {
+          "es": "trabajo",
+          "ipa": "/wɜːrk/"
+        },
+        "client": {
+          "es": "cliente",
+          "ipa": "/ˈklaɪənt/"
+        },
+        "nervous": {
+          "es": "nervioso",
+          "ipa": "/ˈnɜːrvəs/"
+        },
+        "so": {
+          "es": "por eso",
+          "ipa": "/soʊ/"
+        },
+        "after": {
+          "es": "después",
+          "ipa": "/ˈæftər/"
+        },
+        "minute": {
+          "es": "minuto",
+          "ipa": "/ˈmɪnɪt/"
+        },
+        "group": {
+          "es": "grupo",
+          "ipa": "/ɡruːp/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Apariencia y personalidad",
+      "en": "Appearance and personality"
+    },
+    "tracks": [
+      {
+        "id": "body",
+        "title": {
+          "es": "El cuerpo",
+          "en": "The body"
+        },
+        "sentences": [
+          "Ana asks the team to describe people with be and have.",
+          "Tom is tall. Mia is young. Sam is short.",
+          "Lina is not very tall, and Ana is not very tall.",
+          "Use is or are with tall, short, young, and old.",
+          "Tom is tall, not Tom tall.",
+          "Hair and eyes use have.",
+          "Lina has long dark hair.",
+          "Tom has short brown hair and brown eyes.",
+          "Sam has dark eyes.",
+          "Mia has long black hair.",
+          "Hair has no plural. Do not say long hairs.",
+          "Eyes is already plural. He has brown eyes.",
+          "She has long hair. I have short hair.",
+          "Be for the whole person, have for hair and eyes.",
+          "One more time. Ana asks the team to describe people with be and have.",
+          "One more time. Tom is tall. Mia is young. Sam is short.",
+          "One more time. Lina is not very tall, and Ana is not very tall.",
+          "One more time. Use is or are with tall, short, young, and old.",
+          "One more time. Tom is tall, not Tom tall.",
+          "One more time. Hair and eyes use have.",
+          "One more time. Lina has long dark hair.",
+          "One more time. Tom has short brown hair and brown eyes.",
+          "One more time. Sam has dark eyes.",
+          "One more time. Mia has long black hair.",
+          "One more time. Hair has no plural. Do not say long hairs.",
+          "One more time. Eyes is already plural. He has brown eyes.",
+          "One more time. She has long hair. I have short hair.",
+          "One more time. Be for the whole person, have for hair and eyes.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Tom es alto.",
+              "en": "Tom is tall."
+            },
+            "sentence": "Tom ____ tall.",
+            "options": [
+              {
+                "id": "is",
+                "label": "is"
+              },
+              {
+                "id": "has",
+                "label": "has"
+              },
+              {
+                "id": "are",
+                "label": "are"
+              }
+            ],
+            "answer": "is",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Pelo largo.",
+              "en": "Long hair."
+            },
+            "sentence": "She ____ long dark hair.",
+            "options": [
+              {
+                "id": "has",
+                "label": "has"
+              },
+              {
+                "id": "is",
+                "label": "is"
+              },
+              {
+                "id": "have",
+                "label": "have"
+              }
+            ],
+            "answer": "has",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "long dark hair"
+              },
+              {
+                "id": "bad",
+                "label": "long dark hairs"
+              },
+              {
+                "id": "bad2",
+                "label": "She is long hair."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "He"
+              },
+              {
+                "id": "w1",
+                "label": "has"
+              },
+              {
+                "id": "w2",
+                "label": "brown"
+              },
+              {
+                "id": "w3",
+                "label": "eyes"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "person",
+        "title": {
+          "es": "La personalidad",
+          "en": "Personality"
+        },
+        "sentences": [
+          "Personality uses be.",
+          "Ana is kind.",
+          "Lina is calm.",
+          "Sam is funny.",
+          "Mia is quiet and friendly.",
+          "Tom is busy, but he is not unkind.",
+          "Do not say she has kind. Say she is kind.",
+          "Friendly, funny, calm, quiet, and kind are adjectives.",
+          "They go after is or are.",
+          "The team is kind to the new client.",
+          "Sam tells a joke because he is funny.",
+          "Mia listens because she is quiet.",
+          "Ana repeats, She is kind, he is funny, they are friendly.",
+          "Personality is who they are, not what they hold.",
+          "One more time. Personality uses be.",
+          "One more time. Ana is kind.",
+          "One more time. Lina is calm.",
+          "One more time. Sam is funny.",
+          "One more time. Mia is quiet and friendly.",
+          "One more time. Tom is busy, but he is not unkind.",
+          "One more time. Do not say she has kind. Say she is kind.",
+          "One more time. Friendly, funny, calm, quiet, and kind are adjectives.",
+          "One more time. They go after is or are.",
+          "One more time. The team is kind to the new client.",
+          "One more time. Sam tells a joke because he is funny.",
+          "One more time. Mia listens because she is quiet.",
+          "One more time. Ana repeats, She is kind, he is funny, they are friendly.",
+          "One more time. Personality is who they are, not what they hold.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Ana es amable.",
+              "en": "Ana is kind."
+            },
+            "sentence": "Ana ____ kind.",
+            "options": [
+              {
+                "id": "is",
+                "label": "is"
+              },
+              {
+                "id": "has",
+                "label": "has"
+              },
+              {
+                "id": "looks has",
+                "label": "looks has"
+              }
+            ],
+            "answer": "is",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Personalidad.",
+              "en": "Personality."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "She is friendly."
+              },
+              {
+                "id": "bad",
+                "label": "She has friendly."
+              },
+              {
+                "id": "bad2",
+                "label": "She friendly."
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Sam es gracioso.",
+              "en": "Sam is funny."
+            },
+            "sentence": "Sam is ____.",
+            "options": [
+              {
+                "id": "funny",
+                "label": "funny"
+              },
+              {
+                "id": "funnily",
+                "label": "funnily"
+              },
+              {
+                "id": "hair",
+                "label": "hair"
+              }
+            ],
+            "answer": "funny",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "Mia"
+              },
+              {
+                "id": "w1",
+                "label": "is"
+              },
+              {
+                "id": "w2",
+                "label": "quiet"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "look-t",
+        "title": {
+          "es": "Look",
+          "en": "Look"
+        },
+        "sentences": [
+          "Look is different from is.",
+          "Lina is calm, but today she looks tired.",
+          "Tom looks happy because the button works.",
+          "The new client looks nervous, then the client looks calm.",
+          "Look takes an adjective.",
+          "She looks tired, not she looks tiredly.",
+          "They look happy, not they looks happy.",
+          "With he and she, the verb is looks.",
+          "With I, you, we, and they, the verb is look.",
+          "Is kind is the person. Looks tired is today.",
+          "Her eyes are a little red, so she looks tired.",
+          "Ana looks at the team and smiles.",
+          "The words are is, has, and looks.",
+          "Use the three, and the description is complete.",
+          "One more time. Look is different from is.",
+          "One more time. Lina is calm, but today she looks tired.",
+          "One more time. Tom looks happy because the button works.",
+          "One more time. The new client looks nervous, then the client looks calm.",
+          "One more time. Look takes an adjective.",
+          "One more time. She looks tired, not she looks tiredly.",
+          "One more time. They look happy, not they looks happy.",
+          "One more time. With he and she, the verb is looks.",
+          "One more time. With I, you, we, and they, the verb is look.",
+          "One more time. Is kind is the person. Looks tired is today.",
+          "One more time. Her eyes are a little red, so she looks tired.",
+          "One more time. Ana looks at the team and smiles.",
+          "One more time. The words are is, has, and looks.",
+          "One more time. Use the three, and the description is complete.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Se ve cansada.",
+              "en": "She looks tired."
+            },
+            "sentence": "She ____ tired today.",
+            "options": [
+              {
+                "id": "looks",
+                "label": "looks"
+              },
+              {
+                "id": "look",
+                "label": "look"
+              },
+              {
+                "id": "is look",
+                "label": "is look"
+              }
+            ],
+            "answer": "looks",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Ellos se ven felices.",
+              "en": "They look happy."
+            },
+            "sentence": "They ____ happy.",
+            "options": [
+              {
+                "id": "look",
+                "label": "look"
+              },
+              {
+                "id": "looks",
+                "label": "looks"
+              },
+              {
+                "id": "has",
+                "label": "has"
+              }
+            ],
+            "answer": "look",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "He looks happy."
+              },
+              {
+                "id": "bad",
+                "label": "He looks happily."
+              },
+              {
+                "id": "bad2",
+                "label": "He look happy."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "She"
+              },
+              {
+                "id": "w1",
+                "label": "looks"
+              },
+              {
+                "id": "w2",
+                "label": "tired"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre ti o sobre alguien del trabajo. Usa be para la personalidad, have para el pelo o los ojos, y look una vez.",
+      "en": "Write 2 or 3 paragraphs about yourself or someone at work. Use be for personality, have for hair or eyes, and look once."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "Lina is kind and calm. She has long dark hair. She looks tired today.",
+      "en": "Lina is kind and calm. She has long dark hair. She looks tired today."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Describe a una persona: cómo se ve y cómo es.",
+      "en": "Describe one person: how they look and what they are like."
+    },
+    "prompts": [
+      {
+        "say": "Say how tall or how old someone is.",
+        "tip": {
+          "es": "Tom is tall.",
+          "en": "Tom is tall."
+        },
+        "keywords": [
+          "tall"
+        ]
+      },
+      {
+        "say": "Say hair or eyes with have.",
+        "tip": {
+          "es": "She has long dark hair.",
+          "en": "She has long dark hair."
+        },
+        "keywords": [
+          "hair"
+        ]
+      },
+      {
+        "say": "Say a personality adjective.",
+        "tip": {
+          "es": "Ana is kind.",
+          "en": "Ana is kind."
+        },
+        "keywords": [
+          "kind"
+        ]
+      },
+      {
+        "say": "Use look and an adjective.",
+        "tip": {
+          "es": "She looks tired today.",
+          "en": "She looks tired today."
+        },
+        "keywords": [
+          "looks"
+        ]
+      },
+      {
+        "say": "Say two personality words.",
+        "tip": {
+          "es": "Mia is friendly and quiet.",
+          "en": "Mia is friendly and quiet."
+        },
+        "keywords": [
+          "friendly"
+        ]
+      },
+      {
+        "say": "Say he has or she has.",
+        "tip": {
+          "es": "He has brown eyes.",
+          "en": "He has brown eyes."
+        },
+        "keywords": [
+          "eyes"
+        ]
+      }
+    ]
+  }
+}

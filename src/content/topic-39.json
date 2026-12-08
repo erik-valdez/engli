@@ -1,0 +1,2019 @@
+{
+  "id": 39,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "ed",
+      "title": {
+        "es": "Todos usan ed",
+        "en": "Everyone uses ed"
+      },
+      "highlight": "worked",
+      "lead": {
+        "es": "El pasado regular es el verbo más ed. Es igual para I y para she.",
+        "en": "The regular past is the verb plus ed. It is the same for I and for she."
+      },
+      "lina": {
+        "es": "I **worked**. She **worked**. They **played**. Nadie agrega s en el pasado.",
+        "en": "I **worked**. She **worked**. They **played**. Nobody adds s in the past."
+      },
+      "rule": {
+        "text": {
+          "es": "**verbo + ed** para todas las personas: **I worked, she worked, they worked**.",
+          "en": "**verb + ed** for every person: **I worked, she worked, they worked**."
+        },
+        "table": [
+          {
+            "left": "I worked",
+            "right": "same",
+            "klass": "am"
+          },
+          {
+            "left": "she worked",
+            "right": "same",
+            "klass": "am"
+          },
+          {
+            "left": "no s",
+            "right": "past",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas she workeds.",
+          "en": "Do not say she workeds."
+        },
+        "bad": "She workeds yesterday.",
+        "ok": "She worked yesterday."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "She ____ yesterday.",
+        "options": [
+          {
+            "id": "worked",
+            "label": "worked"
+          },
+          {
+            "id": "works",
+            "label": "works"
+          },
+          {
+            "id": "workeds",
+            "label": "workeds"
+          }
+        ],
+        "answer": "worked"
+      },
+      "formula": [
+        {
+          "text": "work"
+        },
+        {
+          "text": "worked",
+          "klass": "am"
+        },
+        {
+          "text": "yesterday"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Lina",
+          "verb": "worked",
+          "klass": "am",
+          "after": "yesterday.",
+          "es": "Lina trabajó ayer."
+        },
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "They",
+          "verb": "played",
+          "klass": "am",
+          "after": "a short game.",
+          "es": "Jugaron un juego corto."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "work",
+          "to": "worked"
+        },
+        {
+          "from": "play",
+          "to": "played"
+        },
+        {
+          "from": "watch",
+          "to": "watched"
+        }
+      ]
+    },
+    {
+      "id": "e",
+      "title": {
+        "es": "Ya termina en e",
+        "en": "It already ends in e"
+      },
+      "highlight": "closed",
+      "lead": {
+        "es": "Si el verbo termina en e, solo se agrega d.",
+        "en": "If the verb ends in e, add only d."
+      },
+      "lina": {
+        "es": "Close → **closed**. Like → **liked**. Use → **used**. No closeed.",
+        "en": "Close → **closed**. Like → **liked**. Use → **used**. Not closeed."
+      },
+      "rule": {
+        "text": {
+          "es": "Termina en e → solo **d**: **closed, liked, used, lived**.",
+          "en": "Ends in e → only **d**: **closed, liked, used, lived**."
+        },
+        "table": [
+          {
+            "left": "close",
+            "right": "closed",
+            "klass": "am"
+          },
+          {
+            "left": "like",
+            "right": "liked",
+            "klass": "am"
+          },
+          {
+            "left": "use",
+            "right": "used",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No escribas closeed.",
+          "en": "Do not write closeed."
+        },
+        "bad": "She closeed the file.",
+        "ok": "She closed the file."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "¿Cuál es correcta?",
+          "en": "Which one is correct?"
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "closed"
+          },
+          {
+            "id": "bad",
+            "label": "closeed"
+          },
+          {
+            "id": "bad2",
+            "label": "closd"
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "close"
+        },
+        {
+          "text": "closed",
+          "klass": "am"
+        },
+        {
+          "text": "liked"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Laptop",
+          "before": "She",
+          "verb": "closed",
+          "klass": "am",
+          "after": "the laptop.",
+          "es": "Ella cerró la laptop."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "He",
+          "verb": "liked",
+          "klass": "am",
+          "after": "the result.",
+          "es": "A él le gustó el resultado."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "close",
+          "to": "closed"
+        },
+        {
+          "from": "like",
+          "to": "liked"
+        },
+        {
+          "from": "use",
+          "to": "used"
+        }
+      ]
+    },
+    {
+      "id": "y-double",
+      "title": {
+        "es": "Y y consonante doble",
+        "en": "Y and a double consonant"
+      },
+      "highlight": "studied",
+      "lead": {
+        "es": "La y cambia a ied. Un verbo corto dobla la consonante.",
+        "en": "Y changes to ied. A short verb doubles the consonant."
+      },
+      "lina": {
+        "es": "Study → **studied**. Stop → **stopped**. Plan → **planned**.",
+        "en": "Study → **studied**. Stop → **stopped**. Plan → **planned**."
+      },
+      "rule": {
+        "text": {
+          "es": "**study → studied**. **stop → stopped**. **play** no dobla: **played**, porque hay dos vocales.",
+          "en": "**study → studied**. **stop → stopped**. **play** does not double: **played**, because there are two vowels."
+        },
+        "table": [
+          {
+            "left": "study",
+            "right": "studied",
+            "klass": "am"
+          },
+          {
+            "left": "stop",
+            "right": "stopped",
+            "klass": "am"
+          },
+          {
+            "left": "play",
+            "right": "played",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas studyed ni stoped.",
+          "en": "Do not say studyed or stoped."
+        },
+        "bad": "He studyed English.",
+        "ok": "He studied English."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "He ____ English yesterday.",
+        "options": [
+          {
+            "id": "studied",
+            "label": "studied"
+          },
+          {
+            "id": "studyed",
+            "label": "studyed"
+          },
+          {
+            "id": "studies",
+            "label": "studies"
+          }
+        ],
+        "answer": "studied"
+      },
+      "formula": [
+        {
+          "text": "study"
+        },
+        {
+          "text": "studied",
+          "klass": "am"
+        },
+        {
+          "text": "stopped"
+        }
+      ],
+      "examples": [
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "He",
+          "verb": "studied",
+          "klass": "am",
+          "after": "for twenty minutes.",
+          "es": "Estudió veinte minutos."
+        },
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "We",
+          "verb": "stopped",
+          "klass": "am",
+          "after": "at six.",
+          "es": "Paramos a las seis."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "study",
+          "to": "studied"
+        },
+        {
+          "from": "stop",
+          "to": "stopped"
+        },
+        {
+          "from": "plan",
+          "to": "planned"
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "title": {
+        "es": "Yesterday",
+        "en": "Yesterday"
+      },
+      "highlight": "yesterday",
+      "lead": {
+        "es": "Yesterday, last night y last Monday sitúan el pasado regular.",
+        "en": "Yesterday, last night, and last Monday place the regular past."
+      },
+      "lina": {
+        "es": "**Yesterday** she worked. **Last night** he watched a lesson. **Last Monday** they started early.",
+        "en": "**Yesterday** she worked. **Last night** he watched a lesson. **Last Monday** they started early."
+      },
+      "rule": {
+        "text": {
+          "es": "Tiempo pasado + **ed**: **yesterday, last night, last Monday**.",
+          "en": "Past time + **ed**: **yesterday, last night, last Monday**."
+        },
+        "table": [
+          {
+            "left": "yesterday",
+            "right": "worked",
+            "klass": "am"
+          },
+          {
+            "left": "last night",
+            "right": "watched",
+            "klass": "am"
+          },
+          {
+            "left": "every day",
+            "right": "works",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Every day vuelve al presente. Yesterday se queda en el pasado.",
+          "en": "Every day returns to the present. Yesterday stays in the past."
+        },
+        "bad": "Yesterday she works.",
+        "ok": "Yesterday she worked."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "____ she watched the test.",
+        "options": [
+          {
+            "id": "Yesterday",
+            "label": "Yesterday"
+          },
+          {
+            "id": "Every day",
+            "label": "Every day"
+          },
+          {
+            "id": "Now",
+            "label": "Now"
+          }
+        ],
+        "answer": "Yesterday"
+      },
+      "formula": [
+        {
+          "text": "yesterday"
+        },
+        {
+          "text": "last night",
+          "klass": "am"
+        },
+        {
+          "text": "worked"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Yesterday she",
+          "verb": "checked",
+          "klass": "am",
+          "after": "the notes.",
+          "es": "Ayer revisó las notas."
+        },
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "Last night they",
+          "verb": "talked",
+          "klass": "am",
+          "after": ".",
+          "es": "Anoche hablaron."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "yesterday",
+          "to": "past"
+        },
+        {
+          "from": "last night",
+          "to": "past"
+        },
+        {
+          "from": "every day",
+          "to": "present"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Trabajé.",
+        "en": "I worked."
+      },
+      "sentence": "I ____ yesterday.",
+      "options": [
+        {
+          "id": "worked",
+          "label": "worked"
+        },
+        {
+          "id": "work",
+          "label": "work"
+        },
+        {
+          "id": "works",
+          "label": "works"
+        }
+      ],
+      "answer": "worked"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Ella trabajó.",
+        "en": "She worked."
+      },
+      "sentence": "She ____ yesterday too.",
+      "options": [
+        {
+          "id": "worked",
+          "label": "worked"
+        },
+        {
+          "id": "workeds",
+          "label": "workeds"
+        },
+        {
+          "id": "works",
+          "label": "works"
+        }
+      ],
+      "answer": "worked"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "Jugaron.",
+        "en": "They played."
+      },
+      "sentence": "They ____ a short game.",
+      "options": [
+        {
+          "id": "played",
+          "label": "played"
+        },
+        {
+          "id": "play",
+          "label": "play"
+        },
+        {
+          "id": "plaied",
+          "label": "plaied"
+        }
+      ],
+      "answer": "played"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "Miró la prueba.",
+        "en": "She watched the test."
+      },
+      "sentence": "She ____ the test.",
+      "options": [
+        {
+          "id": "watched",
+          "label": "watched"
+        },
+        {
+          "id": "watch",
+          "label": "watch"
+        },
+        {
+          "id": "watches",
+          "label": "watches"
+        }
+      ],
+      "answer": "watched"
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": {
+        "es": "Close.",
+        "en": "Close."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "closed"
+        },
+        {
+          "id": "bad",
+          "label": "closeed"
+        },
+        {
+          "id": "bad2",
+          "label": "closd"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "Le gustó.",
+        "en": "He liked it."
+      },
+      "sentence": "He ____ the result.",
+      "options": [
+        {
+          "id": "liked",
+          "label": "liked"
+        },
+        {
+          "id": "likes",
+          "label": "likes"
+        },
+        {
+          "id": "likeed",
+          "label": "likeed"
+        }
+      ],
+      "answer": "liked"
+    },
+    {
+      "id": "e7",
+      "type": "fill",
+      "prompt": {
+        "es": "Estudió.",
+        "en": "He studied."
+      },
+      "sentence": "He ____ English.",
+      "options": [
+        {
+          "id": "studied",
+          "label": "studied"
+        },
+        {
+          "id": "studyed",
+          "label": "studyed"
+        },
+        {
+          "id": "studies",
+          "label": "studies"
+        }
+      ],
+      "answer": "studied"
+    },
+    {
+      "id": "e8",
+      "type": "fill",
+      "prompt": {
+        "es": "Pararon.",
+        "en": "They stopped."
+      },
+      "sentence": "We ____ at six.",
+      "options": [
+        {
+          "id": "stopped",
+          "label": "stopped"
+        },
+        {
+          "id": "stoped",
+          "label": "stoped"
+        },
+        {
+          "id": "stops",
+          "label": "stops"
+        }
+      ],
+      "answer": "stopped"
+    },
+    {
+      "id": "e9",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "played"
+        },
+        {
+          "id": "bad",
+          "label": "plaied"
+        },
+        {
+          "id": "bad2",
+          "label": "plaid"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e10",
+      "type": "fill",
+      "prompt": {
+        "es": "Revisó.",
+        "en": "She checked."
+      },
+      "sentence": "She ____ the notes.",
+      "options": [
+        {
+          "id": "checked",
+          "label": "checked"
+        },
+        {
+          "id": "checks",
+          "label": "checks"
+        },
+        {
+          "id": "check",
+          "label": "check"
+        }
+      ],
+      "answer": "checked"
+    },
+    {
+      "id": "e11",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "She"
+        },
+        {
+          "id": "w1",
+          "label": "worked"
+        },
+        {
+          "id": "w2",
+          "label": "yesterday"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "He"
+        },
+        {
+          "id": "w1",
+          "label": "studied"
+        },
+        {
+          "id": "w2",
+          "label": "English"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "fill",
+      "prompt": {
+        "es": "Ayer.",
+        "en": "Yesterday."
+      },
+      "sentence": "____ I watched the test.",
+      "options": [
+        {
+          "id": "Yesterday",
+          "label": "Yesterday"
+        },
+        {
+          "id": "Every day",
+          "label": "Every day"
+        },
+        {
+          "id": "Now",
+          "label": "Now"
+        }
+      ],
+      "answer": "Yesterday"
+    },
+    {
+      "id": "e14",
+      "type": "fill",
+      "prompt": {
+        "es": "Anoche.",
+        "en": "Last night."
+      },
+      "sentence": "Last night they ____.",
+      "options": [
+        {
+          "id": "talked",
+          "label": "talked"
+        },
+        {
+          "id": "talk",
+          "label": "talk"
+        },
+        {
+          "id": "talks",
+          "label": "talks"
+        }
+      ],
+      "answer": "talked"
+    },
+    {
+      "id": "e15",
+      "type": "choice",
+      "prompt": {
+        "es": "Todas las personas.",
+        "en": "Every person."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "I worked and she worked."
+        },
+        {
+          "id": "bad",
+          "label": "I worked and she workeds."
+        },
+        {
+          "id": "bad2",
+          "label": "She workeds yesterday."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e16",
+      "type": "fill",
+      "prompt": {
+        "es": "Usó.",
+        "en": "She used."
+      },
+      "sentence": "She ____ the new file.",
+      "options": [
+        {
+          "id": "used",
+          "label": "used"
+        },
+        {
+          "id": "useed",
+          "label": "useed"
+        },
+        {
+          "id": "uses",
+          "label": "uses"
+        }
+      ],
+      "answer": "used"
+    },
+    {
+      "id": "e17",
+      "type": "fill",
+      "prompt": {
+        "es": "Planeó.",
+        "en": "She planned."
+      },
+      "sentence": "Mia ____ the colors.",
+      "options": [
+        {
+          "id": "planned",
+          "label": "planned"
+        },
+        {
+          "id": "planed",
+          "label": "planed"
+        },
+        {
+          "id": "plans",
+          "label": "plans"
+        }
+      ],
+      "answer": "planned"
+    },
+    {
+      "id": "e18",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "We"
+        },
+        {
+          "id": "w1",
+          "label": "stopped"
+        },
+        {
+          "id": "w2",
+          "label": "at"
+        },
+        {
+          "id": "w3",
+          "label": "six"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: was.",
+        "en": "Review: was."
+      },
+      "sentence": "Yesterday the office ____ quiet, and she worked.",
+      "options": [
+        {
+          "id": "was",
+          "label": "was"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "were",
+          "label": "were"
+        }
+      ],
+      "answer": "was",
+      "review": 38
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "Tres ortografías.",
+        "en": "Three spellings."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "worked, closed, studied"
+        },
+        {
+          "id": "bad",
+          "label": "workd, closeed, studyed"
+        },
+        {
+          "id": "bad2",
+          "label": "works, closes, studies for yesterday"
+        }
+      ],
+      "answer": "ok"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "Lo que hicieron ayer",
+        "en": "What they did yesterday"
+      },
+      "paragraphs": [
+        {
+          "text": "Yesterday was a normal work day, and the verbs all ended in ed.",
+          "heading": {
+            "es": "Verbo + ed",
+            "en": "Verb + ed"
+          },
+          "image": "laptop-cafe",
+          "alt": "Laptop y café"
+        },
+        {
+          "text": "Lina worked at her desk. Tom worked next to her. They worked, not she workeds."
+        },
+        {
+          "text": "She watched the test for ten minutes. The test passed."
+        },
+        {
+          "text": "Tom checked the notes and called the result clear."
+        },
+        {
+          "text": "Mia planned the colors, then she changed one button."
+        },
+        {
+          "text": "Sam talked to Ana. They talked about the Friday release."
+        },
+        {
+          "text": "He studied English for twenty minutes after lunch."
+        },
+        {
+          "text": "Lina liked the quiet hour. She used the new file, and she closed the old one."
+        },
+        {
+          "text": "Close becomes closed. Like becomes liked. Only one d, because the verb already has e."
+        },
+        {
+          "text": "Study becomes studied. The y changes to i."
+        },
+        {
+          "text": "Stop becomes stopped. Plan becomes planned. The consonant doubles.",
+          "heading": {
+            "es": "La ortografía",
+            "en": "The spelling"
+          }
+        },
+        {
+          "text": "Play becomes played. It does not double, because play has two vowels together."
+        },
+        {
+          "text": "We stopped at six. Nobody stayed for a long night."
+        },
+        {
+          "text": "Last night Tom watched a short lesson and answered three questions."
+        },
+        {
+          "text": "Last Monday they started early and finished the small tasks."
+        },
+        {
+          "text": "Yesterday she worked. Every day she works. The time word changes the form."
+        },
+        {
+          "text": "I worked, you worked, she worked, they worked. The past does not add s."
+        },
+        {
+          "text": "Do not write closeed, studyed, or stoped."
+        },
+        {
+          "text": "The day was full of regular verbs: worked, watched, checked, talked, studied, stopped."
+        },
+        {
+          "text": "They closed the laptops, and the regular past closed the day."
+        }
+      ],
+      "glossary": {
+        "yesterday": {
+          "es": "ayer",
+          "ipa": "/ˈjestərdeɪ/"
+        },
+        "was": {
+          "es": "era, estaba",
+          "ipa": "/wʌz/"
+        },
+        "normal": {
+          "es": "normal",
+          "ipa": "/ˈnɔːrməl/"
+        },
+        "work": {
+          "es": "trabajo",
+          "ipa": "/wɜːrk/"
+        },
+        "verb": {
+          "es": "verbo",
+          "ipa": "/vɜːrb/"
+        },
+        "all": {
+          "es": "todos",
+          "ipa": "/ɔːl/"
+        },
+        "ended": {
+          "es": "terminó",
+          "ipa": "/ˈendɪd/"
+        },
+        "ed": {
+          "es": "terminación de pasado regular",
+          "ipa": "/ed/"
+        },
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "worked": {
+          "es": "trabajó",
+          "ipa": "/wɜːrkt/"
+        },
+        "desk": {
+          "es": "escritorio",
+          "ipa": "/desk/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "watched": {
+          "es": "miró",
+          "ipa": "/wɑːtʃt/"
+        },
+        "test": {
+          "es": "prueba",
+          "ipa": "/test/"
+        },
+        "ten": {
+          "es": "diez",
+          "ipa": "/ten/"
+        },
+        "minutes": {
+          "es": "minutos",
+          "ipa": "/ˈmɪnɪts/"
+        },
+        "passed": {
+          "es": "pasó (la prueba)",
+          "ipa": "/pæst/"
+        },
+        "checked": {
+          "es": "revisó",
+          "ipa": "/tʃekt/"
+        },
+        "notes": {
+          "es": "notas",
+          "ipa": "/noʊts/"
+        },
+        "called": {
+          "es": "llamó",
+          "ipa": "/kɔːld/"
+        },
+        "result": {
+          "es": "resultado",
+          "ipa": "/rɪˈzʌlt/"
+        },
+        "clear": {
+          "es": "claro, clara",
+          "ipa": "/klɪr/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "planned": {
+          "es": "planeó",
+          "ipa": "/plænd/"
+        },
+        "colors": {
+          "es": "colores",
+          "ipa": "/ˈkʌlərz/"
+        },
+        "then": {
+          "es": "entonces",
+          "ipa": "/ðen/"
+        },
+        "changed": {
+          "es": "cambió",
+          "ipa": "/tʃeɪndʒd/"
+        },
+        "one": {
+          "es": "una",
+          "ipa": "/wʌn/"
+        },
+        "button": {
+          "es": "botón",
+          "ipa": "/ˈbʌtən/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "talked": {
+          "es": "habló",
+          "ipa": "/tɔːkt/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "about": {
+          "es": "alrededor de",
+          "ipa": "/əˈbaʊt/"
+        },
+        "friday": {
+          "es": "viernes",
+          "ipa": "/ˈfraɪdeɪ/"
+        },
+        "release": {
+          "es": "entrega",
+          "ipa": "/rɪˈliːs/"
+        },
+        "studied": {
+          "es": "estudió",
+          "ipa": "/ˈstʌdid/"
+        },
+        "english": {
+          "es": "inglés",
+          "ipa": "/ˈɪŋɡlɪʃ/"
+        },
+        "twenty": {
+          "es": "veinte",
+          "ipa": "/ˈtwenti/"
+        },
+        "after": {
+          "es": "después",
+          "ipa": "/ˈæftər/"
+        },
+        "lunch": {
+          "es": "almuerzo",
+          "ipa": "/lʌntʃ/"
+        },
+        "liked": {
+          "es": "le gustó",
+          "ipa": "/laɪkt/"
+        },
+        "quiet": {
+          "es": "tranquilo",
+          "ipa": "/ˈkwaɪət/"
+        },
+        "hour": {
+          "es": "hora",
+          "ipa": "/aʊər/"
+        },
+        "used": {
+          "es": "usó",
+          "ipa": "/juːzd/"
+        },
+        "file": {
+          "es": "archivo",
+          "ipa": "/faɪl/"
+        },
+        "closed": {
+          "es": "cerró, cerrado",
+          "ipa": "/kloʊzd/"
+        },
+        "old": {
+          "es": "viejo",
+          "ipa": "/oʊld/"
+        },
+        "close": {
+          "es": "cerrar",
+          "ipa": "/kloʊz/"
+        },
+        "becomes": {
+          "es": "se convierte en",
+          "ipa": "/bɪˈkʌmz/"
+        },
+        "only": {
+          "es": "solamente",
+          "ipa": "/ˈoʊnli/"
+        },
+        "d": {
+          "es": "letra d",
+          "ipa": "/diː/"
+        },
+        "already": {
+          "es": "ya",
+          "ipa": "/ɔːlˈredi/"
+        },
+        "e": {
+          "es": "letra e",
+          "ipa": "/iː/"
+        },
+        "study": {
+          "es": "estudiar",
+          "ipa": "/ˈstʌdi/"
+        },
+        "y": {
+          "es": "letra y",
+          "ipa": "/waɪ/"
+        },
+        "changes": {
+          "es": "cambia",
+          "ipa": "/ˈtʃeɪndʒɪz/"
+        },
+        "stop": {
+          "es": "parar",
+          "ipa": "/stɑːp/"
+        },
+        "stopped": {
+          "es": "paró",
+          "ipa": "/stɑːpt/"
+        },
+        "plan": {
+          "es": "plan",
+          "ipa": "/plæn/"
+        },
+        "consonant": {
+          "es": "consonante",
+          "ipa": "/ˈkɑːnsənənt/"
+        },
+        "doubles": {
+          "es": "dobla",
+          "ipa": "/ˈdʌbəlz/"
+        },
+        "play": {
+          "es": "jugar",
+          "ipa": "/pleɪ/"
+        },
+        "played": {
+          "es": "jugó",
+          "ipa": "/pleɪd/"
+        },
+        "double": {
+          "es": "doble",
+          "ipa": "/ˈdʌbəl/"
+        },
+        "two": {
+          "es": "dos",
+          "ipa": "/tuː/"
+        },
+        "vowel": {
+          "es": "vocal",
+          "ipa": "/ˈvaʊəl/"
+        },
+        "together": {
+          "es": "juntos",
+          "ipa": "/təˈɡeðər/"
+        },
+        "six": {
+          "es": "seis",
+          "ipa": "/sɪks/"
+        },
+        "nobody": {
+          "es": "nadie",
+          "ipa": "/ˈnoʊbɑːdi/"
+        },
+        "stayed": {
+          "es": "se quedó",
+          "ipa": "/steɪd/"
+        },
+        "long": {
+          "es": "largo",
+          "ipa": "/lɔːŋ/"
+        },
+        "night": {
+          "es": "noche",
+          "ipa": "/naɪt/"
+        },
+        "last": {
+          "es": "última",
+          "ipa": "/læst/"
+        },
+        "short": {
+          "es": "corta",
+          "ipa": "/ʃɔːrt/"
+        },
+        "lesson": {
+          "es": "lección",
+          "ipa": "/ˈlesən/"
+        },
+        "answered": {
+          "es": "respondió",
+          "ipa": "/ˈænsərd/"
+        },
+        "three": {
+          "es": "tres",
+          "ipa": "/θriː/"
+        },
+        "questions": {
+          "es": "preguntas",
+          "ipa": "/ˈkwestʃənz/"
+        },
+        "monday": {
+          "es": "lunes",
+          "ipa": "/ˈmʌndeɪ/"
+        },
+        "started": {
+          "es": "empezó",
+          "ipa": "/ˈstɑːrtɪd/"
+        },
+        "early": {
+          "es": "temprano",
+          "ipa": "/ˈɜːrli/"
+        },
+        "finished": {
+          "es": "terminó",
+          "ipa": "/ˈfɪnɪʃt/"
+        },
+        "small": {
+          "es": "pequeño",
+          "ipa": "/smɔːl/"
+        },
+        "tasks": {
+          "es": "tareas",
+          "ipa": "/tæsks/"
+        },
+        "every": {
+          "es": "cada",
+          "ipa": "/ˈevri/"
+        },
+        "time": {
+          "es": "vez",
+          "ipa": "/taɪm/"
+        },
+        "word": {
+          "es": "palabra",
+          "ipa": "/wɜːrd/"
+        },
+        "form": {
+          "es": "forma",
+          "ipa": "/fɔːrm/"
+        },
+        "past": {
+          "es": "y cuarto, y media",
+          "ipa": "/pæst/"
+        },
+        "add": {
+          "es": "sumar",
+          "ipa": "/æd/"
+        },
+        "s": {
+          "es": "ese de plural",
+          "ipa": "/es/"
+        },
+        "write": {
+          "es": "escribir",
+          "ipa": "/raɪt/"
+        },
+        "closeed": {
+          "es": "incorrecto; se dice closed",
+          "ipa": "/ˈkloʊzd/"
+        },
+        "studyed": {
+          "es": "incorrecto; se dice studied",
+          "ipa": "/ˈstʌdid/"
+        },
+        "stoped": {
+          "es": "incorrecto; se dice stopped",
+          "ipa": "/stɑːpt/"
+        },
+        "full": {
+          "es": "lleno",
+          "ipa": "/fʊl/"
+        },
+        "regular": {
+          "es": "regular",
+          "ipa": "/ˈreɡjələr/"
+        },
+        "laptops": {
+          "es": "laptops",
+          "ipa": "/ˈlæptɑːps/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Pasado regular",
+      "en": "Regular past"
+    },
+    "tracks": [
+      {
+        "id": "ed-t",
+        "title": {
+          "es": "Ed",
+          "en": "Ed"
+        },
+        "sentences": [
+          "Regular past verbs add ed.",
+          "Yesterday Lina worked.",
+          "Tom worked next to her.",
+          "They worked. She worked. I worked.",
+          "The form is the same for every person.",
+          "Do not add s. She worked, not she workeds.",
+          "She watched the test.",
+          "Tom checked the notes.",
+          "Sam talked to Ana.",
+          "They talked about Friday.",
+          "Play becomes played.",
+          "Yesterday was full of these verbs.",
+          "The ending is ed, and the person does not change it.",
+          "Ana repeats worked, watched, checked, and talked.",
+          "One more time. Regular past verbs add ed.",
+          "One more time. Yesterday Lina worked.",
+          "One more time. Tom worked next to her.",
+          "One more time. They worked. She worked. I worked.",
+          "One more time. The form is the same for every person.",
+          "One more time. Do not add s. She worked, not she workeds.",
+          "One more time. She watched the test.",
+          "One more time. Tom checked the notes.",
+          "One more time. Sam talked to Ana.",
+          "One more time. They talked about Friday.",
+          "One more time. Play becomes played.",
+          "One more time. Yesterday was full of these verbs.",
+          "One more time. The ending is ed, and the person does not change it.",
+          "One more time. Ana repeats worked, watched, checked, and talked.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Trabajó.",
+              "en": "She worked."
+            },
+            "sentence": "She ____ yesterday.",
+            "options": [
+              {
+                "id": "worked",
+                "label": "worked"
+              },
+              {
+                "id": "works",
+                "label": "works"
+              },
+              {
+                "id": "workeds",
+                "label": "workeds"
+              }
+            ],
+            "answer": "worked",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Todas las personas.",
+              "en": "Every person."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "I worked and she worked."
+              },
+              {
+                "id": "bad",
+                "label": "I worked and she workeds."
+              },
+              {
+                "id": "bad2",
+                "label": "She workeds."
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Miró.",
+              "en": "She watched."
+            },
+            "sentence": "She ____ the test.",
+            "options": [
+              {
+                "id": "watched",
+                "label": "watched"
+              },
+              {
+                "id": "watch",
+                "label": "watch"
+              },
+              {
+                "id": "watches",
+                "label": "watches"
+              }
+            ],
+            "answer": "watched",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "She"
+              },
+              {
+                "id": "w1",
+                "label": "worked"
+              },
+              {
+                "id": "w2",
+                "label": "yesterday"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "spell-t",
+        "title": {
+          "es": "Ortografía",
+          "en": "Spelling"
+        },
+        "sentences": [
+          "Spelling has three patterns.",
+          "If the verb ends in e, add d. Close, closed. Like, liked. Use, used.",
+          "She closed the old file.",
+          "She liked the quiet hour.",
+          "Do not write closeed.",
+          "If the verb ends in consonant y, change y to ied.",
+          "Study becomes studied. He studied English.",
+          "Do not write studyed.",
+          "A short verb doubles the consonant.",
+          "Stop becomes stopped. Plan becomes planned.",
+          "We stopped at six. Mia planned the colors.",
+          "Play does not double. Played is correct.",
+          "Three patterns: d, ied, and a double consonant.",
+          "Then the normal verbs just add ed.",
+          "One more time. Spelling has three patterns.",
+          "One more time. If the verb ends in e, add d. Close, closed. Like, liked. Use, used.",
+          "One more time. She closed the old file.",
+          "One more time. She liked the quiet hour.",
+          "One more time. Do not write closeed.",
+          "One more time. If the verb ends in consonant y, change y to ied.",
+          "One more time. Study becomes studied. He studied English.",
+          "One more time. Do not write studyed.",
+          "One more time. A short verb doubles the consonant.",
+          "One more time. Stop becomes stopped. Plan becomes planned.",
+          "One more time. We stopped at six. Mia planned the colors.",
+          "One more time. Play does not double. Played is correct.",
+          "One more time. Three patterns: d, ied, and a double consonant.",
+          "One more time. Then the normal verbs just add ed.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same."
+        ],
+        "questions": [
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Close.",
+              "en": "Close."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "closed"
+              },
+              {
+                "id": "bad",
+                "label": "closeed"
+              },
+              {
+                "id": "bad2",
+                "label": "closd"
+              }
+            ],
+            "answer": "ok",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Estudió.",
+              "en": "He studied."
+            },
+            "sentence": "He ____ English.",
+            "options": [
+              {
+                "id": "studied",
+                "label": "studied"
+              },
+              {
+                "id": "studyed",
+                "label": "studyed"
+              },
+              {
+                "id": "studies",
+                "label": "studies"
+              }
+            ],
+            "answer": "studied",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Play.",
+              "en": "Play."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "played"
+              },
+              {
+                "id": "bad",
+                "label": "plaied"
+              },
+              {
+                "id": "bad2",
+                "label": "plaid"
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "We"
+              },
+              {
+                "id": "w1",
+                "label": "stopped"
+              },
+              {
+                "id": "w2",
+                "label": "at"
+              },
+              {
+                "id": "w3",
+                "label": "six"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "when-t",
+        "title": {
+          "es": "Cuándo",
+          "en": "When"
+        },
+        "sentences": [
+          "Time words show the past.",
+          "Yesterday she worked.",
+          "Yesterday she watched the test.",
+          "Last night Tom watched a short lesson.",
+          "Last night he answered three questions.",
+          "Last Monday they started early.",
+          "Last Monday they finished the small tasks.",
+          "Every day she works. That is the present.",
+          "Yesterday she worked. That is the past.",
+          "Do not say yesterday she works.",
+          "The office was quiet, and the actions were regular past.",
+          "They closed the laptops at the end.",
+          "Worked, watched, checked, talked, studied, stopped.",
+          "The day ended with ed.",
+          "One more time. Time words show the past.",
+          "One more time. Yesterday she worked.",
+          "One more time. Yesterday she watched the test.",
+          "One more time. Last night Tom watched a short lesson.",
+          "One more time. Last night he answered three questions.",
+          "One more time. Last Monday they started early.",
+          "One more time. Last Monday they finished the small tasks.",
+          "One more time. Every day she works. That is the present.",
+          "One more time. Yesterday she worked. That is the past.",
+          "One more time. Do not say yesterday she works.",
+          "One more time. The office was quiet, and the actions were regular past.",
+          "One more time. They closed the laptops at the end.",
+          "One more time. Worked, watched, checked, talked, studied, stopped.",
+          "One more time. The day ended with ed.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Ayer.",
+              "en": "Yesterday."
+            },
+            "sentence": "____ she watched the test.",
+            "options": [
+              {
+                "id": "Yesterday",
+                "label": "Yesterday"
+              },
+              {
+                "id": "Every day",
+                "label": "Every day"
+              },
+              {
+                "id": "Now",
+                "label": "Now"
+              }
+            ],
+            "answer": "Yesterday",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "Yesterday she worked."
+              },
+              {
+                "id": "bad",
+                "label": "Yesterday she works."
+              },
+              {
+                "id": "bad2",
+                "label": "Every day she worked for a habit."
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Anoche.",
+              "en": "Last night."
+            },
+            "sentence": "Last night they ____.",
+            "options": [
+              {
+                "id": "talked",
+                "label": "talked"
+              },
+              {
+                "id": "talk",
+                "label": "talk"
+              },
+              {
+                "id": "talks",
+                "label": "talks"
+              }
+            ],
+            "answer": "talked",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "Yesterday"
+              },
+              {
+                "id": "w1",
+                "label": "she"
+              },
+              {
+                "id": "w2",
+                "label": "checked"
+              },
+              {
+                "id": "w3",
+                "label": "the"
+              },
+              {
+                "id": "w4",
+                "label": "notes"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre ayer en el trabajo o en casa. Usa solo pasados regulares, como worked, played, studied o stopped, y yesterday.",
+      "en": "Write 2 or 3 paragraphs about yesterday at work or at home. Use only regular past forms, such as worked, played, studied, or stopped, and yesterday."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "Yesterday I worked. She watched the test. He studied for twenty minutes. We stopped at six.",
+      "en": "Yesterday I worked. She watched the test. He studied for twenty minutes. We stopped at six."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Di tres acciones de ayer con verbos regulares: worked, watched, studied.",
+      "en": "Say three actions from yesterday with regular verbs: worked, watched, studied."
+    },
+    "prompts": [
+      {
+        "say": "Say a regular past with I.",
+        "tip": {
+          "es": "I worked yesterday.",
+          "en": "I worked yesterday."
+        },
+        "keywords": [
+          "worked"
+        ]
+      },
+      {
+        "say": "Say she and the same form.",
+        "tip": {
+          "es": "She worked yesterday too.",
+          "en": "She worked yesterday too."
+        },
+        "keywords": [
+          "worked"
+        ]
+      },
+      {
+        "say": "Use a verb that ends in e.",
+        "tip": {
+          "es": "She closed the laptop.",
+          "en": "She closed the laptop."
+        },
+        "keywords": [
+          "closed"
+        ]
+      },
+      {
+        "say": "Use a verb in y.",
+        "tip": {
+          "es": "He studied English.",
+          "en": "He studied English."
+        },
+        "keywords": [
+          "studied"
+        ]
+      },
+      {
+        "say": "Use stopped or planned.",
+        "tip": {
+          "es": "We stopped at six.",
+          "en": "We stopped at six."
+        },
+        "keywords": [
+          "stopped"
+        ]
+      },
+      {
+        "say": "Say yesterday and two actions.",
+        "tip": {
+          "es": "Yesterday I watched the test and I checked the notes.",
+          "en": "Yesterday I watched the test and I checked the notes."
+        },
+        "keywords": [
+          "yesterday"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1915 @@
+{
+  "id": 33,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "er",
+      "title": {
+        "es": "Adjetivos cortos",
+        "en": "Short adjectives"
+      },
+      "highlight": "taller",
+      "lead": {
+        "es": "Los adjetivos cortos agregan er. Than introduce la otra cosa.",
+        "en": "Short adjectives add er. Than introduces the other thing."
+      },
+      "lina": {
+        "es": "Tom is **taller than** Mia. This bug is **smaller than** that bug.",
+        "en": "Tom is **taller than** Mia. This bug is **smaller than** that bug."
+      },
+      "rule": {
+        "text": {
+          "es": "Corto: **adjetivo + er + than**. **Taller than, older than, smaller than.**",
+          "en": "Short: **adjective + er + than**. **Taller than, older than, smaller than.**"
+        },
+        "table": [
+          {
+            "left": "tall",
+            "right": "taller",
+            "klass": "am"
+          },
+          {
+            "left": "old",
+            "right": "older",
+            "klass": "am"
+          },
+          {
+            "left": "than",
+            "right": "the other",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas more tall.",
+          "en": "Do not say more tall."
+        },
+        "bad": "Tom is more tall than Mia.",
+        "ok": "Tom is taller than Mia."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "Tom is ____ than Mia.",
+        "options": [
+          {
+            "id": "taller",
+            "label": "taller"
+          },
+          {
+            "id": "tall",
+            "label": "tall"
+          },
+          {
+            "id": "more tall",
+            "label": "more tall"
+          }
+        ],
+        "answer": "taller"
+      },
+      "formula": [
+        {
+          "text": "taller"
+        },
+        {
+          "text": "than",
+          "klass": "am"
+        },
+        {
+          "text": "Mia"
+        }
+      ],
+      "examples": [
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "Tom is",
+          "verb": "taller",
+          "klass": "am",
+          "after": "than Mia.",
+          "es": "Tom es más alto que Mia."
+        },
+        {
+          "image": "laptop-cafe",
+          "alt": "Archivo",
+          "before": "This file is",
+          "verb": "smaller",
+          "klass": "am",
+          "after": "than that one.",
+          "es": "Este archivo es más pequeño que ese."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "tall",
+          "to": "taller"
+        },
+        {
+          "from": "small",
+          "to": "smaller"
+        },
+        {
+          "from": "old",
+          "to": "older"
+        }
+      ]
+    },
+    {
+      "id": "ier",
+      "title": {
+        "es": "Y cambia a ier",
+        "en": "Y changes to ier"
+      },
+      "highlight": "busier",
+      "lead": {
+        "es": "Si termina en y, la y pasa a i y se agrega er.",
+        "en": "If it ends in y, y becomes i and you add er."
+      },
+      "lina": {
+        "es": "Busy → **busier**. Funny → **funnier**. Happy → **happier**.",
+        "en": "Busy → **busier**. Funny → **funnier**. Happy → **happier**."
+      },
+      "rule": {
+        "text": {
+          "es": "Consonante + **y** → **ier**: **busier, funnier, happier**.",
+          "en": "Consonant + **y** → **ier**: **busier, funnier, happier**."
+        },
+        "table": [
+          {
+            "left": "busy",
+            "right": "busier",
+            "klass": "am"
+          },
+          {
+            "left": "funny",
+            "right": "funnier",
+            "klass": "am"
+          },
+          {
+            "left": "happy",
+            "right": "happier",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas more busy ni busyer.",
+          "en": "Do not say more busy or busyer."
+        },
+        "bad": "Monday is more busy.",
+        "ok": "Monday is busier."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "Monday is ____ than Friday.",
+        "options": [
+          {
+            "id": "busier",
+            "label": "busier"
+          },
+          {
+            "id": "busy",
+            "label": "busy"
+          },
+          {
+            "id": "more busy",
+            "label": "more busy"
+          }
+        ],
+        "answer": "busier"
+      },
+      "formula": [
+        {
+          "text": "busy"
+        },
+        {
+          "text": "busier",
+          "klass": "am"
+        },
+        {
+          "text": "than"
+        }
+      ],
+      "examples": [
+        {
+          "image": "amigos",
+          "alt": "Ana",
+          "before": "Monday is",
+          "verb": "busier",
+          "klass": "am",
+          "after": "than Friday.",
+          "es": "El lunes es más ocupado que el viernes."
+        },
+        {
+          "image": "tom",
+          "alt": "Sam",
+          "before": "Sam is",
+          "verb": "funnier",
+          "klass": "am",
+          "after": "than Tom.",
+          "es": "Sam es más gracioso que Tom."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "busy",
+          "to": "busier"
+        },
+        {
+          "from": "funny",
+          "to": "funnier"
+        },
+        {
+          "from": "happy",
+          "to": "happier"
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": {
+        "es": "More + adjetivo largo",
+        "en": "More + a long adjective"
+      },
+      "highlight": "more",
+      "lead": {
+        "es": "Los adjetivos largos usan more, no er.",
+        "en": "Long adjectives use more, not er."
+      },
+      "lina": {
+        "es": "This ticket is **more important than** that one. She is **more careful than** Tom.",
+        "en": "This ticket is **more important than** that one. She is **more careful than** Tom."
+      },
+      "rule": {
+        "text": {
+          "es": "Largo: **more + adjetivo + than**. **More careful, more important, more tired.**",
+          "en": "Long: **more + adjective + than**. **More careful, more important, more tired.**"
+        },
+        "table": [
+          {
+            "left": "more careful",
+            "right": "long",
+            "klass": "am"
+          },
+          {
+            "left": "more important",
+            "right": "long",
+            "klass": "am"
+          },
+          {
+            "left": "taller",
+            "right": "short, no more",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No agregues er a un adjetivo largo.",
+          "en": "Do not add er to a long adjective."
+        },
+        "bad": "This ticket is importanter.",
+        "ok": "This ticket is more important."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "This ticket is ____ important than that one.",
+        "options": [
+          {
+            "id": "more",
+            "label": "more"
+          },
+          {
+            "id": "most",
+            "label": "most"
+          },
+          {
+            "id": "er",
+            "label": "er"
+          }
+        ],
+        "answer": "more"
+      },
+      "formula": [
+        {
+          "text": "more"
+        },
+        {
+          "text": "important",
+          "klass": "am"
+        },
+        {
+          "text": "than"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Bug",
+          "before": "This bug is",
+          "verb": "more important",
+          "klass": "am",
+          "after": "than the old one.",
+          "es": "Este error es más importante que el viejo."
+        },
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Lina is",
+          "verb": "more careful",
+          "klass": "am",
+          "after": "than Tom.",
+          "es": "Lina es más cuidadosa que Tom."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "important",
+          "to": "more important"
+        },
+        {
+          "from": "careful",
+          "to": "more careful"
+        },
+        {
+          "from": "tired",
+          "to": "more tired"
+        }
+      ]
+    },
+    {
+      "id": "better",
+      "title": {
+        "es": "Better y worse",
+        "en": "Better and worse"
+      },
+      "highlight": "better",
+      "lead": {
+        "es": "Good y bad no usan er ni more. Son better y worse.",
+        "en": "Good and bad do not use er or more. They are better and worse."
+      },
+      "lina": {
+        "es": "This coffee is **better than** that coffee. This bug is **worse than** the old bug.",
+        "en": "This coffee is **better than** that coffee. This bug is **worse than** the old bug."
+      },
+      "rule": {
+        "text": {
+          "es": "**good → better**. **bad → worse**. Nunca more good ni gooder.",
+          "en": "**good → better**. **bad → worse**. Never more good or gooder."
+        },
+        "table": [
+          {
+            "left": "good",
+            "right": "better",
+            "klass": "am"
+          },
+          {
+            "left": "bad",
+            "right": "worse",
+            "klass": "am"
+          },
+          {
+            "left": "than",
+            "right": "still there",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Better y worse también llevan than.",
+          "en": "Better and worse also take than."
+        },
+        "bad": "This coffee is more good.",
+        "ok": "This coffee is better."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "¿Cuál es correcta?",
+          "en": "Which one is correct?"
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "better than"
+          },
+          {
+            "id": "bad",
+            "label": "more good than"
+          },
+          {
+            "id": "bad2",
+            "label": "gooder than"
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "good"
+        },
+        {
+          "text": "better",
+          "klass": "am"
+        },
+        {
+          "text": "than"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Prueba",
+          "before": "The new test is",
+          "verb": "better",
+          "klass": "am",
+          "after": "than the old test.",
+          "es": "La prueba nueva es mejor que la vieja."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "Today is",
+          "verb": "worse",
+          "klass": "am",
+          "after": "than Monday.",
+          "es": "Hoy es peor que el lunes."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "good",
+          "to": "better"
+        },
+        {
+          "from": "bad",
+          "to": "worse"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Más alto que.",
+        "en": "Taller than."
+      },
+      "sentence": "Tom is ____ than Mia.",
+      "options": [
+        {
+          "id": "taller",
+          "label": "taller"
+        },
+        {
+          "id": "tall",
+          "label": "tall"
+        },
+        {
+          "id": "more tall",
+          "label": "more tall"
+        }
+      ],
+      "answer": "taller"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Más viejo que.",
+        "en": "Older than."
+      },
+      "sentence": "Ana is ____ than Mia.",
+      "options": [
+        {
+          "id": "older",
+          "label": "older"
+        },
+        {
+          "id": "old",
+          "label": "old"
+        },
+        {
+          "id": "more old",
+          "label": "more old"
+        }
+      ],
+      "answer": "older"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "Que.",
+        "en": "Than."
+      },
+      "sentence": "This file is smaller ____ that one.",
+      "options": [
+        {
+          "id": "than",
+          "label": "than"
+        },
+        {
+          "id": "that",
+          "label": "that"
+        },
+        {
+          "id": "then",
+          "label": "then"
+        }
+      ],
+      "answer": "than"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "Más ocupado.",
+        "en": "Busier."
+      },
+      "sentence": "Monday is ____ than Friday.",
+      "options": [
+        {
+          "id": "busier",
+          "label": "busier"
+        },
+        {
+          "id": "busy",
+          "label": "busy"
+        },
+        {
+          "id": "more busy",
+          "label": "more busy"
+        }
+      ],
+      "answer": "busier"
+    },
+    {
+      "id": "e5",
+      "type": "fill",
+      "prompt": {
+        "es": "Más gracioso.",
+        "en": "Funnier."
+      },
+      "sentence": "Sam is ____ than Tom.",
+      "options": [
+        {
+          "id": "funnier",
+          "label": "funnier"
+        },
+        {
+          "id": "funny",
+          "label": "funny"
+        },
+        {
+          "id": "more funny",
+          "label": "more funny"
+        }
+      ],
+      "answer": "funnier"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "Más importante.",
+        "en": "More important."
+      },
+      "sentence": "This ticket is ____ important.",
+      "options": [
+        {
+          "id": "more",
+          "label": "more"
+        },
+        {
+          "id": "most",
+          "label": "most"
+        },
+        {
+          "id": "er",
+          "label": "er"
+        }
+      ],
+      "answer": "more"
+    },
+    {
+      "id": "e7",
+      "type": "fill",
+      "prompt": {
+        "es": "Más cuidadosa.",
+        "en": "More careful."
+      },
+      "sentence": "Lina is more ____ than Tom.",
+      "options": [
+        {
+          "id": "careful",
+          "label": "careful"
+        },
+        {
+          "id": "carefully",
+          "label": "carefully"
+        },
+        {
+          "id": "carefuler",
+          "label": "carefuler"
+        }
+      ],
+      "answer": "careful"
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "more tired than"
+        },
+        {
+          "id": "bad",
+          "label": "tireder than"
+        },
+        {
+          "id": "bad2",
+          "label": "more tired that"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e9",
+      "type": "fill",
+      "prompt": {
+        "es": "Mejor.",
+        "en": "Better."
+      },
+      "sentence": "This coffee is ____ than that coffee.",
+      "options": [
+        {
+          "id": "better",
+          "label": "better"
+        },
+        {
+          "id": "gooder",
+          "label": "gooder"
+        },
+        {
+          "id": "more good",
+          "label": "more good"
+        }
+      ],
+      "answer": "better"
+    },
+    {
+      "id": "e10",
+      "type": "fill",
+      "prompt": {
+        "es": "Peor.",
+        "en": "Worse."
+      },
+      "sentence": "This bug is ____ than the old one.",
+      "options": [
+        {
+          "id": "worse",
+          "label": "worse"
+        },
+        {
+          "id": "badder",
+          "label": "badder"
+        },
+        {
+          "id": "more bad",
+          "label": "more bad"
+        }
+      ],
+      "answer": "worse"
+    },
+    {
+      "id": "e11",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Tom"
+        },
+        {
+          "id": "w1",
+          "label": "is"
+        },
+        {
+          "id": "w2",
+          "label": "taller"
+        },
+        {
+          "id": "w3",
+          "label": "than"
+        },
+        {
+          "id": "w4",
+          "label": "Mia"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "better"
+        },
+        {
+          "id": "w1",
+          "label": "than"
+        },
+        {
+          "id": "w2",
+          "label": "the"
+        },
+        {
+          "id": "w3",
+          "label": "old"
+        },
+        {
+          "id": "w4",
+          "label": "test"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "choice",
+      "prompt": {
+        "es": "Corto.",
+        "en": "A short adjective."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "smaller than"
+        },
+        {
+          "id": "bad",
+          "label": "more small than"
+        },
+        {
+          "id": "bad2",
+          "label": "small than"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e14",
+      "type": "choice",
+      "prompt": {
+        "es": "Largo.",
+        "en": "A long adjective."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "more important than"
+        },
+        {
+          "id": "bad",
+          "label": "importanter than"
+        },
+        {
+          "id": "bad2",
+          "label": "important than"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e15",
+      "type": "fill",
+      "prompt": {
+        "es": "Más feliz.",
+        "en": "Happier."
+      },
+      "sentence": "She is ____ today than on Monday.",
+      "options": [
+        {
+          "id": "happier",
+          "label": "happier"
+        },
+        {
+          "id": "happy",
+          "label": "happy"
+        },
+        {
+          "id": "more happy",
+          "label": "more happy"
+        }
+      ],
+      "answer": "happier"
+    },
+    {
+      "id": "e16",
+      "type": "fill",
+      "prompt": {
+        "es": "La pantalla nueva.",
+        "en": "The new screen."
+      },
+      "sentence": "The new screen is ____ than the old one.",
+      "options": [
+        {
+          "id": "bigger",
+          "label": "bigger"
+        },
+        {
+          "id": "big",
+          "label": "big"
+        },
+        {
+          "id": "more big",
+          "label": "more big"
+        }
+      ],
+      "answer": "bigger"
+    },
+    {
+      "id": "e17",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "more"
+        },
+        {
+          "id": "w1",
+          "label": "careful"
+        },
+        {
+          "id": "w2",
+          "label": "than"
+        },
+        {
+          "id": "w3",
+          "label": "Tom"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e18",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "worse than"
+        },
+        {
+          "id": "bad",
+          "label": "more bad than"
+        },
+        {
+          "id": "bad2",
+          "label": "badder than"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: well.",
+        "en": "Review: well."
+      },
+      "sentence": "She speaks English ____.",
+      "options": [
+        {
+          "id": "well",
+          "label": "well"
+        },
+        {
+          "id": "good",
+          "label": "good"
+        },
+        {
+          "id": "goodly",
+          "label": "goodly"
+        }
+      ],
+      "answer": "well",
+      "review": 32
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "Dos formas.",
+        "en": "Two forms."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "taller, more careful, better"
+        },
+        {
+          "id": "bad",
+          "label": "more tall, carefuller, gooder"
+        },
+        {
+          "id": "bad2",
+          "label": "tall than, careful than, good than"
+        }
+      ],
+      "answer": "ok"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "Quién es más alto",
+        "en": "Who is taller"
+      },
+      "paragraphs": [
+        {
+          "text": "Tom is taller than Mia, and Mia is younger than Tom.",
+          "heading": {
+            "es": "Más con -er",
+            "en": "More with -er"
+          },
+          "image": "oficina",
+          "alt": "La oficina"
+        },
+        {
+          "text": "Ana is older than Mia. Sam is shorter than Tom."
+        },
+        {
+          "text": "This file is smaller than that file, but it is more important."
+        },
+        {
+          "text": "Monday is busier than Friday. The team likes Friday."
+        },
+        {
+          "text": "Sam is funnier than Tom, and Tom smiles at the jokes."
+        },
+        {
+          "text": "Lina is more careful than Tom. She reads every line."
+        },
+        {
+          "text": "This ticket is more important than the old ticket."
+        },
+        {
+          "text": "The new screen is bigger than the old screen."
+        },
+        {
+          "text": "Today Lina is more tired than Mia, but she is still calm."
+        },
+        {
+          "text": "This coffee is better than the coffee from the old machine."
+        },
+        {
+          "text": "This bug is worse than the bug from last week, so they start there.",
+          "heading": {
+            "es": "More y better",
+            "en": "More and better"
+          }
+        },
+        {
+          "text": "Do not say more tall. Say taller."
+        },
+        {
+          "text": "Do not say more busy. Say busier."
+        },
+        {
+          "text": "Do not say importanter. Say more important."
+        },
+        {
+          "text": "Good becomes better. Bad becomes worse. There is no gooder."
+        },
+        {
+          "text": "Than comes after the comparative. Taller than Mia. Better than the old test."
+        },
+        {
+          "text": "The new button is bigger and clearer than the old button."
+        },
+        {
+          "text": "Mia's desk is quieter than the kitchen, so she works there."
+        },
+        {
+          "text": "A short adjective takes er. A long adjective takes more. Good and bad are special."
+        },
+        {
+          "text": "They compare two things, then they choose the better plan."
+        }
+      ],
+      "glossary": {
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "taller": {
+          "es": "más alto",
+          "ipa": "/ˈtɔːlər/"
+        },
+        "than": {
+          "es": "que",
+          "ipa": "/ðæn/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "younger": {
+          "es": "más joven",
+          "ipa": "/ˈjʌŋɡər/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "older": {
+          "es": "mayor",
+          "ipa": "/ˈoʊldər/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "shorter": {
+          "es": "más corto",
+          "ipa": "/ˈʃɔːrtər/"
+        },
+        "file": {
+          "es": "archivo",
+          "ipa": "/faɪl/"
+        },
+        "smaller": {
+          "es": "más pequeño",
+          "ipa": "/ˈsmɔːlər/"
+        },
+        "more": {
+          "es": "más",
+          "ipa": "/mɔːr/"
+        },
+        "important": {
+          "es": "importante",
+          "ipa": "/ɪmˈpɔːrtənt/"
+        },
+        "monday": {
+          "es": "lunes",
+          "ipa": "/ˈmʌndeɪ/"
+        },
+        "busier": {
+          "es": "más ocupado",
+          "ipa": "/ˈbɪziər/"
+        },
+        "friday": {
+          "es": "viernes",
+          "ipa": "/ˈfraɪdeɪ/"
+        },
+        "team": {
+          "es": "equipo",
+          "ipa": "/tiːm/"
+        },
+        "funnier": {
+          "es": "más divertido",
+          "ipa": "/ˈfʌniər/"
+        },
+        "smiles": {
+          "es": "sonríe",
+          "ipa": "/smaɪlz/"
+        },
+        "jokes": {
+          "es": "bromas",
+          "ipa": "/dʒoʊks/"
+        },
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "careful": {
+          "es": "con cuidado",
+          "ipa": "/ˈkerfəl/"
+        },
+        "reads": {
+          "es": "lee",
+          "ipa": "/riːdz/"
+        },
+        "every": {
+          "es": "cada",
+          "ipa": "/ˈevri/"
+        },
+        "line": {
+          "es": "línea",
+          "ipa": "/laɪn/"
+        },
+        "ticket": {
+          "es": "ticket",
+          "ipa": "/ˈtɪkɪt/"
+        },
+        "old": {
+          "es": "viejo",
+          "ipa": "/oʊld/"
+        },
+        "screen": {
+          "es": "pantalla",
+          "ipa": "/skriːn/"
+        },
+        "bigger": {
+          "es": "más grande",
+          "ipa": "/ˈbɪɡər/"
+        },
+        "tired": {
+          "es": "cansado",
+          "ipa": "/ˈtaɪərd/"
+        },
+        "still": {
+          "es": "todavía",
+          "ipa": "/stɪl/"
+        },
+        "calm": {
+          "es": "tranquilo",
+          "ipa": "/kɑːm/"
+        },
+        "coffee": {
+          "es": "café",
+          "ipa": "/ˈkɒfi/"
+        },
+        "better": {
+          "es": "mejor",
+          "ipa": "/ˈbetər/"
+        },
+        "machine": {
+          "es": "máquina",
+          "ipa": "/məˈʃiːn/"
+        },
+        "bug": {
+          "es": "fallo",
+          "ipa": "/bʌɡ/"
+        },
+        "worse": {
+          "es": "peor",
+          "ipa": "/wɜːrs/"
+        },
+        "last": {
+          "es": "última",
+          "ipa": "/læst/"
+        },
+        "week": {
+          "es": "semana",
+          "ipa": "/wiːk/"
+        },
+        "so": {
+          "es": "por eso",
+          "ipa": "/soʊ/"
+        },
+        "start": {
+          "es": "empezar",
+          "ipa": "/stɑːrt/"
+        },
+        "tall": {
+          "es": "alto",
+          "ipa": "/tɔːl/"
+        },
+        "busy": {
+          "es": "ocupado",
+          "ipa": "/ˈbɪzi/"
+        },
+        "importanter": {
+          "es": "incorrecto; se dice more important",
+          "ipa": "/ɪmˈpɔːrtəntər/"
+        },
+        "becomes": {
+          "es": "se convierte en",
+          "ipa": "/bɪˈkʌmz/"
+        },
+        "bad": {
+          "es": "malo",
+          "ipa": "/bæd/"
+        },
+        "gooder": {
+          "es": "incorrecto; se dice better",
+          "ipa": "/ˈɡʊdər/"
+        },
+        "comes": {
+          "es": "viene",
+          "ipa": "/kʌmz/"
+        },
+        "after": {
+          "es": "después",
+          "ipa": "/ˈæftər/"
+        },
+        "comparative": {
+          "es": "comparativo",
+          "ipa": "/kəmˈpærətɪv/"
+        },
+        "test": {
+          "es": "prueba",
+          "ipa": "/test/"
+        },
+        "button": {
+          "es": "botón",
+          "ipa": "/ˈbʌtən/"
+        },
+        "clearer": {
+          "es": "más claro",
+          "ipa": "/ˈklɪrər/"
+        },
+        "desk": {
+          "es": "escritorio",
+          "ipa": "/desk/"
+        },
+        "quieter": {
+          "es": "más tranquilo",
+          "ipa": "/ˈkwaɪətər/"
+        },
+        "kitchen": {
+          "es": "cocina",
+          "ipa": "/ˈkɪtʃən/"
+        },
+        "works": {
+          "es": "trabaja",
+          "ipa": "/wɜːrks/"
+        },
+        "short": {
+          "es": "corta",
+          "ipa": "/ʃɔːrt/"
+        },
+        "adjective": {
+          "es": "adjetivo",
+          "ipa": "/ˈædʒɪktɪv/"
+        },
+        "takes": {
+          "es": "toma",
+          "ipa": "/teɪks/"
+        },
+        "er": {
+          "es": "terminación de comparativo",
+          "ipa": "/ər/"
+        },
+        "long": {
+          "es": "largo",
+          "ipa": "/lɔːŋ/"
+        },
+        "special": {
+          "es": "especial",
+          "ipa": "/ˈspeʃəl/"
+        },
+        "compare": {
+          "es": "comparar",
+          "ipa": "/kəmˈper/"
+        },
+        "two": {
+          "es": "dos",
+          "ipa": "/tuː/"
+        },
+        "things": {
+          "es": "cosas",
+          "ipa": "/θɪŋz/"
+        },
+        "then": {
+          "es": "entonces",
+          "ipa": "/ðen/"
+        },
+        "choose": {
+          "es": "elegir",
+          "ipa": "/tʃuːz/"
+        },
+        "plan": {
+          "es": "plan",
+          "ipa": "/plæn/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Comparativos",
+      "en": "Comparatives"
+    },
+    "tracks": [
+      {
+        "id": "short-t",
+        "title": {
+          "es": "Cortos",
+          "en": "Short ones"
+        },
+        "sentences": [
+          "Short adjectives add er.",
+          "Tom is taller than Mia.",
+          "Mia is younger than Tom.",
+          "Ana is older than Mia.",
+          "Sam is shorter than Tom.",
+          "This file is smaller than that file.",
+          "The new screen is bigger than the old screen.",
+          "Than introduces the second person or thing.",
+          "Do not say more tall. Tall is short, so it takes er.",
+          "Do not forget than.",
+          "Taller than Mia is complete. Taller Mia is not.",
+          "The new button is bigger than the old button.",
+          "Ana repeats taller, older, smaller, and bigger.",
+          "Short word, add er, then than.",
+          "One more time. Short adjectives add er.",
+          "One more time. Tom is taller than Mia.",
+          "One more time. Mia is younger than Tom.",
+          "One more time. Ana is older than Mia.",
+          "One more time. Sam is shorter than Tom.",
+          "One more time. This file is smaller than that file.",
+          "One more time. The new screen is bigger than the old screen.",
+          "One more time. Than introduces the second person or thing.",
+          "One more time. Do not say more tall. Tall is short, so it takes er.",
+          "One more time. Do not forget than.",
+          "One more time. Taller than Mia is complete. Taller Mia is not.",
+          "One more time. The new button is bigger than the old button.",
+          "One more time. Ana repeats taller, older, smaller, and bigger.",
+          "One more time. Short word, add er, then than.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Más alto.",
+              "en": "Taller."
+            },
+            "sentence": "Tom is ____ than Mia.",
+            "options": [
+              {
+                "id": "taller",
+                "label": "taller"
+              },
+              {
+                "id": "tall",
+                "label": "tall"
+              },
+              {
+                "id": "more tall",
+                "label": "more tall"
+              }
+            ],
+            "answer": "taller",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Que.",
+              "en": "Than."
+            },
+            "sentence": "This file is smaller ____ that one.",
+            "options": [
+              {
+                "id": "than",
+                "label": "than"
+              },
+              {
+                "id": "that",
+                "label": "that"
+              },
+              {
+                "id": "then",
+                "label": "then"
+              }
+            ],
+            "answer": "than",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "smaller than"
+              },
+              {
+                "id": "bad",
+                "label": "more small than"
+              },
+              {
+                "id": "bad2",
+                "label": "small than"
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "Tom"
+              },
+              {
+                "id": "w1",
+                "label": "is"
+              },
+              {
+                "id": "w2",
+                "label": "taller"
+              },
+              {
+                "id": "w3",
+                "label": "than"
+              },
+              {
+                "id": "w4",
+                "label": "Mia"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "long-t",
+        "title": {
+          "es": "Largos y la y",
+          "en": "Long ones and y"
+        },
+        "sentences": [
+          "Adjectives that end in y change y to i.",
+          "Monday is busier than Friday.",
+          "Sam is funnier than Tom.",
+          "Lina is happier in the morning than in the evening.",
+          "Do not say more busy or busyer.",
+          "Long adjectives use more.",
+          "This ticket is more important than the old ticket.",
+          "Lina is more careful than Tom.",
+          "Today she is more tired than Mia.",
+          "Do not say importanter or carefuler.",
+          "More important than, more careful than, more tired than.",
+          "A short adjective does not use more.",
+          "A long adjective does not use er.",
+          "The team repeats both patterns.",
+          "One more time. Adjectives that end in y change y to i.",
+          "One more time. Monday is busier than Friday.",
+          "One more time. Sam is funnier than Tom.",
+          "One more time. Lina is happier in the morning than in the evening.",
+          "One more time. Do not say more busy or busyer.",
+          "One more time. Long adjectives use more.",
+          "One more time. This ticket is more important than the old ticket.",
+          "One more time. Lina is more careful than Tom.",
+          "One more time. Today she is more tired than Mia.",
+          "One more time. Do not say importanter or carefuler.",
+          "One more time. More important than, more careful than, more tired than.",
+          "One more time. A short adjective does not use more.",
+          "One more time. A long adjective does not use er.",
+          "One more time. The team repeats both patterns.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Más ocupado.",
+              "en": "Busier."
+            },
+            "sentence": "Monday is ____ than Friday.",
+            "options": [
+              {
+                "id": "busier",
+                "label": "busier"
+              },
+              {
+                "id": "busy",
+                "label": "busy"
+              },
+              {
+                "id": "more busy",
+                "label": "more busy"
+              }
+            ],
+            "answer": "busier",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Más importante.",
+              "en": "More important."
+            },
+            "sentence": "This ticket is ____ important.",
+            "options": [
+              {
+                "id": "more",
+                "label": "more"
+              },
+              {
+                "id": "most",
+                "label": "most"
+              },
+              {
+                "id": "er",
+                "label": "er"
+              }
+            ],
+            "answer": "more",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "more careful than"
+              },
+              {
+                "id": "bad",
+                "label": "carefuler than"
+              },
+              {
+                "id": "bad2",
+                "label": "more carefuler"
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "more"
+              },
+              {
+                "id": "w1",
+                "label": "important"
+              },
+              {
+                "id": "w2",
+                "label": "than"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "good-t",
+        "title": {
+          "es": "Better y worse",
+          "en": "Better and worse"
+        },
+        "sentences": [
+          "Good and bad are irregular.",
+          "Good becomes better.",
+          "Bad becomes worse.",
+          "This coffee is better than the old coffee.",
+          "The new test is better than the old test.",
+          "This bug is worse than the bug from last week.",
+          "Today is worse than Monday for this one bug, but the plan is better.",
+          "Do not say more good or gooder.",
+          "Do not say more bad or badder.",
+          "Better and worse still use than.",
+          "They choose the better plan.",
+          "A short adjective takes er. A long adjective takes more.",
+          "Good and bad take neither. They change the word.",
+          "Ana writes better and worse on the board.",
+          "One more time. Good and bad are irregular.",
+          "One more time. Good becomes better.",
+          "One more time. Bad becomes worse.",
+          "One more time. This coffee is better than the old coffee.",
+          "One more time. The new test is better than the old test.",
+          "One more time. This bug is worse than the bug from last week.",
+          "One more time. Today is worse than Monday for this one bug, but the plan is better.",
+          "One more time. Do not say more good or gooder.",
+          "One more time. Do not say more bad or badder.",
+          "One more time. Better and worse still use than.",
+          "One more time. They choose the better plan.",
+          "One more time. A short adjective takes er. A long adjective takes more.",
+          "One more time. Good and bad take neither. They change the word.",
+          "One more time. Ana writes better and worse on the board.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Mejor.",
+              "en": "Better."
+            },
+            "sentence": "This coffee is ____ than that coffee.",
+            "options": [
+              {
+                "id": "better",
+                "label": "better"
+              },
+              {
+                "id": "gooder",
+                "label": "gooder"
+              },
+              {
+                "id": "more good",
+                "label": "more good"
+              }
+            ],
+            "answer": "better",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Peor.",
+              "en": "Worse."
+            },
+            "sentence": "This bug is ____ than the old one.",
+            "options": [
+              {
+                "id": "worse",
+                "label": "worse"
+              },
+              {
+                "id": "badder",
+                "label": "badder"
+              },
+              {
+                "id": "more bad",
+                "label": "more bad"
+              }
+            ],
+            "answer": "worse",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "better than"
+              },
+              {
+                "id": "bad",
+                "label": "more good than"
+              },
+              {
+                "id": "bad2",
+                "label": "gooder than"
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "worse"
+              },
+              {
+                "id": "w1",
+                "label": "than"
+              },
+              {
+                "id": "w2",
+                "label": "the"
+              },
+              {
+                "id": "w3",
+                "label": "old"
+              },
+              {
+                "id": "w4",
+                "label": "bug"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos comparando dos personas, dos días o dos cosas del trabajo. Usa than, un comparativo corto, more y better o worse.",
+      "en": "Write 2 or 3 paragraphs comparing two people, two days, or two things at work. Use than, one short comparative, more, and better or worse."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "Tom is taller than Mia. This ticket is more important than that one. The new test is better.",
+      "en": "Tom is taller than Mia. This ticket is more important than that one. The new test is better."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Compara dos cosas o dos personas con than.",
+      "en": "Compare two things or two people with than."
+    },
+    "prompts": [
+      {
+        "say": "Compare two people with -er.",
+        "tip": {
+          "es": "Tom is taller than Mia.",
+          "en": "Tom is taller than Mia."
+        },
+        "keywords": [
+          "taller"
+        ]
+      },
+      {
+        "say": "Use a y to ier adjective.",
+        "tip": {
+          "es": "Monday is busier than Friday.",
+          "en": "Monday is busier than Friday."
+        },
+        "keywords": [
+          "busier"
+        ]
+      },
+      {
+        "say": "Use more and a long adjective.",
+        "tip": {
+          "es": "This ticket is more important.",
+          "en": "This ticket is more important."
+        },
+        "keywords": [
+          "more"
+        ]
+      },
+      {
+        "say": "Use than.",
+        "tip": {
+          "es": "The new screen is bigger than the old one.",
+          "en": "The new screen is bigger than the old one."
+        },
+        "keywords": [
+          "than"
+        ]
+      },
+      {
+        "say": "Use better.",
+        "tip": {
+          "es": "This coffee is better than that coffee.",
+          "en": "This coffee is better than that coffee."
+        },
+        "keywords": [
+          "better"
+        ]
+      },
+      {
+        "say": "Use worse.",
+        "tip": {
+          "es": "This bug is worse than the old one.",
+          "en": "This bug is worse than the old one."
+        },
+        "keywords": [
+          "worse"
+        ]
+      }
+    ]
+  }
+}

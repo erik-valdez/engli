@@ -1,0 +1,1845 @@
+{
+  "id": 38,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "was",
+      "title": {
+        "es": "Was",
+        "en": "Was"
+      },
+      "highlight": "was",
+      "lead": {
+        "es": "Was es el pasado de am y de is. Va con I, he, she e it.",
+        "en": "Was is the past of am and is. It goes with I, he, she, and it."
+      },
+      "lina": {
+        "es": "I **was** tired. She **was** at the office. The meeting **was** short.",
+        "en": "I **was** tired. She **was** at the office. The meeting **was** short."
+      },
+      "rule": {
+        "text": {
+          "es": "**I, he, she, it + was.** Ayer, anoche, la semana pasada.",
+          "en": "**I, he, she, it + was.** Yesterday, last night, last week."
+        },
+        "table": [
+          {
+            "left": "I was",
+            "right": "was",
+            "klass": "am"
+          },
+          {
+            "left": "she was",
+            "right": "was",
+            "klass": "am"
+          },
+          {
+            "left": "it was",
+            "right": "was",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No uses is para ayer.",
+          "en": "Do not use is for yesterday."
+        },
+        "bad": "She is tired yesterday.",
+        "ok": "She was tired yesterday."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "The meeting ____ short.",
+        "options": [
+          {
+            "id": "was",
+            "label": "was"
+          },
+          {
+            "id": "were",
+            "label": "were"
+          },
+          {
+            "id": "is",
+            "label": "is"
+          }
+        ],
+        "answer": "was"
+      },
+      "formula": [
+        {
+          "text": "I"
+        },
+        {
+          "text": "was",
+          "klass": "am"
+        },
+        {
+          "text": "tired"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Lina",
+          "verb": "was",
+          "klass": "am",
+          "after": "calm yesterday.",
+          "es": "Lina estaba tranquila ayer."
+        },
+        {
+          "image": "laptop-cafe",
+          "alt": "Prueba",
+          "before": "The test",
+          "verb": "was",
+          "klass": "am",
+          "after": "long.",
+          "es": "La prueba fue larga."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "am / is",
+          "to": "was"
+        },
+        {
+          "from": "I / he / she / it",
+          "to": "was"
+        }
+      ],
+      "interactive": {
+        "type": "subjects",
+        "start": "I",
+        "items": [
+          {
+            "subject": "I",
+            "verb": "am",
+            "label": "was"
+          },
+          {
+            "subject": "He",
+            "verb": "am",
+            "label": "was"
+          },
+          {
+            "subject": "She",
+            "verb": "am",
+            "label": "was"
+          },
+          {
+            "subject": "It",
+            "verb": "am",
+            "label": "was"
+          }
+        ]
+      }
+    },
+    {
+      "id": "were",
+      "title": {
+        "es": "Were",
+        "en": "Were"
+      },
+      "highlight": "were",
+      "lead": {
+        "es": "Were es el pasado de are. Va con you, we y they.",
+        "en": "Were is the past of are. It goes with you, we, and they."
+      },
+      "lina": {
+        "es": "You **were** right. We **were** busy. They **were** at the office.",
+        "en": "You **were** right. We **were** busy. They **were** at the office."
+      },
+      "rule": {
+        "text": {
+          "es": "**You, we, they + were.** **You were kind. They were tired.**",
+          "en": "**You, we, they + were.** **You were kind. They were tired.**"
+        },
+        "table": [
+          {
+            "left": "you were",
+            "right": "were",
+            "klass": "am"
+          },
+          {
+            "left": "we were",
+            "right": "were",
+            "klass": "am"
+          },
+          {
+            "left": "they were",
+            "right": "were",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "You del pasado es were, no was.",
+          "en": "You in the past is were, not was."
+        },
+        "bad": "You was at home.",
+        "ok": "You were at home."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "They ____ at the office.",
+        "options": [
+          {
+            "id": "were",
+            "label": "were"
+          },
+          {
+            "id": "was",
+            "label": "was"
+          },
+          {
+            "id": "are",
+            "label": "are"
+          }
+        ],
+        "answer": "were"
+      },
+      "formula": [
+        {
+          "text": "They"
+        },
+        {
+          "text": "were",
+          "klass": "am"
+        },
+        {
+          "text": "busy"
+        }
+      ],
+      "examples": [
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "They",
+          "verb": "were",
+          "klass": "am",
+          "after": "late.",
+          "es": "Ellos llegaron tarde."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "We",
+          "verb": "were",
+          "klass": "am",
+          "after": "in the kitchen.",
+          "es": "Estábamos en la cocina."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "are",
+          "to": "were"
+        },
+        {
+          "from": "you / we / they",
+          "to": "were"
+        }
+      ]
+    },
+    {
+      "id": "not",
+      "title": {
+        "es": "Wasn't y weren't",
+        "en": "Wasn't and weren't"
+      },
+      "highlight": "wasn't",
+      "lead": {
+        "es": "La negativa es wasn't o weren't.",
+        "en": "The negative is wasn't or weren't."
+      },
+      "lina": {
+        "es": "She **wasn't** late. They **weren't** at home. El pasado de isn't y aren't.",
+        "en": "She **wasn't** late. They **weren't** at home. The past of isn't and aren't."
+      },
+      "rule": {
+        "text": {
+          "es": "**wasn't** con was. **weren't** con were. No uses didn't be.",
+          "en": "**wasn't** with was. **weren't** with were. Do not use didn't be."
+        },
+        "table": [
+          {
+            "left": "wasn't",
+            "right": "singular",
+            "klass": "am"
+          },
+          {
+            "left": "weren't",
+            "right": "plural",
+            "klass": "am"
+          },
+          {
+            "left": "didn't was",
+            "right": "wrong",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas she didn't was.",
+          "en": "Do not say she didn't was."
+        },
+        "bad": "She didn't was late.",
+        "ok": "She wasn't late."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "We ____ late.",
+        "options": [
+          {
+            "id": "weren't",
+            "label": "weren't"
+          },
+          {
+            "id": "wasn't",
+            "label": "wasn't"
+          },
+          {
+            "id": "didn't",
+            "label": "didn't"
+          }
+        ],
+        "answer": "weren't"
+      },
+      "formula": [
+        {
+          "text": "wasn't"
+        },
+        {
+          "text": "weren't",
+          "klass": "am"
+        },
+        {
+          "text": "late"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Bug",
+          "before": "The bug",
+          "verb": "wasn't",
+          "klass": "am",
+          "after": "big.",
+          "es": "El error no era grande."
+        },
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "We",
+          "verb": "weren't",
+          "klass": "am",
+          "after": "ready.",
+          "es": "No estábamos listos."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "wasn't",
+          "to": "I / he / she / it"
+        },
+        {
+          "from": "weren't",
+          "to": "you / we / they"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "title": {
+        "es": "Was she? Were they?",
+        "en": "Was she? Were they?"
+      },
+      "highlight": "Was",
+      "lead": {
+        "es": "La pregunta pone was o were al inicio.",
+        "en": "The question puts was or were at the start."
+      },
+      "lina": {
+        "es": "**Was she** at the office? **Were they** busy? **Yes, she was. No, they weren't.**",
+        "en": "**Was she** at the office? **Were they** busy? **Yes, she was. No, they weren't.**"
+      },
+      "rule": {
+        "text": {
+          "es": "**Was** + I/he/she/it. **Were** + you/we/they. Respuesta: **Yes, I was. No, we weren't.**",
+          "en": "**Was** + I/he/she/it. **Were** + you/we/they. Answer: **Yes, I was. No, we weren't.**"
+        },
+        "table": [
+          {
+            "left": "Was the test long?",
+            "right": "was",
+            "klass": "am"
+          },
+          {
+            "left": "Were they ready?",
+            "right": "were",
+            "klass": "am"
+          },
+          {
+            "left": "Did she be",
+            "right": "wrong",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No uses did con was.",
+          "en": "Do not use did with was."
+        },
+        "bad": "Did she was late?",
+        "ok": "Was she late?"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "____ you at home yesterday?",
+        "options": [
+          {
+            "id": "Were",
+            "label": "Were"
+          },
+          {
+            "id": "Was",
+            "label": "Was"
+          },
+          {
+            "id": "Did",
+            "label": "Did"
+          }
+        ],
+        "answer": "Were"
+      },
+      "formula": [
+        {
+          "text": "Was"
+        },
+        {
+          "text": "she",
+          "klass": "am"
+        },
+        {
+          "text": "late?"
+        }
+      ],
+      "examples": [
+        {
+          "image": "amigos",
+          "alt": "Ana",
+          "before": "Was",
+          "verb": "the meeting",
+          "klass": "am",
+          "after": "long?",
+          "es": "¿La reunión fue larga?"
+        },
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Were",
+          "verb": "you",
+          "klass": "am",
+          "after": "at home?",
+          "es": "¿Estabas en casa?"
+        }
+      ],
+      "pairs": [
+        {
+          "from": "Was she...?",
+          "to": "was"
+        },
+        {
+          "from": "Were you...?",
+          "to": "were"
+        },
+        {
+          "from": "Yes, I was.",
+          "to": "short"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Yo estaba cansada.",
+        "en": "I was tired."
+      },
+      "sentence": "I ____ tired yesterday.",
+      "options": [
+        {
+          "id": "was",
+          "label": "was"
+        },
+        {
+          "id": "were",
+          "label": "were"
+        },
+        {
+          "id": "am",
+          "label": "am"
+        }
+      ],
+      "answer": "was"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Ella estaba en la oficina.",
+        "en": "She was at the office."
+      },
+      "sentence": "She ____ at the office.",
+      "options": [
+        {
+          "id": "was",
+          "label": "was"
+        },
+        {
+          "id": "were",
+          "label": "were"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        }
+      ],
+      "answer": "was"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "La reunión fue corta.",
+        "en": "The meeting was short."
+      },
+      "sentence": "The meeting ____ short.",
+      "options": [
+        {
+          "id": "was",
+          "label": "was"
+        },
+        {
+          "id": "were",
+          "label": "were"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        }
+      ],
+      "answer": "was"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "Ellos estaban ocupados.",
+        "en": "They were busy."
+      },
+      "sentence": "They ____ busy.",
+      "options": [
+        {
+          "id": "were",
+          "label": "were"
+        },
+        {
+          "id": "was",
+          "label": "was"
+        },
+        {
+          "id": "are",
+          "label": "are"
+        }
+      ],
+      "answer": "were"
+    },
+    {
+      "id": "e5",
+      "type": "fill",
+      "prompt": {
+        "es": "Nosotros estábamos en casa.",
+        "en": "We were at home."
+      },
+      "sentence": "We ____ at home last night.",
+      "options": [
+        {
+          "id": "were",
+          "label": "were"
+        },
+        {
+          "id": "was",
+          "label": "was"
+        },
+        {
+          "id": "are",
+          "label": "are"
+        }
+      ],
+      "answer": "were"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "Tú tenías razón.",
+        "en": "You were right."
+      },
+      "sentence": "You ____ right.",
+      "options": [
+        {
+          "id": "were",
+          "label": "were"
+        },
+        {
+          "id": "was",
+          "label": "was"
+        },
+        {
+          "id": "are",
+          "label": "are"
+        }
+      ],
+      "answer": "were"
+    },
+    {
+      "id": "e7",
+      "type": "fill",
+      "prompt": {
+        "es": "No llegó tarde.",
+        "en": "She wasn't late."
+      },
+      "sentence": "She ____ late.",
+      "options": [
+        {
+          "id": "wasn't",
+          "label": "wasn't"
+        },
+        {
+          "id": "weren't",
+          "label": "weren't"
+        },
+        {
+          "id": "didn't",
+          "label": "didn't"
+        }
+      ],
+      "answer": "wasn't"
+    },
+    {
+      "id": "e8",
+      "type": "fill",
+      "prompt": {
+        "es": "No estábamos listos.",
+        "en": "We weren't ready."
+      },
+      "sentence": "We ____ ready.",
+      "options": [
+        {
+          "id": "weren't",
+          "label": "weren't"
+        },
+        {
+          "id": "wasn't",
+          "label": "wasn't"
+        },
+        {
+          "id": "didn't",
+          "label": "didn't"
+        }
+      ],
+      "answer": "weren't"
+    },
+    {
+      "id": "e9",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Estaba ella?",
+        "en": "Was she?"
+      },
+      "sentence": "____ she at the office?",
+      "options": [
+        {
+          "id": "Was",
+          "label": "Was"
+        },
+        {
+          "id": "Were",
+          "label": "Were"
+        },
+        {
+          "id": "Did",
+          "label": "Did"
+        }
+      ],
+      "answer": "Was"
+    },
+    {
+      "id": "e10",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Estaban ellos?",
+        "en": "Were they?"
+      },
+      "sentence": "____ they busy?",
+      "options": [
+        {
+          "id": "Were",
+          "label": "Were"
+        },
+        {
+          "id": "Was",
+          "label": "Was"
+        },
+        {
+          "id": "Did",
+          "label": "Did"
+        }
+      ],
+      "answer": "Were"
+    },
+    {
+      "id": "e11",
+      "type": "choice",
+      "prompt": {
+        "es": "Respuesta corta.",
+        "en": "A short answer."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Yes, I was."
+        },
+        {
+          "id": "bad",
+          "label": "Yes, I were."
+        },
+        {
+          "id": "bad2",
+          "label": "Yes, I did."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e12",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "You were at home."
+        },
+        {
+          "id": "bad",
+          "label": "You was at home."
+        },
+        {
+          "id": "bad2",
+          "label": "You are at home yesterday."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e13",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "She"
+        },
+        {
+          "id": "w1",
+          "label": "was"
+        },
+        {
+          "id": "w2",
+          "label": "tired"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e14",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Were"
+        },
+        {
+          "id": "w1",
+          "label": "they"
+        },
+        {
+          "id": "w2",
+          "label": "late"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e15",
+      "type": "fill",
+      "prompt": {
+        "es": "El error no era grande.",
+        "en": "The bug wasn't big."
+      },
+      "sentence": "The bug ____ big.",
+      "options": [
+        {
+          "id": "wasn't",
+          "label": "wasn't"
+        },
+        {
+          "id": "weren't",
+          "label": "weren't"
+        },
+        {
+          "id": "isn't",
+          "label": "isn't"
+        }
+      ],
+      "answer": "wasn't"
+    },
+    {
+      "id": "e16",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "They weren't ready."
+        },
+        {
+          "id": "bad",
+          "label": "They wasn't ready."
+        },
+        {
+          "id": "bad2",
+          "label": "They didn't were ready."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e17",
+      "type": "fill",
+      "prompt": {
+        "es": "Ayer.",
+        "en": "Yesterday."
+      },
+      "sentence": "I was calm ____.",
+      "options": [
+        {
+          "id": "yesterday",
+          "label": "yesterday"
+        },
+        {
+          "id": "every day",
+          "label": "every day"
+        },
+        {
+          "id": "now",
+          "label": "now"
+        }
+      ],
+      "answer": "yesterday"
+    },
+    {
+      "id": "e18",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "The"
+        },
+        {
+          "id": "w1",
+          "label": "meeting"
+        },
+        {
+          "id": "w2",
+          "label": "was"
+        },
+        {
+          "id": "w3",
+          "label": "short"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: now.",
+        "en": "Review: now."
+      },
+      "sentence": "Look, she ____ working now. Yesterday she was at home.",
+      "options": [
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "was",
+          "label": "was"
+        },
+        {
+          "id": "were",
+          "label": "were"
+        }
+      ],
+      "answer": "is",
+      "review": 37
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "El mapa.",
+        "en": "The map."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "I was, they were"
+        },
+        {
+          "id": "bad",
+          "label": "I were, they was"
+        },
+        {
+          "id": "bad2",
+          "label": "I was, they was"
+        }
+      ],
+      "answer": "ok"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "Ayer en la oficina",
+        "en": "Yesterday at the office"
+      },
+      "paragraphs": [
+        {
+          "text": "Yesterday the office was quiet in the morning.",
+          "heading": {
+            "es": "Was",
+            "en": "Was"
+          },
+          "image": "oficina",
+          "alt": "La oficina"
+        },
+        {
+          "text": "Lina was at her desk. She was calm, but she was a little tired."
+        },
+        {
+          "text": "Tom was late. The bus was slow, and he was not happy."
+        },
+        {
+          "text": "Mia was at home in the morning. She was not at the office before lunch."
+        },
+        {
+          "text": "Sam and Ana were at the office early. They were ready."
+        },
+        {
+          "text": "The meeting was short. It was not a long meeting."
+        },
+        {
+          "text": "The bug was small. It wasn't a big problem."
+        },
+        {
+          "text": "We weren't hungry at ten, but we were hungry at one."
+        },
+        {
+          "text": "You were right, Ana says to Lina. The file was in the blue folder."
+        },
+        {
+          "text": "Was the client angry? No, she wasn't. She was kind."
+        },
+        {
+          "text": "Were the tests green? Yes, they were.",
+          "heading": {
+            "es": "Were",
+            "en": "Were"
+          }
+        },
+        {
+          "text": "Last night Lina was at home. She was not in the office."
+        },
+        {
+          "text": "Her notes were on the table. They weren't in her bag."
+        },
+        {
+          "text": "I was, he was, she was, it was. You were, we were, they were."
+        },
+        {
+          "text": "Wasn't follows was. Weren't follows were."
+        },
+        {
+          "text": "Do not say you was. Say you were."
+        },
+        {
+          "text": "Do not say she is tired yesterday. Say she was tired yesterday."
+        },
+        {
+          "text": "Was she at the meeting? Yes, she was. Were they late? Tom was. The others weren't."
+        },
+        {
+          "text": "Yesterday is closed. Was and were open that door."
+        },
+        {
+          "text": "Today she is at the office again. Yesterday she was there too."
+        }
+      ],
+      "glossary": {
+        "yesterday": {
+          "es": "ayer",
+          "ipa": "/ˈjestərdeɪ/"
+        },
+        "office": {
+          "es": "oficina",
+          "ipa": "/ˈɒfɪs/"
+        },
+        "was": {
+          "es": "era, estaba",
+          "ipa": "/wʌz/"
+        },
+        "quiet": {
+          "es": "tranquilo",
+          "ipa": "/ˈkwaɪət/"
+        },
+        "morning": {
+          "es": "mañana",
+          "ipa": "/ˈmɔːrnɪŋ/"
+        },
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "desk": {
+          "es": "escritorio",
+          "ipa": "/desk/"
+        },
+        "calm": {
+          "es": "tranquilo",
+          "ipa": "/kɑːm/"
+        },
+        "tired": {
+          "es": "cansado",
+          "ipa": "/ˈtaɪərd/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "late": {
+          "es": "tarde",
+          "ipa": "/leɪt/"
+        },
+        "bus": {
+          "es": "autobús",
+          "ipa": "/bʌs/"
+        },
+        "slow": {
+          "es": "lento",
+          "ipa": "/sloʊ/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "home": {
+          "es": "casa",
+          "ipa": "/hoʊm/"
+        },
+        "before": {
+          "es": "antes",
+          "ipa": "/bɪˈfɔːr/"
+        },
+        "lunch": {
+          "es": "almuerzo",
+          "ipa": "/lʌntʃ/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "were": {
+          "es": "eran, estaban",
+          "ipa": "/wɜːr/"
+        },
+        "early": {
+          "es": "temprano",
+          "ipa": "/ˈɜːrli/"
+        },
+        "ready": {
+          "es": "listo, lista",
+          "ipa": "/ˈredi/"
+        },
+        "meeting": {
+          "es": "reunión",
+          "ipa": "/ˈmiːtɪŋ/"
+        },
+        "short": {
+          "es": "corta",
+          "ipa": "/ʃɔːrt/"
+        },
+        "long": {
+          "es": "largo",
+          "ipa": "/lɔːŋ/"
+        },
+        "bug": {
+          "es": "fallo",
+          "ipa": "/bʌɡ/"
+        },
+        "small": {
+          "es": "pequeño",
+          "ipa": "/smɔːl/"
+        },
+        "wasn't": {
+          "es": "no era, no estaba",
+          "ipa": "/ˈwʌzənt/"
+        },
+        "big": {
+          "es": "grande",
+          "ipa": "/bɪɡ/"
+        },
+        "problem": {
+          "es": "problema",
+          "ipa": "/ˈprɑːbləm/"
+        },
+        "weren't": {
+          "es": "no eran, no estaban",
+          "ipa": "/ˈwɜːrənt/"
+        },
+        "hungry": {
+          "es": "con hambre",
+          "ipa": "/ˈhʌŋɡri/"
+        },
+        "ten": {
+          "es": "diez",
+          "ipa": "/ten/"
+        },
+        "one": {
+          "es": "una",
+          "ipa": "/wʌn/"
+        },
+        "right": {
+          "es": "bien",
+          "ipa": "/raɪt/"
+        },
+        "file": {
+          "es": "archivo",
+          "ipa": "/faɪl/"
+        },
+        "blue": {
+          "es": "azul",
+          "ipa": "/bluː/"
+        },
+        "folder": {
+          "es": "carpeta",
+          "ipa": "/ˈfoʊldər/"
+        },
+        "client": {
+          "es": "cliente",
+          "ipa": "/ˈklaɪənt/"
+        },
+        "angry": {
+          "es": "enfadado",
+          "ipa": "/ˈæŋɡri/"
+        },
+        "kind": {
+          "es": "amable",
+          "ipa": "/kaɪnd/"
+        },
+        "tests": {
+          "es": "pruebas",
+          "ipa": "/tests/"
+        },
+        "green": {
+          "es": "verde",
+          "ipa": "/ɡriːn/"
+        },
+        "last": {
+          "es": "última",
+          "ipa": "/læst/"
+        },
+        "night": {
+          "es": "noche",
+          "ipa": "/naɪt/"
+        },
+        "notes": {
+          "es": "notas",
+          "ipa": "/noʊts/"
+        },
+        "table": {
+          "es": "mesa",
+          "ipa": "/ˈteɪbəl/"
+        },
+        "bag": {
+          "es": "bolsa",
+          "ipa": "/bæɡ/"
+        },
+        "follows": {
+          "es": "sigue",
+          "ipa": "/ˈfɑːloʊz/"
+        },
+        "other": {
+          "es": "otro",
+          "ipa": "/ˈʌðər/"
+        },
+        "closed": {
+          "es": "cerró, cerrado",
+          "ipa": "/kloʊzd/"
+        },
+        "open": {
+          "es": "abrir / abierto",
+          "ipa": "/ˈoʊpən/"
+        },
+        "door": {
+          "es": "puerta",
+          "ipa": "/dɔːr/"
+        },
+        "again": {
+          "es": "otra vez",
+          "ipa": "/əˈɡen/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Was y were",
+      "en": "Was and were"
+    },
+    "tracks": [
+      {
+        "id": "was-t",
+        "title": {
+          "es": "Was",
+          "en": "Was"
+        },
+        "sentences": [
+          "Was is the past of am and is.",
+          "Yesterday Lina was at her desk.",
+          "She was calm, and she was a little tired.",
+          "Tom was late because the bus was slow.",
+          "Mia was at home in the morning.",
+          "The meeting was short.",
+          "The bug was small.",
+          "The file was in the blue folder.",
+          "I, he, she, and it use was.",
+          "Do not say she is tired yesterday.",
+          "Say she was tired yesterday.",
+          "The client was kind. She wasn't angry.",
+          "Last night Lina was at home.",
+          "Was is for one person or one thing.",
+          "One more time. Was is the past of am and is.",
+          "One more time. Yesterday Lina was at her desk.",
+          "One more time. She was calm, and she was a little tired.",
+          "One more time. Tom was late because the bus was slow.",
+          "One more time. Mia was at home in the morning.",
+          "One more time. The meeting was short.",
+          "One more time. The bug was small.",
+          "One more time. The file was in the blue folder.",
+          "One more time. I, he, she, and it use was.",
+          "One more time. Do not say she is tired yesterday.",
+          "One more time. Say she was tired yesterday.",
+          "One more time. The client was kind. She wasn't angry.",
+          "One more time. Last night Lina was at home.",
+          "One more time. Was is for one person or one thing.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Estaba cansada.",
+              "en": "She was tired."
+            },
+            "sentence": "She ____ tired.",
+            "options": [
+              {
+                "id": "was",
+                "label": "was"
+              },
+              {
+                "id": "were",
+                "label": "were"
+              },
+              {
+                "id": "is",
+                "label": "is"
+              }
+            ],
+            "answer": "was",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "La reunión.",
+              "en": "The meeting."
+            },
+            "sentence": "The meeting ____ short.",
+            "options": [
+              {
+                "id": "was",
+                "label": "was"
+              },
+              {
+                "id": "were",
+                "label": "were"
+              },
+              {
+                "id": "is",
+                "label": "is"
+              }
+            ],
+            "answer": "was",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "She was tired yesterday."
+              },
+              {
+                "id": "bad",
+                "label": "She is tired yesterday."
+              },
+              {
+                "id": "bad2",
+                "label": "She were tired yesterday."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "The"
+              },
+              {
+                "id": "w1",
+                "label": "meeting"
+              },
+              {
+                "id": "w2",
+                "label": "was"
+              },
+              {
+                "id": "w3",
+                "label": "short"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "were-t",
+        "title": {
+          "es": "Were",
+          "en": "Were"
+        },
+        "sentences": [
+          "Were is the past of are.",
+          "Sam and Ana were at the office early.",
+          "They were ready.",
+          "We were hungry at one.",
+          "We weren't hungry at ten.",
+          "You were right.",
+          "Her notes were on the table.",
+          "They weren't in her bag.",
+          "You, we, and they use were.",
+          "Do not say you was. Say you were.",
+          "The tests were green.",
+          "The others weren't late. Only Tom was late.",
+          "Were they ready? Yes, they were.",
+          "Plural and you take were.",
+          "One more time. Were is the past of are.",
+          "One more time. Sam and Ana were at the office early.",
+          "One more time. They were ready.",
+          "One more time. We were hungry at one.",
+          "One more time. We weren't hungry at ten.",
+          "One more time. You were right.",
+          "One more time. Her notes were on the table.",
+          "One more time. They weren't in her bag.",
+          "One more time. You, we, and they use were.",
+          "One more time. Do not say you was. Say you were.",
+          "One more time. The tests were green.",
+          "One more time. The others weren't late. Only Tom was late.",
+          "One more time. Were they ready? Yes, they were.",
+          "One more time. Plural and you take were.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Ellos estaban listos.",
+              "en": "They were ready."
+            },
+            "sentence": "They ____ ready.",
+            "options": [
+              {
+                "id": "were",
+                "label": "were"
+              },
+              {
+                "id": "was",
+                "label": "was"
+              },
+              {
+                "id": "are",
+                "label": "are"
+              }
+            ],
+            "answer": "were",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "No estábamos.",
+              "en": "We weren't."
+            },
+            "sentence": "We ____ hungry at ten.",
+            "options": [
+              {
+                "id": "weren't",
+                "label": "weren't"
+              },
+              {
+                "id": "wasn't",
+                "label": "wasn't"
+              },
+              {
+                "id": "aren't",
+                "label": "aren't"
+              }
+            ],
+            "answer": "weren't",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "You were right."
+              },
+              {
+                "id": "bad",
+                "label": "You was right."
+              },
+              {
+                "id": "bad2",
+                "label": "You are right yesterday."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "They"
+              },
+              {
+                "id": "w1",
+                "label": "were"
+              },
+              {
+                "id": "w2",
+                "label": "ready"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "ask-t",
+        "title": {
+          "es": "Preguntas",
+          "en": "Questions"
+        },
+        "sentences": [
+          "Questions put was or were first.",
+          "Was the client angry? No, she wasn't.",
+          "Was the meeting long? No, it wasn't.",
+          "Were the tests green? Yes, they were.",
+          "Were you at home last night? Lina was. Yes, I was.",
+          "Was she at the meeting? Yes, she was.",
+          "Were they late? Tom was. The others weren't.",
+          "Do not say did she was.",
+          "Say was she.",
+          "The short answers are Yes, I was and No, they weren't.",
+          "Wasn't is the negative of was.",
+          "Weren't is the negative of were.",
+          "Yesterday is the time word.",
+          "Today she is here. Yesterday she was here too.",
+          "One more time. Questions put was or were first.",
+          "One more time. Was the client angry? No, she wasn't.",
+          "One more time. Was the meeting long? No, it wasn't.",
+          "One more time. Were the tests green? Yes, they were.",
+          "One more time. Were you at home last night? Lina was. Yes, I was.",
+          "One more time. Was she at the meeting? Yes, she was.",
+          "One more time. Were they late? Tom was. The others weren't.",
+          "One more time. Do not say did she was.",
+          "One more time. Say was she.",
+          "One more time. The short answers are Yes, I was and No, they weren't.",
+          "One more time. Wasn't is the negative of was.",
+          "One more time. Weren't is the negative of were.",
+          "One more time. Yesterday is the time word.",
+          "One more time. Today she is here. Yesterday she was here too.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "¿Estabas en casa?",
+              "en": "Were you at home?"
+            },
+            "sentence": "____ you at home?",
+            "options": [
+              {
+                "id": "Were",
+                "label": "Were"
+              },
+              {
+                "id": "Was",
+                "label": "Was"
+              },
+              {
+                "id": "Did",
+                "label": "Did"
+              }
+            ],
+            "answer": "Were",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Respuesta.",
+              "en": "An answer."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "Yes, I was."
+              },
+              {
+                "id": "bad",
+                "label": "Yes, I were."
+              },
+              {
+                "id": "bad2",
+                "label": "Yes, I did."
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "Was she late?"
+              },
+              {
+                "id": "bad",
+                "label": "Did she was late?"
+              },
+              {
+                "id": "bad2",
+                "label": "Were she late?"
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "No"
+              },
+              {
+                "id": "w1",
+                "label": "they"
+              },
+              {
+                "id": "w2",
+                "label": "weren't"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre ayer. Usa was, were, wasn't o weren't, y yesterday o last night.",
+      "en": "Write 2 or 3 paragraphs about yesterday. Use was, were, wasn't or weren't, and yesterday or last night."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "I was at home. They were at the office. The meeting was short. She wasn't late.",
+      "en": "I was at home. They were at the office. The meeting was short. She wasn't late."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Di dónde estabas ayer y cómo estaba una persona, con was o were.",
+      "en": "Say where you were yesterday and how one person was, with was or were."
+    },
+    "prompts": [
+      {
+        "say": "Say I was.",
+        "tip": {
+          "es": "I was tired yesterday.",
+          "en": "I was tired yesterday."
+        },
+        "keywords": [
+          "was"
+        ]
+      },
+      {
+        "say": "Say she was or he was.",
+        "tip": {
+          "es": "She was at the office.",
+          "en": "She was at the office."
+        },
+        "keywords": [
+          "was"
+        ]
+      },
+      {
+        "say": "Say they were or we were.",
+        "tip": {
+          "es": "They were busy.",
+          "en": "They were busy."
+        },
+        "keywords": [
+          "were"
+        ]
+      },
+      {
+        "say": "Say wasn't.",
+        "tip": {
+          "es": "The meeting wasn't long.",
+          "en": "The meeting wasn't long."
+        },
+        "keywords": [
+          "wasn't"
+        ]
+      },
+      {
+        "say": "Say weren't.",
+        "tip": {
+          "es": "We weren't late.",
+          "en": "We weren't late."
+        },
+        "keywords": [
+          "weren't"
+        ]
+      },
+      {
+        "say": "Ask Was or Were.",
+        "tip": {
+          "es": "Were you at home?",
+          "en": "Were you at home?"
+        },
+        "keywords": [
+          "were"
+        ]
+      }
+    ]
+  }
+}

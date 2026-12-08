@@ -13,7 +13,7 @@ function assert(cond, message) {
 }
 
 function canStudy(id) {
-  const status = id >= 1 && id <= 30 ? "ready" : id === 58 ? "exam" : undefined;
+  const status = id >= 1 && id <= 40 ? "ready" : id === 58 ? "exam" : undefined;
   return canStudyState(id, status, getState());
 }
 
@@ -28,6 +28,8 @@ assert(!topicAccess({ id: 11, status: "ready", completed: false, earlierAllCompl
 assert(topicAccess({ id: 11, status: "ready", completed: false, earlierAllCompleted: true, unlocked: false }), "al terminar los anteriores se abre el 11");
 assert(!topicAccess({ id: 21, status: "ready", completed: false, earlierAllCompleted: false, unlocked: false }), "el 21 listo sigue cerrado");
 assert(topicAccess({ id: 21, status: "ready", completed: false, earlierAllCompleted: true, unlocked: false }), "al terminar los anteriores se abre el 21");
+assert(!topicAccess({ id: 31, status: "ready", completed: false, earlierAllCompleted: false, unlocked: false }), "el 31 listo sigue cerrado");
+assert(topicAccess({ id: 31, status: "ready", completed: false, earlierAllCompleted: true, unlocked: false }), "al terminar los anteriores se abre el 31");
 assert(!topicAccess({ id: 58, status: "exam", completed: false, earlierAllCompleted: false, unlocked: false }), "el examen sigue el mismo cierre");
 
 initStore();
@@ -62,6 +64,7 @@ assert(!getState().topics["2"], "abrir el siguiente no lo contesta");
 assert(!canStudy(6), "el 6 no queda abierto solo por tener contenido");
 assert(!canStudy(11), "el 11 no se abre solo por tener contenido");
 assert(!canStudy(21), "el 21 no se abre solo por tener contenido");
+assert(!canStudy(31), "el 31 no se abre solo por tener contenido");
 
 const kept = JSON.parse(JSON.stringify(getState().topics["1"]));
 setUnlock(8, true);

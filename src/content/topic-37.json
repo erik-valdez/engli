@@ -1,0 +1,1913 @@
+{
+  "id": 37,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "habit",
+      "title": {
+        "es": "Hábitos",
+        "en": "Habits"
+      },
+      "highlight": "every",
+      "lead": {
+        "es": "El presente simple es para hábitos y hechos. Every day, always, usually.",
+        "en": "The present simple is for habits and facts. Every day, always, usually."
+      },
+      "lina": {
+        "es": "I **work every day**. She **usually starts** at nine. No estoy hablando de este segundo.",
+        "en": "I **work every day**. She **usually starts** at nine. I am not talking about this second."
+      },
+      "rule": {
+        "text": {
+          "es": "Hábito → presente simple. **She works every day. He usually codes in the morning.**",
+          "en": "Habit → present simple. **She works every day. He usually codes in the morning.**"
+        },
+        "table": [
+          {
+            "left": "every day",
+            "right": "simple",
+            "klass": "am"
+          },
+          {
+            "left": "always",
+            "right": "simple",
+            "klass": "am"
+          },
+          {
+            "left": "usually",
+            "right": "simple",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Con he/she el simple lleva s. El continuo no.",
+          "en": "With he/she the simple takes s. The continuous does not."
+        },
+        "bad": "She work every day.",
+        "ok": "She works every day."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "She ____ every day.",
+        "options": [
+          {
+            "id": "works",
+            "label": "works"
+          },
+          {
+            "id": "is working",
+            "label": "is working"
+          },
+          {
+            "id": "work",
+            "label": "work"
+          }
+        ],
+        "answer": "works"
+      },
+      "formula": [
+        {
+          "text": "every day"
+        },
+        {
+          "text": "always",
+          "klass": "am"
+        },
+        {
+          "text": "usually"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Lina",
+          "verb": "works",
+          "klass": "am",
+          "after": "every day.",
+          "es": "Lina trabaja todos los días."
+        },
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "They",
+          "verb": "usually",
+          "klass": "am",
+          "after": "drink coffee.",
+          "es": "Ellos suelen tomar café."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "every day",
+          "to": "simple"
+        },
+        {
+          "from": "always / usually",
+          "to": "simple"
+        }
+      ]
+    },
+    {
+      "id": "now",
+      "title": {
+        "es": "Ahora",
+        "en": "Now"
+      },
+      "highlight": "now",
+      "lead": {
+        "es": "Now y at the moment piden el continuo.",
+        "en": "Now and at the moment ask for the continuous."
+      },
+      "lina": {
+        "es": "I **am working now**. He **is fixing** a bug **at the moment**.",
+        "en": "I **am working now**. He **is fixing** a bug **at the moment**."
+      },
+      "rule": {
+        "text": {
+          "es": "Ahora → continuo. **She is working now. They are talking at the moment.**",
+          "en": "Now → continuous. **She is working now. They are talking at the moment.**"
+        },
+        "table": [
+          {
+            "left": "now",
+            "right": "continuous",
+            "klass": "am"
+          },
+          {
+            "left": "at the moment",
+            "right": "continuous",
+            "klass": "am"
+          },
+          {
+            "left": "every day",
+            "right": "not this",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No uses el simple para este segundo.",
+          "en": "Do not use the simple for this second."
+        },
+        "bad": "She works now, in this lesson.",
+        "ok": "She is working now."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "He is fixing a bug ____ the moment.",
+        "options": [
+          {
+            "id": "at",
+            "label": "at"
+          },
+          {
+            "id": "every",
+            "label": "every"
+          },
+          {
+            "id": "on",
+            "label": "on"
+          }
+        ],
+        "answer": "at"
+      },
+      "formula": [
+        {
+          "text": "now"
+        },
+        {
+          "text": "at the moment",
+          "klass": "am"
+        },
+        {
+          "text": "is working"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "She",
+          "verb": "is working",
+          "klass": "am",
+          "after": "now.",
+          "es": "Ella está trabajando ahora."
+        },
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "They",
+          "verb": "are waiting",
+          "klass": "am",
+          "after": "at the moment.",
+          "es": "Ellos están esperando en este momento."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "now",
+          "to": "continuous"
+        },
+        {
+          "from": "at the moment",
+          "to": "continuous"
+        }
+      ]
+    },
+    {
+      "id": "choose",
+      "title": {
+        "es": "Elige la forma",
+        "en": "Choose the form"
+      },
+      "highlight": "works",
+      "lead": {
+        "es": "La misma persona puede usar las dos formas. La señal elige.",
+        "en": "The same person can use both forms. The signal chooses."
+      },
+      "lina": {
+        "es": "Lina **works** every day, but she **is not working** now. She **is reading**.",
+        "en": "Lina **works** every day, but she **is not working** now. She **is reading**."
+      },
+      "rule": {
+        "text": {
+          "es": "Mira la señal. **Every day → simple. Now → continuous.**",
+          "en": "Look at the signal. **Every day → simple. Now → continuous.**"
+        },
+        "table": [
+          {
+            "left": "every day",
+            "right": "works",
+            "klass": "am"
+          },
+          {
+            "left": "now",
+            "right": "is working",
+            "klass": "am"
+          },
+          {
+            "left": "usually",
+            "right": "simple",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Las dos pueden ser verdad el mismo día.",
+          "en": "Both can be true on the same day."
+        },
+        "bad": "She is working every day.",
+        "ok": "She works every day, and she is working now."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "¿Cuál es correcta?",
+          "en": "Which one is correct?"
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "She works every day, and she is working now."
+          },
+          {
+            "id": "bad",
+            "label": "She is working every day, and she works now."
+          },
+          {
+            "id": "bad2",
+            "label": "She working every day."
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "works"
+        },
+        {
+          "text": "every day",
+          "klass": "am"
+        },
+        {
+          "text": "is reading"
+        }
+      ],
+      "examples": [
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "Tom",
+          "verb": "codes",
+          "klass": "am",
+          "after": "every morning.",
+          "es": "Tom programa todas las mañanas."
+        },
+        {
+          "image": "laptop-cafe",
+          "alt": "Laptop",
+          "before": "Tom",
+          "verb": "is fixing",
+          "klass": "am",
+          "after": "a bug now.",
+          "es": "Tom está arreglando un error ahora."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "every morning",
+          "to": "codes"
+        },
+        {
+          "from": "now",
+          "to": "is fixing"
+        }
+      ]
+    },
+    {
+      "id": "state",
+      "title": {
+        "es": "Like, know, want, need",
+        "en": "Like, know, want, need"
+      },
+      "highlight": "like",
+      "lead": {
+        "es": "Algunos verbos no usan el continuo en esta lección. Dicen un estado, no una acción.",
+        "en": "Some verbs do not use the continuous in this lesson. They say a state, not an action."
+      },
+      "lina": {
+        "es": "I **like** coffee. I **know** the file. I **want** water. I **need** time. No I am liking.",
+        "en": "I **like** coffee. I **know** the file. I **want** water. I **need** time. Not I am liking."
+      },
+      "rule": {
+        "text": {
+          "es": "**like, know, want, need** se quedan en simple, también ahora.",
+          "en": "**like, know, want, need** stay in the simple, also now."
+        },
+        "table": [
+          {
+            "left": "I like",
+            "right": "now too",
+            "klass": "am"
+          },
+          {
+            "left": "I know",
+            "right": "now too",
+            "klass": "am"
+          },
+          {
+            "left": "I am working",
+            "right": "action",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas I am knowing o she is wanting.",
+          "en": "Do not say I am knowing or she is wanting."
+        },
+        "bad": "I am wanting coffee now.",
+        "ok": "I want coffee now."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "I ____ coffee now, and I am drinking it.",
+        "options": [
+          {
+            "id": "like",
+            "label": "like"
+          },
+          {
+            "id": "am liking",
+            "label": "am liking"
+          },
+          {
+            "id": "liking",
+            "label": "liking"
+          }
+        ],
+        "answer": "like"
+      },
+      "formula": [
+        {
+          "text": "like"
+        },
+        {
+          "text": "know",
+          "klass": "am"
+        },
+        {
+          "text": "want"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "She",
+          "verb": "likes",
+          "klass": "am",
+          "after": "the quiet office.",
+          "es": "A ella le gusta la oficina tranquila."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "He",
+          "verb": "knows",
+          "klass": "am",
+          "after": "the bug.",
+          "es": "Él conoce el error."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "like / know",
+          "to": "simple"
+        },
+        {
+          "from": "want / need",
+          "to": "simple"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Todos los días.",
+        "en": "Every day."
+      },
+      "sentence": "She ____ every day.",
+      "options": [
+        {
+          "id": "works",
+          "label": "works"
+        },
+        {
+          "id": "is working",
+          "label": "is working"
+        },
+        {
+          "id": "work",
+          "label": "work"
+        }
+      ],
+      "answer": "works"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Ahora.",
+        "en": "Now."
+      },
+      "sentence": "She ____ now.",
+      "options": [
+        {
+          "id": "is working",
+          "label": "is working"
+        },
+        {
+          "id": "works",
+          "label": "works"
+        },
+        {
+          "id": "work",
+          "label": "work"
+        }
+      ],
+      "answer": "is working"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "Suele.",
+        "en": "Usually."
+      },
+      "sentence": "He usually ____ in the morning.",
+      "options": [
+        {
+          "id": "codes",
+          "label": "codes"
+        },
+        {
+          "id": "is coding",
+          "label": "is coding"
+        },
+        {
+          "id": "code",
+          "label": "code"
+        }
+      ],
+      "answer": "codes"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "En este momento.",
+        "en": "At the moment."
+      },
+      "sentence": "They are talking ____ the moment.",
+      "options": [
+        {
+          "id": "at",
+          "label": "at"
+        },
+        {
+          "id": "every",
+          "label": "every"
+        },
+        {
+          "id": "on",
+          "label": "on"
+        }
+      ],
+      "answer": "at"
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "I am reading now."
+        },
+        {
+          "id": "bad",
+          "label": "I read now."
+        },
+        {
+          "id": "bad2",
+          "label": "I reading now."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": {
+        "es": "Hábito.",
+        "en": "A habit."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "We drink coffee every morning."
+        },
+        {
+          "id": "bad",
+          "label": "We are drinking coffee every morning."
+        },
+        {
+          "id": "bad2",
+          "label": "We drinking every morning."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e7",
+      "type": "fill",
+      "prompt": {
+        "es": "Me gusta.",
+        "en": "I like it."
+      },
+      "sentence": "I ____ this coffee.",
+      "options": [
+        {
+          "id": "like",
+          "label": "like"
+        },
+        {
+          "id": "am liking",
+          "label": "am liking"
+        },
+        {
+          "id": "liking",
+          "label": "liking"
+        }
+      ],
+      "answer": "like"
+    },
+    {
+      "id": "e8",
+      "type": "fill",
+      "prompt": {
+        "es": "Sé.",
+        "en": "I know."
+      },
+      "sentence": "She ____ the answer.",
+      "options": [
+        {
+          "id": "knows",
+          "label": "knows"
+        },
+        {
+          "id": "is knowing",
+          "label": "is knowing"
+        },
+        {
+          "id": "know",
+          "label": "know"
+        }
+      ],
+      "answer": "knows"
+    },
+    {
+      "id": "e9",
+      "type": "fill",
+      "prompt": {
+        "es": "Quiero.",
+        "en": "I want."
+      },
+      "sentence": "He ____ water now.",
+      "options": [
+        {
+          "id": "wants",
+          "label": "wants"
+        },
+        {
+          "id": "is wanting",
+          "label": "is wanting"
+        },
+        {
+          "id": "want",
+          "label": "want"
+        }
+      ],
+      "answer": "wants"
+    },
+    {
+      "id": "e10",
+      "type": "fill",
+      "prompt": {
+        "es": "Necesito.",
+        "en": "I need."
+      },
+      "sentence": "We ____ time.",
+      "options": [
+        {
+          "id": "need",
+          "label": "need"
+        },
+        {
+          "id": "are needing",
+          "label": "are needing"
+        },
+        {
+          "id": "needing",
+          "label": "needing"
+        }
+      ],
+      "answer": "need"
+    },
+    {
+      "id": "e11",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "She"
+        },
+        {
+          "id": "w1",
+          "label": "works"
+        },
+        {
+          "id": "w2",
+          "label": "every"
+        },
+        {
+          "id": "w3",
+          "label": "day"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "She"
+        },
+        {
+          "id": "w1",
+          "label": "is"
+        },
+        {
+          "id": "w2",
+          "label": "working"
+        },
+        {
+          "id": "w3",
+          "label": "now"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "I know the file."
+        },
+        {
+          "id": "bad",
+          "label": "I am knowing the file."
+        },
+        {
+          "id": "bad2",
+          "label": "I knowing the file."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e14",
+      "type": "fill",
+      "prompt": {
+        "es": "Acción ahora.",
+        "en": "An action now."
+      },
+      "sentence": "Tom ____ a bug at the moment.",
+      "options": [
+        {
+          "id": "is fixing",
+          "label": "is fixing"
+        },
+        {
+          "id": "fixes",
+          "label": "fixes"
+        },
+        {
+          "id": "fix",
+          "label": "fix"
+        }
+      ],
+      "answer": "is fixing"
+    },
+    {
+      "id": "e15",
+      "type": "fill",
+      "prompt": {
+        "es": "Hecho.",
+        "en": "A fact."
+      },
+      "sentence": "Mia ____ pages.",
+      "options": [
+        {
+          "id": "designs",
+          "label": "designs"
+        },
+        {
+          "id": "is designing",
+          "label": "is designing"
+        },
+        {
+          "id": "design",
+          "label": "design"
+        }
+      ],
+      "answer": "designs"
+    },
+    {
+      "id": "e16",
+      "type": "choice",
+      "prompt": {
+        "es": "Las dos.",
+        "en": "Both."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "She works every day, but she is reading now."
+        },
+        {
+          "id": "bad",
+          "label": "She is working every day, but she reads now."
+        },
+        {
+          "id": "bad2",
+          "label": "She work every day, but she reading now."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e17",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "I"
+        },
+        {
+          "id": "w1",
+          "label": "want"
+        },
+        {
+          "id": "w2",
+          "label": "water"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e18",
+      "type": "fill",
+      "prompt": {
+        "es": "No ahora.",
+        "en": "Not now."
+      },
+      "sentence": "I like quiet, but I ____ not working now.",
+      "options": [
+        {
+          "id": "am",
+          "label": "am"
+        },
+        {
+          "id": "do",
+          "label": "do"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        }
+      ],
+      "answer": "am"
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: is reading.",
+        "en": "Review: continuous."
+      },
+      "sentence": "Look, she ____ the note.",
+      "options": [
+        {
+          "id": "is reading",
+          "label": "is reading"
+        },
+        {
+          "id": "reads",
+          "label": "reads"
+        },
+        {
+          "id": "read",
+          "label": "read"
+        }
+      ],
+      "answer": "is reading",
+      "review": 36
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "Cuatro verbos de estado.",
+        "en": "Four state verbs."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "like, know, want, need"
+        },
+        {
+          "id": "bad",
+          "label": "work, fix, read, wait"
+        },
+        {
+          "id": "bad2",
+          "label": "am, is, are, ing"
+        }
+      ],
+      "answer": "ok"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "El hábito y el momento",
+        "en": "The habit and the moment"
+      },
+      "paragraphs": [
+        {
+          "text": "Lina works every day, but right now she is reading a note.",
+          "heading": {
+            "es": "Siempre o ahora",
+            "en": "Always or now"
+          },
+          "image": "laptop-cafe",
+          "alt": "Laptop y café"
+        },
+        {
+          "text": "She usually starts at nine. At the moment she is not coding."
+        },
+        {
+          "text": "Tom codes every morning. At the moment he is fixing one bug."
+        },
+        {
+          "text": "Mia designs pages every week. Now she is drinking coffee."
+        },
+        {
+          "text": "They usually drink coffee at ten. Today they are drinking it a little late."
+        },
+        {
+          "text": "Ana talks to clients every Monday. She is not talking now. She is writing."
+        },
+        {
+          "text": "I am working now, Sam says, but I do not work on Sunday."
+        },
+        {
+          "text": "The signal every day means the simple. The signal now means the continuous."
+        },
+        {
+          "text": "She works every day, and she is working now. Both sentences can be true."
+        },
+        {
+          "text": "Do not say she is working every day for a habit."
+        },
+        {
+          "text": "Do not say she works now for this exact moment.",
+          "heading": {
+            "es": "Verbos de estado",
+            "en": "State verbs"
+          }
+        },
+        {
+          "text": "Some verbs stay simple even now."
+        },
+        {
+          "text": "I like this coffee. Not I am liking this coffee."
+        },
+        {
+          "text": "She knows the answer. He wants water. We need time."
+        },
+        {
+          "text": "Want, need, know, and like are states, not actions in this lesson."
+        },
+        {
+          "text": "Tom is fixing a bug, and he knows the file."
+        },
+        {
+          "text": "Mia is sitting quietly, and she likes the quiet room."
+        },
+        {
+          "text": "Are you listening now? Yes. Do you listen every day? Yes."
+        },
+        {
+          "text": "One question uses the continuous. The other uses the simple."
+        },
+        {
+          "text": "Habit or moment, action or state: choose the form from the meaning."
+        }
+      ],
+      "glossary": {
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "works": {
+          "es": "trabaja",
+          "ipa": "/wɜːrks/"
+        },
+        "every": {
+          "es": "cada",
+          "ipa": "/ˈevri/"
+        },
+        "right": {
+          "es": "bien",
+          "ipa": "/raɪt/"
+        },
+        "reading": {
+          "es": "leer",
+          "ipa": "/ˈriːdɪŋ/"
+        },
+        "note": {
+          "es": "nota",
+          "ipa": "/noʊt/"
+        },
+        "usually": {
+          "es": "normalmente",
+          "ipa": "/ˈjuːʒuəli/"
+        },
+        "starts": {
+          "es": "empieza",
+          "ipa": "/stɑːrts/"
+        },
+        "nine": {
+          "es": "nueve",
+          "ipa": "/naɪn/"
+        },
+        "moment": {
+          "es": "momento",
+          "ipa": "/ˈmoʊmənt/"
+        },
+        "coding": {
+          "es": "programar",
+          "ipa": "/ˈkoʊdɪŋ/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "codes": {
+          "es": "programa",
+          "ipa": "/koʊdz/"
+        },
+        "morning": {
+          "es": "mañana",
+          "ipa": "/ˈmɔːrnɪŋ/"
+        },
+        "fixing": {
+          "es": "arreglar",
+          "ipa": "/ˈfɪksɪŋ/"
+        },
+        "one": {
+          "es": "una",
+          "ipa": "/wʌn/"
+        },
+        "bug": {
+          "es": "fallo",
+          "ipa": "/bʌɡ/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "designs": {
+          "es": "diseña",
+          "ipa": "/dɪˈzaɪnz/"
+        },
+        "page": {
+          "es": "página",
+          "ipa": "/peɪdʒ/"
+        },
+        "week": {
+          "es": "semana",
+          "ipa": "/wiːk/"
+        },
+        "drinking": {
+          "es": "bebiendo",
+          "ipa": "/ˈdrɪŋkɪŋ/"
+        },
+        "coffee": {
+          "es": "café",
+          "ipa": "/ˈkɒfi/"
+        },
+        "drink": {
+          "es": "beber",
+          "ipa": "/drɪŋk/"
+        },
+        "ten": {
+          "es": "diez",
+          "ipa": "/ten/"
+        },
+        "late": {
+          "es": "tarde",
+          "ipa": "/leɪt/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "talks": {
+          "es": "habla",
+          "ipa": "/tɔːks/"
+        },
+        "client": {
+          "es": "cliente",
+          "ipa": "/ˈklaɪənt/"
+        },
+        "monday": {
+          "es": "lunes",
+          "ipa": "/ˈmʌndeɪ/"
+        },
+        "talking": {
+          "es": "hablando",
+          "ipa": "/ˈtɔːkɪŋ/"
+        },
+        "writing": {
+          "es": "escribir",
+          "ipa": "/ˈraɪtɪŋ/"
+        },
+        "working": {
+          "es": "trabajar",
+          "ipa": "/ˈwɜːrkɪŋ/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "work": {
+          "es": "trabajo",
+          "ipa": "/wɜːrk/"
+        },
+        "sunday": {
+          "es": "domingo",
+          "ipa": "/ˈsʌndeɪ/"
+        },
+        "signal": {
+          "es": "señal",
+          "ipa": "/ˈsɪɡnəl/"
+        },
+        "means": {
+          "es": "significa",
+          "ipa": "/miːnz/"
+        },
+        "simple": {
+          "es": "simple",
+          "ipa": "/ˈsɪmpəl/"
+        },
+        "continuous": {
+          "es": "continuo",
+          "ipa": "/kənˈtɪnjuəs/"
+        },
+        "both": {
+          "es": "ambos",
+          "ipa": "/boʊθ/"
+        },
+        "sentence": {
+          "es": "oración",
+          "ipa": "/ˈsentəns/"
+        },
+        "be": {
+          "es": "ser, estar",
+          "ipa": "/biː/"
+        },
+        "true": {
+          "es": "verdadero",
+          "ipa": "/truː/"
+        },
+        "habit": {
+          "es": "hábito",
+          "ipa": "/ˈhæbɪt/"
+        },
+        "exact": {
+          "es": "exacto",
+          "ipa": "/ɪɡˈzækt/"
+        },
+        "some": {
+          "es": "algunos",
+          "ipa": "/sʌm/"
+        },
+        "verb": {
+          "es": "verbo",
+          "ipa": "/vɜːrb/"
+        },
+        "stay": {
+          "es": "quedarse",
+          "ipa": "/steɪ/"
+        },
+        "even": {
+          "es": "incluso",
+          "ipa": "/ˈiːvən/"
+        },
+        "liking": {
+          "es": "forma que esta lección no usa con like",
+          "ipa": "/ˈlaɪkɪŋ/"
+        },
+        "knows": {
+          "es": "sabe",
+          "ipa": "/noʊz/"
+        },
+        "answer": {
+          "es": "respuesta",
+          "ipa": "/ˈænsər/"
+        },
+        "wants": {
+          "es": "quiere",
+          "ipa": "/wɑːnts/"
+        },
+        "water": {
+          "es": "agua",
+          "ipa": "/ˈwɔːtər/"
+        },
+        "need": {
+          "es": "necesitar",
+          "ipa": "/niːd/"
+        },
+        "time": {
+          "es": "vez",
+          "ipa": "/taɪm/"
+        },
+        "want": {
+          "es": "querer",
+          "ipa": "/wɑːnt/"
+        },
+        "know": {
+          "es": "saber",
+          "ipa": "/noʊ/"
+        },
+        "states": {
+          "es": "estados",
+          "ipa": "/steɪts/"
+        },
+        "actions": {
+          "es": "acciones",
+          "ipa": "/ˈækʃənz/"
+        },
+        "lesson": {
+          "es": "lección",
+          "ipa": "/ˈlesən/"
+        },
+        "file": {
+          "es": "archivo",
+          "ipa": "/faɪl/"
+        },
+        "sitting": {
+          "es": "sentado, sentarse",
+          "ipa": "/ˈsɪtɪŋ/"
+        },
+        "quietly": {
+          "es": "en voz baja",
+          "ipa": "/ˈkwaɪətli/"
+        },
+        "quiet": {
+          "es": "tranquilo",
+          "ipa": "/ˈkwaɪət/"
+        },
+        "room": {
+          "es": "cuarto",
+          "ipa": "/ruːm/"
+        },
+        "listening": {
+          "es": "escuchando",
+          "ipa": "/ˈlɪsənɪŋ/"
+        },
+        "listen": {
+          "es": "escucha",
+          "ipa": "/ˈlɪsən/"
+        },
+        "question": {
+          "es": "pregunta",
+          "ipa": "/ˈkwestʃən/"
+        },
+        "uses": {
+          "es": "usa",
+          "ipa": "/ˈjuːzɪz/"
+        },
+        "other": {
+          "es": "otro",
+          "ipa": "/ˈʌðər/"
+        },
+        "action": {
+          "es": "acción",
+          "ipa": "/ˈækʃən/"
+        },
+        "state": {
+          "es": "estado",
+          "ipa": "/steɪt/"
+        },
+        "choose": {
+          "es": "elegir",
+          "ipa": "/tʃuːz/"
+        },
+        "form": {
+          "es": "forma",
+          "ipa": "/fɔːrm/"
+        },
+        "meaning": {
+          "es": "significado",
+          "ipa": "/ˈmiːnɪŋ/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Simple o continuo",
+      "en": "Simple or continuous"
+    },
+    "tracks": [
+      {
+        "id": "habit-t",
+        "title": {
+          "es": "Hábitos",
+          "en": "Habits"
+        },
+        "sentences": [
+          "Habits use the present simple.",
+          "Lina works every day.",
+          "She usually starts at nine.",
+          "Tom codes every morning.",
+          "Mia designs pages every week.",
+          "They usually drink coffee at ten.",
+          "Ana talks to clients every Monday.",
+          "Sam does not work on Sunday.",
+          "Every day, usually, and always are simple signals.",
+          "With he and she, add s or es. She works. He codes.",
+          "Do not say she work every day.",
+          "A habit is not this second.",
+          "The team repeats three habits.",
+          "Simple form, repeated time.",
+          "One more time. Habits use the present simple.",
+          "One more time. Lina works every day.",
+          "One more time. She usually starts at nine.",
+          "One more time. Tom codes every morning.",
+          "One more time. Mia designs pages every week.",
+          "One more time. They usually drink coffee at ten.",
+          "One more time. Ana talks to clients every Monday.",
+          "One more time. Sam does not work on Sunday.",
+          "One more time. Every day, usually, and always are simple signals.",
+          "One more time. With he and she, add s or es. She works. He codes.",
+          "One more time. Do not say she work every day.",
+          "One more time. A habit is not this second.",
+          "One more time. The team repeats three habits.",
+          "One more time. Simple form, repeated time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Todos los días.",
+              "en": "Every day."
+            },
+            "sentence": "She ____ every day.",
+            "options": [
+              {
+                "id": "works",
+                "label": "works"
+              },
+              {
+                "id": "is working",
+                "label": "is working"
+              },
+              {
+                "id": "work",
+                "label": "work"
+              }
+            ],
+            "answer": "works",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Suele.",
+              "en": "Usually."
+            },
+            "sentence": "He usually ____ in the morning.",
+            "options": [
+              {
+                "id": "codes",
+                "label": "codes"
+              },
+              {
+                "id": "is coding",
+                "label": "is coding"
+              },
+              {
+                "id": "code",
+                "label": "code"
+              }
+            ],
+            "answer": "codes",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Hábito.",
+              "en": "A habit."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "We drink coffee every morning."
+              },
+              {
+                "id": "bad",
+                "label": "We are drinking coffee every morning."
+              },
+              {
+                "id": "bad2",
+                "label": "We drinking every morning."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "She"
+              },
+              {
+                "id": "w1",
+                "label": "works"
+              },
+              {
+                "id": "w2",
+                "label": "every"
+              },
+              {
+                "id": "w3",
+                "label": "day"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "now-t",
+        "title": {
+          "es": "Ahora",
+          "en": "Now"
+        },
+        "sentences": [
+          "Now uses the present continuous.",
+          "Lina is reading a note at the moment.",
+          "She is not coding now.",
+          "Tom is fixing one bug.",
+          "Mia is drinking coffee now.",
+          "Ana is writing, not talking, at the moment.",
+          "Sam is working now.",
+          "Now and at the moment are continuous signals.",
+          "Do not say she works now for this exact second.",
+          "Say she is working now.",
+          "Both can be true. She works every day, and she is reading now.",
+          "The habit stays simple. The moment becomes continuous.",
+          "Look at the signal before you choose.",
+          "Ana asks, What are you doing now?",
+          "One more time. Now uses the present continuous.",
+          "One more time. Lina is reading a note at the moment.",
+          "One more time. She is not coding now.",
+          "One more time. Tom is fixing one bug.",
+          "One more time. Mia is drinking coffee now.",
+          "One more time. Ana is writing, not talking, at the moment.",
+          "One more time. Sam is working now.",
+          "One more time. Now and at the moment are continuous signals.",
+          "One more time. Do not say she works now for this exact second.",
+          "One more time. Say she is working now.",
+          "One more time. Both can be true. She works every day, and she is reading now.",
+          "One more time. The habit stays simple. The moment becomes continuous.",
+          "One more time. Look at the signal before you choose.",
+          "One more time. Ana asks, What are you doing now?",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Ahora.",
+              "en": "Now."
+            },
+            "sentence": "She ____ now.",
+            "options": [
+              {
+                "id": "is reading",
+                "label": "is reading"
+              },
+              {
+                "id": "reads",
+                "label": "reads"
+              },
+              {
+                "id": "read",
+                "label": "read"
+              }
+            ],
+            "answer": "is reading",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "He is fixing a bug at the moment."
+              },
+              {
+                "id": "bad",
+                "label": "He fixes a bug at the moment."
+              },
+              {
+                "id": "bad2",
+                "label": "He fixing a bug at the moment."
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Las dos.",
+              "en": "Both."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "She works every day, but she is reading now."
+              },
+              {
+                "id": "bad",
+                "label": "She is working every day, but she reads now."
+              },
+              {
+                "id": "bad2",
+                "label": "She work every day."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "at"
+              },
+              {
+                "id": "w1",
+                "label": "the"
+              },
+              {
+                "id": "w2",
+                "label": "moment"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "state-t",
+        "title": {
+          "es": "Estados",
+          "en": "States"
+        },
+        "sentences": [
+          "Four verbs stay in the simple.",
+          "I like this coffee.",
+          "Do not say I am liking this coffee.",
+          "She knows the answer.",
+          "He wants water now.",
+          "We need time.",
+          "Like, know, want, and need are states.",
+          "A state can be true now and still use the simple.",
+          "Tom is fixing a bug, and he knows the file.",
+          "The action is continuous. The state is simple.",
+          "Mia is sitting, and she likes the quiet room.",
+          "Are you listening now is an action.",
+          "Do you like the plan is a state.",
+          "Remember the four: like, know, want, need.",
+          "One more time. Four verbs stay in the simple.",
+          "One more time. I like this coffee.",
+          "One more time. Do not say I am liking this coffee.",
+          "One more time. She knows the answer.",
+          "One more time. He wants water now.",
+          "One more time. We need time.",
+          "One more time. Like, know, want, and need are states.",
+          "One more time. A state can be true now and still use the simple.",
+          "One more time. Tom is fixing a bug, and he knows the file.",
+          "One more time. The action is continuous. The state is simple.",
+          "One more time. Mia is sitting, and she likes the quiet room.",
+          "One more time. Are you listening now is an action.",
+          "One more time. Do you like the plan is a state.",
+          "One more time. Remember the four: like, know, want, need.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Me gusta.",
+              "en": "I like it."
+            },
+            "sentence": "I ____ this coffee.",
+            "options": [
+              {
+                "id": "like",
+                "label": "like"
+              },
+              {
+                "id": "am liking",
+                "label": "am liking"
+              },
+              {
+                "id": "liking",
+                "label": "liking"
+              }
+            ],
+            "answer": "like",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Sabe.",
+              "en": "She knows."
+            },
+            "sentence": "She ____ the answer.",
+            "options": [
+              {
+                "id": "knows",
+                "label": "knows"
+              },
+              {
+                "id": "is knowing",
+                "label": "is knowing"
+              },
+              {
+                "id": "know",
+                "label": "know"
+              }
+            ],
+            "answer": "knows",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "I want water now."
+              },
+              {
+                "id": "bad",
+                "label": "I am wanting water now."
+              },
+              {
+                "id": "bad2",
+                "label": "I wanting water now."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "like"
+              },
+              {
+                "id": "w1",
+                "label": "know"
+              },
+              {
+                "id": "w2",
+                "label": "want"
+              },
+              {
+                "id": "w3",
+                "label": "need"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre tu rutina y sobre este momento. Usa el presente simple para lo de siempre, el continuo para ahora, y like o want una vez.",
+      "en": "Write 2 or 3 paragraphs about your routine and about this moment. Use the present simple for habits, the continuous for now, and like or want once."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "I work every day. I am working now. I like coffee. I want water.",
+      "en": "I work every day. I am working now. I like coffee. I want water."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Di un hábito en presente simple y algo que estás haciendo ahora.",
+      "en": "Say one habit in the present simple and something you are doing now."
+    },
+    "prompts": [
+      {
+        "say": "Say a habit.",
+        "tip": {
+          "es": "I work every day.",
+          "en": "I work every day."
+        },
+        "keywords": [
+          "every"
+        ]
+      },
+      {
+        "say": "Say what you are doing now.",
+        "tip": {
+          "es": "I am working now.",
+          "en": "I am working now."
+        },
+        "keywords": [
+          "now"
+        ]
+      },
+      {
+        "say": "Use usually or always.",
+        "tip": {
+          "es": "She usually starts at nine.",
+          "en": "She usually starts at nine."
+        },
+        "keywords": [
+          "usually"
+        ]
+      },
+      {
+        "say": "Use at the moment.",
+        "tip": {
+          "es": "He is fixing a bug at the moment.",
+          "en": "He is fixing a bug at the moment."
+        },
+        "keywords": [
+          "moment"
+        ]
+      },
+      {
+        "say": "Use like in the simple.",
+        "tip": {
+          "es": "I like coffee.",
+          "en": "I like coffee."
+        },
+        "keywords": [
+          "like"
+        ]
+      },
+      {
+        "say": "Use want or need in the simple.",
+        "tip": {
+          "es": "I need time.",
+          "en": "I need time."
+        },
+        "keywords": [
+          "need"
+        ]
+      }
+    ]
+  }
+}

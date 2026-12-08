@@ -1,0 +1,1883 @@
+{
+  "id": 34,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "est",
+      "title": {
+        "es": "The + est",
+        "en": "The + est"
+      },
+      "highlight": "tallest",
+      "lead": {
+        "es": "El superlativo corto es the más el adjetivo con est. Compara con todo el grupo.",
+        "en": "The short superlative is the plus the adjective with est. It compares with the whole group."
+      },
+      "lina": {
+        "es": "Tom is **the tallest** in the team. This file is **the smallest**.",
+        "en": "Tom is **the tallest** in the team. This file is **the smallest**."
+      },
+      "rule": {
+        "text": {
+          "es": "**the** + adjetivo + **est**: **the tallest, the oldest, the smallest**.",
+          "en": "**the** + adjective + **est**: **the tallest, the oldest, the smallest**."
+        },
+        "table": [
+          {
+            "left": "the tallest",
+            "right": "short",
+            "klass": "am"
+          },
+          {
+            "left": "in the team",
+            "right": "the group",
+            "klass": "am"
+          },
+          {
+            "left": "than",
+            "right": "not here",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "El superlativo lleva the. No lleva than.",
+          "en": "The superlative takes the. It does not take than."
+        },
+        "bad": "Tom is tallest than the team.",
+        "ok": "Tom is the tallest in the team."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "Tom is the ____ in the team.",
+        "options": [
+          {
+            "id": "tallest",
+            "label": "tallest"
+          },
+          {
+            "id": "taller",
+            "label": "taller"
+          },
+          {
+            "id": "tall",
+            "label": "tall"
+          }
+        ],
+        "answer": "tallest"
+      },
+      "formula": [
+        {
+          "text": "the"
+        },
+        {
+          "text": "tallest",
+          "klass": "am"
+        },
+        {
+          "text": "in the team"
+        }
+      ],
+      "examples": [
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "Tom is",
+          "verb": "the tallest",
+          "klass": "am",
+          "after": "in the team.",
+          "es": "Tom es el más alto del equipo."
+        },
+        {
+          "image": "laptop-cafe",
+          "alt": "Archivo",
+          "before": "This is",
+          "verb": "the smallest",
+          "klass": "am",
+          "after": "file.",
+          "es": "Este es el archivo más pequeño."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "tall",
+          "to": "the tallest"
+        },
+        {
+          "from": "old",
+          "to": "the oldest"
+        },
+        {
+          "from": "small",
+          "to": "the smallest"
+        }
+      ]
+    },
+    {
+      "id": "iest",
+      "title": {
+        "es": "Y cambia a iest",
+        "en": "Y changes to iest"
+      },
+      "highlight": "busiest",
+      "lead": {
+        "es": "Si termina en y, la y pasa a i y se agrega est.",
+        "en": "If it ends in y, y becomes i and you add est."
+      },
+      "lina": {
+        "es": "Busy → **the busiest**. Funny → **the funniest**. Happy → **the happiest**.",
+        "en": "Busy → **the busiest**. Funny → **the funniest**. Happy → **the happiest**."
+      },
+      "rule": {
+        "text": {
+          "es": "**the** + **iest**: **the busiest, the funniest, the happiest**.",
+          "en": "**the** + **iest**: **the busiest, the funniest, the happiest**."
+        },
+        "table": [
+          {
+            "left": "busy",
+            "right": "busiest",
+            "klass": "am"
+          },
+          {
+            "left": "funny",
+            "right": "funniest",
+            "klass": "am"
+          },
+          {
+            "left": "the",
+            "right": "always",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas the most busy.",
+          "en": "Do not say the most busy."
+        },
+        "bad": "Monday is the most busy day.",
+        "ok": "Monday is the busiest day."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "Monday is the ____ day.",
+        "options": [
+          {
+            "id": "busiest",
+            "label": "busiest"
+          },
+          {
+            "id": "busier",
+            "label": "busier"
+          },
+          {
+            "id": "most busy",
+            "label": "most busy"
+          }
+        ],
+        "answer": "busiest"
+      },
+      "formula": [
+        {
+          "text": "the"
+        },
+        {
+          "text": "busiest",
+          "klass": "am"
+        },
+        {
+          "text": "day"
+        }
+      ],
+      "examples": [
+        {
+          "image": "amigos",
+          "alt": "Ana",
+          "before": "Monday is",
+          "verb": "the busiest",
+          "klass": "am",
+          "after": "day.",
+          "es": "El lunes es el día más ocupado."
+        },
+        {
+          "image": "tom",
+          "alt": "Sam",
+          "before": "Sam is",
+          "verb": "the funniest",
+          "klass": "am",
+          "after": "person here.",
+          "es": "Sam es la persona más graciosa aquí."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "busy",
+          "to": "the busiest"
+        },
+        {
+          "from": "funny",
+          "to": "the funniest"
+        }
+      ]
+    },
+    {
+      "id": "most",
+      "title": {
+        "es": "The most",
+        "en": "The most"
+      },
+      "highlight": "most",
+      "lead": {
+        "es": "Los adjetivos largos usan the most.",
+        "en": "Long adjectives use the most."
+      },
+      "lina": {
+        "es": "This is **the most important** ticket. Lina is **the most careful** person on the team.",
+        "en": "This is **the most important** ticket. Lina is **the most careful** person on the team."
+      },
+      "rule": {
+        "text": {
+          "es": "**the most** + adjetivo largo: **the most important, the most careful**.",
+          "en": "**the most** + long adjective: **the most important, the most careful**."
+        },
+        "table": [
+          {
+            "left": "the most important",
+            "right": "long",
+            "klass": "am"
+          },
+          {
+            "left": "the tallest",
+            "right": "short",
+            "klass": "am"
+          },
+          {
+            "left": "the",
+            "right": "with both",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas the importantest.",
+          "en": "Do not say the importantest."
+        },
+        "bad": "the importantest ticket",
+        "ok": "the most important ticket"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "This is ____ most important ticket.",
+        "options": [
+          {
+            "id": "the",
+            "label": "the"
+          },
+          {
+            "id": "a",
+            "label": "a"
+          },
+          {
+            "id": "most",
+            "label": "most"
+          }
+        ],
+        "answer": "the"
+      },
+      "formula": [
+        {
+          "text": "the most"
+        },
+        {
+          "text": "important",
+          "klass": "am"
+        },
+        {
+          "text": "ticket"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Bug",
+          "before": "This is",
+          "verb": "the most important",
+          "klass": "am",
+          "after": "bug.",
+          "es": "Este es el error más importante."
+        },
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "She is",
+          "verb": "the most careful",
+          "klass": "am",
+          "after": ".",
+          "es": "Ella es la más cuidadosa."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "important",
+          "to": "the most important"
+        },
+        {
+          "from": "careful",
+          "to": "the most careful"
+        }
+      ]
+    },
+    {
+      "id": "best",
+      "title": {
+        "es": "The best y the worst",
+        "en": "The best and the worst"
+      },
+      "highlight": "best",
+      "lead": {
+        "es": "Good y bad en superlativo son the best y the worst.",
+        "en": "Good and bad in the superlative are the best and the worst."
+      },
+      "lina": {
+        "es": "This is **the best** coffee. That bug is **the worst** bug of the day.",
+        "en": "This is **the best** coffee. That bug is **the worst** bug of the day."
+      },
+      "rule": {
+        "text": {
+          "es": "**good → the best**. **bad → the worst**. Siempre con the.",
+          "en": "**good → the best**. **bad → the worst**. Always with the."
+        },
+        "table": [
+          {
+            "left": "the best",
+            "right": "good",
+            "klass": "am"
+          },
+          {
+            "left": "the worst",
+            "right": "bad",
+            "klass": "am"
+          },
+          {
+            "left": "of the day",
+            "right": "group",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas the goodest ni the most good.",
+          "en": "Do not say the goodest or the most good."
+        },
+        "bad": "the most good coffee",
+        "ok": "the best coffee"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "¿Cuál es correcta?",
+          "en": "Which one is correct?"
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "the best"
+          },
+          {
+            "id": "bad",
+            "label": "the goodest"
+          },
+          {
+            "id": "bad2",
+            "label": "the most good"
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "the"
+        },
+        {
+          "text": "best",
+          "klass": "am"
+        },
+        {
+          "text": "coffee"
+        }
+      ],
+      "examples": [
+        {
+          "image": "amigos",
+          "alt": "Ana",
+          "before": "This is",
+          "verb": "the best",
+          "klass": "am",
+          "after": "plan.",
+          "es": "Este es el mejor plan."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "Friday is",
+          "verb": "the worst",
+          "klass": "am",
+          "after": "day for bugs.",
+          "es": "El viernes es el peor día para errores."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "good",
+          "to": "the best"
+        },
+        {
+          "from": "bad",
+          "to": "the worst"
+        },
+        {
+          "from": "in / of",
+          "to": "the group"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "El más alto.",
+        "en": "The tallest."
+      },
+      "sentence": "Tom is the ____ in the team.",
+      "options": [
+        {
+          "id": "tallest",
+          "label": "tallest"
+        },
+        {
+          "id": "taller",
+          "label": "taller"
+        },
+        {
+          "id": "tall",
+          "label": "tall"
+        }
+      ],
+      "answer": "tallest"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "El más pequeño.",
+        "en": "The smallest."
+      },
+      "sentence": "This is the ____ file.",
+      "options": [
+        {
+          "id": "smallest",
+          "label": "smallest"
+        },
+        {
+          "id": "smaller",
+          "label": "smaller"
+        },
+        {
+          "id": "small",
+          "label": "small"
+        }
+      ],
+      "answer": "smallest"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "The.",
+        "en": "The."
+      },
+      "sentence": "She is ____ kindest person here.",
+      "options": [
+        {
+          "id": "the",
+          "label": "the"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        },
+        {
+          "id": "most",
+          "label": "most"
+        }
+      ],
+      "answer": "the"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "El día más ocupado.",
+        "en": "The busiest day."
+      },
+      "sentence": "Monday is the ____ day.",
+      "options": [
+        {
+          "id": "busiest",
+          "label": "busiest"
+        },
+        {
+          "id": "busier",
+          "label": "busier"
+        },
+        {
+          "id": "busy",
+          "label": "busy"
+        }
+      ],
+      "answer": "busiest"
+    },
+    {
+      "id": "e5",
+      "type": "fill",
+      "prompt": {
+        "es": "El más gracioso.",
+        "en": "The funniest."
+      },
+      "sentence": "Sam is the ____ person in the room.",
+      "options": [
+        {
+          "id": "funniest",
+          "label": "funniest"
+        },
+        {
+          "id": "funnier",
+          "label": "funnier"
+        },
+        {
+          "id": "funny",
+          "label": "funny"
+        }
+      ],
+      "answer": "funniest"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "El más importante.",
+        "en": "The most important."
+      },
+      "sentence": "This is the ____ important ticket.",
+      "options": [
+        {
+          "id": "most",
+          "label": "most"
+        },
+        {
+          "id": "more",
+          "label": "more"
+        },
+        {
+          "id": "est",
+          "label": "est"
+        }
+      ],
+      "answer": "most"
+    },
+    {
+      "id": "e7",
+      "type": "fill",
+      "prompt": {
+        "es": "La más cuidadosa.",
+        "en": "The most careful."
+      },
+      "sentence": "Lina is the most ____.",
+      "options": [
+        {
+          "id": "careful",
+          "label": "careful"
+        },
+        {
+          "id": "carefulest",
+          "label": "carefulest"
+        },
+        {
+          "id": "carefully",
+          "label": "carefully"
+        }
+      ],
+      "answer": "careful"
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "the most important"
+        },
+        {
+          "id": "bad",
+          "label": "the importantest"
+        },
+        {
+          "id": "bad2",
+          "label": "most important than"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e9",
+      "type": "fill",
+      "prompt": {
+        "es": "El mejor.",
+        "en": "The best."
+      },
+      "sentence": "This is the ____ coffee.",
+      "options": [
+        {
+          "id": "best",
+          "label": "best"
+        },
+        {
+          "id": "goodest",
+          "label": "goodest"
+        },
+        {
+          "id": "better",
+          "label": "better"
+        }
+      ],
+      "answer": "best"
+    },
+    {
+      "id": "e10",
+      "type": "fill",
+      "prompt": {
+        "es": "El peor.",
+        "en": "The worst."
+      },
+      "sentence": "This is the ____ bug of the day.",
+      "options": [
+        {
+          "id": "worst",
+          "label": "worst"
+        },
+        {
+          "id": "baddest",
+          "label": "baddest"
+        },
+        {
+          "id": "worse",
+          "label": "worse"
+        }
+      ],
+      "answer": "worst"
+    },
+    {
+      "id": "e11",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "the"
+        },
+        {
+          "id": "w1",
+          "label": "tallest"
+        },
+        {
+          "id": "w2",
+          "label": "in"
+        },
+        {
+          "id": "w3",
+          "label": "the"
+        },
+        {
+          "id": "w4",
+          "label": "team"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "the"
+        },
+        {
+          "id": "w1",
+          "label": "best"
+        },
+        {
+          "id": "w2",
+          "label": "coffee"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "choice",
+      "prompt": {
+        "es": "En el grupo.",
+        "en": "In the group."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "the tallest in the team"
+        },
+        {
+          "id": "bad",
+          "label": "the tallest than the team"
+        },
+        {
+          "id": "bad2",
+          "label": "taller in the team"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e14",
+      "type": "fill",
+      "prompt": {
+        "es": "Del día.",
+        "en": "Of the day."
+      },
+      "sentence": "It is the worst bug ____ the day.",
+      "options": [
+        {
+          "id": "of",
+          "label": "of"
+        },
+        {
+          "id": "than",
+          "label": "than"
+        },
+        {
+          "id": "in",
+          "label": "in"
+        }
+      ],
+      "answer": "of"
+    },
+    {
+      "id": "e15",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "the best"
+        },
+        {
+          "id": "bad",
+          "label": "the most good"
+        },
+        {
+          "id": "bad2",
+          "label": "the goodest"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e16",
+      "type": "fill",
+      "prompt": {
+        "es": "La más feliz.",
+        "en": "The happiest."
+      },
+      "sentence": "Morning Lina is the ____ person here.",
+      "options": [
+        {
+          "id": "happiest",
+          "label": "happiest"
+        },
+        {
+          "id": "happier",
+          "label": "happier"
+        },
+        {
+          "id": "most happy",
+          "label": "most happy"
+        }
+      ],
+      "answer": "happiest"
+    },
+    {
+      "id": "e17",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "the"
+        },
+        {
+          "id": "w1",
+          "label": "most"
+        },
+        {
+          "id": "w2",
+          "label": "careful"
+        },
+        {
+          "id": "w3",
+          "label": "person"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e18",
+      "type": "choice",
+      "prompt": {
+        "es": "Corto o largo.",
+        "en": "Short or long."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "the smallest, the most careful"
+        },
+        {
+          "id": "bad",
+          "label": "the most small, the carefulest"
+        },
+        {
+          "id": "bad2",
+          "label": "smallest than, careful than"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: than.",
+        "en": "Review: than."
+      },
+      "sentence": "Tom is taller ____ Mia.",
+      "options": [
+        {
+          "id": "than",
+          "label": "than"
+        },
+        {
+          "id": "that",
+          "label": "that"
+        },
+        {
+          "id": "the",
+          "label": "the"
+        }
+      ],
+      "answer": "than",
+      "review": 33
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "Tres palabras irregulares.",
+        "en": "Three irregular words."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "better, the best, the worst"
+        },
+        {
+          "id": "bad",
+          "label": "gooder, the goodest, the baddest"
+        },
+        {
+          "id": "bad2",
+          "label": "more good, most good, most bad"
+        }
+      ],
+      "answer": "ok"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "El más importante del día",
+        "en": "The most important of the day"
+      },
+      "paragraphs": [
+        {
+          "text": "Three or more people need a superlative. Ana writes the before tallest.",
+          "heading": {
+            "es": "The y -est",
+            "en": "The and -est"
+          },
+          "image": "amigos",
+          "alt": "El equipo"
+        },
+        {
+          "text": "Tom is the tallest in the team. Mia is the youngest."
+        },
+        {
+          "text": "This file is the smallest, but it is the most important file of the day."
+        },
+        {
+          "text": "Monday is the busiest day. Friday is the quietest day."
+        },
+        {
+          "text": "Sam is the funniest person in the room. Lina is the calmest."
+        },
+        {
+          "text": "Lina is also the most careful person on the team."
+        },
+        {
+          "text": "This ticket is the most important ticket. The other tickets can wait."
+        },
+        {
+          "text": "The pink button is the biggest button on the page."
+        },
+        {
+          "text": "This coffee is the best coffee in the office."
+        },
+        {
+          "text": "The bug on the home page is the worst bug of the day."
+        },
+        {
+          "text": "Do not say Tom is tallest than the team. Say Tom is the tallest in the team.",
+          "heading": {
+            "es": "The best",
+            "en": "The best"
+          }
+        },
+        {
+          "text": "Superlatives do not use than. They use in or of."
+        },
+        {
+          "text": "In the team, in the office, of the day."
+        },
+        {
+          "text": "Busy becomes the busiest. Funny becomes the funniest."
+        },
+        {
+          "text": "Important is long, so it is the most important, not the importantest."
+        },
+        {
+          "text": "Good becomes the best. Bad becomes the worst."
+        },
+        {
+          "text": "The best plan is the simple plan. The worst plan is no plan."
+        },
+        {
+          "text": "Of the five people, Ana is the kindest in a hard meeting."
+        },
+        {
+          "text": "They choose the best time, the clearest note, and the most careful check."
+        },
+        {
+          "text": "The, then the superlative, then the group. That is the pattern."
+        }
+      ],
+      "glossary": {
+        "three": {
+          "es": "tres",
+          "ipa": "/θriː/"
+        },
+        "more": {
+          "es": "más",
+          "ipa": "/mɔːr/"
+        },
+        "people": {
+          "es": "gente",
+          "ipa": "/ˈpiːpəl/"
+        },
+        "need": {
+          "es": "necesitar",
+          "ipa": "/niːd/"
+        },
+        "superlative": {
+          "es": "superlativo",
+          "ipa": "/suːˈpɜːrlətɪv/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "writes": {
+          "es": "escribe",
+          "ipa": "/raɪts/"
+        },
+        "before": {
+          "es": "antes",
+          "ipa": "/bɪˈfɔːr/"
+        },
+        "tallest": {
+          "es": "el más alto",
+          "ipa": "/ˈtɔːlɪst/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "team": {
+          "es": "equipo",
+          "ipa": "/tiːm/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "youngest": {
+          "es": "el más joven",
+          "ipa": "/ˈjʌŋɡɪst/"
+        },
+        "file": {
+          "es": "archivo",
+          "ipa": "/faɪl/"
+        },
+        "smallest": {
+          "es": "el más pequeño",
+          "ipa": "/ˈsmɔːlɪst/"
+        },
+        "most": {
+          "es": "la mayoría",
+          "ipa": "/moʊst/"
+        },
+        "important": {
+          "es": "importante",
+          "ipa": "/ɪmˈpɔːrtənt/"
+        },
+        "monday": {
+          "es": "lunes",
+          "ipa": "/ˈmʌndeɪ/"
+        },
+        "busiest": {
+          "es": "el más ocupado",
+          "ipa": "/ˈbɪziɪst/"
+        },
+        "friday": {
+          "es": "viernes",
+          "ipa": "/ˈfraɪdeɪ/"
+        },
+        "quietest": {
+          "es": "el más tranquilo",
+          "ipa": "/ˈkwaɪətɪst/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "funniest": {
+          "es": "el más divertido",
+          "ipa": "/ˈfʌniɪst/"
+        },
+        "person": {
+          "es": "persona",
+          "ipa": "/ˈpɜːrsən/"
+        },
+        "room": {
+          "es": "cuarto",
+          "ipa": "/ruːm/"
+        },
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "calmest": {
+          "es": "el más tranquilo",
+          "ipa": "/ˈkɑːmɪst/"
+        },
+        "also": {
+          "es": "también",
+          "ipa": "/ˈɔːlsoʊ/"
+        },
+        "careful": {
+          "es": "con cuidado",
+          "ipa": "/ˈkerfəl/"
+        },
+        "ticket": {
+          "es": "ticket",
+          "ipa": "/ˈtɪkɪt/"
+        },
+        "other": {
+          "es": "otro",
+          "ipa": "/ˈʌðər/"
+        },
+        "wait": {
+          "es": "esperar",
+          "ipa": "/weɪt/"
+        },
+        "pink": {
+          "es": "rosa",
+          "ipa": "/pɪŋk/"
+        },
+        "button": {
+          "es": "botón",
+          "ipa": "/ˈbʌtən/"
+        },
+        "biggest": {
+          "es": "el más grande",
+          "ipa": "/ˈbɪɡɪst/"
+        },
+        "page": {
+          "es": "página",
+          "ipa": "/peɪdʒ/"
+        },
+        "coffee": {
+          "es": "café",
+          "ipa": "/ˈkɒfi/"
+        },
+        "best": {
+          "es": "el mejor",
+          "ipa": "/best/"
+        },
+        "office": {
+          "es": "oficina",
+          "ipa": "/ˈɒfɪs/"
+        },
+        "bug": {
+          "es": "fallo",
+          "ipa": "/bʌɡ/"
+        },
+        "home": {
+          "es": "casa",
+          "ipa": "/hoʊm/"
+        },
+        "worst": {
+          "es": "el peor",
+          "ipa": "/wɜːrst/"
+        },
+        "than": {
+          "es": "que",
+          "ipa": "/ðæn/"
+        },
+        "use": {
+          "es": "usar",
+          "ipa": "/juːz/"
+        },
+        "busy": {
+          "es": "ocupado",
+          "ipa": "/ˈbɪzi/"
+        },
+        "becomes": {
+          "es": "se convierte en",
+          "ipa": "/bɪˈkʌmz/"
+        },
+        "funny": {
+          "es": "divertido",
+          "ipa": "/ˈfʌni/"
+        },
+        "long": {
+          "es": "largo",
+          "ipa": "/lɔːŋ/"
+        },
+        "so": {
+          "es": "por eso",
+          "ipa": "/soʊ/"
+        },
+        "importantest": {
+          "es": "incorrecto; se dice the most important",
+          "ipa": "/ɪmˈpɔːrtəntɪst/"
+        },
+        "bad": {
+          "es": "malo",
+          "ipa": "/bæd/"
+        },
+        "plan": {
+          "es": "plan",
+          "ipa": "/plæn/"
+        },
+        "simple": {
+          "es": "simple",
+          "ipa": "/ˈsɪmpəl/"
+        },
+        "five": {
+          "es": "cinco",
+          "ipa": "/faɪv/"
+        },
+        "kindest": {
+          "es": "el más amable",
+          "ipa": "/ˈkaɪndɪst/"
+        },
+        "hard": {
+          "es": "duro",
+          "ipa": "/hɑːrd/"
+        },
+        "meeting": {
+          "es": "reunión",
+          "ipa": "/ˈmiːtɪŋ/"
+        },
+        "choose": {
+          "es": "elegir",
+          "ipa": "/tʃuːz/"
+        },
+        "time": {
+          "es": "vez",
+          "ipa": "/taɪm/"
+        },
+        "clearest": {
+          "es": "el más claro",
+          "ipa": "/ˈklɪrɪst/"
+        },
+        "note": {
+          "es": "nota",
+          "ipa": "/noʊt/"
+        },
+        "check": {
+          "es": "revisar",
+          "ipa": "/tʃek/"
+        },
+        "then": {
+          "es": "entonces",
+          "ipa": "/ðen/"
+        },
+        "group": {
+          "es": "grupo",
+          "ipa": "/ɡruːp/"
+        },
+        "pattern": {
+          "es": "patrón",
+          "ipa": "/ˈpætərn/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Superlativos",
+      "en": "Superlatives"
+    },
+    "tracks": [
+      {
+        "id": "est-t",
+        "title": {
+          "es": "Est",
+          "en": "Est"
+        },
+        "sentences": [
+          "The superlative compares one with the whole group.",
+          "Tom is the tallest in the team.",
+          "Mia is the youngest.",
+          "This file is the smallest.",
+          "The pink button is the biggest button on the page.",
+          "Lina is the calmest.",
+          "Always use the.",
+          "Do not use than with a superlative.",
+          "Say in the team or of the day.",
+          "Tom is the tallest in the team, not taller than the team.",
+          "Friday is the quietest day.",
+          "Short adjectives add est.",
+          "Tall, the tallest. Small, the smallest. Young, the youngest.",
+          "Ana repeats three superlatives.",
+          "One more time. The superlative compares one with the whole group.",
+          "One more time. Tom is the tallest in the team.",
+          "One more time. Mia is the youngest.",
+          "One more time. This file is the smallest.",
+          "One more time. The pink button is the biggest button on the page.",
+          "One more time. Lina is the calmest.",
+          "One more time. Always use the.",
+          "One more time. Do not use than with a superlative.",
+          "One more time. Say in the team or of the day.",
+          "One more time. Tom is the tallest in the team, not taller than the team.",
+          "One more time. Friday is the quietest day.",
+          "One more time. Short adjectives add est.",
+          "One more time. Tall, the tallest. Small, the smallest. Young, the youngest.",
+          "One more time. Ana repeats three superlatives.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "El más alto.",
+              "en": "The tallest."
+            },
+            "sentence": "Tom is the ____ in the team.",
+            "options": [
+              {
+                "id": "tallest",
+                "label": "tallest"
+              },
+              {
+                "id": "taller",
+                "label": "taller"
+              },
+              {
+                "id": "tall",
+                "label": "tall"
+              }
+            ],
+            "answer": "tallest",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "The.",
+              "en": "The."
+            },
+            "sentence": "She is ____ calmest.",
+            "options": [
+              {
+                "id": "the",
+                "label": "the"
+              },
+              {
+                "id": "a",
+                "label": "a"
+              },
+              {
+                "id": "most",
+                "label": "most"
+              }
+            ],
+            "answer": "the",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "the tallest in the team"
+              },
+              {
+                "id": "bad",
+                "label": "the tallest than the team"
+              },
+              {
+                "id": "bad2",
+                "label": "taller in the team"
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "the"
+              },
+              {
+                "id": "w1",
+                "label": "smallest"
+              },
+              {
+                "id": "w2",
+                "label": "file"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "most-t",
+        "title": {
+          "es": "The most",
+          "en": "The most"
+        },
+        "sentences": [
+          "Long adjectives use the most.",
+          "This is the most important ticket.",
+          "It is also the most important file of the day.",
+          "Lina is the most careful person on the team.",
+          "Do not say the importantest.",
+          "Do not say the carefulest.",
+          "Adjectives in y use iest, not the most.",
+          "Monday is the busiest day.",
+          "Sam is the funniest person in the room.",
+          "Do not say the most busy.",
+          "The busiest, the funniest, the happiest.",
+          "The most important, the most careful.",
+          "Short or y takes an ending. Long takes the most.",
+          "The team repeats both.",
+          "One more time. Long adjectives use the most.",
+          "One more time. This is the most important ticket.",
+          "One more time. It is also the most important file of the day.",
+          "One more time. Lina is the most careful person on the team.",
+          "One more time. Do not say the importantest.",
+          "One more time. Do not say the carefulest.",
+          "One more time. Adjectives in y use iest, not the most.",
+          "One more time. Monday is the busiest day.",
+          "One more time. Sam is the funniest person in the room.",
+          "One more time. Do not say the most busy.",
+          "One more time. The busiest, the funniest, the happiest.",
+          "One more time. The most important, the most careful.",
+          "One more time. Short or y takes an ending. Long takes the most.",
+          "One more time. The team repeats both.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "El más ocupado.",
+              "en": "The busiest."
+            },
+            "sentence": "Monday is the ____ day.",
+            "options": [
+              {
+                "id": "busiest",
+                "label": "busiest"
+              },
+              {
+                "id": "busier",
+                "label": "busier"
+              },
+              {
+                "id": "most busy",
+                "label": "most busy"
+              }
+            ],
+            "answer": "busiest",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "El más importante.",
+              "en": "The most important."
+            },
+            "sentence": "This is the ____ important ticket.",
+            "options": [
+              {
+                "id": "most",
+                "label": "most"
+              },
+              {
+                "id": "more",
+                "label": "more"
+              },
+              {
+                "id": "est",
+                "label": "est"
+              }
+            ],
+            "answer": "most",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "the most important"
+              },
+              {
+                "id": "bad",
+                "label": "the importantest"
+              },
+              {
+                "id": "bad2",
+                "label": "most important than"
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "the"
+              },
+              {
+                "id": "w1",
+                "label": "most"
+              },
+              {
+                "id": "w2",
+                "label": "careful"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "best-t",
+        "title": {
+          "es": "Best y worst",
+          "en": "Best and worst"
+        },
+        "sentences": [
+          "Good and bad change again.",
+          "Good, better, the best.",
+          "Bad, worse, the worst.",
+          "This coffee is the best coffee in the office.",
+          "This bug is the worst bug of the day.",
+          "The best plan is the simple plan.",
+          "The worst plan is no plan.",
+          "Do not say the goodest or the most good.",
+          "Do not say the baddest.",
+          "The best and the worst still need the.",
+          "Of the day and in the office show the group.",
+          "They choose the best time.",
+          "Ana is the kindest in a hard meeting.",
+          "The pattern is the plus the superlative.",
+          "One more time. Good and bad change again.",
+          "One more time. Good, better, the best.",
+          "One more time. Bad, worse, the worst.",
+          "One more time. This coffee is the best coffee in the office.",
+          "One more time. This bug is the worst bug of the day.",
+          "One more time. The best plan is the simple plan.",
+          "One more time. The worst plan is no plan.",
+          "One more time. Do not say the goodest or the most good.",
+          "One more time. Do not say the baddest.",
+          "One more time. The best and the worst still need the.",
+          "One more time. Of the day and in the office show the group.",
+          "One more time. They choose the best time.",
+          "One more time. Ana is the kindest in a hard meeting.",
+          "One more time. The pattern is the plus the superlative.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "El mejor.",
+              "en": "The best."
+            },
+            "sentence": "This is the ____ coffee.",
+            "options": [
+              {
+                "id": "best",
+                "label": "best"
+              },
+              {
+                "id": "goodest",
+                "label": "goodest"
+              },
+              {
+                "id": "better",
+                "label": "better"
+              }
+            ],
+            "answer": "best",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "El peor.",
+              "en": "The worst."
+            },
+            "sentence": "This is the ____ bug.",
+            "options": [
+              {
+                "id": "worst",
+                "label": "worst"
+              },
+              {
+                "id": "baddest",
+                "label": "baddest"
+              },
+              {
+                "id": "worse",
+                "label": "worse"
+              }
+            ],
+            "answer": "worst",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "the best"
+              },
+              {
+                "id": "bad",
+                "label": "the most good"
+              },
+              {
+                "id": "bad2",
+                "label": "the goodest"
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "the"
+              },
+              {
+                "id": "w1",
+                "label": "worst"
+              },
+              {
+                "id": "w2",
+                "label": "bug"
+              },
+              {
+                "id": "w3",
+                "label": "of"
+              },
+              {
+                "id": "w4",
+                "label": "the"
+              },
+              {
+                "id": "w5",
+                "label": "day"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4",
+              "w5"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre tu equipo, tu familia o tu semana. Usa the con un superlativo corto, the most y the best o the worst.",
+      "en": "Write 2 or 3 paragraphs about your team, your family, or your week. Use the with a short superlative, the most, and the best or the worst."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "Tom is the tallest. This is the most important ticket. Monday is the busiest day.",
+      "en": "Tom is the tallest. This is the most important ticket. Monday is the busiest day."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Di el más alto, el mejor y el más importante de un grupo.",
+      "en": "Say the tallest, the best, and the most important in a group."
+    },
+    "prompts": [
+      {
+        "say": "Say the tallest or the oldest.",
+        "tip": {
+          "es": "Tom is the tallest.",
+          "en": "Tom is the tallest."
+        },
+        "keywords": [
+          "tallest"
+        ]
+      },
+      {
+        "say": "Use the most.",
+        "tip": {
+          "es": "This is the most important ticket.",
+          "en": "This is the most important ticket."
+        },
+        "keywords": [
+          "most"
+        ]
+      },
+      {
+        "say": "Say the best.",
+        "tip": {
+          "es": "This is the best coffee.",
+          "en": "This is the best coffee."
+        },
+        "keywords": [
+          "best"
+        ]
+      },
+      {
+        "say": "Say the worst.",
+        "tip": {
+          "es": "This is the worst bug.",
+          "en": "This is the worst bug."
+        },
+        "keywords": [
+          "worst"
+        ]
+      },
+      {
+        "say": "Use in the team or in the office.",
+        "tip": {
+          "es": "She is the kindest in the team.",
+          "en": "She is the kindest in the team."
+        },
+        "keywords": [
+          "team"
+        ]
+      },
+      {
+        "say": "Use a y to iest adjective.",
+        "tip": {
+          "es": "Monday is the busiest day.",
+          "en": "Monday is the busiest day."
+        },
+        "keywords": [
+          "busiest"
+        ]
+      }
+    ]
+  }
+}
