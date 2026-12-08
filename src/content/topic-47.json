@@ -1,0 +1,1927 @@
+{
+  "id": 47,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "form",
+      "title": {
+        "es": "Will + base",
+        "en": "Will + base"
+      },
+      "highlight": "will",
+      "lead": {
+        "es": "Will es igual para todas las personas. El verbo que sigue es la base, sin s.",
+        "en": "Will is the same for every person. The next verb is the base, with no s."
+      },
+      "lina": {
+        "es": "I **will help**. She **will call**. They **will wait**. No she wills y no she will calls.",
+        "en": "I **will help**. She **will call**. They **will wait**. Not she wills and not she will calls."
+      },
+      "rule": {
+        "text": {
+          "es": "**will + base** para todos: **I will, she will, they will.**",
+          "en": "**will + base** for everyone: **I will, she will, they will.**"
+        },
+        "table": [
+          {
+            "left": "she will call",
+            "right": "no s",
+            "klass": "am"
+          },
+          {
+            "left": "I'll help",
+            "right": "I will",
+            "klass": "am"
+          },
+          {
+            "left": "not will calls",
+            "right": "wrong",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "I'll es I will.",
+          "en": "I'll is I will."
+        },
+        "bad": "She will calls the client.",
+        "ok": "She will call the client."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "She ____ call the client.",
+        "options": [
+          {
+            "id": "will",
+            "label": "will"
+          },
+          {
+            "id": "wills",
+            "label": "wills"
+          },
+          {
+            "id": "is will",
+            "label": "is will"
+          }
+        ],
+        "answer": "will"
+      },
+      "formula": [
+        {
+          "text": "will"
+        },
+        {
+          "text": "help",
+          "klass": "am"
+        },
+        {
+          "text": "call"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Lina",
+          "verb": "will send",
+          "klass": "am",
+          "after": "the file.",
+          "es": "Lina enviará el archivo."
+        },
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "They",
+          "verb": "will wait",
+          "klass": "am",
+          "after": "five minutes.",
+          "es": "Esperarán cinco minutos."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "I / she / they",
+          "to": "will"
+        },
+        {
+          "from": "base verb",
+          "to": "no s"
+        },
+        {
+          "from": "I'll",
+          "to": "contraction"
+        }
+      ]
+    },
+    {
+      "id": "now",
+      "title": {
+        "es": "Lo decides ahora",
+        "en": "You decide now"
+      },
+      "highlight": "I'll",
+      "lead": {
+        "es": "Will es la decisión que tomas mientras hablas.",
+        "en": "Will is the decision you make while you are speaking."
+      },
+      "lina": {
+        "es": "The printer is free. **I'll start** the report. The coffee is cold. **I'll make** more.",
+        "en": "The printer is free. **I'll start** the report. The coffee is cold. **I'll make** more."
+      },
+      "rule": {
+        "text": {
+          "es": "Decisión de este momento → **I'll**. Plan ya hecho → **going to**.",
+          "en": "A decision of this moment → **I'll**. A plan already made → **going to**."
+        },
+        "table": [
+          {
+            "left": "I'll start",
+            "right": "now",
+            "klass": "am"
+          },
+          {
+            "left": "I'm going to deploy",
+            "right": "already decided",
+            "klass": "am"
+          },
+          {
+            "left": "the printer is free",
+            "right": "the reason",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Si ya estaba en la agenda, no hace falta will.",
+          "en": "If it was already on the calendar, will is not required."
+        },
+        "bad": "The printer is free. I going to start, as a new decision.",
+        "ok": "The printer is free. I'll start."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "Decisión ahora.",
+          "en": "A decision now."
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "The coffee is cold. I'll make more."
+          },
+          {
+            "id": "bad",
+            "label": "The coffee is cold. I make more."
+          },
+          {
+            "id": "bad2",
+            "label": "The coffee is cold. I'll to make more."
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "I'll"
+        },
+        {
+          "text": "start",
+          "klass": "am"
+        },
+        {
+          "text": "now"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "I'll",
+          "verb": "start",
+          "klass": "am",
+          "after": "the report.",
+          "es": "Empiezo el informe."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "I'll",
+          "verb": "make",
+          "klass": "am",
+          "after": "more coffee.",
+          "es": "Hago más café."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "decide now",
+          "to": "will"
+        },
+        {
+          "from": "already decided",
+          "to": "going to"
+        },
+        {
+          "from": "I'll",
+          "to": "I will"
+        }
+      ]
+    },
+    {
+      "id": "offer",
+      "title": {
+        "es": "Ofertas y promesas",
+        "en": "Offers and promises"
+      },
+      "highlight": "help",
+      "lead": {
+        "es": "I'll también ofrece y promete. Will you pide eso.",
+        "en": "I'll also offers and promises. Will you asks for that."
+      },
+      "lina": {
+        "es": "**I'll help** you. **I'll send** the file before five. **Will you review** this page?",
+        "en": "**I'll help** you. **I'll send** the file before five. **Will you review** this page?"
+      },
+      "rule": {
+        "text": {
+          "es": "**I'll help. I'll send it. Will you review it?**",
+          "en": "**I'll help. I'll send it. Will you review it?**"
+        },
+        "table": [
+          {
+            "left": "offer",
+            "right": "I'll",
+            "klass": "am"
+          },
+          {
+            "left": "promise",
+            "right": "I'll",
+            "klass": "am"
+          },
+          {
+            "left": "question",
+            "right": "Will you",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Will you no lleva to.",
+          "en": "Will you does not take to."
+        },
+        "bad": "Will you to review this?",
+        "ok": "Will you review this?"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "____ you review this page?",
+        "options": [
+          {
+            "id": "Will",
+            "label": "Will"
+          },
+          {
+            "id": "Are",
+            "label": "Are"
+          },
+          {
+            "id": "Do",
+            "label": "Do"
+          }
+        ],
+        "answer": "Will"
+      },
+      "formula": [
+        {
+          "text": "I'll help"
+        },
+        {
+          "text": "I'll send",
+          "klass": "am"
+        },
+        {
+          "text": "Will you"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "I'll",
+          "verb": "help",
+          "klass": "am",
+          "after": "you.",
+          "es": "Te ayudo."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "Will you",
+          "verb": "review",
+          "klass": "am",
+          "after": "this page?",
+          "es": "¿Revisas esta página?"
+        }
+      ],
+      "pairs": [
+        {
+          "from": "I'll help",
+          "to": "offer"
+        },
+        {
+          "from": "I'll send",
+          "to": "promise"
+        },
+        {
+          "from": "Will you...?",
+          "to": "request for a yes"
+        }
+      ]
+    },
+    {
+      "id": "think",
+      "title": {
+        "es": "I think, won't",
+        "en": "I think, won't"
+      },
+      "highlight": "won't",
+      "lead": {
+        "es": "I think más will es una opinión sobre el futuro. Won't es will not.",
+        "en": "I think plus will is an opinion about the future. Won't is will not."
+      },
+      "lina": {
+        "es": "I **think** the test **will pass**. She **won't be** late. I **won't forget** the file.",
+        "en": "I **think** the test **will pass**. She **won't be** late. I **won't forget** the file."
+      },
+      "rule": {
+        "text": {
+          "es": "**I think it will pass. She won't be late.** Won't = will not.",
+          "en": "**I think it will pass. She won't be late.** Won't = will not."
+        },
+        "table": [
+          {
+            "left": "will",
+            "right": "future",
+            "klass": "am"
+          },
+          {
+            "left": "won't",
+            "right": "negative",
+            "klass": "am"
+          },
+          {
+            "left": "I think",
+            "right": "your opinion",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No escribas willn't.",
+          "en": "Do not write willn't."
+        },
+        "bad": "She willn't be late.",
+        "ok": "She won't be late."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "She ____ be late.",
+        "options": [
+          {
+            "id": "won't",
+            "label": "won't"
+          },
+          {
+            "id": "willn't",
+            "label": "willn't"
+          },
+          {
+            "id": "doesn't will",
+            "label": "doesn't will"
+          }
+        ],
+        "answer": "won't"
+      },
+      "formula": [
+        {
+          "text": "I think"
+        },
+        {
+          "text": "will",
+          "klass": "am"
+        },
+        {
+          "text": "won't"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Prueba",
+          "before": "I think it",
+          "verb": "will",
+          "klass": "am",
+          "after": "pass.",
+          "es": "Creo que va a pasar."
+        },
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "She",
+          "verb": "won't",
+          "klass": "am",
+          "after": "be late.",
+          "es": "No llegará tarde."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "I think",
+          "to": "opinion"
+        },
+        {
+          "from": "won't",
+          "to": "will not"
+        },
+        {
+          "from": "not willn't",
+          "to": "wrong"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Ella llamará.",
+        "en": "She will call."
+      },
+      "sentence": "She ____ call the client.",
+      "options": [
+        {
+          "id": "will",
+          "label": "will"
+        },
+        {
+          "id": "wills",
+          "label": "wills"
+        },
+        {
+          "id": "is will",
+          "label": "is will"
+        }
+      ],
+      "answer": "will"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Enviaré.",
+        "en": "I'll send."
+      },
+      "sentence": "I ____ send the file.",
+      "options": [
+        {
+          "id": "will",
+          "label": "will"
+        },
+        {
+          "id": "am will",
+          "label": "am will"
+        },
+        {
+          "id": "going",
+          "label": "going"
+        }
+      ],
+      "answer": "will"
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": {
+        "es": "Decisión ahora.",
+        "en": "A decision now."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "The coffee is cold. I'll make more."
+        },
+        {
+          "id": "bad",
+          "label": "The coffee is cold. I make more."
+        },
+        {
+          "id": "bad2",
+          "label": "The coffee is cold. I'll to make more."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "Te ayudo.",
+        "en": "I'll help."
+      },
+      "sentence": "I'll ____ you with the notes.",
+      "options": [
+        {
+          "id": "help",
+          "label": "help"
+        },
+        {
+          "id": "helping",
+          "label": "helping"
+        },
+        {
+          "id": "helps",
+          "label": "helps"
+        }
+      ],
+      "answer": "help"
+    },
+    {
+      "id": "e5",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Revisas?",
+        "en": "Will you review?"
+      },
+      "sentence": "____ you review this page?",
+      "options": [
+        {
+          "id": "Will",
+          "label": "Will"
+        },
+        {
+          "id": "Are",
+          "label": "Are"
+        },
+        {
+          "id": "Do",
+          "label": "Do"
+        }
+      ],
+      "answer": "Will"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "Creo que pasará.",
+        "en": "I think it will pass."
+      },
+      "sentence": "I think the test ____ pass.",
+      "options": [
+        {
+          "id": "will",
+          "label": "will"
+        },
+        {
+          "id": "is passing",
+          "label": "is passing"
+        },
+        {
+          "id": "passes",
+          "label": "passes"
+        }
+      ],
+      "answer": "will"
+    },
+    {
+      "id": "e7",
+      "type": "fill",
+      "prompt": {
+        "es": "No llegará tarde.",
+        "en": "She won't be late."
+      },
+      "sentence": "She ____ be late.",
+      "options": [
+        {
+          "id": "won't",
+          "label": "won't"
+        },
+        {
+          "id": "willn't",
+          "label": "willn't"
+        },
+        {
+          "id": "doesn't",
+          "label": "doesn't"
+        }
+      ],
+      "answer": "won't"
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "She will call."
+        },
+        {
+          "id": "bad",
+          "label": "She will calls."
+        },
+        {
+          "id": "bad2",
+          "label": "She wills call."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e9",
+      "type": "fill",
+      "prompt": {
+        "es": "No olvidaré.",
+        "en": "I won't forget."
+      },
+      "sentence": "I ____ forget the file.",
+      "options": [
+        {
+          "id": "won't",
+          "label": "won't"
+        },
+        {
+          "id": "don't will",
+          "label": "don't will"
+        },
+        {
+          "id": "not will",
+          "label": "not will"
+        }
+      ],
+      "answer": "won't"
+    },
+    {
+      "id": "e10",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "I"
+        },
+        {
+          "id": "w1",
+          "label": "will"
+        },
+        {
+          "id": "w2",
+          "label": "help"
+        },
+        {
+          "id": "w3",
+          "label": "you"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Will"
+        },
+        {
+          "id": "w1",
+          "label": "you"
+        },
+        {
+          "id": "w2",
+          "label": "review"
+        },
+        {
+          "id": "w3",
+          "label": "this"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "She"
+        },
+        {
+          "id": "w1",
+          "label": "won't"
+        },
+        {
+          "id": "w2",
+          "label": "be"
+        },
+        {
+          "id": "w3",
+          "label": "late"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "choice",
+      "prompt": {
+        "es": "Plan ya hecho.",
+        "en": "A plan already made."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "She is going to deploy tomorrow. She decided this morning."
+        },
+        {
+          "id": "bad",
+          "label": "She will to deploy tomorrow."
+        },
+        {
+          "id": "bad2",
+          "label": "She wills deploy tomorrow."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e14",
+      "type": "fill",
+      "prompt": {
+        "es": "Promesa.",
+        "en": "A promise."
+      },
+      "sentence": "I'll ____ the file before five.",
+      "options": [
+        {
+          "id": "send",
+          "label": "send"
+        },
+        {
+          "id": "sending",
+          "label": "sending"
+        },
+        {
+          "id": "sent",
+          "label": "sent"
+        }
+      ],
+      "answer": "send"
+    },
+    {
+      "id": "e15",
+      "type": "choice",
+      "prompt": {
+        "es": "Oferta.",
+        "en": "An offer."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "I'll help you."
+        },
+        {
+          "id": "bad",
+          "label": "I help you will."
+        },
+        {
+          "id": "bad2",
+          "label": "I'll to help you."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e16",
+      "type": "fill",
+      "prompt": {
+        "es": "Opinión.",
+        "en": "An opinion."
+      },
+      "sentence": "I ____ the client will like the button.",
+      "options": [
+        {
+          "id": "think",
+          "label": "think"
+        },
+        {
+          "id": "thinking",
+          "label": "thinking"
+        },
+        {
+          "id": "thought",
+          "label": "thought"
+        }
+      ],
+      "answer": "think"
+    },
+    {
+      "id": "e17",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "I"
+        },
+        {
+          "id": "w1",
+          "label": "think"
+        },
+        {
+          "id": "w2",
+          "label": "it"
+        },
+        {
+          "id": "w3",
+          "label": "will"
+        },
+        {
+          "id": "w4",
+          "label": "pass"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "id": "e18",
+      "type": "choice",
+      "prompt": {
+        "es": "Now o agenda.",
+        "en": "Now or calendar."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "I'll start now. I'm meeting Ana at three."
+        },
+        {
+          "id": "bad",
+          "label": "I start now will."
+        },
+        {
+          "id": "bad2",
+          "label": "I'll to start now."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: cita.",
+        "en": "Review: an appointment."
+      },
+      "sentence": "I ____ Ana at three, and I'll call her if the bus is late.",
+      "options": [
+        {
+          "id": "am meeting",
+          "label": "am meeting"
+        },
+        {
+          "id": "meet",
+          "label": "meet"
+        },
+        {
+          "id": "will meeting",
+          "label": "will meeting"
+        }
+      ],
+      "answer": "am meeting",
+      "review": 46
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "Won't.",
+        "en": "Won't."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "won't"
+        },
+        {
+          "id": "bad",
+          "label": "willn't"
+        },
+        {
+          "id": "bad2",
+          "label": "doesn't will"
+        }
+      ],
+      "answer": "ok"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "Decisiones de este momento",
+        "en": "Decisions of this moment"
+      },
+      "paragraphs": [
+        {
+          "text": "Some future sentences are not plans. They are decisions you make while you speak.",
+          "heading": {
+            "es": "Will",
+            "en": "Will"
+          },
+          "image": "amigos",
+          "alt": "El equipo"
+        },
+        {
+          "text": "The printer is free. I'll start the report."
+        },
+        {
+          "text": "The coffee is cold. Tom says, I'll make more."
+        },
+        {
+          "text": "I'll is I will. It is quick, and it is new."
+        },
+        {
+          "text": "Will is the same for every person. I will, she will, they will."
+        },
+        {
+          "text": "She will call the client. Not she will calls, and not she wills."
+        },
+        {
+          "text": "Lina offers help. I'll help you with the notes."
+        },
+        {
+          "text": "She also makes a promise. I'll send the file before five."
+        },
+        {
+          "text": "Will you review this page, Tom? Yes, I will."
+        },
+        {
+          "text": "Opinions about the future use I think and will."
+        },
+        {
+          "text": "I think the test will pass. I think the client will like the button.",
+          "heading": {
+            "es": "Decide ahora",
+            "en": "Decide now"
+          }
+        },
+        {
+          "text": "Won't means will not. She won't be late. I won't forget the file."
+        },
+        {
+          "text": "Do not write willn't."
+        },
+        {
+          "text": "A plan from this morning still uses going to. Lina is going to deploy tomorrow."
+        },
+        {
+          "text": "A decision from this second uses will. The printer is free, so I'll start."
+        },
+        {
+          "text": "The calendar still uses the continuous. I'm meeting Ana at three."
+        },
+        {
+          "text": "Three futures, three reasons. Appointment, old plan, new decision."
+        },
+        {
+          "text": "I'll start now, and I'm meeting Ana at three."
+        },
+        {
+          "text": "If the bus is late, I'll call her. That promise is will."
+        },
+        {
+          "text": "Will for the moment you decide. Won't when that future is a no."
+        }
+      ],
+      "glossary": {
+        "some": {
+          "es": "algunos",
+          "ipa": "/sʌm/"
+        },
+        "future": {
+          "es": "futuro",
+          "ipa": "/ˈfjuːtʃər/"
+        },
+        "sentence": {
+          "es": "oración",
+          "ipa": "/ˈsentəns/"
+        },
+        "plans": {
+          "es": "planes",
+          "ipa": "/plænz/"
+        },
+        "decisions": {
+          "es": "decisiones",
+          "ipa": "/dɪˈsɪʒənz/"
+        },
+        "make": {
+          "es": "hacer",
+          "ipa": "/meɪk/"
+        },
+        "while": {
+          "es": "mientras",
+          "ipa": "/waɪl/"
+        },
+        "speak": {
+          "es": "hablar",
+          "ipa": "/spiːk/"
+        },
+        "printer": {
+          "es": "impresora",
+          "ipa": "/ˈprɪntər/"
+        },
+        "free": {
+          "es": "libre",
+          "ipa": "/friː/"
+        },
+        "i'll": {
+          "es": "yo voy a, yo lo haré (I will)",
+          "ipa": "/aɪl/"
+        },
+        "start": {
+          "es": "empezar",
+          "ipa": "/stɑːrt/"
+        },
+        "report": {
+          "es": "informe",
+          "ipa": "/rɪˈpɔːrt/"
+        },
+        "coffee": {
+          "es": "café",
+          "ipa": "/ˈkɒfi/"
+        },
+        "cold": {
+          "es": "frío",
+          "ipa": "/koʊld/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "more": {
+          "es": "más",
+          "ipa": "/mɔːr/"
+        },
+        "will": {
+          "es": "auxiliar de futuro",
+          "ipa": "/wɪl/"
+        },
+        "quick": {
+          "es": "rápido",
+          "ipa": "/kwɪk/"
+        },
+        "every": {
+          "es": "cada",
+          "ipa": "/ˈevri/"
+        },
+        "person": {
+          "es": "persona",
+          "ipa": "/ˈpɜːrsən/"
+        },
+        "call": {
+          "es": "llamada",
+          "ipa": "/kɔːl/"
+        },
+        "client": {
+          "es": "cliente",
+          "ipa": "/ˈklaɪənt/"
+        },
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "offers": {
+          "es": "ofrece",
+          "ipa": "/ˈɔːfərz/"
+        },
+        "help": {
+          "es": "ayuda / ayudar",
+          "ipa": "/help/"
+        },
+        "notes": {
+          "es": "notas",
+          "ipa": "/noʊts/"
+        },
+        "also": {
+          "es": "también",
+          "ipa": "/ˈɔːlsoʊ/"
+        },
+        "promise": {
+          "es": "promesa",
+          "ipa": "/ˈprɑːmɪs/"
+        },
+        "send": {
+          "es": "enviar",
+          "ipa": "/send/"
+        },
+        "file": {
+          "es": "archivo",
+          "ipa": "/faɪl/"
+        },
+        "before": {
+          "es": "antes",
+          "ipa": "/bɪˈfɔːr/"
+        },
+        "five": {
+          "es": "cinco",
+          "ipa": "/faɪv/"
+        },
+        "review": {
+          "es": "revisar, revisión",
+          "ipa": "/rɪˈvjuː/"
+        },
+        "page": {
+          "es": "página",
+          "ipa": "/peɪdʒ/"
+        },
+        "opinions": {
+          "es": "opiniones",
+          "ipa": "/əˈpɪnjənz/"
+        },
+        "about": {
+          "es": "alrededor de",
+          "ipa": "/əˈbaʊt/"
+        },
+        "use": {
+          "es": "usar",
+          "ipa": "/juːz/"
+        },
+        "think": {
+          "es": "pensar",
+          "ipa": "/θɪŋk/"
+        },
+        "test": {
+          "es": "prueba",
+          "ipa": "/test/"
+        },
+        "pass": {
+          "es": "pasar",
+          "ipa": "/pæs/"
+        },
+        "button": {
+          "es": "botón",
+          "ipa": "/ˈbʌtən/"
+        },
+        "won't": {
+          "es": "no (will not)",
+          "ipa": "/woʊnt/"
+        },
+        "means": {
+          "es": "significa",
+          "ipa": "/miːnz/"
+        },
+        "be": {
+          "es": "ser, estar",
+          "ipa": "/biː/"
+        },
+        "late": {
+          "es": "tarde",
+          "ipa": "/leɪt/"
+        },
+        "forget": {
+          "es": "olvidar",
+          "ipa": "/fərˈɡet/"
+        },
+        "write": {
+          "es": "escribir",
+          "ipa": "/raɪt/"
+        },
+        "willn't": {
+          "es": "incorrecto; se dice won't",
+          "ipa": "/ˈwɪlənt/"
+        },
+        "plan": {
+          "es": "plan",
+          "ipa": "/plæn/"
+        },
+        "morning": {
+          "es": "mañana",
+          "ipa": "/ˈmɔːrnɪŋ/"
+        },
+        "still": {
+          "es": "todavía",
+          "ipa": "/stɪl/"
+        },
+        "going": {
+          "es": "ir a (going to)",
+          "ipa": "/ˈɡoʊɪŋ/"
+        },
+        "deploy": {
+          "es": "publicar (una versión)",
+          "ipa": "/dɪˈplɔɪ/"
+        },
+        "tomorrow": {
+          "es": "mañana",
+          "ipa": "/təˈmɑːroʊ/"
+        },
+        "decision": {
+          "es": "decisión",
+          "ipa": "/dɪˈsɪʒən/"
+        },
+        "second": {
+          "es": "segundo",
+          "ipa": "/ˈsekənd/"
+        },
+        "so": {
+          "es": "por eso",
+          "ipa": "/soʊ/"
+        },
+        "calendar": {
+          "es": "calendario",
+          "ipa": "/ˈkælɪndər/"
+        },
+        "continuous": {
+          "es": "continuo",
+          "ipa": "/kənˈtɪnjuəs/"
+        },
+        "meeting": {
+          "es": "reunión",
+          "ipa": "/ˈmiːtɪŋ/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "three": {
+          "es": "tres",
+          "ipa": "/θriː/"
+        },
+        "reason": {
+          "es": "razón",
+          "ipa": "/ˈriːzən/"
+        },
+        "appointment": {
+          "es": "cita",
+          "ipa": "/əˈpɔɪntmənt/"
+        },
+        "old": {
+          "es": "viejo",
+          "ipa": "/oʊld/"
+        },
+        "if": {
+          "es": "si",
+          "ipa": "/ɪf/"
+        },
+        "bus": {
+          "es": "autobús",
+          "ipa": "/bʌs/"
+        },
+        "moment": {
+          "es": "momento",
+          "ipa": "/ˈmoʊmənt/"
+        },
+        "decide": {
+          "es": "decidir",
+          "ipa": "/dɪˈsaɪd/"
+        },
+        "when": {
+          "es": "cuando",
+          "ipa": "/wen/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Will y won't",
+      "en": "Will and won't"
+    },
+    "tracks": [
+      {
+        "id": "will-t",
+        "title": {
+          "es": "Will",
+          "en": "Will"
+        },
+        "sentences": [
+          "Will plus the base verb is the same for everyone.",
+          "I will help. She will call. They will wait.",
+          "I'll is the short form of I will.",
+          "The printer is free. I'll start the report.",
+          "The coffee is cold. I'll make more.",
+          "Do not say she will calls.",
+          "Do not say she wills.",
+          "The verb after will never takes s.",
+          "Lina will send the file.",
+          "They will wait five minutes.",
+          "This will is a decision made now.",
+          "It is not a plan from yesterday.",
+          "Ana repeats I will, she will, they will.",
+          "The base verb stays a base verb.",
+          "One more time. Will plus the base verb is the same for everyone.",
+          "One more time. I will help. She will call. They will wait.",
+          "One more time. I'll is the short form of I will.",
+          "One more time. The printer is free. I'll start the report.",
+          "One more time. The coffee is cold. I'll make more.",
+          "One more time. Do not say she will calls.",
+          "One more time. Do not say she wills.",
+          "One more time. The verb after will never takes s.",
+          "One more time. Lina will send the file.",
+          "One more time. They will wait five minutes.",
+          "One more time. This will is a decision made now.",
+          "One more time. It is not a plan from yesterday.",
+          "One more time. Ana repeats I will, she will, they will.",
+          "One more time. The base verb stays a base verb.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Llamará.",
+              "en": "She will call."
+            },
+            "sentence": "She ____ call the client.",
+            "options": [
+              {
+                "id": "will",
+                "label": "will"
+              },
+              {
+                "id": "wills",
+                "label": "wills"
+              },
+              {
+                "id": "is will",
+                "label": "is will"
+              }
+            ],
+            "answer": "will",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Forma.",
+              "en": "Form."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "She will call."
+              },
+              {
+                "id": "bad",
+                "label": "She will calls."
+              },
+              {
+                "id": "bad2",
+                "label": "She wills call."
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Decisión.",
+              "en": "A decision."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "The coffee is cold. I'll make more."
+              },
+              {
+                "id": "bad",
+                "label": "The coffee is cold. I make more."
+              },
+              {
+                "id": "bad2",
+                "label": "The coffee is cold. I'll to make more."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "I"
+              },
+              {
+                "id": "w1",
+                "label": "will"
+              },
+              {
+                "id": "w2",
+                "label": "help"
+              },
+              {
+                "id": "w3",
+                "label": "you"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "offer-t",
+        "title": {
+          "es": "Ofertas",
+          "en": "Offers"
+        },
+        "sentences": [
+          "I'll also makes offers and promises.",
+          "I'll help you with the notes.",
+          "I'll send the file before five.",
+          "Will you review this page?",
+          "Yes, I will.",
+          "Will you does not take to.",
+          "Say will you review, not will you to review.",
+          "An offer is a decision to help.",
+          "A promise puts a time on that decision.",
+          "Before five is the promise.",
+          "The notes are the offer.",
+          "Tom answers yes with will, not with do.",
+          "I'll help. I'll send. Will you review?",
+          "Three lines, one form.",
+          "One more time. I'll also makes offers and promises.",
+          "One more time. I'll help you with the notes.",
+          "One more time. I'll send the file before five.",
+          "One more time. Will you review this page?",
+          "One more time. Yes, I will.",
+          "One more time. Will you does not take to.",
+          "One more time. Say will you review, not will you to review.",
+          "One more time. An offer is a decision to help.",
+          "One more time. A promise puts a time on that decision.",
+          "One more time. Before five is the promise.",
+          "One more time. The notes are the offer.",
+          "One more time. Tom answers yes with will, not with do.",
+          "One more time. I'll help. I'll send. Will you review?",
+          "One more time. Three lines, one form.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Ayuda.",
+              "en": "Help."
+            },
+            "sentence": "I'll ____ you with the notes.",
+            "options": [
+              {
+                "id": "help",
+                "label": "help"
+              },
+              {
+                "id": "helping",
+                "label": "helping"
+              },
+              {
+                "id": "helps",
+                "label": "helps"
+              }
+            ],
+            "answer": "help",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Pregunta.",
+              "en": "A question."
+            },
+            "sentence": "____ you review this page?",
+            "options": [
+              {
+                "id": "Will",
+                "label": "Will"
+              },
+              {
+                "id": "Are",
+                "label": "Are"
+              },
+              {
+                "id": "Do",
+                "label": "Do"
+              }
+            ],
+            "answer": "Will",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Oferta.",
+              "en": "An offer."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "I'll help you."
+              },
+              {
+                "id": "bad",
+                "label": "I'll to help you."
+              },
+              {
+                "id": "bad2",
+                "label": "I help you will."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "Will"
+              },
+              {
+                "id": "w1",
+                "label": "you"
+              },
+              {
+                "id": "w2",
+                "label": "review"
+              },
+              {
+                "id": "w3",
+                "label": "this"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "wont-t",
+        "title": {
+          "es": "Won't",
+          "en": "Won't"
+        },
+        "sentences": [
+          "Won't is will not.",
+          "She won't be late.",
+          "I won't forget the file.",
+          "Do not write willn't.",
+          "I think the test will pass.",
+          "I think the client will like the button.",
+          "I think plus will is an opinion.",
+          "The old plan is different. Lina is going to deploy tomorrow.",
+          "The new decision is I'll start, because the printer is free.",
+          "The appointment is I'm meeting Ana at three.",
+          "If the bus is late, I'll call her.",
+          "Three futures stay side by side.",
+          "Will for the new decision.",
+          "Won't when the answer is no.",
+          "One more time. Won't is will not.",
+          "One more time. She won't be late.",
+          "One more time. I won't forget the file.",
+          "One more time. Do not write willn't.",
+          "One more time. I think the test will pass.",
+          "One more time. I think the client will like the button.",
+          "One more time. I think plus will is an opinion.",
+          "One more time. The old plan is different. Lina is going to deploy tomorrow.",
+          "One more time. The new decision is I'll start, because the printer is free.",
+          "One more time. The appointment is I'm meeting Ana at three.",
+          "One more time. If the bus is late, I'll call her.",
+          "One more time. Three futures stay side by side.",
+          "One more time. Will for the new decision.",
+          "One more time. Won't when the answer is no.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "No.",
+              "en": "No."
+            },
+            "sentence": "She ____ be late.",
+            "options": [
+              {
+                "id": "won't",
+                "label": "won't"
+              },
+              {
+                "id": "willn't",
+                "label": "willn't"
+              },
+              {
+                "id": "doesn't",
+                "label": "doesn't"
+              }
+            ],
+            "answer": "won't",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Opinión.",
+              "en": "An opinion."
+            },
+            "sentence": "I think the test ____ pass.",
+            "options": [
+              {
+                "id": "will",
+                "label": "will"
+              },
+              {
+                "id": "passes",
+                "label": "passes"
+              },
+              {
+                "id": "is passing",
+                "label": "is passing"
+              }
+            ],
+            "answer": "will",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Won't.",
+              "en": "Won't."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "won't"
+              },
+              {
+                "id": "bad",
+                "label": "willn't"
+              },
+              {
+                "id": "bad2",
+                "label": "doesn't will"
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "She"
+              },
+              {
+                "id": "w1",
+                "label": "won't"
+              },
+              {
+                "id": "w2",
+                "label": "be"
+              },
+              {
+                "id": "w3",
+                "label": "late"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos. Incluye una decisión de ahora con will, una oferta, una predicción con I think, y won't.",
+      "en": "Write 2 or 3 paragraphs. Include a decision made now with will, an offer, a prediction with I think, and won't."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "The printer is free. I'll start the report. I'll help you. I think the test will pass. She won't be late.",
+      "en": "The printer is free. I'll start the report. I'll help you. I think the test will pass. She won't be late."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Ofrece ayuda con I'll, di una predicción con I think it will, y una negativa con won't.",
+      "en": "Offer help with I'll, say a prediction with I think it will, and a negative with won't."
+    },
+    "prompts": [
+      {
+        "say": "Decide now with I'll.",
+        "tip": {
+          "es": "The printer is free. I'll start the report.",
+          "en": "I'll start the report."
+        },
+        "keywords": [
+          "will"
+        ]
+      },
+      {
+        "say": "Offer help.",
+        "tip": {
+          "es": "I'll help you with the notes.",
+          "en": "I'll help you with the notes."
+        },
+        "keywords": [
+          "help"
+        ]
+      },
+      {
+        "say": "Promise something.",
+        "tip": {
+          "es": "I'll send the file before five.",
+          "en": "I'll send the file before five."
+        },
+        "keywords": [
+          "send"
+        ]
+      },
+      {
+        "say": "Predict with I think.",
+        "tip": {
+          "es": "I think the test will pass.",
+          "en": "I think the test will pass."
+        },
+        "keywords": [
+          "think"
+        ]
+      },
+      {
+        "say": "Say won't.",
+        "tip": {
+          "es": "She won't be late.",
+          "en": "She won't be late."
+        },
+        "keywords": [
+          "won't"
+        ]
+      },
+      {
+        "say": "Ask Will you...?",
+        "tip": {
+          "es": "Will you review this page?",
+          "en": "Will you review this page?"
+        },
+        "keywords": [
+          "will"
+        ]
+      }
+    ]
+  }
+}

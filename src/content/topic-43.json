@@ -1,0 +1,1945 @@
+{
+  "id": 43,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "was-ing",
+      "title": {
+        "es": "Was / were + ing",
+        "en": "Was / were + ing"
+      },
+      "highlight": "was",
+      "lead": {
+        "es": "El pasado continuo es was o were más el verbo con ing. Dice qué estaba en marcha.",
+        "en": "The past continuous is was or were plus the verb with ing. It says what was in progress."
+      },
+      "lina": {
+        "es": "I **was reading**. She **was working**. They **were talking**. At ten yesterday, the action was open.",
+        "en": "I **was reading**. She **was working**. They **were talking**. At ten yesterday, the action was open."
+      },
+      "rule": {
+        "text": {
+          "es": "**was/were + ing.** **I was working. They were waiting.**",
+          "en": "**was/were + ing.** **I was working. They were waiting.**"
+        },
+        "table": [
+          {
+            "left": "I was",
+            "right": "one",
+            "klass": "am"
+          },
+          {
+            "left": "they were",
+            "right": "plural",
+            "klass": "am"
+          },
+          {
+            "left": "you were",
+            "right": "you",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "You del pasado continuo es were, no was.",
+          "en": "You in the past continuous is were, not was."
+        },
+        "bad": "They was talking.",
+        "ok": "They were talking."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "I ____ working at ten.",
+        "options": [
+          {
+            "id": "was",
+            "label": "was"
+          },
+          {
+            "id": "were",
+            "label": "were"
+          },
+          {
+            "id": "did",
+            "label": "did"
+          }
+        ],
+        "answer": "was"
+      },
+      "formula": [
+        {
+          "text": "She"
+        },
+        {
+          "text": "was",
+          "klass": "am"
+        },
+        {
+          "text": "reading"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Lina",
+          "verb": "was reading",
+          "klass": "am",
+          "after": "at ten.",
+          "es": "Lina estaba leyendo a las diez."
+        },
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "They",
+          "verb": "were talking",
+          "klass": "am",
+          "after": "in the kitchen.",
+          "es": "Estaban hablando en la cocina."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "I / she / it",
+          "to": "was"
+        },
+        {
+          "from": "you / we / they",
+          "to": "were"
+        },
+        {
+          "from": "verb",
+          "to": "ing"
+        }
+      ],
+      "interactive": {
+        "type": "subjects",
+        "start": "I",
+        "items": [
+          {
+            "subject": "I",
+            "verb": "am",
+            "label": "was"
+          },
+          {
+            "subject": "She",
+            "verb": "am",
+            "label": "was"
+          },
+          {
+            "subject": "They",
+            "verb": "am",
+            "label": "were"
+          }
+        ]
+      }
+    },
+    {
+      "id": "spell",
+      "title": {
+        "es": "La misma ortografía",
+        "en": "The same spelling"
+      },
+      "highlight": "writing",
+      "lead": {
+        "es": "El ing se escribe como en el presente continuo.",
+        "en": "The ing spelling is the same as in the present continuous."
+      },
+      "lina": {
+        "es": "Write → **writing**. Make → **making**. Sit → **sitting**. She was writing. He was sitting.",
+        "en": "Write → **writing**. Make → **making**. Sit → **sitting**. She was writing. He was sitting."
+      },
+      "rule": {
+        "text": {
+          "es": "Quita la e: **writing, making**. Dobra la consonante corta: **sitting**.",
+          "en": "Drop the e: **writing, making**. Double the short consonant: **sitting**."
+        },
+        "table": [
+          {
+            "left": "write",
+            "right": "writing",
+            "klass": "am"
+          },
+          {
+            "left": "make",
+            "right": "making",
+            "klass": "am"
+          },
+          {
+            "left": "sit",
+            "right": "sitting",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No escribas writeing ni siting.",
+          "en": "Do not write writeing or siting."
+        },
+        "bad": "She was writeing.",
+        "ok": "She was writing."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "¿Cuál es correcta?",
+          "en": "Which one is correct?"
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "sitting"
+          },
+          {
+            "id": "bad",
+            "label": "siting"
+          },
+          {
+            "id": "bad2",
+            "label": "sittting"
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "write"
+        },
+        {
+          "text": "writing",
+          "klass": "am"
+        },
+        {
+          "text": "sitting"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "She was",
+          "verb": "writing",
+          "klass": "am",
+          "after": "a note.",
+          "es": "Ella estaba escribiendo una nota."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "He was",
+          "verb": "sitting",
+          "klass": "am",
+          "after": "near the window.",
+          "es": "Él estaba sentado cerca de la ventana."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "write",
+          "to": "writing"
+        },
+        {
+          "from": "make",
+          "to": "making"
+        },
+        {
+          "from": "sit",
+          "to": "sitting"
+        }
+      ]
+    },
+    {
+      "id": "not-q",
+      "title": {
+        "es": "Negativa y pregunta",
+        "en": "Negative and question"
+      },
+      "highlight": "wasn't",
+      "lead": {
+        "es": "La negativa usa wasn't o weren't. La pregunta invierte was o were.",
+        "en": "The negative uses wasn't or weren't. The question inverts was or were."
+      },
+      "lina": {
+        "es": "She **wasn't sleeping**. They **weren't eating**. **Was she working?** **Were they waiting?** Yes, they were.",
+        "en": "She **wasn't sleeping**. They **weren't eating**. **Was she working?** **Were they waiting?** Yes, they were."
+      },
+      "rule": {
+        "text": {
+          "es": "**wasn't/weren't + ing.** **Was she working? Were you listening?**",
+          "en": "**wasn't/weren't + ing.** **Was she working? Were you listening?**"
+        },
+        "table": [
+          {
+            "left": "She wasn't working.",
+            "right": "negative",
+            "klass": "am"
+          },
+          {
+            "left": "Were they waiting?",
+            "right": "question",
+            "klass": "am"
+          },
+          {
+            "left": "not Did she was working?",
+            "right": "wrong",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No uses did para este tiempo.",
+          "en": "Do not use did for this tense."
+        },
+        "bad": "Did she was working?",
+        "ok": "Was she working?"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "____ they waiting?",
+        "options": [
+          {
+            "id": "Were",
+            "label": "Were"
+          },
+          {
+            "id": "Was",
+            "label": "Was"
+          },
+          {
+            "id": "Did",
+            "label": "Did"
+          }
+        ],
+        "answer": "Were"
+      },
+      "formula": [
+        {
+          "text": "Was"
+        },
+        {
+          "text": "she",
+          "klass": "am"
+        },
+        {
+          "text": "working?"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Impresora",
+          "before": "The printer",
+          "verb": "wasn't working",
+          "klass": "am",
+          "after": ".",
+          "es": "La impresora no funcionaba."
+        },
+        {
+          "image": "amigos",
+          "alt": "Ana",
+          "before": "Were you",
+          "verb": "listening",
+          "klass": "am",
+          "after": "?",
+          "es": "¿Estabas escuchando?"
+        }
+      ],
+      "pairs": [
+        {
+          "from": "wasn't / weren't",
+          "to": "negative"
+        },
+        {
+          "from": "Was she...?",
+          "to": "question"
+        },
+        {
+          "from": "Yes, they were.",
+          "to": "short"
+        }
+      ]
+    },
+    {
+      "id": "when",
+      "title": {
+        "es": "When y while",
+        "en": "When and while"
+      },
+      "highlight": "when",
+      "lead": {
+        "es": "When une una acción en marcha con un hecho corto. While une dos acciones en marcha.",
+        "en": "When joins an action in progress to a short event. While joins two actions in progress."
+      },
+      "lina": {
+        "es": "I **was coding when** Ana called. **While** she **was talking**, Tom **was writing**.",
+        "en": "I **was coding when** Ana called. **While** she **was talking**, Tom **was writing**."
+      },
+      "rule": {
+        "text": {
+          "es": "**I was working when the test failed. While I was reading, he was writing.**",
+          "en": "**I was working when the test failed. While I was reading, he was writing.**"
+        },
+        "table": [
+          {
+            "left": "when",
+            "right": "interrupts",
+            "klass": "am"
+          },
+          {
+            "left": "while",
+            "right": "two backgrounds",
+            "klass": "am"
+          },
+          {
+            "left": "failed",
+            "right": "short past",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "When suele llevar el pasado simple del hecho corto.",
+          "en": "When usually takes the past simple of the short event."
+        },
+        "bad": "I was work when the test failed.",
+        "ok": "I was working when the test failed."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "I was coding ____ Ana called.",
+        "options": [
+          {
+            "id": "when",
+            "label": "when"
+          },
+          {
+            "id": "what",
+            "label": "what"
+          },
+          {
+            "id": "did",
+            "label": "did"
+          }
+        ],
+        "answer": "when"
+      },
+      "formula": [
+        {
+          "text": "was coding"
+        },
+        {
+          "text": "when",
+          "klass": "am"
+        },
+        {
+          "text": "called"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Prueba",
+          "before": "She was reading",
+          "verb": "when",
+          "klass": "am",
+          "after": "the test failed.",
+          "es": "Estaba leyendo cuando la prueba falló."
+        },
+        {
+          "image": "amigos",
+          "alt": "Mia",
+          "before": "While they were talking,",
+          "verb": "Mia was",
+          "klass": "am",
+          "after": "waiting.",
+          "es": "Mientras hablaban, Mia esperaba."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "when",
+          "to": "short event"
+        },
+        {
+          "from": "while",
+          "to": "two long actions"
+        },
+        {
+          "from": "past continuous",
+          "to": "the background"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Estaba trabajando.",
+        "en": "I was working."
+      },
+      "sentence": "I ____ working at ten.",
+      "options": [
+        {
+          "id": "was",
+          "label": "was"
+        },
+        {
+          "id": "were",
+          "label": "were"
+        },
+        {
+          "id": "did",
+          "label": "did"
+        }
+      ],
+      "answer": "was"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Estaban hablando.",
+        "en": "They were talking."
+      },
+      "sentence": "They ____ talking.",
+      "options": [
+        {
+          "id": "were",
+          "label": "were"
+        },
+        {
+          "id": "was",
+          "label": "was"
+        },
+        {
+          "id": "did",
+          "label": "did"
+        }
+      ],
+      "answer": "were"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "No estaba durmiendo.",
+        "en": "She wasn't sleeping."
+      },
+      "sentence": "She ____ sleeping. She was working.",
+      "options": [
+        {
+          "id": "wasn't",
+          "label": "wasn't"
+        },
+        {
+          "id": "weren't",
+          "label": "weren't"
+        },
+        {
+          "id": "didn't",
+          "label": "didn't"
+        }
+      ],
+      "answer": "wasn't"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Estaban esperando?",
+        "en": "Were they waiting?"
+      },
+      "sentence": "____ they waiting?",
+      "options": [
+        {
+          "id": "Were",
+          "label": "Were"
+        },
+        {
+          "id": "Was",
+          "label": "Was"
+        },
+        {
+          "id": "Did",
+          "label": "Did"
+        }
+      ],
+      "answer": "Were"
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "She was reading."
+        },
+        {
+          "id": "bad",
+          "label": "She were reading."
+        },
+        {
+          "id": "bad2",
+          "label": "She was read."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "Cuando llamó.",
+        "en": "When she called."
+      },
+      "sentence": "I was coding ____ Ana called.",
+      "options": [
+        {
+          "id": "when",
+          "label": "when"
+        },
+        {
+          "id": "what",
+          "label": "what"
+        },
+        {
+          "id": "did",
+          "label": "did"
+        }
+      ],
+      "answer": "when"
+    },
+    {
+      "id": "e7",
+      "type": "fill",
+      "prompt": {
+        "es": "Mientras.",
+        "en": "While."
+      },
+      "sentence": "____ she was talking, Tom was writing.",
+      "options": [
+        {
+          "id": "While",
+          "label": "While"
+        },
+        {
+          "id": "What",
+          "label": "What"
+        },
+        {
+          "id": "Did",
+          "label": "Did"
+        }
+      ],
+      "answer": "While"
+    },
+    {
+      "id": "e8",
+      "type": "fill",
+      "prompt": {
+        "es": "No estaba trabajando.",
+        "en": "He wasn't working."
+      },
+      "sentence": "He wasn't ____.",
+      "options": [
+        {
+          "id": "working",
+          "label": "working"
+        },
+        {
+          "id": "work",
+          "label": "work"
+        },
+        {
+          "id": "worked",
+          "label": "worked"
+        }
+      ],
+      "answer": "working"
+    },
+    {
+      "id": "e9",
+      "type": "choice",
+      "prompt": {
+        "es": "Respuesta.",
+        "en": "An answer."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Yes, they were."
+        },
+        {
+          "id": "bad",
+          "label": "Yes, they was."
+        },
+        {
+          "id": "bad2",
+          "label": "Yes, they did."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e10",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "She"
+        },
+        {
+          "id": "w1",
+          "label": "was"
+        },
+        {
+          "id": "w2",
+          "label": "working"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "They"
+        },
+        {
+          "id": "w1",
+          "label": "were"
+        },
+        {
+          "id": "w2",
+          "label": "talking"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "I"
+        },
+        {
+          "id": "w1",
+          "label": "was"
+        },
+        {
+          "id": "w2",
+          "label": "reading"
+        },
+        {
+          "id": "w3",
+          "label": "when"
+        },
+        {
+          "id": "w4",
+          "label": "she"
+        },
+        {
+          "id": "w5",
+          "label": "called"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "fill",
+      "prompt": {
+        "es": "Tú estabas escuchando.",
+        "en": "You were listening."
+      },
+      "sentence": "You ____ listening.",
+      "options": [
+        {
+          "id": "were",
+          "label": "were"
+        },
+        {
+          "id": "was",
+          "label": "was"
+        },
+        {
+          "id": "did",
+          "label": "did"
+        }
+      ],
+      "answer": "were"
+    },
+    {
+      "id": "e14",
+      "type": "fill",
+      "prompt": {
+        "es": "La impresora no funcionaba.",
+        "en": "The printer wasn't working."
+      },
+      "sentence": "The printer ____ working.",
+      "options": [
+        {
+          "id": "wasn't",
+          "label": "wasn't"
+        },
+        {
+          "id": "weren't",
+          "label": "weren't"
+        },
+        {
+          "id": "didn't",
+          "label": "didn't"
+        }
+      ],
+      "answer": "wasn't"
+    },
+    {
+      "id": "e15",
+      "type": "choice",
+      "prompt": {
+        "es": "Dos fondos.",
+        "en": "Two backgrounds."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "While I was reading, he was writing."
+        },
+        {
+          "id": "bad",
+          "label": "While I was read, he was write."
+        },
+        {
+          "id": "bad2",
+          "label": "While I reading, he writing."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e16",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Estaba programando?",
+        "en": "Was she coding?"
+      },
+      "sentence": "Was she ____?",
+      "options": [
+        {
+          "id": "coding",
+          "label": "coding"
+        },
+        {
+          "id": "code",
+          "label": "code"
+        },
+        {
+          "id": "coded",
+          "label": "coded"
+        }
+      ],
+      "answer": "coding"
+    },
+    {
+      "id": "e17",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Were"
+        },
+        {
+          "id": "w1",
+          "label": "you"
+        },
+        {
+          "id": "w2",
+          "label": "working"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e18",
+      "type": "fill",
+      "prompt": {
+        "es": "Estábamos comiendo.",
+        "en": "We were eating."
+      },
+      "sentence": "We ____ eating at one.",
+      "options": [
+        {
+          "id": "were",
+          "label": "were"
+        },
+        {
+          "id": "was",
+          "label": "was"
+        },
+        {
+          "id": "did",
+          "label": "did"
+        }
+      ],
+      "answer": "were"
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: could.",
+        "en": "Review: could."
+      },
+      "sentence": "Yesterday she ____ finish, and she was working all morning.",
+      "options": [
+        {
+          "id": "could",
+          "label": "could"
+        },
+        {
+          "id": "can",
+          "label": "can"
+        },
+        {
+          "id": "must",
+          "label": "must"
+        }
+      ],
+      "answer": "could",
+      "review": 42
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "When.",
+        "en": "When."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "I was working when the test failed."
+        },
+        {
+          "id": "bad",
+          "label": "I was work when the test failed."
+        },
+        {
+          "id": "bad2",
+          "label": "I working when the test failed."
+        }
+      ],
+      "answer": "ok"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "A las diez de ayer",
+        "en": "At ten yesterday"
+      },
+      "paragraphs": [
+        {
+          "text": "At ten yesterday the office was already busy, and every action was in progress.",
+          "heading": {
+            "es": "Was y were + ing",
+            "en": "Was and were + ing"
+          },
+          "image": "oficina",
+          "alt": "La oficina"
+        },
+        {
+          "text": "Lina was reading a ticket. She was not talking."
+        },
+        {
+          "text": "Tom was fixing a button. He was sitting near the window."
+        },
+        {
+          "text": "Mia was designing the home page. She was making a bigger button."
+        },
+        {
+          "text": "Sam and Ana were talking in the kitchen. They were not eating yet."
+        },
+        {
+          "text": "I was working, you were working, she was working, they were working."
+        },
+        {
+          "text": "Was and were come from the last lessons. Ing comes from the present continuous."
+        },
+        {
+          "text": "Write becomes writing. Sit becomes sitting. She was writing. He was sitting."
+        },
+        {
+          "text": "The printer wasn't working. Sam wasn't printing."
+        },
+        {
+          "text": "Were they waiting for the test? Yes, they were."
+        },
+        {
+          "text": "Was Lina sleeping? No, she wasn't. She was reading.",
+          "heading": {
+            "es": "When y while",
+            "en": "When and while"
+          }
+        },
+        {
+          "text": "Then a short event arrived."
+        },
+        {
+          "text": "Lina was reading when the test failed."
+        },
+        {
+          "text": "She was calling Tom when the client asked about the button."
+        },
+        {
+          "text": "While she was talking, Tom was writing the steps."
+        },
+        {
+          "text": "While Mia was waiting, the test was running."
+        },
+        {
+          "text": "When is the short past event. While is the long background, often two of them."
+        },
+        {
+          "text": "Do not say they was talking. Say they were talking."
+        },
+        {
+          "text": "Do not say did she was working. Say was she working."
+        },
+        {
+          "text": "At ten the work was open. The past continuous keeps that hour unfinished."
+        }
+      ],
+      "glossary": {
+        "ten": {
+          "es": "diez",
+          "ipa": "/ten/"
+        },
+        "yesterday": {
+          "es": "ayer",
+          "ipa": "/ˈjestərdeɪ/"
+        },
+        "office": {
+          "es": "oficina",
+          "ipa": "/ˈɒfɪs/"
+        },
+        "was": {
+          "es": "era, estaba",
+          "ipa": "/wʌz/"
+        },
+        "already": {
+          "es": "ya",
+          "ipa": "/ɔːlˈredi/"
+        },
+        "busy": {
+          "es": "ocupado",
+          "ipa": "/ˈbɪzi/"
+        },
+        "every": {
+          "es": "cada",
+          "ipa": "/ˈevri/"
+        },
+        "action": {
+          "es": "acción",
+          "ipa": "/ˈækʃən/"
+        },
+        "progress": {
+          "es": "en marcha",
+          "ipa": "/ˈprɑːɡres/"
+        },
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "reading": {
+          "es": "leer",
+          "ipa": "/ˈriːdɪŋ/"
+        },
+        "ticket": {
+          "es": "ticket",
+          "ipa": "/ˈtɪkɪt/"
+        },
+        "talking": {
+          "es": "hablando",
+          "ipa": "/ˈtɔːkɪŋ/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "fixing": {
+          "es": "arreglar",
+          "ipa": "/ˈfɪksɪŋ/"
+        },
+        "button": {
+          "es": "botón",
+          "ipa": "/ˈbʌtən/"
+        },
+        "sitting": {
+          "es": "sentado, sentarse",
+          "ipa": "/ˈsɪtɪŋ/"
+        },
+        "window": {
+          "es": "ventana",
+          "ipa": "/ˈwɪndoʊ/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "designing": {
+          "es": "diseñar",
+          "ipa": "/dɪˈzaɪnɪŋ/"
+        },
+        "home": {
+          "es": "casa",
+          "ipa": "/hoʊm/"
+        },
+        "page": {
+          "es": "página",
+          "ipa": "/peɪdʒ/"
+        },
+        "making": {
+          "es": "hacer",
+          "ipa": "/ˈmeɪkɪŋ/"
+        },
+        "bigger": {
+          "es": "más grande",
+          "ipa": "/ˈbɪɡər/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "were": {
+          "es": "eran, estaban",
+          "ipa": "/wɜːr/"
+        },
+        "kitchen": {
+          "es": "cocina",
+          "ipa": "/ˈkɪtʃən/"
+        },
+        "eating": {
+          "es": "comiendo",
+          "ipa": "/ˈiːtɪŋ/"
+        },
+        "yet": {
+          "es": "aún",
+          "ipa": "/jet/"
+        },
+        "working": {
+          "es": "trabajar",
+          "ipa": "/ˈwɜːrkɪŋ/"
+        },
+        "come": {
+          "es": "venir",
+          "ipa": "/kʌm/"
+        },
+        "last": {
+          "es": "última",
+          "ipa": "/læst/"
+        },
+        "lesson": {
+          "es": "lección",
+          "ipa": "/ˈlesən/"
+        },
+        "ing": {
+          "es": "terminación -ing",
+          "ipa": "/ɪŋ/"
+        },
+        "present": {
+          "es": "presente",
+          "ipa": "/ˈprezənt/"
+        },
+        "continuous": {
+          "es": "continuo",
+          "ipa": "/kənˈtɪnjuəs/"
+        },
+        "write": {
+          "es": "escribir",
+          "ipa": "/raɪt/"
+        },
+        "becomes": {
+          "es": "se convierte en",
+          "ipa": "/bɪˈkʌmz/"
+        },
+        "writing": {
+          "es": "escribir",
+          "ipa": "/ˈraɪtɪŋ/"
+        },
+        "sit": {
+          "es": "sentarse",
+          "ipa": "/sɪt/"
+        },
+        "printer": {
+          "es": "impresora",
+          "ipa": "/ˈprɪntər/"
+        },
+        "wasn't": {
+          "es": "no era, no estaba",
+          "ipa": "/ˈwʌzənt/"
+        },
+        "printing": {
+          "es": "imprimiendo",
+          "ipa": "/ˈprɪntɪŋ/"
+        },
+        "waiting": {
+          "es": "esperar",
+          "ipa": "/ˈweɪtɪŋ/"
+        },
+        "test": {
+          "es": "prueba",
+          "ipa": "/test/"
+        },
+        "sleeping": {
+          "es": "durmiendo",
+          "ipa": "/ˈsliːpɪŋ/"
+        },
+        "then": {
+          "es": "entonces",
+          "ipa": "/ðen/"
+        },
+        "short": {
+          "es": "corta",
+          "ipa": "/ʃɔːrt/"
+        },
+        "event": {
+          "es": "hecho, suceso",
+          "ipa": "/ɪˈvent/"
+        },
+        "arrived": {
+          "es": "llegó",
+          "ipa": "/əˈraɪvd/"
+        },
+        "when": {
+          "es": "cuando",
+          "ipa": "/wen/"
+        },
+        "failed": {
+          "es": "falló",
+          "ipa": "/feɪld/"
+        },
+        "calling": {
+          "es": "llamando",
+          "ipa": "/ˈkɔːlɪŋ/"
+        },
+        "client": {
+          "es": "cliente",
+          "ipa": "/ˈklaɪənt/"
+        },
+        "asked": {
+          "es": "preguntó, pidió",
+          "ipa": "/æskt/"
+        },
+        "about": {
+          "es": "alrededor de",
+          "ipa": "/əˈbaʊt/"
+        },
+        "while": {
+          "es": "mientras",
+          "ipa": "/waɪl/"
+        },
+        "steps": {
+          "es": "pasos",
+          "ipa": "/steps/"
+        },
+        "running": {
+          "es": "corriendo, en marcha",
+          "ipa": "/ˈrʌnɪŋ/"
+        },
+        "past": {
+          "es": "y cuarto, y media",
+          "ipa": "/pæst/"
+        },
+        "long": {
+          "es": "largo",
+          "ipa": "/lɔːŋ/"
+        },
+        "background": {
+          "es": "fondo, situación",
+          "ipa": "/ˈbækɡraʊnd/"
+        },
+        "often": {
+          "es": "a menudo",
+          "ipa": "/ˈɒfən/"
+        },
+        "two": {
+          "es": "dos",
+          "ipa": "/tuː/"
+        },
+        "them": {
+          "es": "los, les",
+          "ipa": "/ðem/"
+        },
+        "did": {
+          "es": "auxiliar de pasado",
+          "ipa": "/dɪd/"
+        },
+        "work": {
+          "es": "trabajo",
+          "ipa": "/wɜːrk/"
+        },
+        "open": {
+          "es": "abrir / abierto",
+          "ipa": "/ˈoʊpən/"
+        },
+        "keeps": {
+          "es": "mantiene",
+          "ipa": "/kiːps/"
+        },
+        "hour": {
+          "es": "hora",
+          "ipa": "/aʊər/"
+        },
+        "unfinished": {
+          "es": "sin terminar",
+          "ipa": "/ʌnˈfɪnɪʃt/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Pasado continuo",
+      "en": "Past continuous"
+    },
+    "tracks": [
+      {
+        "id": "was-t",
+        "title": {
+          "es": "Was y were",
+          "en": "Was and were"
+        },
+        "sentences": [
+          "The past continuous uses was or were plus ing.",
+          "At ten Lina was reading a ticket.",
+          "Tom was fixing a button.",
+          "He was sitting near the window.",
+          "Mia was designing the home page.",
+          "Sam and Ana were talking.",
+          "I was, she was, it was.",
+          "You were, we were, they were.",
+          "Do not say they was talking.",
+          "Say they were talking.",
+          "The action was in progress at that hour.",
+          "It was not a finished dot in the story.",
+          "Writing and sitting keep the same spelling as now.",
+          "She was writing. He was sitting.",
+          "One more time. The past continuous uses was or were plus ing.",
+          "One more time. At ten Lina was reading a ticket.",
+          "One more time. Tom was fixing a button.",
+          "One more time. He was sitting near the window.",
+          "One more time. Mia was designing the home page.",
+          "One more time. Sam and Ana were talking.",
+          "One more time. I was, she was, it was.",
+          "One more time. You were, we were, they were.",
+          "One more time. Do not say they was talking.",
+          "One more time. Say they were talking.",
+          "One more time. The action was in progress at that hour.",
+          "One more time. It was not a finished dot in the story.",
+          "One more time. Writing and sitting keep the same spelling as now.",
+          "One more time. She was writing. He was sitting.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Estaba.",
+              "en": "I was."
+            },
+            "sentence": "I ____ working at ten.",
+            "options": [
+              {
+                "id": "was",
+                "label": "was"
+              },
+              {
+                "id": "were",
+                "label": "were"
+              },
+              {
+                "id": "did",
+                "label": "did"
+              }
+            ],
+            "answer": "was",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Estaban.",
+              "en": "They were."
+            },
+            "sentence": "They ____ talking.",
+            "options": [
+              {
+                "id": "were",
+                "label": "were"
+              },
+              {
+                "id": "was",
+                "label": "was"
+              },
+              {
+                "id": "did",
+                "label": "did"
+              }
+            ],
+            "answer": "were",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "She was reading."
+              },
+              {
+                "id": "bad",
+                "label": "She were reading."
+              },
+              {
+                "id": "bad2",
+                "label": "She was read."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "She"
+              },
+              {
+                "id": "w1",
+                "label": "was"
+              },
+              {
+                "id": "w2",
+                "label": "working"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "not-t",
+        "title": {
+          "es": "Preguntas",
+          "en": "Questions"
+        },
+        "sentences": [
+          "Negatives and questions use the same was and were.",
+          "The printer wasn't working.",
+          "Sam wasn't printing.",
+          "Lina wasn't sleeping.",
+          "They weren't eating.",
+          "Was Lina sleeping? No, she wasn't.",
+          "Were they waiting? Yes, they were.",
+          "Were you listening? Yes, I was.",
+          "Do not say did she was working.",
+          "Say was she working.",
+          "The short answers are Yes, she was and No, they weren't.",
+          "You were listening, not you was listening.",
+          "Was for one. Were for you and for they.",
+          "Then the ing verb stays the same.",
+          "One more time. Negatives and questions use the same was and were.",
+          "One more time. The printer wasn't working.",
+          "One more time. Sam wasn't printing.",
+          "One more time. Lina wasn't sleeping.",
+          "One more time. They weren't eating.",
+          "One more time. Was Lina sleeping? No, she wasn't.",
+          "One more time. Were they waiting? Yes, they were.",
+          "One more time. Were you listening? Yes, I was.",
+          "One more time. Do not say did she was working.",
+          "One more time. Say was she working.",
+          "One more time. The short answers are Yes, she was and No, they weren't.",
+          "One more time. You were listening, not you was listening.",
+          "One more time. Was for one. Were for you and for they.",
+          "One more time. Then the ing verb stays the same.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "¿Estaban?",
+              "en": "Were they?"
+            },
+            "sentence": "____ they waiting?",
+            "options": [
+              {
+                "id": "Were",
+                "label": "Were"
+              },
+              {
+                "id": "Was",
+                "label": "Was"
+              },
+              {
+                "id": "Did",
+                "label": "Did"
+              }
+            ],
+            "answer": "Were",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "No funcionaba.",
+              "en": "It wasn't working."
+            },
+            "sentence": "The printer ____ working.",
+            "options": [
+              {
+                "id": "wasn't",
+                "label": "wasn't"
+              },
+              {
+                "id": "weren't",
+                "label": "weren't"
+              },
+              {
+                "id": "didn't",
+                "label": "didn't"
+              }
+            ],
+            "answer": "wasn't",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Respuesta.",
+              "en": "An answer."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "Yes, they were."
+              },
+              {
+                "id": "bad",
+                "label": "Yes, they was."
+              },
+              {
+                "id": "bad2",
+                "label": "Yes, they did."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "Were"
+              },
+              {
+                "id": "w1",
+                "label": "you"
+              },
+              {
+                "id": "w2",
+                "label": "working"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "when-t",
+        "title": {
+          "es": "When y while",
+          "en": "When and while"
+        },
+        "sentences": [
+          "When and while join the times.",
+          "Lina was reading when the test failed.",
+          "The reading was long. The failure was short.",
+          "She was calling Tom when the client asked a question.",
+          "While she was talking, Tom was writing the steps.",
+          "While Mia was waiting, the test was running.",
+          "When takes the short past event.",
+          "While often takes two past continuous actions.",
+          "I was working when the test failed.",
+          "While I was reading, he was writing.",
+          "Do not drop the ing.",
+          "Not I was work when the test failed.",
+          "The background stays open.",
+          "The short verb closes one moment.",
+          "One more time. When and while join the times.",
+          "One more time. Lina was reading when the test failed.",
+          "One more time. The reading was long. The failure was short.",
+          "One more time. She was calling Tom when the client asked a question.",
+          "One more time. While she was talking, Tom was writing the steps.",
+          "One more time. While Mia was waiting, the test was running.",
+          "One more time. When takes the short past event.",
+          "One more time. While often takes two past continuous actions.",
+          "One more time. I was working when the test failed.",
+          "One more time. While I was reading, he was writing.",
+          "One more time. Do not drop the ing.",
+          "One more time. Not I was work when the test failed.",
+          "One more time. The background stays open.",
+          "One more time. The short verb closes one moment.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Cuando.",
+              "en": "When."
+            },
+            "sentence": "I was coding ____ Ana called.",
+            "options": [
+              {
+                "id": "when",
+                "label": "when"
+              },
+              {
+                "id": "what",
+                "label": "what"
+              },
+              {
+                "id": "did",
+                "label": "did"
+              }
+            ],
+            "answer": "when",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Mientras.",
+              "en": "While."
+            },
+            "sentence": "____ she was talking, Tom was writing.",
+            "options": [
+              {
+                "id": "While",
+                "label": "While"
+              },
+              {
+                "id": "What",
+                "label": "What"
+              },
+              {
+                "id": "Did",
+                "label": "Did"
+              }
+            ],
+            "answer": "While",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "When.",
+              "en": "When."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "I was working when the test failed."
+              },
+              {
+                "id": "bad",
+                "label": "I was work when the test failed."
+              },
+              {
+                "id": "bad2",
+                "label": "I working when the test failed."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "I"
+              },
+              {
+                "id": "w1",
+                "label": "was"
+              },
+              {
+                "id": "w2",
+                "label": "reading"
+              },
+              {
+                "id": "w3",
+                "label": "when"
+              },
+              {
+                "id": "w4",
+                "label": "she"
+              },
+              {
+                "id": "w5",
+                "label": "called"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4",
+              "w5"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre ayer a una hora concreta. Usa was o were con ing, y when o while una vez.",
+      "en": "Write 2 or 3 paragraphs about yesterday at a specific time. Use was or were with ing, and when or while once."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "At ten I was reading. They were talking. I was coding when Ana called. While she was talking, Tom was writing.",
+      "en": "At ten I was reading. They were talking. I was coding when Ana called. While she was talking, Tom was writing."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Di qué estabas haciendo a una hora de ayer, y qué pasó mientras lo hacías.",
+      "en": "Say what you were doing at a time yesterday, and what happened while you were doing it."
+    },
+    "prompts": [
+      {
+        "say": "Say I was plus a verb in ing.",
+        "tip": {
+          "es": "I was reading at ten.",
+          "en": "I was reading at ten."
+        },
+        "keywords": [
+          "was"
+        ]
+      },
+      {
+        "say": "Say they were or we were.",
+        "tip": {
+          "es": "They were talking in the kitchen.",
+          "en": "They were talking in the kitchen."
+        },
+        "keywords": [
+          "were"
+        ]
+      },
+      {
+        "say": "Say a negative.",
+        "tip": {
+          "es": "She wasn't sleeping. She was working.",
+          "en": "She wasn't sleeping."
+        },
+        "keywords": [
+          "wasn't"
+        ]
+      },
+      {
+        "say": "Ask Were you...?",
+        "tip": {
+          "es": "Were you working at nine?",
+          "en": "Were you working at nine?"
+        },
+        "keywords": [
+          "were"
+        ]
+      },
+      {
+        "say": "Use when for an interruption.",
+        "tip": {
+          "es": "I was coding when Ana called.",
+          "en": "I was coding when Ana called."
+        },
+        "keywords": [
+          "when"
+        ]
+      },
+      {
+        "say": "Use while for two backgrounds.",
+        "tip": {
+          "es": "While she was talking, Tom was writing.",
+          "en": "While she was talking, Tom was writing."
+        },
+        "keywords": [
+          "while"
+        ]
+      }
+    ]
+  }
+}

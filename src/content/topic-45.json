@@ -1,0 +1,1988 @@
+{
+  "id": 45,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "form",
+      "title": {
+        "es": "Be + going to",
+        "en": "Be + going to"
+      },
+      "highlight": "going",
+      "lead": {
+        "es": "El plan usa am, is o are, luego going to y el verbo base.",
+        "en": "A plan uses am, is, or are, then going to and the base verb."
+      },
+      "lina": {
+        "es": "I **am going to fix** the bug. She **is going to call**. They **are going to test**.",
+        "en": "I **am going to fix** the bug. She **is going to call**. They **are going to test**."
+      },
+      "rule": {
+        "text": {
+          "es": "**be + going to + base.** **I am going to work. She is going to leave.**",
+          "en": "**be + going to + base.** **I am going to work. She is going to leave.**"
+        },
+        "table": [
+          {
+            "left": "I am",
+            "right": "am",
+            "klass": "am"
+          },
+          {
+            "left": "she is",
+            "right": "is",
+            "klass": "am"
+          },
+          {
+            "left": "they are",
+            "right": "are",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Going to no cambia. Cambia el verbo be.",
+          "en": "Going to does not change. The verb be changes."
+        },
+        "bad": "She going to call.",
+        "ok": "She is going to call."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "She ____ going to call the client.",
+        "options": [
+          {
+            "id": "is",
+            "label": "is"
+          },
+          {
+            "id": "are",
+            "label": "are"
+          },
+          {
+            "id": "am",
+            "label": "am"
+          }
+        ],
+        "answer": "is"
+      },
+      "formula": [
+        {
+          "text": "am / is / are"
+        },
+        {
+          "text": "going to",
+          "klass": "am"
+        },
+        {
+          "text": "fix"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Lina is",
+          "verb": "going to",
+          "klass": "am",
+          "after": "call.",
+          "es": "Lina va a llamar."
+        },
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "They are",
+          "verb": "going to",
+          "klass": "am",
+          "after": "test it.",
+          "es": "Van a probarlo."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "I",
+          "to": "am"
+        },
+        {
+          "from": "she",
+          "to": "is"
+        },
+        {
+          "from": "they",
+          "to": "are"
+        }
+      ],
+      "interactive": {
+        "type": "subjects",
+        "start": "I",
+        "items": [
+          {
+            "subject": "I",
+            "verb": "am",
+            "label": "am"
+          },
+          {
+            "subject": "She",
+            "verb": "am",
+            "label": "is"
+          },
+          {
+            "subject": "They",
+            "verb": "am",
+            "label": "are"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plan",
+      "title": {
+        "es": "Un plan ya decidido",
+        "en": "A plan you already decided"
+      },
+      "highlight": "tomorrow",
+      "lead": {
+        "es": "Going to es para una intención que ya existe.",
+        "en": "Going to is for an intention that already exists."
+      },
+      "lina": {
+        "es": "Tomorrow Lina **is going to deploy**. She decided this morning. Tom **is going to review** the notes tonight.",
+        "en": "Tomorrow Lina **is going to deploy**. She decided this morning. Tom **is going to review** the notes tonight."
+      },
+      "rule": {
+        "text": {
+          "es": "Plan ya hecho → **going to**. **We are going to release on Friday.**",
+          "en": "A plan already made → **going to**. **We are going to release on Friday.**"
+        },
+        "table": [
+          {
+            "left": "tomorrow",
+            "right": "going to",
+            "klass": "am"
+          },
+          {
+            "left": "tonight",
+            "right": "going to",
+            "klass": "am"
+          },
+          {
+            "left": "on Friday",
+            "right": "going to",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "El verbo después de to es la base.",
+          "en": "The verb after to is the base."
+        },
+        "bad": "She is going to deploys.",
+        "ok": "She is going to deploy."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "I am going to ____ the bug tomorrow.",
+        "options": [
+          {
+            "id": "fix",
+            "label": "fix"
+          },
+          {
+            "id": "fixing",
+            "label": "fixing"
+          },
+          {
+            "id": "fixed",
+            "label": "fixed"
+          }
+        ],
+        "answer": "fix"
+      },
+      "formula": [
+        {
+          "text": "tomorrow"
+        },
+        {
+          "text": "is going to",
+          "klass": "am"
+        },
+        {
+          "text": "decided"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Tomorrow she is",
+          "verb": "going to",
+          "klass": "am",
+          "after": "deploy.",
+          "es": "Mañana va a publicar."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "Tonight he is",
+          "verb": "going to",
+          "klass": "am",
+          "after": "review.",
+          "es": "Esta noche va a revisar."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "tomorrow",
+          "to": "plan"
+        },
+        {
+          "from": "tonight",
+          "to": "plan"
+        },
+        {
+          "from": "already decided",
+          "to": "going to"
+        }
+      ]
+    },
+    {
+      "id": "not",
+      "title": {
+        "es": "Not going to",
+        "en": "Not going to"
+      },
+      "highlight": "not",
+      "lead": {
+        "es": "Not va con be. La pregunta también empieza con be.",
+        "en": "Not goes with be. The question also starts with be."
+      },
+      "lina": {
+        "es": "I **am not going to stay** late. **Are you going to deploy** tonight? **Is she going to call?**",
+        "en": "I **am not going to stay** late. **Are you going to deploy** tonight? **Is she going to call?**"
+      },
+      "rule": {
+        "text": {
+          "es": "**I'm not going to stay. Are you going to help? Yes, I am.**",
+          "en": "**I'm not going to stay. Are you going to help? Yes, I am.**"
+        },
+        "table": [
+          {
+            "left": "not",
+            "right": "with be",
+            "klass": "am"
+          },
+          {
+            "left": "Are / Is",
+            "right": "question",
+            "klass": "am"
+          },
+          {
+            "left": "Yes, I am.",
+            "right": "short",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas I don't going to.",
+          "en": "Do not say I don't going to."
+        },
+        "bad": "I don't going to stay.",
+        "ok": "I'm not going to stay."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "____ you going to deploy tonight?",
+        "options": [
+          {
+            "id": "Are",
+            "label": "Are"
+          },
+          {
+            "id": "Do",
+            "label": "Do"
+          },
+          {
+            "id": "Did",
+            "label": "Did"
+          }
+        ],
+        "answer": "Are"
+      },
+      "formula": [
+        {
+          "text": "am not"
+        },
+        {
+          "text": "going to",
+          "klass": "am"
+        },
+        {
+          "text": "Are you"
+        }
+      ],
+      "examples": [
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "We are not",
+          "verb": "going to",
+          "klass": "am",
+          "after": "hurry.",
+          "es": "No vamos a apresurarnos."
+        },
+        {
+          "image": "laptop-cafe",
+          "alt": "Mia",
+          "before": "Is Mia",
+          "verb": "going to",
+          "klass": "am",
+          "after": "join?",
+          "es": "¿Mia va a unirse?"
+        }
+      ],
+      "pairs": [
+        {
+          "from": "not after be",
+          "to": "negative"
+        },
+        {
+          "from": "Are you going to...?",
+          "to": "question"
+        },
+        {
+          "from": "Yes, I am.",
+          "to": "short"
+        }
+      ]
+    },
+    {
+      "id": "see",
+      "title": {
+        "es": "Se ve venir",
+        "en": "You can see it coming"
+      },
+      "highlight": "look",
+      "lead": {
+        "es": "También hay predicciones cuando la evidencia está delante.",
+        "en": "There are also predictions when the evidence is in front of you."
+      },
+      "lina": {
+        "es": "**Look**, the build is red. It **is going to fail**. Those clouds are dark. It **is going to rain**.",
+        "en": "**Look**, the build is red. It **is going to fail**. Those clouds are dark. It **is going to rain**."
+      },
+      "rule": {
+        "text": {
+          "es": "Evidencia ahora → **going to**. **Look, it is going to rain.**",
+          "en": "Evidence now → **going to**. **Look, it is going to rain.**"
+        },
+        "table": [
+          {
+            "left": "red build",
+            "right": "going to fail",
+            "klass": "am"
+          },
+          {
+            "left": "dark clouds",
+            "right": "going to rain",
+            "klass": "am"
+          },
+          {
+            "left": "a plan",
+            "right": "also going to",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No hace falta una decisión si la evidencia ya habla.",
+          "en": "A decision is not required when the evidence already speaks."
+        },
+        "bad": "Look, it going to rain.",
+        "ok": "Look, it is going to rain."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "¿Cuál es correcta?",
+          "en": "Which one is correct?"
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "Look, it is going to rain."
+          },
+          {
+            "id": "bad",
+            "label": "Look, it going to rain."
+          },
+          {
+            "id": "bad2",
+            "label": "Look, it is go to rain."
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "Look"
+        },
+        {
+          "text": "is going to",
+          "klass": "am"
+        },
+        {
+          "text": "fail"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Build",
+          "before": "The build is",
+          "verb": "going to",
+          "klass": "am",
+          "after": "fail.",
+          "es": "La compilación va a fallar."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "It is",
+          "verb": "going to",
+          "klass": "am",
+          "after": "rain.",
+          "es": "Va a llover."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "you can see it",
+          "to": "going to"
+        },
+        {
+          "from": "the build is red",
+          "to": "evidence"
+        },
+        {
+          "from": "dark clouds",
+          "to": "evidence"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Ella va a llamar.",
+        "en": "She is going to call."
+      },
+      "sentence": "She ____ going to call the client.",
+      "options": [
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "are",
+          "label": "are"
+        },
+        {
+          "id": "am",
+          "label": "am"
+        }
+      ],
+      "answer": "is"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Voy a arreglar.",
+        "en": "I am going to fix."
+      },
+      "sentence": "I am going to ____ the bug.",
+      "options": [
+        {
+          "id": "fix",
+          "label": "fix"
+        },
+        {
+          "id": "fixing",
+          "label": "fixing"
+        },
+        {
+          "id": "fixed",
+          "label": "fixed"
+        }
+      ],
+      "answer": "fix"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "Van a probar.",
+        "en": "They are going to test."
+      },
+      "sentence": "They ____ going to test the button.",
+      "options": [
+        {
+          "id": "are",
+          "label": "are"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        },
+        {
+          "id": "am",
+          "label": "am"
+        }
+      ],
+      "answer": "are"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "No voy a quedarme.",
+        "en": "I am not going to stay."
+      },
+      "sentence": "I am ____ going to stay late.",
+      "options": [
+        {
+          "id": "not",
+          "label": "not"
+        },
+        {
+          "id": "don't",
+          "label": "don't"
+        },
+        {
+          "id": "no",
+          "label": "no"
+        }
+      ],
+      "answer": "not"
+    },
+    {
+      "id": "e5",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Vas a publicar?",
+        "en": "Are you going to deploy?"
+      },
+      "sentence": "____ you going to deploy tonight?",
+      "options": [
+        {
+          "id": "Are",
+          "label": "Are"
+        },
+        {
+          "id": "Do",
+          "label": "Do"
+        },
+        {
+          "id": "Did",
+          "label": "Did"
+        }
+      ],
+      "answer": "Are"
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "She is going to call."
+        },
+        {
+          "id": "bad",
+          "label": "She going to call."
+        },
+        {
+          "id": "bad2",
+          "label": "She is going to calls."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e7",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Va a unirse?",
+        "en": "Is she going to join?"
+      },
+      "sentence": "____ Mia going to join the call?",
+      "options": [
+        {
+          "id": "Is",
+          "label": "Is"
+        },
+        {
+          "id": "Are",
+          "label": "Are"
+        },
+        {
+          "id": "Does",
+          "label": "Does"
+        }
+      ],
+      "answer": "Is"
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": {
+        "es": "Negativa.",
+        "en": "A negative."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "I'm not going to stay."
+        },
+        {
+          "id": "bad",
+          "label": "I don't going to stay."
+        },
+        {
+          "id": "bad2",
+          "label": "I not going to stay."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e9",
+      "type": "fill",
+      "prompt": {
+        "es": "Va a llover.",
+        "en": "It is going to rain."
+      },
+      "sentence": "Look at the clouds. It is going to ____.",
+      "options": [
+        {
+          "id": "rain",
+          "label": "rain"
+        },
+        {
+          "id": "raining",
+          "label": "raining"
+        },
+        {
+          "id": "rained",
+          "label": "rained"
+        }
+      ],
+      "answer": "rain"
+    },
+    {
+      "id": "e10",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "She"
+        },
+        {
+          "id": "w1",
+          "label": "is"
+        },
+        {
+          "id": "w2",
+          "label": "going"
+        },
+        {
+          "id": "w3",
+          "label": "to"
+        },
+        {
+          "id": "w4",
+          "label": "call"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "I"
+        },
+        {
+          "id": "w1",
+          "label": "am"
+        },
+        {
+          "id": "w2",
+          "label": "not"
+        },
+        {
+          "id": "w3",
+          "label": "going"
+        },
+        {
+          "id": "w4",
+          "label": "to"
+        },
+        {
+          "id": "w5",
+          "label": "stay"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Are"
+        },
+        {
+          "id": "w1",
+          "label": "you"
+        },
+        {
+          "id": "w2",
+          "label": "going"
+        },
+        {
+          "id": "w3",
+          "label": "to"
+        },
+        {
+          "id": "w4",
+          "label": "help"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "fill",
+      "prompt": {
+        "es": "Mañana.",
+        "en": "Tomorrow."
+      },
+      "sentence": "Tomorrow we are going to ____ the notes.",
+      "options": [
+        {
+          "id": "review",
+          "label": "review"
+        },
+        {
+          "id": "reviewing",
+          "label": "reviewing"
+        },
+        {
+          "id": "reviewed",
+          "label": "reviewed"
+        }
+      ],
+      "answer": "review"
+    },
+    {
+      "id": "e14",
+      "type": "choice",
+      "prompt": {
+        "es": "Evidencia.",
+        "en": "Evidence."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Look, it is going to rain."
+        },
+        {
+          "id": "bad",
+          "label": "Look, it going to rain."
+        },
+        {
+          "id": "bad2",
+          "label": "Look, it is go to rain."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e15",
+      "type": "fill",
+      "prompt": {
+        "es": "Respuesta corta.",
+        "en": "A short answer."
+      },
+      "sentence": "Are you going to help? Yes, I ____.",
+      "options": [
+        {
+          "id": "am",
+          "label": "am"
+        },
+        {
+          "id": "going",
+          "label": "going"
+        },
+        {
+          "id": "do",
+          "label": "do"
+        }
+      ],
+      "answer": "am"
+    },
+    {
+      "id": "e16",
+      "type": "fill",
+      "prompt": {
+        "es": "No van a apresurarse.",
+        "en": "They are not going to hurry."
+      },
+      "sentence": "They are not going to ____.",
+      "options": [
+        {
+          "id": "hurry",
+          "label": "hurry"
+        },
+        {
+          "id": "hurries",
+          "label": "hurries"
+        },
+        {
+          "id": "hurrying",
+          "label": "hurrying"
+        }
+      ],
+      "answer": "hurry"
+    },
+    {
+      "id": "e17",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "It"
+        },
+        {
+          "id": "w1",
+          "label": "is"
+        },
+        {
+          "id": "w2",
+          "label": "going"
+        },
+        {
+          "id": "w3",
+          "label": "to"
+        },
+        {
+          "id": "w4",
+          "label": "fail"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "id": "e18",
+      "type": "choice",
+      "prompt": {
+        "es": "Plan.",
+        "en": "A plan."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "We are going to release on Friday."
+        },
+        {
+          "id": "bad",
+          "label": "We going to release on Friday."
+        },
+        {
+          "id": "bad2",
+          "label": "We are go to release on Friday."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: ayer.",
+        "en": "Review: yesterday."
+      },
+      "sentence": "Yesterday she ____ at six. Tomorrow she is going to leave at five.",
+      "options": [
+        {
+          "id": "left",
+          "label": "left"
+        },
+        {
+          "id": "leaved",
+          "label": "leaved"
+        },
+        {
+          "id": "leave",
+          "label": "leave"
+        }
+      ],
+      "answer": "left",
+      "review": 44
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "Be cambia.",
+        "en": "Be changes."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "I am, she is, they are"
+        },
+        {
+          "id": "bad",
+          "label": "I is, she are, they am"
+        },
+        {
+          "id": "bad2",
+          "label": "going to changes with she"
+        }
+      ],
+      "answer": "ok"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "Lo que ya decidieron",
+        "en": "What they already decided"
+      },
+      "paragraphs": [
+        {
+          "text": "The team already knows tomorrow. The form is going to.",
+          "heading": {
+            "es": "Be + going to",
+            "en": "Be + going to"
+          },
+          "image": "laptop-cafe",
+          "alt": "Laptop y café"
+        },
+        {
+          "text": "Lina is going to deploy in the morning. She decided it today."
+        },
+        {
+          "text": "Tom is going to review the notes tonight."
+        },
+        {
+          "text": "Mia is going to draw the new icon before lunch."
+        },
+        {
+          "text": "Sam and Ana are going to test the button together."
+        },
+        {
+          "text": "I am going to fix one bug. I am not going to start a second one."
+        },
+        {
+          "text": "Be changes. Going to stays. I am, she is, they are."
+        },
+        {
+          "text": "The verb after to is the base. She is going to call, not calls."
+        },
+        {
+          "text": "Are you going to deploy tonight? No, I'm not. Tomorrow morning is the plan."
+        },
+        {
+          "text": "Is Mia going to join the call? Yes, she is."
+        },
+        {
+          "text": "We are not going to hurry. The release is on Friday, and Friday is enough.",
+          "heading": {
+            "es": "Planes",
+            "en": "Plans"
+          }
+        },
+        {
+          "text": "Not sits with be. I'm not going to stay late."
+        },
+        {
+          "text": "Do not say I don't going to stay."
+        },
+        {
+          "text": "Some future sentences are not plans. They are things you can see."
+        },
+        {
+          "text": "Look at the build. It is red. It is going to fail."
+        },
+        {
+          "text": "Look at the clouds. They are dark. It is going to rain before six."
+        },
+        {
+          "text": "Yesterday she left at six. Tomorrow she is going to leave at five."
+        },
+        {
+          "text": "The past is closed. The plan is open, and going to names it."
+        },
+        {
+          "text": "Yes, I am. No, she isn't. The short answer uses be, not going."
+        },
+        {
+          "text": "A decision you already made, or evidence you can see: both can use going to."
+        }
+      ],
+      "glossary": {
+        "team": {
+          "es": "equipo",
+          "ipa": "/tiːm/"
+        },
+        "already": {
+          "es": "ya",
+          "ipa": "/ɔːlˈredi/"
+        },
+        "knows": {
+          "es": "sabe",
+          "ipa": "/noʊz/"
+        },
+        "tomorrow": {
+          "es": "mañana",
+          "ipa": "/təˈmɑːroʊ/"
+        },
+        "form": {
+          "es": "forma",
+          "ipa": "/fɔːrm/"
+        },
+        "going": {
+          "es": "ir a (going to)",
+          "ipa": "/ˈɡoʊɪŋ/"
+        },
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "deploy": {
+          "es": "publicar (una versión)",
+          "ipa": "/dɪˈplɔɪ/"
+        },
+        "morning": {
+          "es": "mañana",
+          "ipa": "/ˈmɔːrnɪŋ/"
+        },
+        "decided": {
+          "es": "decidió",
+          "ipa": "/dɪˈsaɪdɪd/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "review": {
+          "es": "revisar, revisión",
+          "ipa": "/rɪˈvjuː/"
+        },
+        "notes": {
+          "es": "notas",
+          "ipa": "/noʊts/"
+        },
+        "tonight": {
+          "es": "esta noche",
+          "ipa": "/təˈnaɪt/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "draw": {
+          "es": "dibujar",
+          "ipa": "/drɔː/"
+        },
+        "icon": {
+          "es": "icono",
+          "ipa": "/ˈaɪkɑːn/"
+        },
+        "before": {
+          "es": "antes",
+          "ipa": "/bɪˈfɔːr/"
+        },
+        "lunch": {
+          "es": "almuerzo",
+          "ipa": "/lʌntʃ/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "test": {
+          "es": "prueba",
+          "ipa": "/test/"
+        },
+        "button": {
+          "es": "botón",
+          "ipa": "/ˈbʌtən/"
+        },
+        "together": {
+          "es": "juntos",
+          "ipa": "/təˈɡeðər/"
+        },
+        "fix": {
+          "es": "arreglar",
+          "ipa": "/fɪks/"
+        },
+        "one": {
+          "es": "una",
+          "ipa": "/wʌn/"
+        },
+        "bug": {
+          "es": "fallo",
+          "ipa": "/bʌɡ/"
+        },
+        "start": {
+          "es": "empezar",
+          "ipa": "/stɑːrt/"
+        },
+        "second": {
+          "es": "segundo",
+          "ipa": "/ˈsekənd/"
+        },
+        "be": {
+          "es": "ser, estar",
+          "ipa": "/biː/"
+        },
+        "changes": {
+          "es": "cambia",
+          "ipa": "/ˈtʃeɪndʒɪz/"
+        },
+        "stays": {
+          "es": "sigue",
+          "ipa": "/steɪz/"
+        },
+        "verb": {
+          "es": "verbo",
+          "ipa": "/vɜːrb/"
+        },
+        "after": {
+          "es": "después",
+          "ipa": "/ˈæftər/"
+        },
+        "base": {
+          "es": "base",
+          "ipa": "/beɪs/"
+        },
+        "call": {
+          "es": "llamada",
+          "ipa": "/kɔːl/"
+        },
+        "plan": {
+          "es": "plan",
+          "ipa": "/plæn/"
+        },
+        "join": {
+          "es": "unirse",
+          "ipa": "/dʒɔɪn/"
+        },
+        "hurry": {
+          "es": "darse prisa",
+          "ipa": "/ˈhɜːri/"
+        },
+        "release": {
+          "es": "entrega",
+          "ipa": "/rɪˈliːs/"
+        },
+        "friday": {
+          "es": "viernes",
+          "ipa": "/ˈfraɪdeɪ/"
+        },
+        "enough": {
+          "es": "bastante",
+          "ipa": "/ɪˈnʌf/"
+        },
+        "sits": {
+          "es": "se sienta",
+          "ipa": "/sɪts/"
+        },
+        "stay": {
+          "es": "quedarse",
+          "ipa": "/steɪ/"
+        },
+        "late": {
+          "es": "tarde",
+          "ipa": "/leɪt/"
+        },
+        "some": {
+          "es": "algunos",
+          "ipa": "/sʌm/"
+        },
+        "future": {
+          "es": "futuro",
+          "ipa": "/ˈfjuːtʃər/"
+        },
+        "sentence": {
+          "es": "oración",
+          "ipa": "/ˈsentəns/"
+        },
+        "things": {
+          "es": "cosas",
+          "ipa": "/θɪŋz/"
+        },
+        "see": {
+          "es": "ver",
+          "ipa": "/siː/"
+        },
+        "look": {
+          "es": "mirar",
+          "ipa": "/lʊk/"
+        },
+        "build": {
+          "es": "compilación, versión",
+          "ipa": "/bɪld/"
+        },
+        "red": {
+          "es": "rojo",
+          "ipa": "/red/"
+        },
+        "fail": {
+          "es": "fallar",
+          "ipa": "/feɪl/"
+        },
+        "clouds": {
+          "es": "nubes",
+          "ipa": "/klaʊdz/"
+        },
+        "dark": {
+          "es": "oscuro",
+          "ipa": "/dɑːrk/"
+        },
+        "rain": {
+          "es": "lluvia",
+          "ipa": "/reɪn/"
+        },
+        "six": {
+          "es": "seis",
+          "ipa": "/sɪks/"
+        },
+        "yesterday": {
+          "es": "ayer",
+          "ipa": "/ˈjestərdeɪ/"
+        },
+        "left": {
+          "es": "izquierda",
+          "ipa": "/left/"
+        },
+        "leave": {
+          "es": "irse",
+          "ipa": "/liːv/"
+        },
+        "five": {
+          "es": "cinco",
+          "ipa": "/faɪv/"
+        },
+        "past": {
+          "es": "y cuarto, y media",
+          "ipa": "/pæst/"
+        },
+        "closed": {
+          "es": "cerró, cerrado",
+          "ipa": "/kloʊzd/"
+        },
+        "open": {
+          "es": "abrir / abierto",
+          "ipa": "/ˈoʊpən/"
+        },
+        "short": {
+          "es": "corta",
+          "ipa": "/ʃɔːrt/"
+        },
+        "answer": {
+          "es": "respuesta",
+          "ipa": "/ˈænsər/"
+        },
+        "uses": {
+          "es": "usa",
+          "ipa": "/ˈjuːzɪz/"
+        },
+        "decision": {
+          "es": "decisión",
+          "ipa": "/dɪˈsɪʒən/"
+        },
+        "made": {
+          "es": "hizo",
+          "ipa": "/meɪd/"
+        },
+        "evidence": {
+          "es": "prueba, señal",
+          "ipa": "/ˈevɪdəns/"
+        },
+        "both": {
+          "es": "ambos",
+          "ipa": "/boʊθ/"
+        },
+        "use": {
+          "es": "usar",
+          "ipa": "/juːz/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Going to",
+      "en": "Going to"
+    },
+    "tracks": [
+      {
+        "id": "form-t",
+        "title": {
+          "es": "La forma",
+          "en": "The form"
+        },
+        "sentences": [
+          "Going to needs be.",
+          "I am going to fix one bug.",
+          "She is going to call the client.",
+          "They are going to test the button.",
+          "Be changes with the person.",
+          "Going to does not change.",
+          "The next verb is the base form.",
+          "Say she is going to call, not she going to call.",
+          "Say she is going to call, not she is going to calls.",
+          "Tomorrow Lina is going to deploy.",
+          "Tonight Tom is going to review the notes.",
+          "Mia is going to draw the icon.",
+          "The plan already exists.",
+          "That is why the team uses going to.",
+          "One more time. Going to needs be.",
+          "One more time. I am going to fix one bug.",
+          "One more time. She is going to call the client.",
+          "One more time. They are going to test the button.",
+          "One more time. Be changes with the person.",
+          "One more time. Going to does not change.",
+          "One more time. The next verb is the base form.",
+          "One more time. Say she is going to call, not she going to call.",
+          "One more time. Say she is going to call, not she is going to calls.",
+          "One more time. Tomorrow Lina is going to deploy.",
+          "One more time. Tonight Tom is going to review the notes.",
+          "One more time. Mia is going to draw the icon.",
+          "One more time. The plan already exists.",
+          "One more time. That is why the team uses going to.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Ella.",
+              "en": "She."
+            },
+            "sentence": "She ____ going to call.",
+            "options": [
+              {
+                "id": "is",
+                "label": "is"
+              },
+              {
+                "id": "are",
+                "label": "are"
+              },
+              {
+                "id": "am",
+                "label": "am"
+              }
+            ],
+            "answer": "is",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Verbo base.",
+              "en": "Base verb."
+            },
+            "sentence": "I am going to ____ the bug.",
+            "options": [
+              {
+                "id": "fix",
+                "label": "fix"
+              },
+              {
+                "id": "fixing",
+                "label": "fixing"
+              },
+              {
+                "id": "fixed",
+                "label": "fixed"
+              }
+            ],
+            "answer": "fix",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "She is going to call."
+              },
+              {
+                "id": "bad",
+                "label": "She going to call."
+              },
+              {
+                "id": "bad2",
+                "label": "She is going to calls."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "She"
+              },
+              {
+                "id": "w1",
+                "label": "is"
+              },
+              {
+                "id": "w2",
+                "label": "going"
+              },
+              {
+                "id": "w3",
+                "label": "to"
+              },
+              {
+                "id": "w4",
+                "label": "call"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "not-t",
+        "title": {
+          "es": "No y preguntas",
+          "en": "Not and questions"
+        },
+        "sentences": [
+          "Not and questions use be.",
+          "I am not going to stay late.",
+          "We are not going to hurry.",
+          "Are you going to deploy tonight?",
+          "No, I'm not. The deploy is tomorrow morning.",
+          "Is Mia going to join the call? Yes, she is.",
+          "Do not say I don't going to.",
+          "Say I'm not going to.",
+          "The short answer is Yes, I am or No, she isn't.",
+          "It does not repeat going.",
+          "Are they going to test the button? Yes, they are.",
+          "Friday is the release, and Friday is enough.",
+          "Not stays next to be.",
+          "Then going to and the base verb follow.",
+          "One more time. Not and questions use be.",
+          "One more time. I am not going to stay late.",
+          "One more time. We are not going to hurry.",
+          "One more time. Are you going to deploy tonight?",
+          "One more time. No, I'm not. The deploy is tomorrow morning.",
+          "One more time. Is Mia going to join the call? Yes, she is.",
+          "One more time. Do not say I don't going to.",
+          "One more time. Say I'm not going to.",
+          "One more time. The short answer is Yes, I am or No, she isn't.",
+          "One more time. It does not repeat going.",
+          "One more time. Are they going to test the button? Yes, they are.",
+          "One more time. Friday is the release, and Friday is enough.",
+          "One more time. Not stays next to be.",
+          "One more time. Then going to and the base verb follow.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Pregunta.",
+              "en": "A question."
+            },
+            "sentence": "____ you going to deploy tonight?",
+            "options": [
+              {
+                "id": "Are",
+                "label": "Are"
+              },
+              {
+                "id": "Do",
+                "label": "Do"
+              },
+              {
+                "id": "Did",
+                "label": "Did"
+              }
+            ],
+            "answer": "Are",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Negativa.",
+              "en": "A negative."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "I'm not going to stay."
+              },
+              {
+                "id": "bad",
+                "label": "I don't going to stay."
+              },
+              {
+                "id": "bad2",
+                "label": "I not going to stay."
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Respuesta.",
+              "en": "An answer."
+            },
+            "sentence": "Yes, I ____.",
+            "options": [
+              {
+                "id": "am",
+                "label": "am"
+              },
+              {
+                "id": "going",
+                "label": "going"
+              },
+              {
+                "id": "do",
+                "label": "do"
+              }
+            ],
+            "answer": "am",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "Are"
+              },
+              {
+                "id": "w1",
+                "label": "you"
+              },
+              {
+                "id": "w2",
+                "label": "going"
+              },
+              {
+                "id": "w3",
+                "label": "to"
+              },
+              {
+                "id": "w4",
+                "label": "help"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "see-t",
+        "title": {
+          "es": "Evidencia",
+          "en": "Evidence"
+        },
+        "sentences": [
+          "Some going to sentences are predictions.",
+          "Look at the build. It is red.",
+          "It is going to fail.",
+          "Look at the clouds. They are dark.",
+          "It is going to rain before six.",
+          "You can see the evidence now.",
+          "A plan is different, but the form is the same.",
+          "Lina is going to deploy because she decided.",
+          "The build is going to fail because it is red.",
+          "Both use be plus going to.",
+          "Yesterday she left at six.",
+          "Tomorrow she is going to leave at five.",
+          "The past stays in the past.",
+          "The plan and the evidence use going to.",
+          "One more time. Some going to sentences are predictions.",
+          "One more time. Look at the build. It is red.",
+          "One more time. It is going to fail.",
+          "One more time. Look at the clouds. They are dark.",
+          "One more time. It is going to rain before six.",
+          "One more time. You can see the evidence now.",
+          "One more time. A plan is different, but the form is the same.",
+          "One more time. Lina is going to deploy because she decided.",
+          "One more time. The build is going to fail because it is red.",
+          "One more time. Both use be plus going to.",
+          "One more time. Yesterday she left at six.",
+          "One more time. Tomorrow she is going to leave at five.",
+          "One more time. The past stays in the past.",
+          "One more time. The plan and the evidence use going to.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly."
+        ],
+        "questions": [
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Evidencia.",
+              "en": "Evidence."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "Look, it is going to rain."
+              },
+              {
+                "id": "bad",
+                "label": "Look, it going to rain."
+              },
+              {
+                "id": "bad2",
+                "label": "Look, it is go to rain."
+              }
+            ],
+            "answer": "ok",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Llover.",
+              "en": "Rain."
+            },
+            "sentence": "It is going to ____.",
+            "options": [
+              {
+                "id": "rain",
+                "label": "rain"
+              },
+              {
+                "id": "raining",
+                "label": "raining"
+              },
+              {
+                "id": "rained",
+                "label": "rained"
+              }
+            ],
+            "answer": "rain",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Ayer.",
+              "en": "Yesterday."
+            },
+            "sentence": "Yesterday she ____ at six.",
+            "options": [
+              {
+                "id": "left",
+                "label": "left"
+              },
+              {
+                "id": "leaved",
+                "label": "leaved"
+              },
+              {
+                "id": "leave",
+                "label": "leave"
+              }
+            ],
+            "answer": "left",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "It"
+              },
+              {
+                "id": "w1",
+                "label": "is"
+              },
+              {
+                "id": "w2",
+                "label": "going"
+              },
+              {
+                "id": "w3",
+                "label": "to"
+              },
+              {
+                "id": "w4",
+                "label": "fail"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre tus planes de mañana. Usa going to, not going to, y una pregunta Are you going to...?",
+      "en": "Write 2 or 3 paragraphs about your plans for tomorrow. Use going to, not going to, and one Are you going to question."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "I am going to fix the bug. She is not going to stay late. Are you going to call the client? Look, the build is red. It is going to fail.",
+      "en": "I am going to fix the bug. She is not going to stay late. Are you going to call the client? Look, the build is red. It is going to fail."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Di dos planes que ya decidiste, con going to, y uno que no vas a hacer.",
+      "en": "Say two plans you already decided, with going to, and one thing you are not going to do."
+    },
+    "prompts": [
+      {
+        "say": "Say a plan with I am going to.",
+        "tip": {
+          "es": "I am going to fix the bug tomorrow.",
+          "en": "I am going to fix the bug tomorrow."
+        },
+        "keywords": [
+          "going"
+        ]
+      },
+      {
+        "say": "Say her plan with she is going to.",
+        "tip": {
+          "es": "She is going to call the client.",
+          "en": "She is going to call the client."
+        },
+        "keywords": [
+          "going"
+        ]
+      },
+      {
+        "say": "Say they are going to.",
+        "tip": {
+          "es": "They are going to test the button.",
+          "en": "They are going to test the button."
+        },
+        "keywords": [
+          "going"
+        ]
+      },
+      {
+        "say": "Say not going to.",
+        "tip": {
+          "es": "I am not going to stay late.",
+          "en": "I am not going to stay late."
+        },
+        "keywords": [
+          "not"
+        ]
+      },
+      {
+        "say": "Ask Are you going to...?",
+        "tip": {
+          "es": "Are you going to deploy tonight?",
+          "en": "Are you going to deploy tonight?"
+        },
+        "keywords": [
+          "going"
+        ]
+      },
+      {
+        "say": "Say a prediction you can see.",
+        "tip": {
+          "es": "Look at the build. It is going to fail.",
+          "en": "It is going to fail."
+        },
+        "keywords": [
+          "going"
+        ]
+      }
+    ]
+  }
+}

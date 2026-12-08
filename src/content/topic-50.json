@@ -1,0 +1,1955 @@
+{
+  "id": 50,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "have-to",
+      "title": {
+        "es": "Have to / has to",
+        "en": "Have to / has to"
+      },
+      "highlight": "have",
+      "lead": {
+        "es": "Have to es una obligación que viene de fuera: el trabajo, la regla, el horario.",
+        "en": "Have to is an obligation from outside: the job, the rule, the schedule."
+      },
+      "lina": {
+        "es": "I **have to finish** the report. She **has to call** the client. They **have to test** before Friday.",
+        "en": "I **have to finish** the report. She **has to call** the client. They **have to test** before Friday."
+      },
+      "rule": {
+        "text": {
+          "es": "**have to / has to + base.** **I have to finish. She has to call.**",
+          "en": "**have to / has to + base.** **I have to finish. She has to call.**"
+        },
+        "table": [
+          {
+            "left": "I have to",
+            "right": "have",
+            "klass": "am"
+          },
+          {
+            "left": "she has to",
+            "right": "has",
+            "klass": "am"
+          },
+          {
+            "left": "they have to",
+            "right": "have",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Has to es solo he, she e it.",
+          "en": "Has to is only he, she, and it."
+        },
+        "bad": "She have to call.",
+        "ok": "She has to call."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "She ____ to call the client.",
+        "options": [
+          {
+            "id": "has",
+            "label": "has"
+          },
+          {
+            "id": "have",
+            "label": "have"
+          },
+          {
+            "id": "must",
+            "label": "must"
+          }
+        ],
+        "answer": "has"
+      },
+      "formula": [
+        {
+          "text": "have to"
+        },
+        {
+          "text": "has to",
+          "klass": "am"
+        },
+        {
+          "text": "finish"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Lina",
+          "verb": "has to call",
+          "klass": "am",
+          "after": "the client.",
+          "es": "Lina tiene que llamar al cliente."
+        },
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "We",
+          "verb": "have to test",
+          "klass": "am",
+          "after": "today.",
+          "es": "Tenemos que probar hoy."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "I / you / we / they",
+          "to": "have to"
+        },
+        {
+          "from": "she / he / it",
+          "to": "has to"
+        },
+        {
+          "from": "base verb",
+          "to": "after to"
+        }
+      ],
+      "interactive": {
+        "type": "subjects",
+        "start": "I",
+        "items": [
+          {
+            "subject": "I",
+            "verb": "am",
+            "label": "have"
+          },
+          {
+            "subject": "She",
+            "verb": "am",
+            "label": "has"
+          },
+          {
+            "subject": "They",
+            "verb": "am",
+            "label": "have"
+          }
+        ]
+      }
+    },
+    {
+      "id": "must",
+      "title": {
+        "es": "Must",
+        "en": "Must"
+      },
+      "highlight": "must",
+      "lead": {
+        "es": "Must es fuerte y no cambia. A menudo la obligación sale de quien habla.",
+        "en": "Must is strong and does not change. Often the obligation comes from the speaker."
+      },
+      "lina": {
+        "es": "You **must save** the file. We **must test** it. I **must change** the password. Igual para she.",
+        "en": "You **must save** the file. We **must test** it. I **must change** the password. The same for she."
+      },
+      "rule": {
+        "text": {
+          "es": "**must + base** para todos. **You must save it. She must test it.**",
+          "en": "**must + base** for everyone. **You must save it. She must test it.**"
+        },
+        "table": [
+          {
+            "left": "I must",
+            "right": "same",
+            "klass": "am"
+          },
+          {
+            "left": "she must",
+            "right": "no s",
+            "klass": "am"
+          },
+          {
+            "left": "not must to",
+            "right": "wrong",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Must no lleva to y no lleva s.",
+          "en": "Must does not take to and does not take s."
+        },
+        "bad": "She musts to save the file.",
+        "ok": "She must save the file."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "You ____ save the file.",
+        "options": [
+          {
+            "id": "must",
+            "label": "must"
+          },
+          {
+            "id": "musts",
+            "label": "musts"
+          },
+          {
+            "id": "have",
+            "label": "have"
+          }
+        ],
+        "answer": "must"
+      },
+      "formula": [
+        {
+          "text": "must"
+        },
+        {
+          "text": "save",
+          "klass": "am"
+        },
+        {
+          "text": "test"
+        }
+      ],
+      "examples": [
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "You",
+          "verb": "must save",
+          "klass": "am",
+          "after": "the file.",
+          "es": "Debes guardar el archivo."
+        },
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "She",
+          "verb": "must test",
+          "klass": "am",
+          "after": "it.",
+          "es": "Ella debe probarlo."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "must",
+          "to": "all persons"
+        },
+        {
+          "from": "no s",
+          "to": "she must"
+        },
+        {
+          "from": "strong",
+          "to": "the speaker"
+        }
+      ]
+    },
+    {
+      "id": "not",
+      "title": {
+        "es": "Don't have to / mustn't",
+        "en": "Don't have to / mustn't"
+      },
+      "highlight": "mustn't",
+      "lead": {
+        "es": "Don't have to significa que no es necesario. Mustn't significa que está prohibido.",
+        "en": "Don't have to means it is not necessary. Mustn't means it is prohibited."
+      },
+      "lina": {
+        "es": "You **don't have to stay** late. You **mustn't share** the password. Una frase es libre. La otra es una puerta cerrada.",
+        "en": "You **don't have to stay** late. You **mustn't share** the password. One sentence is freedom. The other is a closed door."
+      },
+      "rule": {
+        "text": {
+          "es": "**don't have to** = no hace falta. **mustn't** = no lo hagas.",
+          "en": "**don't have to** = not necessary. **mustn't** = do not do it."
+        },
+        "table": [
+          {
+            "left": "don't have to stay",
+            "right": "free",
+            "klass": "am"
+          },
+          {
+            "left": "mustn't share",
+            "right": "prohibited",
+            "klass": "am"
+          },
+          {
+            "left": "doesn't have to",
+            "right": "she",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No uses mustn't cuando solo quieres decir que no es obligatorio.",
+          "en": "Do not use mustn't when you only mean it is not required."
+        },
+        "bad": "You mustn't stay, if staying is only optional.",
+        "ok": "You don't have to stay."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "No es necesario.",
+          "en": "It is not necessary."
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "You don't have to stay."
+          },
+          {
+            "id": "bad",
+            "label": "You mustn't stay."
+          },
+          {
+            "id": "bad2",
+            "label": "You don't must stay."
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "don't have to"
+        },
+        {
+          "text": "mustn't",
+          "klass": "am"
+        },
+        {
+          "text": "password"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "You don't",
+          "verb": "have to stay",
+          "klass": "am",
+          "after": ".",
+          "es": "No tienes que quedarte."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "You",
+          "verb": "mustn't share",
+          "klass": "am",
+          "after": "the password.",
+          "es": "No debes compartir la contraseña."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "don't have to",
+          "to": "not necessary"
+        },
+        {
+          "from": "mustn't",
+          "to": "prohibited"
+        },
+        {
+          "from": "she doesn't have to",
+          "to": "she"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "title": {
+        "es": "Do I have to?",
+        "en": "Do I have to?"
+      },
+      "highlight": "Do",
+      "lead": {
+        "es": "La pregunta habitual es Do I have to. Must I existe, pero Do I have to es la de todos los días.",
+        "en": "The usual question is Do I have to. Must I exists, but Do I have to is the everyday one."
+      },
+      "lina": {
+        "es": "**Do you have to work** on Saturday? **Does she have to call** tonight? **Yes, I do. No, she doesn't.**",
+        "en": "**Do you have to work** on Saturday? **Does she have to call** tonight? **Yes, I do. No, she doesn't.**"
+      },
+      "rule": {
+        "text": {
+          "es": "**Do you have to + base? Does she have to + base?**",
+          "en": "**Do you have to + base? Does she have to + base?**"
+        },
+        "table": [
+          {
+            "left": "Do you have to",
+            "right": "you",
+            "klass": "am"
+          },
+          {
+            "left": "Does she have to",
+            "right": "she",
+            "klass": "am"
+          },
+          {
+            "left": "have, not has, after does",
+            "right": "base",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Después de does, have no lleva s.",
+          "en": "After does, have has no s."
+        },
+        "bad": "Does she has to call?",
+        "ok": "Does she have to call?"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "____ she have to call tonight?",
+        "options": [
+          {
+            "id": "Does",
+            "label": "Does"
+          },
+          {
+            "id": "Do",
+            "label": "Do"
+          },
+          {
+            "id": "Has",
+            "label": "Has"
+          }
+        ],
+        "answer": "Does"
+      },
+      "formula": [
+        {
+          "text": "Do you"
+        },
+        {
+          "text": "have to",
+          "klass": "am"
+        },
+        {
+          "text": "work?"
+        }
+      ],
+      "examples": [
+        {
+          "image": "amigos",
+          "alt": "Ana",
+          "before": "Do you",
+          "verb": "have to work",
+          "klass": "am",
+          "after": "on Saturday?",
+          "es": "¿Tienes que trabajar el sábado?"
+        },
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Does she",
+          "verb": "have to call",
+          "klass": "am",
+          "after": "tonight?",
+          "es": "¿Tiene que llamar esta noche?"
+        }
+      ],
+      "pairs": [
+        {
+          "from": "Do I have to...?",
+          "to": "everyday"
+        },
+        {
+          "from": "Does she have to...?",
+          "to": "she"
+        },
+        {
+          "from": "Must I...?",
+          "to": "less common"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Tengo que terminar.",
+        "en": "I have to finish."
+      },
+      "sentence": "I ____ to finish the report.",
+      "options": [
+        {
+          "id": "have",
+          "label": "have"
+        },
+        {
+          "id": "has",
+          "label": "has"
+        },
+        {
+          "id": "must",
+          "label": "must"
+        }
+      ],
+      "answer": "have"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Ella tiene que llamar.",
+        "en": "She has to call."
+      },
+      "sentence": "She ____ to call the client.",
+      "options": [
+        {
+          "id": "has",
+          "label": "has"
+        },
+        {
+          "id": "have",
+          "label": "have"
+        },
+        {
+          "id": "must",
+          "label": "must"
+        }
+      ],
+      "answer": "has"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "Debes guardar.",
+        "en": "You must save."
+      },
+      "sentence": "You ____ save the file.",
+      "options": [
+        {
+          "id": "must",
+          "label": "must"
+        },
+        {
+          "id": "musts",
+          "label": "musts"
+        },
+        {
+          "id": "have",
+          "label": "have"
+        }
+      ],
+      "answer": "must"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "No debes compartir.",
+        "en": "You mustn't share."
+      },
+      "sentence": "You ____ share the password.",
+      "options": [
+        {
+          "id": "mustn't",
+          "label": "mustn't"
+        },
+        {
+          "id": "don't have to",
+          "label": "don't have to"
+        },
+        {
+          "id": "doesn't have",
+          "label": "doesn't have"
+        }
+      ],
+      "answer": "mustn't"
+    },
+    {
+      "id": "e5",
+      "type": "fill",
+      "prompt": {
+        "es": "No tienes que quedarte.",
+        "en": "You don't have to stay."
+      },
+      "sentence": "You ____ have to stay late.",
+      "options": [
+        {
+          "id": "don't",
+          "label": "don't"
+        },
+        {
+          "id": "mustn't",
+          "label": "mustn't"
+        },
+        {
+          "id": "doesn't",
+          "label": "doesn't"
+        }
+      ],
+      "answer": "don't"
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": {
+        "es": "Prohibido.",
+        "en": "Prohibited."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "You mustn't share the password."
+        },
+        {
+          "id": "bad",
+          "label": "You don't have to share the password."
+        },
+        {
+          "id": "bad2",
+          "label": "You mustn't to share the password."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": {
+        "es": "No es necesario.",
+        "en": "Not necessary."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "You don't have to stay."
+        },
+        {
+          "id": "bad",
+          "label": "You mustn't stay."
+        },
+        {
+          "id": "bad2",
+          "label": "You don't must stay."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e8",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Tienes que trabajar?",
+        "en": "Do you have to work?"
+      },
+      "sentence": "____ you have to work on Saturday?",
+      "options": [
+        {
+          "id": "Do",
+          "label": "Do"
+        },
+        {
+          "id": "Does",
+          "label": "Does"
+        },
+        {
+          "id": "Must to",
+          "label": "Must to"
+        }
+      ],
+      "answer": "Do"
+    },
+    {
+      "id": "e9",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Tiene que llamar?",
+        "en": "Does she have to call?"
+      },
+      "sentence": "Does she ____ to call tonight?",
+      "options": [
+        {
+          "id": "have",
+          "label": "have"
+        },
+        {
+          "id": "has",
+          "label": "has"
+        },
+        {
+          "id": "must",
+          "label": "must"
+        }
+      ],
+      "answer": "have"
+    },
+    {
+      "id": "e10",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "She"
+        },
+        {
+          "id": "w1",
+          "label": "has"
+        },
+        {
+          "id": "w2",
+          "label": "to"
+        },
+        {
+          "id": "w3",
+          "label": "call"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "You"
+        },
+        {
+          "id": "w1",
+          "label": "must"
+        },
+        {
+          "id": "w2",
+          "label": "save"
+        },
+        {
+          "id": "w3",
+          "label": "the"
+        },
+        {
+          "id": "w4",
+          "label": "file"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "You"
+        },
+        {
+          "id": "w1",
+          "label": "don't"
+        },
+        {
+          "id": "w2",
+          "label": "have"
+        },
+        {
+          "id": "w3",
+          "label": "to"
+        },
+        {
+          "id": "w4",
+          "label": "stay"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "choice",
+      "prompt": {
+        "es": "Has to.",
+        "en": "Has to."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "She has to call."
+        },
+        {
+          "id": "bad",
+          "label": "She have to call."
+        },
+        {
+          "id": "bad2",
+          "label": "She has to calls."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e14",
+      "type": "fill",
+      "prompt": {
+        "es": "Tenemos que probar.",
+        "en": "We have to test."
+      },
+      "sentence": "We have to ____ before Friday.",
+      "options": [
+        {
+          "id": "test",
+          "label": "test"
+        },
+        {
+          "id": "testing",
+          "label": "testing"
+        },
+        {
+          "id": "tests",
+          "label": "tests"
+        }
+      ],
+      "answer": "test"
+    },
+    {
+      "id": "e15",
+      "type": "choice",
+      "prompt": {
+        "es": "Must no cambia.",
+        "en": "Must does not change."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "She must test it."
+        },
+        {
+          "id": "bad",
+          "label": "She musts test it."
+        },
+        {
+          "id": "bad2",
+          "label": "She must to test it."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e16",
+      "type": "fill",
+      "prompt": {
+        "es": "Ella no tiene que quedarse.",
+        "en": "She doesn't have to stay."
+      },
+      "sentence": "She ____ have to stay.",
+      "options": [
+        {
+          "id": "doesn't",
+          "label": "doesn't"
+        },
+        {
+          "id": "don't",
+          "label": "don't"
+        },
+        {
+          "id": "mustn't",
+          "label": "mustn't"
+        }
+      ],
+      "answer": "doesn't"
+    },
+    {
+      "id": "e17",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Do"
+        },
+        {
+          "id": "w1",
+          "label": "you"
+        },
+        {
+          "id": "w2",
+          "label": "have"
+        },
+        {
+          "id": "w3",
+          "label": "to"
+        },
+        {
+          "id": "w4",
+          "label": "work"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "id": "e18",
+      "type": "choice",
+      "prompt": {
+        "es": "Consejo o regla.",
+        "en": "Advice or a rule."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "You should rest, but you have to save the file."
+        },
+        {
+          "id": "bad",
+          "label": "You have to rest, but you should save the file."
+        },
+        {
+          "id": "bad2",
+          "label": "You must to rest."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: should.",
+        "en": "Review: should."
+      },
+      "sentence": "You ____ drink water. You have to finish the report.",
+      "options": [
+        {
+          "id": "should",
+          "label": "should"
+        },
+        {
+          "id": "have",
+          "label": "have"
+        },
+        {
+          "id": "musts",
+          "label": "musts"
+        }
+      ],
+      "answer": "should",
+      "review": 49
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "El par difícil.",
+        "en": "The difficult pair."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "don't have to = not necessary, mustn't = prohibited"
+        },
+        {
+          "id": "bad",
+          "label": "don't have to = prohibited, mustn't = not necessary"
+        },
+        {
+          "id": "bad2",
+          "label": "both mean the same no"
+        }
+      ],
+      "answer": "ok"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "Reglas del viernes",
+        "en": "Friday's rules"
+      },
+      "paragraphs": [
+        {
+          "text": "Friday has rules, and the rules are not the same as advice.",
+          "heading": {
+            "es": "Have to",
+            "en": "Have to"
+          },
+          "image": "amigos",
+          "alt": "El equipo"
+        },
+        {
+          "text": "Lina has to call the client before noon. The calendar says so."
+        },
+        {
+          "text": "I have to finish the report. Tom has the same kind of job, so he has to finish his notes."
+        },
+        {
+          "text": "We have to test the button before the release."
+        },
+        {
+          "text": "Have to changes: I have to, she has to, they have to."
+        },
+        {
+          "text": "Must does not change. You must save the file. She must save it too."
+        },
+        {
+          "text": "Must has no s and no to. Not she musts, and not she must to save."
+        },
+        {
+          "text": "You must change the password today. That is strong, and Lina is the one saying it."
+        },
+        {
+          "text": "You mustn't share the password. Sharing is prohibited."
+        },
+        {
+          "text": "You don't have to stay late. Staying is possible, but it is not necessary."
+        },
+        {
+          "text": "Those two negatives are not twins.",
+          "heading": {
+            "es": "Must y mustn't",
+            "en": "Must and mustn't"
+          }
+        },
+        {
+          "text": "Don't have to opens the door. Mustn't closes it."
+        },
+        {
+          "text": "She doesn't have to come on Saturday. Does she have to call tonight? Yes, she does."
+        },
+        {
+          "text": "After does, the verb is have, not has. Does she have to call?"
+        },
+        {
+          "text": "Do you have to work on Saturday? No, I don't."
+        },
+        {
+          "text": "Must I change it today? You can ask that, but Do I have to is the everyday question."
+        },
+        {
+          "text": "You should rest. That was advice. You have to save the file. That is the rule."
+        },
+        {
+          "text": "Should is a good idea. Have to and must are the job."
+        },
+        {
+          "text": "We don't have to hurry, but we must not skip the test."
+        },
+        {
+          "text": "Save the file, keep the password, and go home when the rule allows it."
+        }
+      ],
+      "glossary": {
+        "friday": {
+          "es": "viernes",
+          "ipa": "/ˈfraɪdeɪ/"
+        },
+        "rule": {
+          "es": "regla",
+          "ipa": "/ruːl/"
+        },
+        "as": {
+          "es": "tan, como",
+          "ipa": "/æz/"
+        },
+        "advice": {
+          "es": "consejo",
+          "ipa": "/ədˈvaɪs/"
+        },
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "call": {
+          "es": "llamada",
+          "ipa": "/kɔːl/"
+        },
+        "client": {
+          "es": "cliente",
+          "ipa": "/ˈklaɪənt/"
+        },
+        "before": {
+          "es": "antes",
+          "ipa": "/bɪˈfɔːr/"
+        },
+        "noon": {
+          "es": "mediodía",
+          "ipa": "/nuːn/"
+        },
+        "calendar": {
+          "es": "calendario",
+          "ipa": "/ˈkælɪndər/"
+        },
+        "so": {
+          "es": "por eso",
+          "ipa": "/soʊ/"
+        },
+        "finish": {
+          "es": "terminar",
+          "ipa": "/ˈfɪnɪʃ/"
+        },
+        "report": {
+          "es": "informe",
+          "ipa": "/rɪˈpɔːrt/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "kind": {
+          "es": "amable",
+          "ipa": "/kaɪnd/"
+        },
+        "job": {
+          "es": "trabajo",
+          "ipa": "/dʒɑːb/"
+        },
+        "notes": {
+          "es": "notas",
+          "ipa": "/noʊts/"
+        },
+        "test": {
+          "es": "prueba",
+          "ipa": "/test/"
+        },
+        "button": {
+          "es": "botón",
+          "ipa": "/ˈbʌtən/"
+        },
+        "release": {
+          "es": "entrega",
+          "ipa": "/rɪˈliːs/"
+        },
+        "changes": {
+          "es": "cambia",
+          "ipa": "/ˈtʃeɪndʒɪz/"
+        },
+        "must": {
+          "es": "deber, tener que",
+          "ipa": "/mʌst/"
+        },
+        "change": {
+          "es": "cambiar",
+          "ipa": "/tʃeɪndʒ/"
+        },
+        "save": {
+          "es": "guardar",
+          "ipa": "/seɪv/"
+        },
+        "file": {
+          "es": "archivo",
+          "ipa": "/faɪl/"
+        },
+        "s": {
+          "es": "ese de plural",
+          "ipa": "/es/"
+        },
+        "password": {
+          "es": "contraseña",
+          "ipa": "/ˈpæswɜːrd/"
+        },
+        "strong": {
+          "es": "fuerte",
+          "ipa": "/strɔːŋ/"
+        },
+        "one": {
+          "es": "una",
+          "ipa": "/wʌn/"
+        },
+        "saying": {
+          "es": "diciendo",
+          "ipa": "/ˈseɪɪŋ/"
+        },
+        "mustn't": {
+          "es": "no debes, prohibido",
+          "ipa": "/ˈmʌsənt/"
+        },
+        "share": {
+          "es": "compartir",
+          "ipa": "/ʃer/"
+        },
+        "sharing": {
+          "es": "compartir",
+          "ipa": "/ˈʃerɪŋ/"
+        },
+        "prohibited": {
+          "es": "prohibido",
+          "ipa": "/prəˈhɪbɪtɪd/"
+        },
+        "stay": {
+          "es": "quedarse",
+          "ipa": "/steɪ/"
+        },
+        "late": {
+          "es": "tarde",
+          "ipa": "/leɪt/"
+        },
+        "staying": {
+          "es": "quedarse",
+          "ipa": "/ˈsteɪɪŋ/"
+        },
+        "possible": {
+          "es": "posible",
+          "ipa": "/ˈpɑːsəbəl/"
+        },
+        "necessary": {
+          "es": "necesario",
+          "ipa": "/ˈnesəseri/"
+        },
+        "those": {
+          "es": "esos, esas",
+          "ipa": "/ðoʊz/"
+        },
+        "two": {
+          "es": "dos",
+          "ipa": "/tuː/"
+        },
+        "negative": {
+          "es": "negativo",
+          "ipa": "/ˈneɡətɪv/"
+        },
+        "twins": {
+          "es": "gemelos, iguales",
+          "ipa": "/twɪnz/"
+        },
+        "opens": {
+          "es": "abre",
+          "ipa": "/ˈoʊpənz/"
+        },
+        "door": {
+          "es": "puerta",
+          "ipa": "/dɔːr/"
+        },
+        "closes": {
+          "es": "cierra",
+          "ipa": "/ˈkloʊzɪz/"
+        },
+        "doesn't": {
+          "es": "no",
+          "ipa": "/ˈdʌzənt/"
+        },
+        "come": {
+          "es": "venir",
+          "ipa": "/kʌm/"
+        },
+        "saturday": {
+          "es": "sábado",
+          "ipa": "/ˈsætərdeɪ/"
+        },
+        "tonight": {
+          "es": "esta noche",
+          "ipa": "/təˈnaɪt/"
+        },
+        "after": {
+          "es": "después",
+          "ipa": "/ˈæftər/"
+        },
+        "verb": {
+          "es": "verbo",
+          "ipa": "/vɜːrb/"
+        },
+        "work": {
+          "es": "trabajo",
+          "ipa": "/wɜːrk/"
+        },
+        "ask": {
+          "es": "pedir, preguntar",
+          "ipa": "/æsk/"
+        },
+        "everyday": {
+          "es": "de todos los días",
+          "ipa": "/ˈevrideɪ/"
+        },
+        "question": {
+          "es": "pregunta",
+          "ipa": "/ˈkwestʃən/"
+        },
+        "should": {
+          "es": "debería",
+          "ipa": "/ʃʊd/"
+        },
+        "rest": {
+          "es": "descansar",
+          "ipa": "/rest/"
+        },
+        "was": {
+          "es": "era, estaba",
+          "ipa": "/wʌz/"
+        },
+        "idea": {
+          "es": "idea",
+          "ipa": "/aɪˈdɪə/"
+        },
+        "hurry": {
+          "es": "darse prisa",
+          "ipa": "/ˈhɜːri/"
+        },
+        "skip": {
+          "es": "saltarse",
+          "ipa": "/skɪp/"
+        },
+        "keep": {
+          "es": "mantener",
+          "ipa": "/kiːp/"
+        },
+        "go": {
+          "es": "ir",
+          "ipa": "/ɡoʊ/"
+        },
+        "home": {
+          "es": "casa",
+          "ipa": "/hoʊm/"
+        },
+        "when": {
+          "es": "cuando",
+          "ipa": "/wen/"
+        },
+        "allows": {
+          "es": "permite",
+          "ipa": "/əˈlaʊz/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Have to y must",
+      "en": "Have to and must"
+    },
+    "tracks": [
+      {
+        "id": "have-t",
+        "title": {
+          "es": "Have to",
+          "en": "Have to"
+        },
+        "sentences": [
+          "Have to is an outside obligation.",
+          "Lina has to call the client before noon.",
+          "I have to finish the report.",
+          "Tom has to finish his notes.",
+          "We have to test the button.",
+          "I, you, we, and they use have to.",
+          "He, she, and it use has to.",
+          "Say she has to call, not she have to call.",
+          "The verb after to is the base.",
+          "Not she has to calls.",
+          "The calendar and the job make have to.",
+          "It is not just a kind idea.",
+          "Friday is the reason.",
+          "Have to names that reason.",
+          "One more time. Have to is an outside obligation.",
+          "One more time. Lina has to call the client before noon.",
+          "One more time. I have to finish the report.",
+          "One more time. Tom has to finish his notes.",
+          "One more time. We have to test the button.",
+          "One more time. I, you, we, and they use have to.",
+          "One more time. He, she, and it use has to.",
+          "One more time. Say she has to call, not she have to call.",
+          "One more time. The verb after to is the base.",
+          "One more time. Not she has to calls.",
+          "One more time. The calendar and the job make have to.",
+          "One more time. It is not just a kind idea.",
+          "One more time. Friday is the reason.",
+          "One more time. Have to names that reason.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Ella.",
+              "en": "She."
+            },
+            "sentence": "She ____ to call the client.",
+            "options": [
+              {
+                "id": "has",
+                "label": "has"
+              },
+              {
+                "id": "have",
+                "label": "have"
+              },
+              {
+                "id": "must",
+                "label": "must"
+              }
+            ],
+            "answer": "has",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Yo.",
+              "en": "I."
+            },
+            "sentence": "I ____ to finish the report.",
+            "options": [
+              {
+                "id": "have",
+                "label": "have"
+              },
+              {
+                "id": "has",
+                "label": "has"
+              },
+              {
+                "id": "must",
+                "label": "must"
+              }
+            ],
+            "answer": "have",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Has to.",
+              "en": "Has to."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "She has to call."
+              },
+              {
+                "id": "bad",
+                "label": "She have to call."
+              },
+              {
+                "id": "bad2",
+                "label": "She has to calls."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "She"
+              },
+              {
+                "id": "w1",
+                "label": "has"
+              },
+              {
+                "id": "w2",
+                "label": "to"
+              },
+              {
+                "id": "w3",
+                "label": "call"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "must-t",
+        "title": {
+          "es": "Must",
+          "en": "Must"
+        },
+        "sentences": [
+          "Must is strong and it does not change.",
+          "You must save the file.",
+          "She must save it too.",
+          "We must test it.",
+          "I must change the password.",
+          "No s. Not she musts.",
+          "No to. Not you must to save.",
+          "The speaker is the source of must.",
+          "You mustn't share the password.",
+          "That is a prohibition.",
+          "Mustn't means do not do it.",
+          "The password stays private.",
+          "Must for the strong yes.",
+          "Mustn't for the strong no.",
+          "One more time. Must is strong and it does not change.",
+          "One more time. You must save the file.",
+          "One more time. She must save it too.",
+          "One more time. We must test it.",
+          "One more time. I must change the password.",
+          "One more time. No s. Not she musts.",
+          "One more time. No to. Not you must to save.",
+          "One more time. The speaker is the source of must.",
+          "One more time. You mustn't share the password.",
+          "One more time. That is a prohibition.",
+          "One more time. Mustn't means do not do it.",
+          "One more time. The password stays private.",
+          "One more time. Must for the strong yes.",
+          "One more time. Mustn't for the strong no.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Guardar.",
+              "en": "Save."
+            },
+            "sentence": "You ____ save the file.",
+            "options": [
+              {
+                "id": "must",
+                "label": "must"
+              },
+              {
+                "id": "musts",
+                "label": "musts"
+              },
+              {
+                "id": "have",
+                "label": "have"
+              }
+            ],
+            "answer": "must",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Must.",
+              "en": "Must."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "She must test it."
+              },
+              {
+                "id": "bad",
+                "label": "She musts test it."
+              },
+              {
+                "id": "bad2",
+                "label": "She must to test it."
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Prohibido.",
+              "en": "Prohibited."
+            },
+            "sentence": "You ____ share the password.",
+            "options": [
+              {
+                "id": "mustn't",
+                "label": "mustn't"
+              },
+              {
+                "id": "don't have to",
+                "label": "don't have to"
+              },
+              {
+                "id": "doesn't have",
+                "label": "doesn't have"
+              }
+            ],
+            "answer": "mustn't",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "You"
+              },
+              {
+                "id": "w1",
+                "label": "must"
+              },
+              {
+                "id": "w2",
+                "label": "save"
+              },
+              {
+                "id": "w3",
+                "label": "the"
+              },
+              {
+                "id": "w4",
+                "label": "file"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "free-t",
+        "title": {
+          "es": "No hace falta",
+          "en": "Not necessary"
+        },
+        "sentences": [
+          "Don't have to means not necessary.",
+          "You don't have to stay late.",
+          "She doesn't have to come on Saturday.",
+          "Do you have to work on Saturday? No, I don't.",
+          "Does she have to call tonight? Yes, she does.",
+          "After does, say have, not has.",
+          "Does she have to call, not does she has to call.",
+          "Mustn't is different. You mustn't share the password.",
+          "One no is freedom. The other no is a closed door.",
+          "You should rest is advice.",
+          "You have to save the file is the rule.",
+          "We don't have to hurry.",
+          "We must not skip the test.",
+          "Know which no you mean.",
+          "One more time. Don't have to means not necessary.",
+          "One more time. You don't have to stay late.",
+          "One more time. She doesn't have to come on Saturday.",
+          "One more time. Do you have to work on Saturday? No, I don't.",
+          "One more time. Does she have to call tonight? Yes, she does.",
+          "One more time. After does, say have, not has.",
+          "One more time. Does she have to call, not does she has to call.",
+          "One more time. Mustn't is different. You mustn't share the password.",
+          "One more time. One no is freedom. The other no is a closed door.",
+          "One more time. You should rest is advice.",
+          "One more time. You have to save the file is the rule.",
+          "One more time. We don't have to hurry.",
+          "One more time. We must not skip the test.",
+          "One more time. Know which no you mean.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "No es necesario.",
+              "en": "Not necessary."
+            },
+            "sentence": "You ____ have to stay late.",
+            "options": [
+              {
+                "id": "don't",
+                "label": "don't"
+              },
+              {
+                "id": "mustn't",
+                "label": "mustn't"
+              },
+              {
+                "id": "doesn't",
+                "label": "doesn't"
+              }
+            ],
+            "answer": "don't",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Does.",
+              "en": "Does."
+            },
+            "sentence": "____ she have to call tonight?",
+            "options": [
+              {
+                "id": "Does",
+                "label": "Does"
+              },
+              {
+                "id": "Do",
+                "label": "Do"
+              },
+              {
+                "id": "Has",
+                "label": "Has"
+              }
+            ],
+            "answer": "Does",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "El par.",
+              "en": "The pair."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "don't have to = not necessary, mustn't = prohibited"
+              },
+              {
+                "id": "bad",
+                "label": "both mean prohibited"
+              },
+              {
+                "id": "bad2",
+                "label": "both mean not necessary"
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "You"
+              },
+              {
+                "id": "w1",
+                "label": "don't"
+              },
+              {
+                "id": "w2",
+                "label": "have"
+              },
+              {
+                "id": "w3",
+                "label": "to"
+              },
+              {
+                "id": "w4",
+                "label": "stay"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre reglas del trabajo. Usa have to o has to, must o mustn't, y don't have to.",
+      "en": "Write 2 or 3 paragraphs about work rules. Use have to or has to, must or mustn't, and don't have to."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "I have to finish the report. She has to call the client. You must save the file. You mustn't share the password. You don't have to stay late.",
+      "en": "I have to finish the report. She has to call the client. You must save the file. You mustn't share the password. You don't have to stay late."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Di una obligación con have to o must, y algo que no es necesario con don't have to.",
+      "en": "Say one obligation with have to or must, and something that is not necessary with don't have to."
+    },
+    "prompts": [
+      {
+        "say": "Say I have to.",
+        "tip": {
+          "es": "I have to finish the report.",
+          "en": "I have to finish the report."
+        },
+        "keywords": [
+          "have"
+        ]
+      },
+      {
+        "say": "Say she has to.",
+        "tip": {
+          "es": "She has to call the client.",
+          "en": "She has to call the client."
+        },
+        "keywords": [
+          "has"
+        ]
+      },
+      {
+        "say": "Say must.",
+        "tip": {
+          "es": "You must save the file.",
+          "en": "You must save the file."
+        },
+        "keywords": [
+          "must"
+        ]
+      },
+      {
+        "say": "Say mustn't.",
+        "tip": {
+          "es": "You mustn't share the password.",
+          "en": "You mustn't share the password."
+        },
+        "keywords": [
+          "mustn't"
+        ]
+      },
+      {
+        "say": "Say don't have to.",
+        "tip": {
+          "es": "You don't have to stay late.",
+          "en": "You don't have to stay late."
+        },
+        "keywords": [
+          "don't"
+        ]
+      },
+      {
+        "say": "Ask Do you have to...?",
+        "tip": {
+          "es": "Do you have to work on Saturday?",
+          "en": "Do you have to work on Saturday?"
+        },
+        "keywords": [
+          "have"
+        ]
+      }
+    ]
+  }
+}

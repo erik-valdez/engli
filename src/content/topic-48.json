@@ -1,0 +1,1938 @@
+{
+  "id": 48,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "noun",
+      "title": {
+        "es": "I'd like + sustantivo",
+        "en": "I'd like + noun"
+      },
+      "highlight": "like",
+      "lead": {
+        "es": "I'd like más un sustantivo es una petición cortés.",
+        "en": "I'd like plus a noun is a polite request."
+      },
+      "lina": {
+        "es": "**I'd like a coffee.** **She'd like the quiet room.** **We'd like two chairs.**",
+        "en": "**I'd like a coffee.** **She'd like the quiet room.** **We'd like two chairs.**"
+      },
+      "rule": {
+        "text": {
+          "es": "**I'd like + sustantivo.** **I'd like a coffee. She'd like tea.**",
+          "en": "**I'd like + noun.** **I'd like a coffee. She'd like tea.**"
+        },
+        "table": [
+          {
+            "left": "I'd like",
+            "right": "I would like",
+            "klass": "am"
+          },
+          {
+            "left": "a coffee",
+            "right": "noun",
+            "klass": "am"
+          },
+          {
+            "left": "please",
+            "right": "polite",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "I'd es I would, no I had, en esta frase.",
+          "en": "I'd is I would, not I had, in this sentence."
+        },
+        "bad": "I like a coffee.",
+        "ok": "I'd like a coffee."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "I ____ like a coffee, please.",
+        "options": [
+          {
+            "id": "would",
+            "label": "would"
+          },
+          {
+            "id": "will",
+            "label": "will"
+          },
+          {
+            "id": "am",
+            "label": "am"
+          }
+        ],
+        "answer": "would"
+      },
+      "formula": [
+        {
+          "text": "I'd like"
+        },
+        {
+          "text": "a coffee",
+          "klass": "am"
+        },
+        {
+          "text": "please"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "I'd like",
+          "verb": "a coffee",
+          "klass": "am",
+          "after": ".",
+          "es": "Quisiera un café."
+        },
+        {
+          "image": "laptop-cafe",
+          "alt": "Sala",
+          "before": "She'd like",
+          "verb": "the quiet room",
+          "klass": "am",
+          "after": ".",
+          "es": "A ella le gustaría la sala tranquila."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "I'd",
+          "to": "I would"
+        },
+        {
+          "from": "she'd",
+          "to": "she would"
+        },
+        {
+          "from": "noun",
+          "to": "after like"
+        }
+      ]
+    },
+    {
+      "id": "to",
+      "title": {
+        "es": "I'd like to",
+        "en": "I'd like to"
+      },
+      "highlight": "to",
+      "lead": {
+        "es": "Si sigue un verbo, entra to.",
+        "en": "If a verb follows, to comes in."
+      },
+      "lina": {
+        "es": "**I'd like to finish** at five. **He'd like to see** the design. **They'd like to leave** early.",
+        "en": "**I'd like to finish** at five. **He'd like to see** the design. **They'd like to leave** early."
+      },
+      "rule": {
+        "text": {
+          "es": "Verbo → **I'd like to + base.** **I'd like to finish. I'd like to see.**",
+          "en": "Verb → **I'd like to + base.** **I'd like to finish. I'd like to see.**"
+        },
+        "table": [
+          {
+            "left": "a coffee",
+            "right": "noun, no to",
+            "klass": "am"
+          },
+          {
+            "left": "to finish",
+            "right": "verb",
+            "klass": "am"
+          },
+          {
+            "left": "to see",
+            "right": "verb",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas I'd like finish.",
+          "en": "Do not say I'd like finish."
+        },
+        "bad": "I'd like finish at five.",
+        "ok": "I'd like to finish at five."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "I'd like ____ finish at five.",
+        "options": [
+          {
+            "id": "to",
+            "label": "to"
+          },
+          {
+            "id": "a",
+            "label": "a"
+          },
+          {
+            "id": "for",
+            "label": "for"
+          }
+        ],
+        "answer": "to"
+      },
+      "formula": [
+        {
+          "text": "I'd like"
+        },
+        {
+          "text": "to",
+          "klass": "am"
+        },
+        {
+          "text": "finish"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "I'd like",
+          "verb": "to finish",
+          "klass": "am",
+          "after": "at five.",
+          "es": "Me gustaría terminar a las cinco."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "He'd like",
+          "verb": "to see",
+          "klass": "am",
+          "after": "the design.",
+          "es": "Le gustaría ver el diseño."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "noun",
+          "to": "I'd like a coffee"
+        },
+        {
+          "from": "verb",
+          "to": "I'd like to finish"
+        },
+        {
+          "from": "to",
+          "to": "before the verb"
+        }
+      ]
+    },
+    {
+      "id": "offer",
+      "title": {
+        "es": "Would you like",
+        "en": "Would you like"
+      },
+      "highlight": "Would",
+      "lead": {
+        "es": "La oferta cortés es Would you like. La respuesta es please o thanks.",
+        "en": "The polite offer is Would you like. The answer is please or thanks."
+      },
+      "lina": {
+        "es": "**Would you like tea?** **Yes, please.** **Would you like sugar?** **No, thanks.**",
+        "en": "**Would you like tea?** **Yes, please.** **Would you like sugar?** **No, thanks.**"
+      },
+      "rule": {
+        "text": {
+          "es": "**Would you like + sustantivo o to + verbo.** **Yes, please. No, thanks.**",
+          "en": "**Would you like + noun or to + verb.** **Yes, please. No, thanks.**"
+        },
+        "table": [
+          {
+            "left": "tea",
+            "right": "noun",
+            "klass": "am"
+          },
+          {
+            "left": "to see",
+            "right": "verb",
+            "klass": "am"
+          },
+          {
+            "left": "please / thanks",
+            "right": "answer",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No respondas Yes, I would like solo si quieres sonar más largo. Please basta.",
+          "en": "Yes, please is enough. You can also say Yes, I would."
+        },
+        "bad": "Would you like tea? Yes, I like.",
+        "ok": "Would you like tea? Yes, please."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "Respuesta cortés.",
+          "en": "A polite answer."
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "Yes, please."
+          },
+          {
+            "id": "bad",
+            "label": "Yes, I like."
+          },
+          {
+            "id": "bad2",
+            "label": "Yes, I will like."
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "Would you like"
+        },
+        {
+          "text": "tea?",
+          "klass": "am"
+        },
+        {
+          "text": "Yes, please"
+        }
+      ],
+      "examples": [
+        {
+          "image": "amigos",
+          "alt": "Ana",
+          "before": "Would you like",
+          "verb": "coffee",
+          "klass": "am",
+          "after": "?",
+          "es": "¿Quiere café?"
+        },
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Yes,",
+          "verb": "please",
+          "klass": "am",
+          "after": ".",
+          "es": "Sí, por favor."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "Would you like...?",
+          "to": "offer"
+        },
+        {
+          "from": "Yes, please.",
+          "to": "accept"
+        },
+        {
+          "from": "No, thanks.",
+          "to": "refuse"
+        }
+      ]
+    },
+    {
+      "id": "want",
+      "title": {
+        "es": "Want o would like",
+        "en": "Want or would like"
+      },
+      "highlight": "want",
+      "lead": {
+        "es": "Want es directo. Would like es más suave, sobre todo con un cliente.",
+        "en": "Want is direct. Would like is softer, especially with a client."
+      },
+      "lina": {
+        "es": "With Sam I say **I want water**. With the client I say **I'd like water**. El significado es cercano. El tono no.",
+        "en": "With Sam I say **I want water**. With the client I say **I'd like water**. The meaning is close. The tone is not."
+      },
+      "rule": {
+        "text": {
+          "es": "**I want** con el equipo. **I'd like** con el cliente.",
+          "en": "**I want** with the team. **I'd like** with the client."
+        },
+        "table": [
+          {
+            "left": "want",
+            "right": "direct",
+            "klass": "am"
+          },
+          {
+            "left": "would like",
+            "right": "polite",
+            "klass": "am"
+          },
+          {
+            "left": "please",
+            "right": "with the client",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Las dos pueden ser correctas. Cambia el oyente.",
+          "en": "Both can be correct. The listener changes."
+        },
+        "bad": "I'd like water, only as a grammar error.",
+        "ok": "I'd like water, please."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "With the client: I ____ like water, please.",
+        "options": [
+          {
+            "id": "would",
+            "label": "would"
+          },
+          {
+            "id": "want",
+            "label": "want"
+          },
+          {
+            "id": "will",
+            "label": "will"
+          }
+        ],
+        "answer": "would"
+      },
+      "formula": [
+        {
+          "text": "want"
+        },
+        {
+          "text": "I'd like",
+          "klass": "am"
+        },
+        {
+          "text": "client"
+        }
+      ],
+      "examples": [
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "I",
+          "verb": "want",
+          "klass": "am",
+          "after": "water.",
+          "es": "Quiero agua."
+        },
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "I'd",
+          "verb": "like",
+          "klass": "am",
+          "after": "water.",
+          "es": "Quisiera agua."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "friend",
+          "to": "want"
+        },
+        {
+          "from": "client",
+          "to": "would like"
+        },
+        {
+          "from": "same wish",
+          "to": "softer tone"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Quisiera un café.",
+        "en": "I'd like a coffee."
+      },
+      "sentence": "I ____ like a coffee, please.",
+      "options": [
+        {
+          "id": "would",
+          "label": "would"
+        },
+        {
+          "id": "will",
+          "label": "will"
+        },
+        {
+          "id": "am",
+          "label": "am"
+        }
+      ],
+      "answer": "would"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "A ella le gustaría.",
+        "en": "She would like."
+      },
+      "sentence": "She ____ like the quiet room.",
+      "options": [
+        {
+          "id": "would",
+          "label": "would"
+        },
+        {
+          "id": "will",
+          "label": "will"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        }
+      ],
+      "answer": "would"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "Quisiera terminar.",
+        "en": "I'd like to finish."
+      },
+      "sentence": "I'd like ____ finish at five.",
+      "options": [
+        {
+          "id": "to",
+          "label": "to"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        },
+        {
+          "id": "for",
+          "label": "for"
+        }
+      ],
+      "answer": "to"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "Ver el diseño.",
+        "en": "He'd like to see."
+      },
+      "sentence": "He'd like to ____ the design.",
+      "options": [
+        {
+          "id": "see",
+          "label": "see"
+        },
+        {
+          "id": "seeing",
+          "label": "seeing"
+        },
+        {
+          "id": "saw",
+          "label": "saw"
+        }
+      ],
+      "answer": "see"
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "I'd like to finish at five."
+        },
+        {
+          "id": "bad",
+          "label": "I'd like finish at five."
+        },
+        {
+          "id": "bad2",
+          "label": "I'd like to finishing at five."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Quiere té?",
+        "en": "Would you like tea?"
+      },
+      "sentence": "____ you like tea?",
+      "options": [
+        {
+          "id": "Would",
+          "label": "Would"
+        },
+        {
+          "id": "Do",
+          "label": "Do"
+        },
+        {
+          "id": "Are",
+          "label": "Are"
+        }
+      ],
+      "answer": "Would"
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": {
+        "es": "Sí.",
+        "en": "Yes."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Yes, please."
+        },
+        {
+          "id": "bad",
+          "label": "Yes, I like."
+        },
+        {
+          "id": "bad2",
+          "label": "Yes, I will like."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": {
+        "es": "No.",
+        "en": "No."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "No, thanks."
+        },
+        {
+          "id": "bad",
+          "label": "No, I like."
+        },
+        {
+          "id": "bad2",
+          "label": "No, thanks you."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e9",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Quiere ver?",
+        "en": "Would you like to see?"
+      },
+      "sentence": "Would you like ____ see the page?",
+      "options": [
+        {
+          "id": "to",
+          "label": "to"
+        },
+        {
+          "id": "a",
+          "label": "a"
+        },
+        {
+          "id": "for",
+          "label": "for"
+        }
+      ],
+      "answer": "to"
+    },
+    {
+      "id": "e10",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "I"
+        },
+        {
+          "id": "w1",
+          "label": "would"
+        },
+        {
+          "id": "w2",
+          "label": "like"
+        },
+        {
+          "id": "w3",
+          "label": "a"
+        },
+        {
+          "id": "w4",
+          "label": "coffee"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Would"
+        },
+        {
+          "id": "w1",
+          "label": "you"
+        },
+        {
+          "id": "w2",
+          "label": "like"
+        },
+        {
+          "id": "w3",
+          "label": "tea"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "I"
+        },
+        {
+          "id": "w1",
+          "label": "would"
+        },
+        {
+          "id": "w2",
+          "label": "like"
+        },
+        {
+          "id": "w3",
+          "label": "to"
+        },
+        {
+          "id": "w4",
+          "label": "finish"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "fill",
+      "prompt": {
+        "es": "Dos sillas.",
+        "en": "Two chairs."
+      },
+      "sentence": "We would ____ two chairs.",
+      "options": [
+        {
+          "id": "like",
+          "label": "like"
+        },
+        {
+          "id": "likes",
+          "label": "likes"
+        },
+        {
+          "id": "to like",
+          "label": "to like"
+        }
+      ],
+      "answer": "like"
+    },
+    {
+      "id": "e14",
+      "type": "choice",
+      "prompt": {
+        "es": "Sustantivo.",
+        "en": "A noun."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "I'd like a coffee."
+        },
+        {
+          "id": "bad",
+          "label": "I'd like to a coffee."
+        },
+        {
+          "id": "bad2",
+          "label": "I would like coffeeing."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e15",
+      "type": "choice",
+      "prompt": {
+        "es": "Con el cliente.",
+        "en": "With the client."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "I'd like water, please."
+        },
+        {
+          "id": "bad",
+          "label": "I want water now, you."
+        },
+        {
+          "id": "bad2",
+          "label": "Give water."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e16",
+      "type": "fill",
+      "prompt": {
+        "es": "Por favor.",
+        "en": "Please."
+      },
+      "sentence": "I'd like a tea, ____.",
+      "options": [
+        {
+          "id": "please",
+          "label": "please"
+        },
+        {
+          "id": "thanks you",
+          "label": "thanks you"
+        },
+        {
+          "id": "want",
+          "label": "want"
+        }
+      ],
+      "answer": "please"
+    },
+    {
+      "id": "e17",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Yes"
+        },
+        {
+          "id": "w1",
+          "label": "please"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1"
+      ]
+    },
+    {
+      "id": "e18",
+      "type": "fill",
+      "prompt": {
+        "es": "Salir temprano.",
+        "en": "Leave early."
+      },
+      "sentence": "They would like to ____ early.",
+      "options": [
+        {
+          "id": "leave",
+          "label": "leave"
+        },
+        {
+          "id": "leaving",
+          "label": "leaving"
+        },
+        {
+          "id": "left",
+          "label": "left"
+        }
+      ],
+      "answer": "leave"
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: will.",
+        "en": "Review: will."
+      },
+      "sentence": "The coffee is finished. I ____ make more.",
+      "options": [
+        {
+          "id": "will",
+          "label": "will"
+        },
+        {
+          "id": "would",
+          "label": "would"
+        },
+        {
+          "id": "like",
+          "label": "like"
+        }
+      ],
+      "answer": "will",
+      "review": 47
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "To o no to.",
+        "en": "To or no to."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "I'd like a coffee. I'd like to finish."
+        },
+        {
+          "id": "bad",
+          "label": "I'd like to a coffee. I'd like finish."
+        },
+        {
+          "id": "bad2",
+          "label": "I'd like coffee. I'd like finishing."
+        }
+      ],
+      "answer": "ok"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "Con el cliente",
+        "en": "With the client"
+      },
+      "paragraphs": [
+        {
+          "text": "The client is in the room, so the team speaks softly.",
+          "heading": {
+            "es": "I'd like",
+            "en": "I'd like"
+          },
+          "image": "laptop-cafe",
+          "alt": "Laptop y café"
+        },
+        {
+          "text": "I'd like a coffee, please, Lina says."
+        },
+        {
+          "text": "Would you like tea, Ana asks the client. Yes, please."
+        },
+        {
+          "text": "Would you like sugar? No, thanks."
+        },
+        {
+          "text": "I'd is I would. She'd is she would. We'd is we would."
+        },
+        {
+          "text": "A noun comes straight after like. I'd like a coffee. She'd like the quiet room."
+        },
+        {
+          "text": "A verb needs to. I'd like to finish at five. He'd like to see the design."
+        },
+        {
+          "text": "Do not say I'd like finish. The to is part of the verb pattern."
+        },
+        {
+          "text": "Would you like to see the page? Yes, please. I would."
+        },
+        {
+          "text": "Yes, please and No, thanks are the short polite answers."
+        },
+        {
+          "text": "Do not answer Yes, I like. That means something you enjoy, not this offer.",
+          "heading": {
+            "es": "Would you like",
+            "en": "Would you like"
+          }
+        },
+        {
+          "text": "With Sam, Tom says I want water. It is direct, and Sam is a friend."
+        },
+        {
+          "text": "With the client, Tom says I'd like water, please."
+        },
+        {
+          "text": "The wish is the same. The tone is softer."
+        },
+        {
+          "text": "We would like two chairs near the window."
+        },
+        {
+          "text": "They would like to leave after the demo, not before it."
+        },
+        {
+          "text": "The coffee is finished. I'll make more. That is will, a decision now."
+        },
+        {
+          "text": "Then Lina returns to the client. I'd like one more minute, please."
+        },
+        {
+          "text": "Would you like to start? Yes, please."
+        },
+        {
+          "text": "Would like keeps the request kind. Please and thanks keep the answer kind."
+        }
+      ],
+      "glossary": {
+        "client": {
+          "es": "cliente",
+          "ipa": "/ˈklaɪənt/"
+        },
+        "room": {
+          "es": "cuarto",
+          "ipa": "/ruːm/"
+        },
+        "so": {
+          "es": "por eso",
+          "ipa": "/soʊ/"
+        },
+        "team": {
+          "es": "equipo",
+          "ipa": "/tiːm/"
+        },
+        "speaks": {
+          "es": "habla",
+          "ipa": "/spiːks/"
+        },
+        "softly": {
+          "es": "en voz baja",
+          "ipa": "/ˈsɔːftli/"
+        },
+        "i'd": {
+          "es": "me gustaría (I would)",
+          "ipa": "/aɪd/"
+        },
+        "coffee": {
+          "es": "café",
+          "ipa": "/ˈkɒfi/"
+        },
+        "please": {
+          "es": "por favor",
+          "ipa": "/pliːz/"
+        },
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "would": {
+          "es": "auxiliar de would like",
+          "ipa": "/wʊd/"
+        },
+        "tea": {
+          "es": "té",
+          "ipa": "/tiː/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "asks": {
+          "es": "pregunta",
+          "ipa": "/æsks/"
+        },
+        "sugar": {
+          "es": "azúcar",
+          "ipa": "/ˈʃʊɡər/"
+        },
+        "thanks": {
+          "es": "gracias",
+          "ipa": "/θæŋks/"
+        },
+        "she'd": {
+          "es": "a ella le gustaría",
+          "ipa": "/ʃiːd/"
+        },
+        "we'd": {
+          "es": "nos gustaría",
+          "ipa": "/wiːd/"
+        },
+        "noun": {
+          "es": "sustantivo",
+          "ipa": "/naʊn/"
+        },
+        "comes": {
+          "es": "viene",
+          "ipa": "/kʌmz/"
+        },
+        "straight": {
+          "es": "directamente",
+          "ipa": "/streɪt/"
+        },
+        "after": {
+          "es": "después",
+          "ipa": "/ˈæftər/"
+        },
+        "quiet": {
+          "es": "tranquilo",
+          "ipa": "/ˈkwaɪət/"
+        },
+        "verb": {
+          "es": "verbo",
+          "ipa": "/vɜːrb/"
+        },
+        "needs": {
+          "es": "necesita",
+          "ipa": "/niːdz/"
+        },
+        "finish": {
+          "es": "terminar",
+          "ipa": "/ˈfɪnɪʃ/"
+        },
+        "five": {
+          "es": "cinco",
+          "ipa": "/faɪv/"
+        },
+        "he'd": {
+          "es": "a él le gustaría",
+          "ipa": "/hiːd/"
+        },
+        "see": {
+          "es": "ver",
+          "ipa": "/siː/"
+        },
+        "design": {
+          "es": "diseñar / diseño",
+          "ipa": "/dɪˈzaɪn/"
+        },
+        "part": {
+          "es": "parte",
+          "ipa": "/pɑːrt/"
+        },
+        "pattern": {
+          "es": "patrón",
+          "ipa": "/ˈpætərn/"
+        },
+        "page": {
+          "es": "página",
+          "ipa": "/peɪdʒ/"
+        },
+        "short": {
+          "es": "corta",
+          "ipa": "/ʃɔːrt/"
+        },
+        "polite": {
+          "es": "cortés",
+          "ipa": "/pəˈlaɪt/"
+        },
+        "answers": {
+          "es": "responde",
+          "ipa": "/ˈænsərz/"
+        },
+        "answer": {
+          "es": "respuesta",
+          "ipa": "/ˈænsər/"
+        },
+        "means": {
+          "es": "significa",
+          "ipa": "/miːnz/"
+        },
+        "something": {
+          "es": "algo",
+          "ipa": "/ˈsʌmθɪŋ/"
+        },
+        "enjoy": {
+          "es": "disfrutar",
+          "ipa": "/ɪnˈdʒɔɪ/"
+        },
+        "offer": {
+          "es": "ofrecer",
+          "ipa": "/ˈɔːfər/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "want": {
+          "es": "querer",
+          "ipa": "/wɑːnt/"
+        },
+        "water": {
+          "es": "agua",
+          "ipa": "/ˈwɔːtər/"
+        },
+        "direct": {
+          "es": "directo",
+          "ipa": "/dəˈrekt/"
+        },
+        "friend": {
+          "es": "amigo",
+          "ipa": "/frend/"
+        },
+        "wish": {
+          "es": "desear",
+          "ipa": "/wɪʃ/"
+        },
+        "tone": {
+          "es": "tono",
+          "ipa": "/toʊn/"
+        },
+        "softer": {
+          "es": "más suave",
+          "ipa": "/ˈsɔːftər/"
+        },
+        "two": {
+          "es": "dos",
+          "ipa": "/tuː/"
+        },
+        "chair": {
+          "es": "silla",
+          "ipa": "/tʃer/"
+        },
+        "window": {
+          "es": "ventana",
+          "ipa": "/ˈwɪndoʊ/"
+        },
+        "leave": {
+          "es": "irse",
+          "ipa": "/liːv/"
+        },
+        "demo": {
+          "es": "demostración",
+          "ipa": "/ˈdemoʊ/"
+        },
+        "before": {
+          "es": "antes",
+          "ipa": "/bɪˈfɔːr/"
+        },
+        "finished": {
+          "es": "terminó",
+          "ipa": "/ˈfɪnɪʃt/"
+        },
+        "i'll": {
+          "es": "yo voy a, yo lo haré (I will)",
+          "ipa": "/aɪl/"
+        },
+        "make": {
+          "es": "hacer",
+          "ipa": "/meɪk/"
+        },
+        "more": {
+          "es": "más",
+          "ipa": "/mɔːr/"
+        },
+        "will": {
+          "es": "auxiliar de futuro",
+          "ipa": "/wɪl/"
+        },
+        "decision": {
+          "es": "decisión",
+          "ipa": "/dɪˈsɪʒən/"
+        },
+        "then": {
+          "es": "entonces",
+          "ipa": "/ðen/"
+        },
+        "returns": {
+          "es": "vuelve",
+          "ipa": "/rɪˈtɜːrnz/"
+        },
+        "one": {
+          "es": "una",
+          "ipa": "/wʌn/"
+        },
+        "minute": {
+          "es": "minuto",
+          "ipa": "/ˈmɪnɪt/"
+        },
+        "start": {
+          "es": "empezar",
+          "ipa": "/stɑːrt/"
+        },
+        "keeps": {
+          "es": "mantiene",
+          "ipa": "/kiːps/"
+        },
+        "request": {
+          "es": "petición",
+          "ipa": "/rɪˈkwest/"
+        },
+        "kind": {
+          "es": "amable",
+          "ipa": "/kaɪnd/"
+        },
+        "keep": {
+          "es": "mantener",
+          "ipa": "/kiːp/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Would like",
+      "en": "Would like"
+    },
+    "tracks": [
+      {
+        "id": "noun-t",
+        "title": {
+          "es": "El sustantivo",
+          "en": "The noun"
+        },
+        "sentences": [
+          "I'd like plus a noun is polite.",
+          "I'd like a coffee, please.",
+          "She'd like the quiet room.",
+          "We'd like two chairs.",
+          "I'd is I would.",
+          "She'd is she would.",
+          "The noun follows like with no to.",
+          "Say I'd like a coffee, not I'd like to a coffee.",
+          "Please sits at the end.",
+          "The client hears the soft form.",
+          "I like coffee means you enjoy it.",
+          "I'd like a coffee means you want one now, politely.",
+          "Ana repeats the contraction.",
+          "Would plus like plus the thing.",
+          "One more time. I'd like plus a noun is polite.",
+          "One more time. I'd like a coffee, please.",
+          "One more time. She'd like the quiet room.",
+          "One more time. We'd like two chairs.",
+          "One more time. I'd is I would.",
+          "One more time. She'd is she would.",
+          "One more time. The noun follows like with no to.",
+          "One more time. Say I'd like a coffee, not I'd like to a coffee.",
+          "One more time. Please sits at the end.",
+          "One more time. The client hears the soft form.",
+          "One more time. I like coffee means you enjoy it.",
+          "One more time. I'd like a coffee means you want one now, politely.",
+          "One more time. Ana repeats the contraction.",
+          "One more time. Would plus like plus the thing.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Would.",
+              "en": "Would."
+            },
+            "sentence": "I ____ like a coffee.",
+            "options": [
+              {
+                "id": "would",
+                "label": "would"
+              },
+              {
+                "id": "will",
+                "label": "will"
+              },
+              {
+                "id": "am",
+                "label": "am"
+              }
+            ],
+            "answer": "would",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Sustantivo.",
+              "en": "A noun."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "I'd like a coffee."
+              },
+              {
+                "id": "bad",
+                "label": "I'd like to a coffee."
+              },
+              {
+                "id": "bad2",
+                "label": "I like a coffee."
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Ella.",
+              "en": "She."
+            },
+            "sentence": "She ____ like the quiet room.",
+            "options": [
+              {
+                "id": "would",
+                "label": "would"
+              },
+              {
+                "id": "will",
+                "label": "will"
+              },
+              {
+                "id": "is",
+                "label": "is"
+              }
+            ],
+            "answer": "would",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "I"
+              },
+              {
+                "id": "w1",
+                "label": "would"
+              },
+              {
+                "id": "w2",
+                "label": "like"
+              },
+              {
+                "id": "w3",
+                "label": "a"
+              },
+              {
+                "id": "w4",
+                "label": "coffee"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "verb-t",
+        "title": {
+          "es": "El verbo",
+          "en": "The verb"
+        },
+        "sentences": [
+          "A verb after would like needs to.",
+          "I'd like to finish at five.",
+          "He'd like to see the design.",
+          "They would like to leave early.",
+          "Would you like to see the page?",
+          "Say I'd like to finish, not I'd like finish.",
+          "The base verb follows to.",
+          "Not to finishing, and not to finished.",
+          "Noun, no to. Verb, to.",
+          "I'd like a coffee. I'd like to finish.",
+          "Those two patterns are the lesson.",
+          "The client would like to start.",
+          "Lina would like to explain first.",
+          "To is the small word that matters.",
+          "One more time. A verb after would like needs to.",
+          "One more time. I'd like to finish at five.",
+          "One more time. He'd like to see the design.",
+          "One more time. They would like to leave early.",
+          "One more time. Would you like to see the page?",
+          "One more time. Say I'd like to finish, not I'd like finish.",
+          "One more time. The base verb follows to.",
+          "One more time. Not to finishing, and not to finished.",
+          "One more time. Noun, no to. Verb, to.",
+          "One more time. I'd like a coffee. I'd like to finish.",
+          "One more time. Those two patterns are the lesson.",
+          "One more time. The client would like to start.",
+          "One more time. Lina would like to explain first.",
+          "One more time. To is the small word that matters.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "To.",
+              "en": "To."
+            },
+            "sentence": "I'd like ____ finish at five.",
+            "options": [
+              {
+                "id": "to",
+                "label": "to"
+              },
+              {
+                "id": "a",
+                "label": "a"
+              },
+              {
+                "id": "for",
+                "label": "for"
+              }
+            ],
+            "answer": "to",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Verbo.",
+              "en": "A verb."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "I'd like to finish at five."
+              },
+              {
+                "id": "bad",
+                "label": "I'd like finish at five."
+              },
+              {
+                "id": "bad2",
+                "label": "I'd like to finishing."
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Ver.",
+              "en": "See."
+            },
+            "sentence": "Would you like ____ see the page?",
+            "options": [
+              {
+                "id": "to",
+                "label": "to"
+              },
+              {
+                "id": "a",
+                "label": "a"
+              },
+              {
+                "id": "for",
+                "label": "for"
+              }
+            ],
+            "answer": "to",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "I"
+              },
+              {
+                "id": "w1",
+                "label": "would"
+              },
+              {
+                "id": "w2",
+                "label": "like"
+              },
+              {
+                "id": "w3",
+                "label": "to"
+              },
+              {
+                "id": "w4",
+                "label": "finish"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "please-t",
+        "title": {
+          "es": "Please",
+          "en": "Please"
+        },
+        "sentences": [
+          "Offers use Would you like.",
+          "Would you like tea?",
+          "Yes, please.",
+          "Would you like sugar?",
+          "No, thanks.",
+          "Do not say Yes, I like for this offer.",
+          "Yes, please is the polite yes.",
+          "No, thanks is the polite no.",
+          "With a friend, I want water is fine.",
+          "With a client, I'd like water, please.",
+          "The coffee is finished, so I'll make more.",
+          "That sentence is will, not would like.",
+          "Then the polite line returns.",
+          "Would you like to start? Yes, please.",
+          "One more time. Offers use Would you like.",
+          "One more time. Would you like tea?",
+          "One more time. Yes, please.",
+          "One more time. Would you like sugar?",
+          "One more time. No, thanks.",
+          "One more time. Do not say Yes, I like for this offer.",
+          "One more time. Yes, please is the polite yes.",
+          "One more time. No, thanks is the polite no.",
+          "One more time. With a friend, I want water is fine.",
+          "One more time. With a client, I'd like water, please.",
+          "One more time. The coffee is finished, so I'll make more.",
+          "One more time. That sentence is will, not would like.",
+          "One more time. Then the polite line returns.",
+          "One more time. Would you like to start? Yes, please.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Oferta.",
+              "en": "An offer."
+            },
+            "sentence": "____ you like tea?",
+            "options": [
+              {
+                "id": "Would",
+                "label": "Would"
+              },
+              {
+                "id": "Do",
+                "label": "Do"
+              },
+              {
+                "id": "Are",
+                "label": "Are"
+              }
+            ],
+            "answer": "Would",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Sí.",
+              "en": "Yes."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "Yes, please."
+              },
+              {
+                "id": "bad",
+                "label": "Yes, I like."
+              },
+              {
+                "id": "bad2",
+                "label": "Yes, I will like."
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "No.",
+              "en": "No."
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "No, thanks."
+              },
+              {
+                "id": "bad",
+                "label": "No, I like."
+              },
+              {
+                "id": "bad2",
+                "label": "No, thanks you."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "Would"
+              },
+              {
+                "id": "w1",
+                "label": "you"
+              },
+              {
+                "id": "w2",
+                "label": "like"
+              },
+              {
+                "id": "w3",
+                "label": "tea"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos de una conversación cortés. Usa I'd like, I'd like to, y Would you like.",
+      "en": "Write 2 or 3 paragraphs of a polite conversation. Use I'd like, I'd like to, and Would you like."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "I'd like a coffee. I'd like to finish at five. Would you like tea? Yes, please. No, thanks.",
+      "en": "I'd like a coffee. I'd like to finish at five. Would you like tea? Yes, please. No, thanks."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Pide algo con I'd like y ofrece algo con Would you like. Cierra con please o thanks.",
+      "en": "Ask for something with I'd like and offer something with Would you like. Close with please or thanks."
+    },
+    "prompts": [
+      {
+        "say": "Ask for a noun with I'd like.",
+        "tip": {
+          "es": "I'd like a coffee, please.",
+          "en": "I'd like a coffee, please."
+        },
+        "keywords": [
+          "like"
+        ]
+      },
+      {
+        "say": "Say I'd like to plus a verb.",
+        "tip": {
+          "es": "I'd like to finish at five.",
+          "en": "I'd like to finish at five."
+        },
+        "keywords": [
+          "to"
+        ]
+      },
+      {
+        "say": "Offer with Would you like.",
+        "tip": {
+          "es": "Would you like tea?",
+          "en": "Would you like tea?"
+        },
+        "keywords": [
+          "would"
+        ]
+      },
+      {
+        "say": "Answer Yes, please or No, thanks.",
+        "tip": {
+          "es": "Yes, please.",
+          "en": "Yes, please."
+        },
+        "keywords": [
+          "please"
+        ]
+      },
+      {
+        "say": "Use she would like.",
+        "tip": {
+          "es": "She would like the quiet room.",
+          "en": "She would like the quiet room."
+        },
+        "keywords": [
+          "would"
+        ]
+      },
+      {
+        "say": "Soften want.",
+        "tip": {
+          "es": "I want water with a friend. I'd like water with a client.",
+          "en": "I'd like water with a client."
+        },
+        "keywords": [
+          "like"
+        ]
+      }
+    ]
+  }
+}
