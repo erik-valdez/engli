@@ -1,0 +1,1954 @@
+{
+  "id": 14,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "list",
+      "title": {
+        "es": "De always a never",
+        "en": "From always to never"
+      },
+      "highlight": "always",
+      "lead": {
+        "es": "Estos adverbios dicen con qué frecuencia pasa algo.",
+        "en": "These adverbs say how often something happens."
+      },
+      "lina": {
+        "es": "**Always** es todos los días. **Never** es cero. En medio viven usually, often y sometimes.",
+        "en": "**Always** is every day. **Never** is zero. In the middle live usually, often, and sometimes."
+      },
+      "rule": {
+        "text": {
+          "es": "De más a menos: **always, usually, often, sometimes, never**.",
+          "en": "From more to less: **always, usually, often, sometimes, never**."
+        },
+        "table": [
+          {
+            "left": "always",
+            "right": "100%",
+            "klass": "am"
+          },
+          {
+            "left": "sometimes",
+            "right": "some days",
+            "klass": "am"
+          },
+          {
+            "left": "never",
+            "right": "0%",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Never ya es negativo. No lo juntes con don't.",
+          "en": "Never is already negative. Do not join it with don't."
+        },
+        "bad": "I don't never work.",
+        "ok": "I never work on Sunday."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "¿Cuál es cero?",
+          "en": "Which one is zero?"
+        },
+        "options": [
+          {
+            "id": "never",
+            "label": "never"
+          },
+          {
+            "id": "always",
+            "label": "always"
+          },
+          {
+            "id": "often",
+            "label": "often"
+          }
+        ],
+        "answer": "never"
+      },
+      "formula": [
+        {
+          "text": "always"
+        },
+        {
+          "text": "usually",
+          "klass": "am"
+        },
+        {
+          "text": "never"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Lina",
+          "verb": "always",
+          "klass": "am",
+          "after": "starts at nine.",
+          "es": "Lina siempre empieza a las nueve."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "Tom",
+          "verb": "never",
+          "klass": "am",
+          "after": "misses the meeting.",
+          "es": "Tom nunca pierde la reunión."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "100%",
+          "to": "always"
+        },
+        {
+          "from": "often",
+          "to": "many days"
+        },
+        {
+          "from": "0%",
+          "to": "never"
+        }
+      ]
+    },
+    {
+      "id": "before",
+      "title": {
+        "es": "Antes del verbo",
+        "en": "Before the verb"
+      },
+      "highlight": "always",
+      "lead": {
+        "es": "Con un verbo normal, el adverbio va antes del verbo.",
+        "en": "With a normal verb, the adverb goes before the verb."
+      },
+      "lina": {
+        "es": "**She always starts** at nine. No digas She starts always.",
+        "en": "**She always starts** at nine. Do not say She starts always."
+      },
+      "rule": {
+        "text": {
+          "es": "Sujeto + adverbio + verbo: **I usually drink coffee. They sometimes walk.**",
+          "en": "Subject + adverb + verb: **I usually drink coffee. They sometimes walk.**"
+        },
+        "table": [
+          {
+            "left": "I usually drink",
+            "right": "before drink",
+            "klass": "am"
+          },
+          {
+            "left": "He often fixes",
+            "right": "before fixes",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "El adverbio no va después del verbo principal.",
+          "en": "The adverb does not go after the main verb."
+        },
+        "bad": "She starts always at nine.",
+        "ok": "She always starts at nine."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "¿Cuál es correcta?",
+          "en": "Which one is correct?"
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "She always starts at nine."
+          },
+          {
+            "id": "bad",
+            "label": "She starts always at nine."
+          },
+          {
+            "id": "bad2",
+            "label": "Always she starts at nine."
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "She"
+        },
+        {
+          "text": "always",
+          "klass": "am"
+        },
+        {
+          "text": "starts"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "She",
+          "verb": "always",
+          "klass": "am",
+          "after": "starts at nine.",
+          "es": "Ella siempre empieza a las nueve."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "He",
+          "verb": "often",
+          "klass": "am",
+          "after": "fixes bugs.",
+          "es": "Él a menudo arregla errores."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "always starts",
+          "to": "before the verb"
+        },
+        {
+          "from": "often fixes",
+          "to": "before the verb"
+        },
+        {
+          "from": "never misses",
+          "to": "before the verb"
+        }
+      ]
+    },
+    {
+      "id": "be",
+      "title": {
+        "es": "Después de be",
+        "en": "After be"
+      },
+      "highlight": "is",
+      "lead": {
+        "es": "Con am, is o are, el adverbio va después.",
+        "en": "With am, is, or are, the adverb goes after."
+      },
+      "lina": {
+        "es": "**She is always kind. They are sometimes busy.** Be primero, adverbio después.",
+        "en": "**She is always kind. They are sometimes busy.** Be first, adverb then."
+      },
+      "rule": {
+        "text": {
+          "es": "**be** + adverbio: **I am usually early. He is never late. We are often busy.**",
+          "en": "**be** + adverb: **I am usually early. He is never late. We are often busy.**"
+        },
+        "table": [
+          {
+            "left": "am usually",
+            "right": "after am",
+            "klass": "am"
+          },
+          {
+            "left": "is never",
+            "right": "after is",
+            "klass": "am"
+          },
+          {
+            "left": "are often",
+            "right": "after are",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No pongas el adverbio antes de am, is o are.",
+          "en": "Do not put the adverb before am, is, or are."
+        },
+        "bad": "She always is kind.",
+        "ok": "She is always kind."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "She ____ always kind.",
+        "options": [
+          {
+            "id": "is",
+            "label": "is"
+          },
+          {
+            "id": "always",
+            "label": "always"
+          },
+          {
+            "id": "are",
+            "label": "are"
+          }
+        ],
+        "answer": "is"
+      },
+      "formula": [
+        {
+          "text": "She"
+        },
+        {
+          "text": "is",
+          "klass": "am"
+        },
+        {
+          "text": "always kind"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "She",
+          "verb": "is",
+          "klass": "am",
+          "after": "always kind.",
+          "es": "Ella siempre es amable."
+        },
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "They",
+          "verb": "are",
+          "klass": "am",
+          "after": "sometimes busy.",
+          "es": "Ellos a veces están ocupados."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "is always",
+          "to": "after be"
+        },
+        {
+          "from": "are sometimes",
+          "to": "after be"
+        },
+        {
+          "from": "am usually",
+          "to": "after be"
+        }
+      ]
+    },
+    {
+      "id": "how-often",
+      "title": {
+        "es": "How often",
+        "en": "How often"
+      },
+      "highlight": "often",
+      "lead": {
+        "es": "How often pregunta la frecuencia. La respuesta usa uno de estos adverbios.",
+        "en": "How often asks about frequency. The answer uses one of these adverbs."
+      },
+      "lina": {
+        "es": "**How often do you study?** I sometimes study at night.",
+        "en": "**How often do you study?** I sometimes study at night."
+      },
+      "rule": {
+        "text": {
+          "es": "**How often** + do/does + sujeto + verbo. **How often does he code? He often codes.**",
+          "en": "**How often** + do/does + subject + verb. **How often does he code? He often codes.**"
+        },
+        "table": [
+          {
+            "left": "do you",
+            "right": "I always",
+            "klass": "am"
+          },
+          {
+            "left": "does she",
+            "right": "She sometimes",
+            "klass": "am"
+          },
+          {
+            "left": "do they",
+            "right": "They never",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Does en la pregunta, pero la -s del verbo vuelve en la respuesta.",
+          "en": "Does in the question, but the verb's -s comes back in the answer."
+        },
+        "bad": "How often she works?",
+        "ok": "How often does she work?"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "How often ____ you study?",
+        "options": [
+          {
+            "id": "do",
+            "label": "do"
+          },
+          {
+            "id": "does",
+            "label": "does"
+          },
+          {
+            "id": "are",
+            "label": "are"
+          }
+        ],
+        "answer": "do"
+      },
+      "formula": [
+        {
+          "text": "How often"
+        },
+        {
+          "text": "do",
+          "klass": "am"
+        },
+        {
+          "text": "you work"
+        }
+      ],
+      "examples": [
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "How often",
+          "verb": "do",
+          "klass": "am",
+          "after": "you work at home?",
+          "es": "¿Con qué frecuencia trabajas en casa?"
+        },
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "How often",
+          "verb": "does",
+          "klass": "am",
+          "after": "she call?",
+          "es": "¿Con qué frecuencia llama ella?"
+        }
+      ],
+      "pairs": [
+        {
+          "from": "How often do you…?",
+          "to": "I sometimes…"
+        },
+        {
+          "from": "How often does she…?",
+          "to": "She usually…"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": {
+        "es": "Cero por ciento.",
+        "en": "Zero percent."
+      },
+      "options": [
+        {
+          "id": "never",
+          "label": "never"
+        },
+        {
+          "id": "always",
+          "label": "always"
+        },
+        {
+          "id": "often",
+          "label": "often"
+        }
+      ],
+      "answer": "never"
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": {
+        "es": "Todos los días.",
+        "en": "Every day."
+      },
+      "options": [
+        {
+          "id": "always",
+          "label": "always"
+        },
+        {
+          "id": "never",
+          "label": "never"
+        },
+        {
+          "id": "sometimes",
+          "label": "sometimes"
+        }
+      ],
+      "answer": "always"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "Ella siempre empieza a las nueve.",
+        "en": "She always starts at nine."
+      },
+      "sentence": "She ____ starts at nine.",
+      "options": [
+        {
+          "id": "always",
+          "label": "always"
+        },
+        {
+          "id": "never",
+          "label": "never"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        }
+      ],
+      "answer": "always"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "Él a menudo arregla errores.",
+        "en": "He often fixes bugs."
+      },
+      "sentence": "He ____ fixes bugs.",
+      "options": [
+        {
+          "id": "often",
+          "label": "often"
+        },
+        {
+          "id": "never",
+          "label": "never"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        }
+      ],
+      "answer": "often"
+    },
+    {
+      "id": "e5",
+      "type": "fill",
+      "prompt": {
+        "es": "Yo a veces trabajo en casa.",
+        "en": "I sometimes work at home."
+      },
+      "sentence": "I ____ work at home.",
+      "options": [
+        {
+          "id": "sometimes",
+          "label": "sometimes"
+        },
+        {
+          "id": "always",
+          "label": "always"
+        },
+        {
+          "id": "am",
+          "label": "am"
+        }
+      ],
+      "answer": "sometimes"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "Yo nunca trabajo el domingo.",
+        "en": "I never work on Sunday."
+      },
+      "sentence": "I ____ work on Sunday.",
+      "options": [
+        {
+          "id": "never",
+          "label": "never"
+        },
+        {
+          "id": "always",
+          "label": "always"
+        },
+        {
+          "id": "don't",
+          "label": "don't"
+        }
+      ],
+      "answer": "never"
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "She always starts at nine."
+        },
+        {
+          "id": "bad",
+          "label": "She starts always at nine."
+        },
+        {
+          "id": "bad2",
+          "label": "She starts at nine always first."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e8",
+      "type": "fill",
+      "prompt": {
+        "es": "Ella siempre es amable.",
+        "en": "She is always kind."
+      },
+      "sentence": "She is ____ kind.",
+      "options": [
+        {
+          "id": "always",
+          "label": "always"
+        },
+        {
+          "id": "never",
+          "label": "never"
+        },
+        {
+          "id": "often",
+          "label": "often"
+        }
+      ],
+      "answer": "always"
+    },
+    {
+      "id": "e9",
+      "type": "choice",
+      "prompt": {
+        "es": "Después de be.",
+        "en": "After be."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "He is never late."
+        },
+        {
+          "id": "bad",
+          "label": "He never is late."
+        },
+        {
+          "id": "bad2",
+          "label": "Never he is late."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e10",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Con qué frecuencia estudias?",
+        "en": "How often do you study?"
+      },
+      "sentence": "How often ____ you study?",
+      "options": [
+        {
+          "id": "do",
+          "label": "do"
+        },
+        {
+          "id": "does",
+          "label": "does"
+        },
+        {
+          "id": "are",
+          "label": "are"
+        }
+      ],
+      "answer": "do"
+    },
+    {
+      "id": "e11",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Con qué frecuencia programa él?",
+        "en": "How often does he code?"
+      },
+      "sentence": "How often ____ he code?",
+      "options": [
+        {
+          "id": "does",
+          "label": "does"
+        },
+        {
+          "id": "do",
+          "label": "do"
+        },
+        {
+          "id": "is",
+          "label": "is"
+        }
+      ],
+      "answer": "does"
+    },
+    {
+      "id": "e12",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "She"
+        },
+        {
+          "id": "w1",
+          "label": "always"
+        },
+        {
+          "id": "w2",
+          "label": "starts"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "She"
+        },
+        {
+          "id": "w1",
+          "label": "is"
+        },
+        {
+          "id": "w2",
+          "label": "always"
+        },
+        {
+          "id": "w3",
+          "label": "kind"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e14",
+      "type": "choice",
+      "prompt": {
+        "es": "No juntes never con don't.",
+        "en": "Do not join never with don't."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "I never work on Sunday."
+        },
+        {
+          "id": "bad",
+          "label": "I don't never work."
+        },
+        {
+          "id": "bad2",
+          "label": "I never don't work."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e15",
+      "type": "fill",
+      "prompt": {
+        "es": "Ellos a veces están ocupados.",
+        "en": "They are sometimes busy."
+      },
+      "sentence": "They are ____ busy.",
+      "options": [
+        {
+          "id": "sometimes",
+          "label": "sometimes"
+        },
+        {
+          "id": "never",
+          "label": "never"
+        },
+        {
+          "id": "work",
+          "label": "work"
+        }
+      ],
+      "answer": "sometimes"
+    },
+    {
+      "id": "e16",
+      "type": "fill",
+      "prompt": {
+        "es": "Yo normalmente tomo café.",
+        "en": "I usually drink coffee."
+      },
+      "sentence": "I ____ drink coffee.",
+      "options": [
+        {
+          "id": "usually",
+          "label": "usually"
+        },
+        {
+          "id": "never",
+          "label": "never"
+        },
+        {
+          "id": "am",
+          "label": "am"
+        }
+      ],
+      "answer": "usually"
+    },
+    {
+      "id": "e17",
+      "type": "choice",
+      "prompt": {
+        "es": "Respuesta natural.",
+        "en": "A natural answer."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "I sometimes study at night."
+        },
+        {
+          "id": "bad",
+          "label": "I study sometimes at night first."
+        },
+        {
+          "id": "bad2",
+          "label": "Sometimes I am study."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e18",
+      "type": "fill",
+      "prompt": {
+        "es": "Él nunca llega tarde.",
+        "en": "He is never late."
+      },
+      "sentence": "He is ____ late.",
+      "options": [
+        {
+          "id": "never",
+          "label": "never"
+        },
+        {
+          "id": "always",
+          "label": "always"
+        },
+        {
+          "id": "often",
+          "label": "often"
+        }
+      ],
+      "answer": "never"
+    },
+    {
+      "id": "e19",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "How"
+        },
+        {
+          "id": "w1",
+          "label": "often"
+        },
+        {
+          "id": "w2",
+          "label": "do"
+        },
+        {
+          "id": "w3",
+          "label": "you"
+        },
+        {
+          "id": "w4",
+          "label": "work"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "id": "e20",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: ella no trabaja.",
+        "en": "Review: she doesn't work."
+      },
+      "sentence": "On Sunday she ____ work.",
+      "options": [
+        {
+          "id": "doesn't",
+          "label": "doesn't"
+        },
+        {
+          "id": "don't",
+          "label": "don't"
+        },
+        {
+          "id": "not",
+          "label": "not"
+        }
+      ],
+      "answer": "doesn't",
+      "review": 13
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "La rutina de Lina",
+        "en": "Lina's routine"
+      },
+      "paragraphs": [
+        {
+          "text": "Lina always starts at nine. She always opens the laptop first and reads the tickets.",
+          "heading": {
+            "es": "Cada mañana",
+            "en": "Every morning"
+          },
+          "image": "laptop-cafe",
+          "alt": "Laptop y café"
+        },
+        {
+          "text": "She usually drinks coffee at her desk. The mug is pink, and the coffee is hot."
+        },
+        {
+          "text": "Tom usually comes at nine too. He often fixes a small bug before the meeting."
+        },
+        {
+          "text": "Mia often designs in the morning. She sometimes changes a button after lunch."
+        },
+        {
+          "text": "Sam sometimes works at home. He never misses the morning meeting."
+        },
+        {
+          "text": "Ana is always kind, and she is usually early. The team is sometimes busy."
+        },
+        {
+          "text": "I never code on Sunday, Lina says. I sometimes study English at night."
+        },
+        {
+          "text": "How often do you work at home? Ana asks. I sometimes work at home, Tom says."
+        },
+        {
+          "text": "How often does Mia call a client? She sometimes calls, but she usually writes an email."
+        },
+        {
+          "text": "They often share files. They always check the tests before the end of the day."
+        },
+        {
+          "text": "After lunch, Lina usually walks for ten minutes. She sometimes buys tea.",
+          "heading": {
+            "es": "¿Con qué frecuencia?",
+            "en": "How often?"
+          }
+        },
+        {
+          "text": "Tom is never late for the meeting. He is usually at his desk at nine."
+        },
+        {
+          "text": "The bus often comes at six. Lina sometimes takes it, and she sometimes walks."
+        },
+        {
+          "text": "We always rest on Sunday, Sam says. We never open the work laptop."
+        },
+        {
+          "text": "How often do they play a game? They sometimes play on Friday."
+        },
+        {
+          "text": "Ana often says the rule: before the verb, but after be."
+        },
+        {
+          "text": "She always starts. She is always kind. The two places are different."
+        },
+        {
+          "text": "I usually feel calm here, Lina says. I rarely feel tired in the morning."
+        },
+        {
+          "text": "The team usually finishes the big task on Thursday. They sometimes finish on Friday."
+        },
+        {
+          "text": "How often does the week feel long? Sometimes. But Monday always starts on time."
+        }
+      ],
+      "glossary": {
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "always": {
+          "es": "siempre",
+          "ipa": "/ˈɔːlweɪz/"
+        },
+        "starts": {
+          "es": "empieza",
+          "ipa": "/stɑːrts/"
+        },
+        "nine": {
+          "es": "nueve",
+          "ipa": "/naɪn/"
+        },
+        "opens": {
+          "es": "abre",
+          "ipa": "/ˈoʊpənz/"
+        },
+        "laptop": {
+          "es": "laptop, portátil",
+          "ipa": "/ˈlæptɑːp/"
+        },
+        "reads": {
+          "es": "lee",
+          "ipa": "/riːdz/"
+        },
+        "ticket": {
+          "es": "ticket",
+          "ipa": "/ˈtɪkɪt/"
+        },
+        "usually": {
+          "es": "normalmente",
+          "ipa": "/ˈjuːʒuəli/"
+        },
+        "drinks": {
+          "es": "bebe",
+          "ipa": "/drɪŋks/"
+        },
+        "coffee": {
+          "es": "café",
+          "ipa": "/ˈkɒfi/"
+        },
+        "desk": {
+          "es": "escritorio",
+          "ipa": "/desk/"
+        },
+        "mug": {
+          "es": "taza",
+          "ipa": "/mʌɡ/"
+        },
+        "pink": {
+          "es": "rosa",
+          "ipa": "/pɪŋk/"
+        },
+        "hot": {
+          "es": "caliente",
+          "ipa": "/hɑːt/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "comes": {
+          "es": "viene",
+          "ipa": "/kʌmz/"
+        },
+        "often": {
+          "es": "a menudo",
+          "ipa": "/ˈɒfən/"
+        },
+        "fixes": {
+          "es": "corrige",
+          "ipa": "/ˈfɪksɪz/"
+        },
+        "small": {
+          "es": "pequeño",
+          "ipa": "/smɔːl/"
+        },
+        "bug": {
+          "es": "fallo",
+          "ipa": "/bʌɡ/"
+        },
+        "before": {
+          "es": "antes",
+          "ipa": "/bɪˈfɔːr/"
+        },
+        "meeting": {
+          "es": "reunión",
+          "ipa": "/ˈmiːtɪŋ/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "designs": {
+          "es": "diseña",
+          "ipa": "/dɪˈzaɪnz/"
+        },
+        "morning": {
+          "es": "mañana",
+          "ipa": "/ˈmɔːrnɪŋ/"
+        },
+        "sometimes": {
+          "es": "a veces",
+          "ipa": "/ˈsʌmtaɪmz/"
+        },
+        "changes": {
+          "es": "cambia",
+          "ipa": "/ˈtʃeɪndʒɪz/"
+        },
+        "button": {
+          "es": "botón",
+          "ipa": "/ˈbʌtən/"
+        },
+        "after": {
+          "es": "después",
+          "ipa": "/ˈæftər/"
+        },
+        "lunch": {
+          "es": "almuerzo",
+          "ipa": "/lʌntʃ/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "works": {
+          "es": "trabaja",
+          "ipa": "/wɜːrks/"
+        },
+        "home": {
+          "es": "casa",
+          "ipa": "/hoʊm/"
+        },
+        "never": {
+          "es": "nunca",
+          "ipa": "/ˈnevər/"
+        },
+        "misses": {
+          "es": "pierde",
+          "ipa": "/ˈmɪsɪz/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "kind": {
+          "es": "amable",
+          "ipa": "/kaɪnd/"
+        },
+        "early": {
+          "es": "temprano",
+          "ipa": "/ˈɜːrli/"
+        },
+        "team": {
+          "es": "equipo",
+          "ipa": "/tiːm/"
+        },
+        "busy": {
+          "es": "ocupado",
+          "ipa": "/ˈbɪzi/"
+        },
+        "code": {
+          "es": "código / programar",
+          "ipa": "/koʊd/"
+        },
+        "sunday": {
+          "es": "domingo",
+          "ipa": "/ˈsʌndeɪ/"
+        },
+        "study": {
+          "es": "estudiar",
+          "ipa": "/ˈstʌdi/"
+        },
+        "english": {
+          "es": "inglés",
+          "ipa": "/ˈɪŋɡlɪʃ/"
+        },
+        "night": {
+          "es": "noche",
+          "ipa": "/naɪt/"
+        },
+        "work": {
+          "es": "trabajo",
+          "ipa": "/wɜːrk/"
+        },
+        "asks": {
+          "es": "pregunta",
+          "ipa": "/æsks/"
+        },
+        "call": {
+          "es": "llamada",
+          "ipa": "/kɔːl/"
+        },
+        "client": {
+          "es": "cliente",
+          "ipa": "/ˈklaɪənt/"
+        },
+        "writes": {
+          "es": "escribe",
+          "ipa": "/raɪts/"
+        },
+        "email": {
+          "es": "correo",
+          "ipa": "/ˈiːmeɪl/"
+        },
+        "share": {
+          "es": "compartir",
+          "ipa": "/ʃer/"
+        },
+        "files": {
+          "es": "archivos",
+          "ipa": "/faɪlz/"
+        },
+        "check": {
+          "es": "revisar",
+          "ipa": "/tʃek/"
+        },
+        "tests": {
+          "es": "pruebas",
+          "ipa": "/tests/"
+        },
+        "end": {
+          "es": "fin",
+          "ipa": "/end/"
+        },
+        "walks": {
+          "es": "camina",
+          "ipa": "/wɔːks/"
+        },
+        "ten": {
+          "es": "diez",
+          "ipa": "/ten/"
+        },
+        "minutes": {
+          "es": "minutos",
+          "ipa": "/ˈmɪnɪts/"
+        },
+        "buys": {
+          "es": "compra",
+          "ipa": "/baɪz/"
+        },
+        "tea": {
+          "es": "té",
+          "ipa": "/tiː/"
+        },
+        "late": {
+          "es": "tarde",
+          "ipa": "/leɪt/"
+        },
+        "bus": {
+          "es": "autobús",
+          "ipa": "/bʌs/"
+        },
+        "six": {
+          "es": "seis",
+          "ipa": "/sɪks/"
+        },
+        "takes": {
+          "es": "toma",
+          "ipa": "/teɪks/"
+        },
+        "rest": {
+          "es": "descansar",
+          "ipa": "/rest/"
+        },
+        "open": {
+          "es": "abrir / abierto",
+          "ipa": "/ˈoʊpən/"
+        },
+        "play": {
+          "es": "jugar",
+          "ipa": "/pleɪ/"
+        },
+        "game": {
+          "es": "juego",
+          "ipa": "/ɡeɪm/"
+        },
+        "friday": {
+          "es": "viernes",
+          "ipa": "/ˈfraɪdeɪ/"
+        },
+        "rule": {
+          "es": "regla",
+          "ipa": "/ruːl/"
+        },
+        "verb": {
+          "es": "verbo",
+          "ipa": "/vɜːrb/"
+        },
+        "be": {
+          "es": "ser, estar",
+          "ipa": "/biː/"
+        },
+        "two": {
+          "es": "dos",
+          "ipa": "/tuː/"
+        },
+        "place": {
+          "es": "lugar",
+          "ipa": "/pleɪs/"
+        },
+        "different": {
+          "es": "diferente",
+          "ipa": "/ˈdɪfrənt/"
+        },
+        "feel": {
+          "es": "sentir",
+          "ipa": "/fiːl/"
+        },
+        "calm": {
+          "es": "tranquilo",
+          "ipa": "/kɑːm/"
+        },
+        "rarely": {
+          "es": "rara vez",
+          "ipa": "/ˈrerli/"
+        },
+        "tired": {
+          "es": "cansado",
+          "ipa": "/ˈtaɪərd/"
+        },
+        "finishes": {
+          "es": "termina",
+          "ipa": "/ˈfɪnɪʃɪz/"
+        },
+        "big": {
+          "es": "grande",
+          "ipa": "/bɪɡ/"
+        },
+        "task": {
+          "es": "tarea",
+          "ipa": "/tæsk/"
+        },
+        "thursday": {
+          "es": "jueves",
+          "ipa": "/ˈθɜːrzdeɪ/"
+        },
+        "finish": {
+          "es": "terminar",
+          "ipa": "/ˈfɪnɪʃ/"
+        },
+        "week": {
+          "es": "semana",
+          "ipa": "/wiːk/"
+        },
+        "long": {
+          "es": "largo",
+          "ipa": "/lɔːŋ/"
+        },
+        "monday": {
+          "es": "lunes",
+          "ipa": "/ˈmʌndeɪ/"
+        },
+        "time": {
+          "es": "vez",
+          "ipa": "/taɪm/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Frecuencia",
+      "en": "Frequency"
+    },
+    "tracks": [
+      {
+        "id": "scale",
+        "title": {
+          "es": "La escala",
+          "en": "The scale"
+        },
+        "sentences": [
+          "Ana writes five words on the board: always, usually, often, sometimes, never.",
+          "Always means every time, one hundred percent.",
+          "Never means zero. It does not happen.",
+          "Usually is almost always, and often is many days.",
+          "Sometimes is not a habit. It happens on some days only.",
+          "Lina always starts at nine.",
+          "She usually drinks coffee at her desk.",
+          "Tom often fixes a bug before the meeting.",
+          "Mia sometimes changes a button after lunch.",
+          "Sam never misses the morning meeting.",
+          "Never is already negative, Ana says.",
+          "Do not say I don't never work. Say I never work on Sunday.",
+          "The team repeats the five words from always to never.",
+          "The scale is clear, and the examples match the office.",
+          "One more time. Ana writes five words on the board: always, usually, often, sometimes, never.",
+          "One more time. Always means every time, one hundred percent.",
+          "One more time. Never means zero. It does not happen.",
+          "One more time. Usually is almost always, and often is many days.",
+          "One more time. Sometimes is not a habit. It happens on some days only.",
+          "One more time. Lina always starts at nine.",
+          "One more time. She usually drinks coffee at her desk.",
+          "One more time. Tom often fixes a bug before the meeting.",
+          "One more time. Mia sometimes changes a button after lunch.",
+          "One more time. Sam never misses the morning meeting.",
+          "One more time. Never is already negative, Ana says.",
+          "One more time. Do not say I don't never work. Say I never work on Sunday.",
+          "One more time. The team repeats the five words from always to never.",
+          "One more time. The scale is clear, and the examples match the office.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly."
+        ],
+        "questions": [
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es cero?",
+              "en": "Which one is zero?"
+            },
+            "options": [
+              {
+                "id": "never",
+                "label": "never"
+              },
+              {
+                "id": "always",
+                "label": "always"
+              },
+              {
+                "id": "often",
+                "label": "often"
+              }
+            ],
+            "answer": "never",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Lina siempre empieza a las nueve.",
+              "en": "Lina always starts at nine."
+            },
+            "sentence": "She ____ starts at nine.",
+            "options": [
+              {
+                "id": "always",
+                "label": "always"
+              },
+              {
+                "id": "never",
+                "label": "never"
+              },
+              {
+                "id": "is",
+                "label": "is"
+              }
+            ],
+            "answer": "always",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál frase es correcta?",
+              "en": "Which sentence is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "I never work on Sunday."
+              },
+              {
+                "id": "bad",
+                "label": "I don't never work."
+              },
+              {
+                "id": "bad2",
+                "label": "I never don't work."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Sam y la reunión…",
+              "en": "Sam and the meeting…"
+            },
+            "options": [
+              {
+                "id": "never",
+                "label": "He never misses it."
+              },
+              {
+                "id": "always",
+                "label": "He always misses it."
+              },
+              {
+                "id": "no",
+                "label": "He doesn't have meetings."
+              }
+            ],
+            "answer": "never",
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "place",
+        "title": {
+          "es": "El lugar",
+          "en": "The place"
+        },
+        "sentences": [
+          "The adverb has two places, Ana says.",
+          "With a normal verb, it goes before the verb.",
+          "She always starts at nine. Not she starts always.",
+          "He often fixes bugs. Not he fixes often bugs.",
+          "I sometimes work at home. The adverb is before work.",
+          "With be, the adverb goes after am, is, or are.",
+          "She is always kind. They are sometimes busy.",
+          "He is never late. Not he never is late.",
+          "I am usually early on Monday.",
+          "Ana points: before the main verb, after be.",
+          "Lina repeats, I usually drink coffee.",
+          "Tom repeats, I am usually early.",
+          "The two patterns are easy when you hear both.",
+          "She always starts, and she is always kind.",
+          "One more time. The adverb has two places, Ana says.",
+          "One more time. With a normal verb, it goes before the verb.",
+          "One more time. She always starts at nine. Not she starts always.",
+          "One more time. He often fixes bugs. Not he fixes often bugs.",
+          "One more time. I sometimes work at home. The adverb is before work.",
+          "One more time. With be, the adverb goes after am, is, or are.",
+          "One more time. She is always kind. They are sometimes busy.",
+          "One more time. He is never late. Not he never is late.",
+          "One more time. I am usually early on Monday.",
+          "One more time. Ana points: before the main verb, after be.",
+          "One more time. Lina repeats, I usually drink coffee.",
+          "One more time. Tom repeats, I am usually early.",
+          "One more time. The two patterns are easy when you hear both.",
+          "One more time. She always starts, and she is always kind.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same."
+        ],
+        "questions": [
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "She always starts at nine."
+              },
+              {
+                "id": "bad",
+                "label": "She starts always at nine."
+              },
+              {
+                "id": "bad2",
+                "label": "Always she is starts."
+              }
+            ],
+            "answer": "ok",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Con be…",
+              "en": "With be…"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "She is always kind."
+              },
+              {
+                "id": "bad",
+                "label": "She always is kind."
+              },
+              {
+                "id": "bad2",
+                "label": "She kind is always."
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Él nunca llega tarde.",
+              "en": "He is never late."
+            },
+            "sentence": "He is ____ late.",
+            "options": [
+              {
+                "id": "never",
+                "label": "never"
+              },
+              {
+                "id": "always",
+                "label": "always"
+              },
+              {
+                "id": "often",
+                "label": "often"
+              }
+            ],
+            "answer": "never",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "I"
+              },
+              {
+                "id": "w1",
+                "label": "usually"
+              },
+              {
+                "id": "w2",
+                "label": "drink"
+              },
+              {
+                "id": "w3",
+                "label": "coffee"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "often-q",
+        "title": {
+          "es": "How often",
+          "en": "How often"
+        },
+        "sentences": [
+          "Ana asks, How often do you work at home?",
+          "Tom says, I sometimes work at home.",
+          "How often do you study English? she asks Lina.",
+          "I sometimes study at night, Lina says.",
+          "How often does Mia call a client?",
+          "She sometimes calls, but she usually writes an email.",
+          "How often does Tom come late? He is never late.",
+          "How often do they play a game? They sometimes play on Friday.",
+          "The question is How often plus do or does.",
+          "How often do you work? How often does she call?",
+          "In the answer, he, she, and it take the s again.",
+          "He often codes. She usually writes.",
+          "Do not ask How often she works. Ask How often does she work?",
+          "The team answers with always, usually, often, sometimes, or never.",
+          "One more time. Ana asks, How often do you work at home?",
+          "One more time. Tom says, I sometimes work at home.",
+          "One more time. How often do you study English? she asks Lina.",
+          "One more time. I sometimes study at night, Lina says.",
+          "One more time. How often does Mia call a client?",
+          "One more time. She sometimes calls, but she usually writes an email.",
+          "One more time. How often does Tom come late? He is never late.",
+          "One more time. How often do they play a game? They sometimes play on Friday.",
+          "One more time. The question is How often plus do or does.",
+          "One more time. How often do you work? How often does she call?",
+          "One more time. In the answer, he, she, and it take the s again.",
+          "One more time. He often codes. She usually writes.",
+          "One more time. Do not ask How often she works. Ask How often does she work?",
+          "One more time. The team answers with always, usually, often, sometimes, or never.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "¿Con qué frecuencia trabajas?",
+              "en": "How often do you work?"
+            },
+            "sentence": "How often ____ you work?",
+            "options": [
+              {
+                "id": "do",
+                "label": "do"
+              },
+              {
+                "id": "does",
+                "label": "does"
+              },
+              {
+                "id": "are",
+                "label": "are"
+              }
+            ],
+            "answer": "do",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "¿Con qué frecuencia llama ella?",
+              "en": "How often does she call?"
+            },
+            "sentence": "How often ____ she call?",
+            "options": [
+              {
+                "id": "does",
+                "label": "does"
+              },
+              {
+                "id": "do",
+                "label": "do"
+              },
+              {
+                "id": "is",
+                "label": "is"
+              }
+            ],
+            "answer": "does",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Tom llega tarde…",
+              "en": "Tom comes late…"
+            },
+            "options": [
+              {
+                "id": "never",
+                "label": "He is never late."
+              },
+              {
+                "id": "always",
+                "label": "He is always late."
+              },
+              {
+                "id": "often",
+                "label": "He often comes late."
+              }
+            ],
+            "answer": "never",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "How"
+              },
+              {
+                "id": "w1",
+                "label": "often"
+              },
+              {
+                "id": "w2",
+                "label": "does"
+              },
+              {
+                "id": "w3",
+                "label": "she"
+              },
+              {
+                "id": "w4",
+                "label": "work"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre tu semana. Usa always, usually, often, sometimes y never. Pon el adverbio antes del verbo, o después de be.",
+      "en": "Write 2 or 3 paragraphs about your week. Use always, usually, often, sometimes, and never. Put the adverb before the verb, or after be."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "I always start at nine. She is usually kind. I never code on Sunday.",
+      "en": "I always start at nine. She is usually kind. I never code on Sunday."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Di con qué frecuencia haces tres cosas. Usa always, sometimes o never.",
+      "en": "Say how often you do three things. Use always, sometimes, or never."
+    },
+    "prompts": [
+      {
+        "say": "Say something you always do.",
+        "tip": {
+          "es": "I always start at nine.",
+          "en": "I always start at nine."
+        },
+        "keywords": [
+          "always"
+        ]
+      },
+      {
+        "say": "Say something you usually do.",
+        "tip": {
+          "es": "I usually drink coffee.",
+          "en": "I usually drink coffee."
+        },
+        "keywords": [
+          "usually"
+        ]
+      },
+      {
+        "say": "Say something you sometimes do.",
+        "tip": {
+          "es": "I sometimes work at home.",
+          "en": "I sometimes work at home."
+        },
+        "keywords": [
+          "sometimes"
+        ]
+      },
+      {
+        "say": "Say something you never do.",
+        "tip": {
+          "es": "I never miss the meeting.",
+          "en": "I never miss the meeting."
+        },
+        "keywords": [
+          "never"
+        ]
+      },
+      {
+        "say": "Use be: She is always kind.",
+        "tip": {
+          "es": "She is always kind.",
+          "en": "She is always kind."
+        },
+        "keywords": [
+          "always"
+        ]
+      },
+      {
+        "say": "Ask: How often do you study?",
+        "tip": {
+          "es": "How often do you study?",
+          "en": "How often do you study?"
+        },
+        "keywords": [
+          "often"
+        ]
+      }
+    ]
+  }
+}

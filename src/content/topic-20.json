@@ -1,0 +1,1966 @@
+{
+  "id": 20,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "and",
+      "title": {
+        "es": "And suma",
+        "en": "And adds"
+      },
+      "highlight": "and",
+      "lead": {
+        "es": "And une dos ideas que van juntas.",
+        "en": "And joins two ideas that go together."
+      },
+      "lina": {
+        "es": "She opens the laptop **and** she reads the ticket. Las dos cosas pasan.",
+        "en": "She opens the laptop **and** she reads the ticket. Both things happen."
+      },
+      "rule": {
+        "text": {
+          "es": "**and** suma. **She is kind and she is early. I like coffee and I like coding.**",
+          "en": "**and** adds. **She is kind and she is early. I like coffee and I like coding.**"
+        },
+        "table": [
+          {
+            "left": "and",
+            "right": "both true",
+            "klass": "am"
+          },
+          {
+            "left": "A and B",
+            "right": "together",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "And no muestra contraste ni resultado.",
+          "en": "And does not show contrast or result."
+        },
+        "bad": "She is tired and the mug is empty, if you mean contrast.",
+        "ok": "She is tired, but the meeting is short."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "She opens the laptop ____ she reads the ticket.",
+        "options": [
+          {
+            "id": "and",
+            "label": "and"
+          },
+          {
+            "id": "but",
+            "label": "but"
+          },
+          {
+            "id": "so",
+            "label": "so"
+          }
+        ],
+        "answer": "and"
+      },
+      "formula": [
+        {
+          "text": "opens"
+        },
+        {
+          "text": "and",
+          "klass": "am"
+        },
+        {
+          "text": "reads"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Laptop",
+          "before": "She opens the laptop",
+          "verb": "and",
+          "klass": "am",
+          "after": "she reads the ticket.",
+          "es": "Abre la laptop y lee el ticket."
+        },
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "Tom codes",
+          "verb": "and",
+          "klass": "am",
+          "after": "Mia designs.",
+          "es": "Tom programa y Mia diseña."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "and",
+          "to": "add"
+        },
+        {
+          "from": "idea + idea",
+          "to": "together"
+        }
+      ]
+    },
+    {
+      "id": "but",
+      "title": {
+        "es": "But contrasta",
+        "en": "But contrasts"
+      },
+      "highlight": "but",
+      "lead": {
+        "es": "But une dos ideas diferentes o sorprendentes.",
+        "en": "But joins two different or surprising ideas."
+      },
+      "lina": {
+        "es": "She wants coffee, **but** the mug is empty. La segunda idea cambia la primera.",
+        "en": "She wants coffee, **but** the mug is empty. The second idea changes the first."
+      },
+      "rule": {
+        "text": {
+          "es": "**but** muestra contraste: **I am tired, but I stay. The test is short, but it fails.**",
+          "en": "**but** shows contrast: **I am tired, but I stay. The test is short, but it fails.**"
+        },
+        "table": [
+          {
+            "left": "but",
+            "right": "contrast",
+            "klass": "am"
+          },
+          {
+            "left": "and",
+            "right": "addition",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Si las dos ideas no chocan, usa and, no but.",
+          "en": "If the two ideas do not clash, use and, not but."
+        },
+        "bad": "She is kind but she is early.",
+        "ok": "She is kind and she is early."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "She wants coffee, ____ the mug is empty.",
+        "options": [
+          {
+            "id": "but",
+            "label": "but"
+          },
+          {
+            "id": "and",
+            "label": "and"
+          },
+          {
+            "id": "so",
+            "label": "so"
+          }
+        ],
+        "answer": "but"
+      },
+      "formula": [
+        {
+          "text": "wants coffee"
+        },
+        {
+          "text": "but",
+          "klass": "am"
+        },
+        {
+          "text": "empty"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Café",
+          "before": "She wants coffee,",
+          "verb": "but",
+          "klass": "am",
+          "after": "the mug is empty.",
+          "es": "Quiere café, pero la taza está vacía."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "The page is pink,",
+          "verb": "but",
+          "klass": "am",
+          "after": "the test fails.",
+          "es": "La página es rosa, pero la prueba falla."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "but",
+          "to": "contrast"
+        },
+        {
+          "from": "and",
+          "to": "same direction"
+        }
+      ]
+    },
+    {
+      "id": "because",
+      "title": {
+        "es": "Because da la razón",
+        "en": "Because gives the reason"
+      },
+      "highlight": "because",
+      "lead": {
+        "es": "Because responde why. Da la razón.",
+        "en": "Because answers why. It gives the reason."
+      },
+      "lina": {
+        "es": "She is tired **because** the bug is big. La razón es el bug.",
+        "en": "She is tired **because** the bug is big. The reason is the bug."
+      },
+      "rule": {
+        "text": {
+          "es": "**because** + razón. **Why does she stay? Because the test fails.**",
+          "en": "**because** + reason. **Why does she stay? Because the test fails.**"
+        },
+        "table": [
+          {
+            "left": "Why?",
+            "right": "because",
+            "klass": "am"
+          },
+          {
+            "left": "She stays",
+            "right": "because the test fails",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Because no es el resultado. El resultado es so.",
+          "en": "Because is not the result. The result is so."
+        },
+        "bad": "The test fails because she fixes it.",
+        "ok": "The test fails, so she fixes it."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "She is tired ____ the bug is big.",
+        "options": [
+          {
+            "id": "because",
+            "label": "because"
+          },
+          {
+            "id": "so",
+            "label": "so"
+          },
+          {
+            "id": "but",
+            "label": "but"
+          }
+        ],
+        "answer": "because"
+      },
+      "formula": [
+        {
+          "text": "tired"
+        },
+        {
+          "text": "because",
+          "klass": "am"
+        },
+        {
+          "text": "the bug"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "She is tired",
+          "verb": "because",
+          "klass": "am",
+          "after": "the bug is big.",
+          "es": "Está cansada porque el error es grande."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "He stays",
+          "verb": "because",
+          "klass": "am",
+          "after": "the test fails.",
+          "es": "Se queda porque la prueba falla."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "Why?",
+          "to": "because"
+        },
+        {
+          "from": "reason",
+          "to": "because"
+        }
+      ]
+    },
+    {
+      "id": "so",
+      "title": {
+        "es": "So da el resultado",
+        "en": "So gives the result"
+      },
+      "highlight": "so",
+      "lead": {
+        "es": "So dice el resultado de la primera idea.",
+        "en": "So says the result of the first idea."
+      },
+      "lina": {
+        "es": "The test fails, **so** she fixes it. Primero el problema, luego el resultado.",
+        "en": "The test fails, **so** she fixes it. First the problem, then the result."
+      },
+      "rule": {
+        "text": {
+          "es": "**so** = resultado. **Because** = razón. **The bug is big, so she stays. She stays because the bug is big.**",
+          "en": "**so** = result. **Because** = reason. **The bug is big, so she stays. She stays because the bug is big.**"
+        },
+        "table": [
+          {
+            "left": "so",
+            "right": "result",
+            "klass": "am"
+          },
+          {
+            "left": "because",
+            "right": "reason",
+            "klass": "am"
+          },
+          {
+            "left": "but",
+            "right": "contrast",
+            "klass": "am"
+          },
+          {
+            "left": "and",
+            "right": "add",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Puedes decir la misma historia en los dos órdenes.",
+          "en": "You can tell the same story in both orders."
+        },
+        "bad": "She fixes it, because the test fails, if you mean the result.",
+        "ok": "The test fails, so she fixes it."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "The test fails, ____ she fixes it.",
+        "options": [
+          {
+            "id": "so",
+            "label": "so"
+          },
+          {
+            "id": "because",
+            "label": "because"
+          },
+          {
+            "id": "but",
+            "label": "but"
+          }
+        ],
+        "answer": "so"
+      },
+      "formula": [
+        {
+          "text": "fails"
+        },
+        {
+          "text": "so",
+          "klass": "am"
+        },
+        {
+          "text": "she fixes"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Laptop",
+          "before": "The test fails,",
+          "verb": "so",
+          "klass": "am",
+          "after": "she fixes it.",
+          "es": "La prueba falla, así que ella lo arregla."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "The mug is empty,",
+          "verb": "so",
+          "klass": "am",
+          "after": "Tom makes coffee.",
+          "es": "La taza está vacía, así que Tom hace café."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "so",
+          "to": "result"
+        },
+        {
+          "from": "because",
+          "to": "reason"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Abre la laptop y lee.",
+        "en": "She opens the laptop and reads."
+      },
+      "sentence": "She opens the laptop ____ she reads the ticket.",
+      "options": [
+        {
+          "id": "and",
+          "label": "and"
+        },
+        {
+          "id": "but",
+          "label": "but"
+        },
+        {
+          "id": "so",
+          "label": "so"
+        }
+      ],
+      "answer": "and"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Quiere café, pero la taza está vacía.",
+        "en": "She wants coffee, but the mug is empty."
+      },
+      "sentence": "She wants coffee, ____ the mug is empty.",
+      "options": [
+        {
+          "id": "but",
+          "label": "but"
+        },
+        {
+          "id": "and",
+          "label": "and"
+        },
+        {
+          "id": "so",
+          "label": "so"
+        }
+      ],
+      "answer": "but"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "Está cansada porque el error es grande.",
+        "en": "She is tired because the bug is big."
+      },
+      "sentence": "She is tired ____ the bug is big.",
+      "options": [
+        {
+          "id": "because",
+          "label": "because"
+        },
+        {
+          "id": "so",
+          "label": "so"
+        },
+        {
+          "id": "and",
+          "label": "and"
+        }
+      ],
+      "answer": "because"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "La prueba falla, así que lo arregla.",
+        "en": "The test fails, so she fixes it."
+      },
+      "sentence": "The test fails, ____ she fixes it.",
+      "options": [
+        {
+          "id": "so",
+          "label": "so"
+        },
+        {
+          "id": "because",
+          "label": "because"
+        },
+        {
+          "id": "but",
+          "label": "but"
+        }
+      ],
+      "answer": "so"
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": {
+        "es": "Suma.",
+        "en": "Addition."
+      },
+      "options": [
+        {
+          "id": "and",
+          "label": "She is kind and she is early."
+        },
+        {
+          "id": "but",
+          "label": "She is kind but she is early."
+        },
+        {
+          "id": "so",
+          "label": "She is kind so she is early."
+        }
+      ],
+      "answer": "and"
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": {
+        "es": "Contraste.",
+        "en": "Contrast."
+      },
+      "options": [
+        {
+          "id": "but",
+          "label": "I am tired, but I stay."
+        },
+        {
+          "id": "and",
+          "label": "I am tired, and I stay today only."
+        },
+        {
+          "id": "because",
+          "label": "I am tired, because I stay."
+        }
+      ],
+      "answer": "but"
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": {
+        "es": "Razón.",
+        "en": "A reason."
+      },
+      "options": [
+        {
+          "id": "because",
+          "label": "Because the test fails."
+        },
+        {
+          "id": "so",
+          "label": "So the test fails."
+        },
+        {
+          "id": "and",
+          "label": "And the test fails first."
+        }
+      ],
+      "answer": "because"
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": {
+        "es": "Resultado.",
+        "en": "A result."
+      },
+      "options": [
+        {
+          "id": "so",
+          "label": "The mug is empty, so he makes coffee."
+        },
+        {
+          "id": "because",
+          "label": "The mug is empty, because he makes coffee."
+        },
+        {
+          "id": "but",
+          "label": "The mug is empty, but he makes coffee now."
+        }
+      ],
+      "answer": "so"
+    },
+    {
+      "id": "e9",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "The"
+        },
+        {
+          "id": "w1",
+          "label": "test"
+        },
+        {
+          "id": "w2",
+          "label": "fails"
+        },
+        {
+          "id": "w3",
+          "label": "so"
+        },
+        {
+          "id": "w4",
+          "label": "she"
+        },
+        {
+          "id": "w5",
+          "label": "fixes"
+        },
+        {
+          "id": "w6",
+          "label": "it"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "She"
+        },
+        {
+          "id": "w1",
+          "label": "is"
+        },
+        {
+          "id": "w2",
+          "label": "tired"
+        },
+        {
+          "id": "w3",
+          "label": "because"
+        },
+        {
+          "id": "w4",
+          "label": "the"
+        },
+        {
+          "id": "w5",
+          "label": "bug"
+        },
+        {
+          "id": "w6",
+          "label": "is"
+        },
+        {
+          "id": "w7",
+          "label": "big"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "fill",
+      "prompt": {
+        "es": "¿Por qué se queda?",
+        "en": "Why does she stay?"
+      },
+      "sentence": "She stays ____ the test fails.",
+      "options": [
+        {
+          "id": "because",
+          "label": "because"
+        },
+        {
+          "id": "so",
+          "label": "so"
+        },
+        {
+          "id": "and",
+          "label": "and"
+        }
+      ],
+      "answer": "because"
+    },
+    {
+      "id": "e12",
+      "type": "fill",
+      "prompt": {
+        "es": "El error es grande, así que se queda.",
+        "en": "The bug is big, so she stays."
+      },
+      "sentence": "The bug is big, ____ she stays.",
+      "options": [
+        {
+          "id": "so",
+          "label": "so"
+        },
+        {
+          "id": "because",
+          "label": "because"
+        },
+        {
+          "id": "but",
+          "label": "but"
+        }
+      ],
+      "answer": "so"
+    },
+    {
+      "id": "e13",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "The test fails, so she fixes it."
+        },
+        {
+          "id": "bad",
+          "label": "The test fails because she fixes it."
+        },
+        {
+          "id": "bad2",
+          "label": "She fixes it so the test fails."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e14",
+      "type": "fill",
+      "prompt": {
+        "es": "La página abre y el botón es rosa.",
+        "en": "The page opens and the button is pink."
+      },
+      "sentence": "The page opens ____ the button is pink.",
+      "options": [
+        {
+          "id": "and",
+          "label": "and"
+        },
+        {
+          "id": "but",
+          "label": "but"
+        },
+        {
+          "id": "so",
+          "label": "so"
+        }
+      ],
+      "answer": "and"
+    },
+    {
+      "id": "e15",
+      "type": "fill",
+      "prompt": {
+        "es": "La página es rosa, pero la prueba falla.",
+        "en": "The page is pink, but the test fails."
+      },
+      "sentence": "The page is pink, ____ the test fails.",
+      "options": [
+        {
+          "id": "but",
+          "label": "but"
+        },
+        {
+          "id": "and",
+          "label": "and"
+        },
+        {
+          "id": "so",
+          "label": "so"
+        }
+      ],
+      "answer": "but"
+    },
+    {
+      "id": "e16",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "I"
+        },
+        {
+          "id": "w1",
+          "label": "want"
+        },
+        {
+          "id": "w2",
+          "label": "coffee"
+        },
+        {
+          "id": "w3",
+          "label": "but"
+        },
+        {
+          "id": "w4",
+          "label": "the"
+        },
+        {
+          "id": "w5",
+          "label": "mug"
+        },
+        {
+          "id": "w6",
+          "label": "is"
+        },
+        {
+          "id": "w7",
+          "label": "empty"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7"
+      ]
+    },
+    {
+      "id": "e17",
+      "type": "choice",
+      "prompt": {
+        "es": "Misma historia, otro orden.",
+        "en": "Same story, other order."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "She stays because the bug is big."
+        },
+        {
+          "id": "bad",
+          "label": "She stays so the bug is big."
+        },
+        {
+          "id": "bad2",
+          "label": "She stays and the bug is the result."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e18",
+      "type": "fill",
+      "prompt": {
+        "es": "Tom hace café.",
+        "en": "Tom makes coffee."
+      },
+      "sentence": "The mug is empty, ____ Tom makes coffee.",
+      "options": [
+        {
+          "id": "so",
+          "label": "so"
+        },
+        {
+          "id": "because",
+          "label": "because"
+        },
+        {
+          "id": "but",
+          "label": "but"
+        }
+      ],
+      "answer": "so"
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: at night.",
+        "en": "Review: at night."
+      },
+      "sentence": "She reads the note ____ night.",
+      "options": [
+        {
+          "id": "at",
+          "label": "at"
+        },
+        {
+          "id": "on",
+          "label": "on"
+        },
+        {
+          "id": "in",
+          "label": "in"
+        }
+      ],
+      "answer": "at",
+      "review": 19
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "Las cuatro palabras.",
+        "en": "The four words."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "and, but, because, so"
+        },
+        {
+          "id": "bad",
+          "label": "in, on, at, so"
+        },
+        {
+          "id": "bad2",
+          "label": "always, never, because, so"
+        }
+      ],
+      "answer": "ok"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "Un bug y un café",
+        "en": "A bug and a coffee"
+      },
+      "paragraphs": [
+        {
+          "text": "Friday afternoon is busy. Lina opens the laptop and she reads the new ticket.",
+          "heading": {
+            "es": "Y y pero",
+            "en": "And and but"
+          },
+          "image": "amigos",
+          "alt": "El equipo"
+        },
+        {
+          "text": "The page opens and the button is pink. The design looks good."
+        },
+        {
+          "text": "The page is pink, but the test fails. One small bug is still there."
+        },
+        {
+          "text": "Lina is tired because the bug is big and the day is long."
+        },
+        {
+          "text": "The test fails, so she stays at her desk."
+        },
+        {
+          "text": "She wants coffee, but the mug is empty."
+        },
+        {
+          "text": "The mug is empty, so Tom makes coffee for the team."
+        },
+        {
+          "text": "Tom is kind and he is calm. He puts the pink mug on her desk."
+        },
+        {
+          "text": "Why do you stay? Ana asks. Because the test fails, Lina says."
+        },
+        {
+          "text": "The bug is big, so the release waits until Monday."
+        },
+        {
+          "text": "After the coffee, Lina reads the code and she finds the bad line.",
+          "heading": {
+            "es": "Porque y así que",
+            "en": "Because and so"
+          }
+        },
+        {
+          "text": "She understands the problem because Tom explains it slowly."
+        },
+        {
+          "text": "The fix is small, but the test is important."
+        },
+        {
+          "text": "She changes one line, so the button works."
+        },
+        {
+          "text": "The page is pink and the test passes. Both things are true."
+        },
+        {
+          "text": "Mia smiles, but she also asks for one more check."
+        },
+        {
+          "text": "They check the page because the client sees it on Monday."
+        },
+        {
+          "text": "The client is happy because the button works, so Ana closes the ticket."
+        },
+        {
+          "text": "Lina is tired, but she is happy. And the mug is full now."
+        },
+        {
+          "text": "And adds, but contrasts, because gives the reason, and so gives the result."
+        }
+      ],
+      "glossary": {
+        "friday": {
+          "es": "viernes",
+          "ipa": "/ˈfraɪdeɪ/"
+        },
+        "afternoon": {
+          "es": "tarde",
+          "ipa": "/ˌæftərˈnuːn/"
+        },
+        "busy": {
+          "es": "ocupado",
+          "ipa": "/ˈbɪzi/"
+        },
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "opens": {
+          "es": "abre",
+          "ipa": "/ˈoʊpənz/"
+        },
+        "laptop": {
+          "es": "laptop, portátil",
+          "ipa": "/ˈlæptɑːp/"
+        },
+        "reads": {
+          "es": "lee",
+          "ipa": "/riːdz/"
+        },
+        "ticket": {
+          "es": "ticket",
+          "ipa": "/ˈtɪkɪt/"
+        },
+        "page": {
+          "es": "página",
+          "ipa": "/peɪdʒ/"
+        },
+        "button": {
+          "es": "botón",
+          "ipa": "/ˈbʌtən/"
+        },
+        "pink": {
+          "es": "rosa",
+          "ipa": "/pɪŋk/"
+        },
+        "design": {
+          "es": "diseñar / diseño",
+          "ipa": "/dɪˈzaɪn/"
+        },
+        "looks": {
+          "es": "mira",
+          "ipa": "/lʊks/"
+        },
+        "test": {
+          "es": "prueba",
+          "ipa": "/test/"
+        },
+        "fails": {
+          "es": "falla",
+          "ipa": "/feɪlz/"
+        },
+        "one": {
+          "es": "una",
+          "ipa": "/wʌn/"
+        },
+        "small": {
+          "es": "pequeño",
+          "ipa": "/smɔːl/"
+        },
+        "bug": {
+          "es": "fallo",
+          "ipa": "/bʌɡ/"
+        },
+        "still": {
+          "es": "todavía",
+          "ipa": "/stɪl/"
+        },
+        "tired": {
+          "es": "cansado",
+          "ipa": "/ˈtaɪərd/"
+        },
+        "big": {
+          "es": "grande",
+          "ipa": "/bɪɡ/"
+        },
+        "long": {
+          "es": "largo",
+          "ipa": "/lɔːŋ/"
+        },
+        "so": {
+          "es": "por eso",
+          "ipa": "/soʊ/"
+        },
+        "stays": {
+          "es": "sigue",
+          "ipa": "/steɪz/"
+        },
+        "desk": {
+          "es": "escritorio",
+          "ipa": "/desk/"
+        },
+        "wants": {
+          "es": "quiere",
+          "ipa": "/wɑːnts/"
+        },
+        "coffee": {
+          "es": "café",
+          "ipa": "/ˈkɒfi/"
+        },
+        "mug": {
+          "es": "taza",
+          "ipa": "/mʌɡ/"
+        },
+        "empty": {
+          "es": "vacío",
+          "ipa": "/ˈempti/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "makes": {
+          "es": "hace",
+          "ipa": "/meɪks/"
+        },
+        "team": {
+          "es": "equipo",
+          "ipa": "/tiːm/"
+        },
+        "kind": {
+          "es": "amable",
+          "ipa": "/kaɪnd/"
+        },
+        "calm": {
+          "es": "tranquilo",
+          "ipa": "/kɑːm/"
+        },
+        "puts": {
+          "es": "pone",
+          "ipa": "/pʊts/"
+        },
+        "why": {
+          "es": "por qué",
+          "ipa": "/waɪ/"
+        },
+        "stay": {
+          "es": "quedarse",
+          "ipa": "/steɪ/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "asks": {
+          "es": "pregunta",
+          "ipa": "/æsks/"
+        },
+        "release": {
+          "es": "entrega",
+          "ipa": "/rɪˈliːs/"
+        },
+        "waits": {
+          "es": "espera",
+          "ipa": "/weɪts/"
+        },
+        "until": {
+          "es": "hasta",
+          "ipa": "/ənˈtɪl/"
+        },
+        "monday": {
+          "es": "lunes",
+          "ipa": "/ˈmʌndeɪ/"
+        },
+        "after": {
+          "es": "después",
+          "ipa": "/ˈæftər/"
+        },
+        "code": {
+          "es": "código / programar",
+          "ipa": "/koʊd/"
+        },
+        "finds": {
+          "es": "encuentra",
+          "ipa": "/faɪndz/"
+        },
+        "bad": {
+          "es": "malo",
+          "ipa": "/bæd/"
+        },
+        "line": {
+          "es": "línea",
+          "ipa": "/laɪn/"
+        },
+        "understands": {
+          "es": "entiende",
+          "ipa": "/ˌʌndərˈstændz/"
+        },
+        "problem": {
+          "es": "problema",
+          "ipa": "/ˈprɑːbləm/"
+        },
+        "explains": {
+          "es": "explica",
+          "ipa": "/ɪkˈspleɪnz/"
+        },
+        "slowly": {
+          "es": "despacio",
+          "ipa": "/ˈsloʊli/"
+        },
+        "fix": {
+          "es": "arreglar",
+          "ipa": "/fɪks/"
+        },
+        "important": {
+          "es": "importante",
+          "ipa": "/ɪmˈpɔːrtənt/"
+        },
+        "changes": {
+          "es": "cambia",
+          "ipa": "/ˈtʃeɪndʒɪz/"
+        },
+        "works": {
+          "es": "trabaja",
+          "ipa": "/wɜːrks/"
+        },
+        "passes": {
+          "es": "aprueba",
+          "ipa": "/ˈpæsɪz/"
+        },
+        "both": {
+          "es": "ambos",
+          "ipa": "/boʊθ/"
+        },
+        "things": {
+          "es": "cosas",
+          "ipa": "/θɪŋz/"
+        },
+        "true": {
+          "es": "verdadero",
+          "ipa": "/truː/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "smiles": {
+          "es": "sonríe",
+          "ipa": "/smaɪlz/"
+        },
+        "also": {
+          "es": "también",
+          "ipa": "/ˈɔːlsoʊ/"
+        },
+        "more": {
+          "es": "más",
+          "ipa": "/mɔːr/"
+        },
+        "check": {
+          "es": "revisar",
+          "ipa": "/tʃek/"
+        },
+        "client": {
+          "es": "cliente",
+          "ipa": "/ˈklaɪənt/"
+        },
+        "sees": {
+          "es": "ve",
+          "ipa": "/siːz/"
+        },
+        "closes": {
+          "es": "cierra",
+          "ipa": "/ˈkloʊzɪz/"
+        },
+        "full": {
+          "es": "lleno",
+          "ipa": "/fʊl/"
+        },
+        "adds": {
+          "es": "agrega",
+          "ipa": "/ædz/"
+        },
+        "contrast": {
+          "es": "contraste",
+          "ipa": "/ˈkɑːntræst/"
+        },
+        "gives": {
+          "es": "da",
+          "ipa": "/ɡɪvz/"
+        },
+        "reason": {
+          "es": "razón",
+          "ipa": "/ˈriːzən/"
+        },
+        "result": {
+          "es": "resultado",
+          "ipa": "/rɪˈzʌlt/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Conectores",
+      "en": "Connectors"
+    },
+    "tracks": [
+      {
+        "id": "and-but",
+        "title": {
+          "es": "And y but",
+          "en": "And and but"
+        },
+        "sentences": [
+          "On Friday, Lina opens the laptop and she reads the ticket.",
+          "And joins two ideas that go together.",
+          "The page opens and the button is pink.",
+          "Tom is kind and he is calm.",
+          "But is different. But shows a contrast.",
+          "The page is pink, but the test fails.",
+          "She wants coffee, but the mug is empty.",
+          "She is tired, but she stays.",
+          "If both ideas are true in the same way, use and.",
+          "She is kind and she is early. Not but, because there is no contrast.",
+          "If the second idea is a surprise, use but.",
+          "The design looks good, but one bug is still there.",
+          "Lina repeats one sentence with and and one with but.",
+          "The team hears the difference.",
+          "One more time. On Friday, Lina opens the laptop and she reads the ticket.",
+          "One more time. And joins two ideas that go together.",
+          "One more time. The page opens and the button is pink.",
+          "One more time. Tom is kind and he is calm.",
+          "One more time. But is different. But shows a contrast.",
+          "One more time. The page is pink, but the test fails.",
+          "One more time. She wants coffee, but the mug is empty.",
+          "One more time. She is tired, but she stays.",
+          "One more time. If both ideas are true in the same way, use and.",
+          "One more time. She is kind and she is early. Not but, because there is no contrast.",
+          "One more time. If the second idea is a surprise, use but.",
+          "One more time. The design looks good, but one bug is still there.",
+          "One more time. Lina repeats one sentence with and and one with but.",
+          "One more time. The team hears the difference.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Une dos ideas.",
+              "en": "Join two ideas."
+            },
+            "sentence": "She opens the laptop ____ she reads the ticket.",
+            "options": [
+              {
+                "id": "and",
+                "label": "and"
+              },
+              {
+                "id": "but",
+                "label": "but"
+              },
+              {
+                "id": "so",
+                "label": "so"
+              }
+            ],
+            "answer": "and",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Contraste.",
+              "en": "Contrast."
+            },
+            "sentence": "She wants coffee, ____ the mug is empty.",
+            "options": [
+              {
+                "id": "but",
+                "label": "but"
+              },
+              {
+                "id": "and",
+                "label": "and"
+              },
+              {
+                "id": "so",
+                "label": "so"
+              }
+            ],
+            "answer": "but",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál usa and?",
+              "en": "Which one uses and?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "She is kind and she is early."
+              },
+              {
+                "id": "bad",
+                "label": "She is kind but she is early."
+              },
+              {
+                "id": "bad2",
+                "label": "She is kind so she is early."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "The"
+              },
+              {
+                "id": "w1",
+                "label": "page"
+              },
+              {
+                "id": "w2",
+                "label": "is"
+              },
+              {
+                "id": "w3",
+                "label": "pink"
+              },
+              {
+                "id": "w4",
+                "label": "but"
+              },
+              {
+                "id": "w5",
+                "label": "the"
+              },
+              {
+                "id": "w6",
+                "label": "test"
+              },
+              {
+                "id": "w7",
+                "label": "fails"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4",
+              "w5",
+              "w6",
+              "w7"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "because-so",
+        "title": {
+          "es": "Because y so",
+          "en": "Because and so"
+        },
+        "sentences": [
+          "Because answers why. So gives the result.",
+          "Lina is tired because the bug is big.",
+          "She stays because the test fails.",
+          "Why do you stay? Because the test fails.",
+          "The test fails, so she fixes it.",
+          "The mug is empty, so Tom makes coffee.",
+          "The bug is big, so the release waits until Monday.",
+          "Because and so can tell the same story in two orders.",
+          "She stays because the bug is big.",
+          "The bug is big, so she stays.",
+          "Do not use because for the result.",
+          "The test fails, so she fixes it. Not because she fixes it.",
+          "Ana writes the pair on the board: because is the reason, so is the result.",
+          "The team repeats both orders.",
+          "One more time. Because answers why. So gives the result.",
+          "One more time. Lina is tired because the bug is big.",
+          "One more time. She stays because the test fails.",
+          "One more time. Why do you stay? Because the test fails.",
+          "One more time. The test fails, so she fixes it.",
+          "One more time. The mug is empty, so Tom makes coffee.",
+          "One more time. The bug is big, so the release waits until Monday.",
+          "One more time. Because and so can tell the same story in two orders.",
+          "One more time. She stays because the bug is big.",
+          "One more time. The bug is big, so she stays.",
+          "One more time. Do not use because for the result.",
+          "One more time. The test fails, so she fixes it. Not because she fixes it.",
+          "One more time. Ana writes the pair on the board: because is the reason, so is the result.",
+          "One more time. The team repeats both orders.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "La razón.",
+              "en": "The reason."
+            },
+            "sentence": "She is tired ____ the bug is big.",
+            "options": [
+              {
+                "id": "because",
+                "label": "because"
+              },
+              {
+                "id": "so",
+                "label": "so"
+              },
+              {
+                "id": "but",
+                "label": "but"
+              }
+            ],
+            "answer": "because",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "El resultado.",
+              "en": "The result."
+            },
+            "sentence": "The test fails, ____ she fixes it.",
+            "options": [
+              {
+                "id": "so",
+                "label": "so"
+              },
+              {
+                "id": "because",
+                "label": "because"
+              },
+              {
+                "id": "and",
+                "label": "and"
+              }
+            ],
+            "answer": "so",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "The test fails, so she fixes it."
+              },
+              {
+                "id": "bad",
+                "label": "The test fails because she fixes it."
+              },
+              {
+                "id": "bad2",
+                "label": "She fixes it so the test fails."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "She"
+              },
+              {
+                "id": "w1",
+                "label": "stays"
+              },
+              {
+                "id": "w2",
+                "label": "because"
+              },
+              {
+                "id": "w3",
+                "label": "the"
+              },
+              {
+                "id": "w4",
+                "label": "test"
+              },
+              {
+                "id": "w5",
+                "label": "fails"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4",
+              "w5"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "story",
+        "title": {
+          "es": "La historia",
+          "en": "The story"
+        },
+        "sentences": [
+          "Here is the whole Friday story with the four words.",
+          "Lina opens the laptop and she reads the ticket.",
+          "The page is pink, but the test fails.",
+          "She is tired because the day is long.",
+          "The test fails, so she stays.",
+          "She wants coffee, but the mug is empty.",
+          "The mug is empty, so Tom makes coffee.",
+          "She finds the bad line because Tom explains it.",
+          "The fix is small, but the test is important.",
+          "She changes one line, so the button works.",
+          "The page is pink and the test passes.",
+          "The client is happy because the button works.",
+          "The button works, so Ana closes the ticket.",
+          "And, but, because, and so are enough for this story.",
+          "One more time. Here is the whole Friday story with the four words.",
+          "One more time. Lina opens the laptop and she reads the ticket.",
+          "One more time. The page is pink, but the test fails.",
+          "One more time. She is tired because the day is long.",
+          "One more time. The test fails, so she stays.",
+          "One more time. She wants coffee, but the mug is empty.",
+          "One more time. The mug is empty, so Tom makes coffee.",
+          "One more time. She finds the bad line because Tom explains it.",
+          "One more time. The fix is small, but the test is important.",
+          "One more time. She changes one line, so the button works.",
+          "One more time. The page is pink and the test passes.",
+          "One more time. The client is happy because the button works.",
+          "One more time. The button works, so Ana closes the ticket.",
+          "One more time. And, but, because, and so are enough for this story.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly."
+        ],
+        "questions": [
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Las cuatro palabras son…",
+              "en": "The four words are…"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "and, but, because, so"
+              },
+              {
+                "id": "bad",
+                "label": "in, on, at, the"
+              },
+              {
+                "id": "bad2",
+                "label": "always, never, often, so"
+              }
+            ],
+            "answer": "ok",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Tom hace café.",
+              "en": "Tom makes coffee."
+            },
+            "sentence": "The mug is empty, ____ Tom makes coffee.",
+            "options": [
+              {
+                "id": "so",
+                "label": "so"
+              },
+              {
+                "id": "because",
+                "label": "because"
+              },
+              {
+                "id": "but",
+                "label": "but"
+              }
+            ],
+            "answer": "so",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "¿Por qué está feliz el cliente?",
+              "en": "Why is the client happy?"
+            },
+            "sentence": "The client is happy ____ the button works.",
+            "options": [
+              {
+                "id": "because",
+                "label": "because"
+              },
+              {
+                "id": "so",
+                "label": "so"
+              },
+              {
+                "id": "but",
+                "label": "but"
+              }
+            ],
+            "answer": "because",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "and"
+              },
+              {
+                "id": "w1",
+                "label": "but"
+              },
+              {
+                "id": "w2",
+                "label": "because"
+              },
+              {
+                "id": "w3",
+                "label": "so"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre un problema pequeño en el trabajo o en casa. Usa and, but, because y so, cada uno al menos una vez.",
+      "en": "Write 2 or 3 paragraphs about a small problem at work or at home. Use and, but, because, and so, each one at least once."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "The test fails, so she fixes it. She is tired because the bug is big. She wants coffee, but the mug is empty.",
+      "en": "The test fails, so she fixes it. She is tired because the bug is big. She wants coffee, but the mug is empty."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Une ideas con and, but, because y so.",
+      "en": "Join ideas with and, but, because, and so."
+    },
+    "prompts": [
+      {
+        "say": "Join two ideas with and.",
+        "tip": {
+          "es": "I open the laptop and I read the ticket.",
+          "en": "I open the laptop and I read the ticket."
+        },
+        "keywords": [
+          "and"
+        ]
+      },
+      {
+        "say": "Join two ideas with but.",
+        "tip": {
+          "es": "I want coffee, but the mug is empty.",
+          "en": "I want coffee, but the mug is empty."
+        },
+        "keywords": [
+          "but"
+        ]
+      },
+      {
+        "say": "Give a reason with because.",
+        "tip": {
+          "es": "I am tired because the bug is big.",
+          "en": "I am tired because the bug is big."
+        },
+        "keywords": [
+          "because"
+        ]
+      },
+      {
+        "say": "Give a result with so.",
+        "tip": {
+          "es": "The test fails, so I fix it.",
+          "en": "The test fails, so I fix it."
+        },
+        "keywords": [
+          "so"
+        ]
+      },
+      {
+        "say": "Use because and so in two sentences.",
+        "tip": {
+          "es": "She stays because the test fails. The test fails, so she stays.",
+          "en": "She stays because the test fails."
+        },
+        "keywords": [
+          "because"
+        ]
+      },
+      {
+        "say": "Say a short story with and and but.",
+        "tip": {
+          "es": "The page opens and the button is pink, but the test fails.",
+          "en": "The page opens and the button is pink."
+        },
+        "keywords": [
+          "but"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1978 @@
+{
+  "id": 16,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "noun",
+      "title": {
+        "es": "Like + sustantivo",
+        "en": "Like + noun"
+      },
+      "highlight": "like",
+      "lead": {
+        "es": "Like, love y hate pueden ir con un sustantivo.",
+        "en": "Like, love, and hate can go with a noun."
+      },
+      "lina": {
+        "es": "**I like coffee. She loves music. He hates bugs.** Cosa después del verbo.",
+        "en": "**I like coffee. She loves music. He hates bugs.** A thing after the verb."
+      },
+      "rule": {
+        "text": {
+          "es": "**like / love / hate** + sustantivo. Con he/she/it: **likes, loves, hates**.",
+          "en": "**like / love / hate** + noun. With he/she/it: **likes, loves, hates**."
+        },
+        "table": [
+          {
+            "left": "I like",
+            "right": "coffee",
+            "klass": "am"
+          },
+          {
+            "left": "she loves",
+            "right": "music",
+            "klass": "am"
+          },
+          {
+            "left": "he hates",
+            "right": "bugs",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Con ella es likes, no like.",
+          "en": "With she it is likes, not like."
+        },
+        "bad": "She like coffee.",
+        "ok": "She likes coffee."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "She ____ coffee.",
+        "options": [
+          {
+            "id": "likes",
+            "label": "likes"
+          },
+          {
+            "id": "like",
+            "label": "like"
+          },
+          {
+            "id": "liking",
+            "label": "liking"
+          }
+        ],
+        "answer": "likes"
+      },
+      "formula": [
+        {
+          "text": "I"
+        },
+        {
+          "text": "like",
+          "klass": "am"
+        },
+        {
+          "text": "coffee"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Café",
+          "before": "I",
+          "verb": "like",
+          "klass": "am",
+          "after": "coffee.",
+          "es": "Me gusta el café."
+        },
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "She",
+          "verb": "loves",
+          "klass": "am",
+          "after": "music.",
+          "es": "A ella le encanta la música."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "like",
+          "to": "coffee"
+        },
+        {
+          "from": "love",
+          "to": "music"
+        },
+        {
+          "from": "hate",
+          "to": "bugs"
+        }
+      ]
+    },
+    {
+      "id": "ing",
+      "title": {
+        "es": "Like + -ing",
+        "en": "Like + -ing"
+      },
+      "highlight": "coding",
+      "lead": {
+        "es": "También puedes decir la actividad con -ing.",
+        "en": "You can also say the activity with -ing."
+      },
+      "lina": {
+        "es": "**I like coding. She loves designing. They hate waiting.** La actividad es un verbo con -ing.",
+        "en": "**I like coding. She loves designing. They hate waiting.** The activity is a verb with -ing."
+      },
+      "rule": {
+        "text": {
+          "es": "**like / love / hate** + verbo **-ing**: **I like reading. He loves testing.**",
+          "en": "**like / love / hate** + verb **-ing**: **I like reading. He loves testing.**"
+        },
+        "table": [
+          {
+            "left": "code",
+            "right": "coding",
+            "klass": "am"
+          },
+          {
+            "left": "write",
+            "right": "writing",
+            "klass": "am"
+          },
+          {
+            "left": "design",
+            "right": "designing",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas I like code para la actividad. Di I like coding.",
+          "en": "Do not say I like code for the activity. Say I like coding."
+        },
+        "bad": "I like code every day.",
+        "ok": "I like coding every day."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "I like ____.",
+        "options": [
+          {
+            "id": "coding",
+            "label": "coding"
+          },
+          {
+            "id": "code",
+            "label": "code"
+          },
+          {
+            "id": "codes",
+            "label": "codes"
+          }
+        ],
+        "answer": "coding"
+      },
+      "formula": [
+        {
+          "text": "I"
+        },
+        {
+          "text": "like",
+          "klass": "am"
+        },
+        {
+          "text": "coding"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Laptop",
+          "before": "I",
+          "verb": "like",
+          "klass": "am",
+          "after": "coding.",
+          "es": "Me gusta programar."
+        },
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "She",
+          "verb": "loves",
+          "klass": "am",
+          "after": "designing.",
+          "es": "A ella le encanta diseñar."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "code",
+          "to": "coding"
+        },
+        {
+          "from": "design",
+          "to": "designing"
+        },
+        {
+          "from": "read",
+          "to": "reading"
+        },
+        {
+          "from": "wait",
+          "to": "waiting"
+        }
+      ]
+    },
+    {
+      "id": "spelling",
+      "title": {
+        "es": "Cómo se escribe -ing",
+        "en": "How to spell -ing"
+      },
+      "highlight": "-ing",
+      "lead": {
+        "es": "Si el verbo termina en e, quita la e y suma -ing. Si es corto y termina en consonante, a veces se dobla.",
+        "en": "If the verb ends in e, drop the e and add -ing. If it is short and ends in a consonant, sometimes you double it."
+      },
+      "lina": {
+        "es": "**Code → coding. Write → writing. Sit → sitting.** Tres cambios pequeños.",
+        "en": "**Code → coding. Write → writing. Sit → sitting.** Three small changes."
+      },
+      "rule": {
+        "text": {
+          "es": "Quita la **e**: code → **coding**, write → **writing**, make → **making**. Dobla la consonante corta: sit → **sitting**.",
+          "en": "Drop the **e**: code → **coding**, write → **writing**, make → **making**. Double the short consonant: sit → **sitting**."
+        },
+        "table": [
+          {
+            "left": "code",
+            "right": "coding",
+            "klass": "am"
+          },
+          {
+            "left": "write",
+            "right": "writing",
+            "klass": "am"
+          },
+          {
+            "left": "sit",
+            "right": "sitting",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No dejes la e: codeing está mal.",
+          "en": "Do not keep the e: codeing is wrong."
+        },
+        "bad": "I like codeing.",
+        "ok": "I like coding."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "¿Cuál es correcta?",
+          "en": "Which one is correct?"
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "coding"
+          },
+          {
+            "id": "bad",
+            "label": "codeing"
+          },
+          {
+            "id": "bad2",
+            "label": "codding"
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "code"
+        },
+        {
+          "text": "coding",
+          "klass": "am"
+        },
+        {
+          "text": "sitting"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Laptop",
+          "before": "I like",
+          "verb": "coding",
+          "klass": "am",
+          "after": "at my desk.",
+          "es": "Me gusta programar en mi escritorio."
+        },
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "She likes",
+          "verb": "writing",
+          "klass": "am",
+          "after": "notes.",
+          "es": "A ella le gusta escribir notas."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "code",
+          "to": "coding"
+        },
+        {
+          "from": "write",
+          "to": "writing"
+        },
+        {
+          "from": "make",
+          "to": "making"
+        },
+        {
+          "from": "sit",
+          "to": "sitting"
+        }
+      ]
+    },
+    {
+      "id": "dont-like",
+      "title": {
+        "es": "Don't like",
+        "en": "Don't like"
+      },
+      "highlight": "don't",
+      "lead": {
+        "es": "La negación es don't like o doesn't like, y después puede ir -ing.",
+        "en": "The negative is don't like or doesn't like, and -ing can come after."
+      },
+      "lina": {
+        "es": "**I don't like waiting. He doesn't like fixing** the same bug twice.",
+        "en": "**I don't like waiting. He doesn't like fixing** the same bug twice."
+      },
+      "rule": {
+        "text": {
+          "es": "**don't / doesn't like** + -ing o sustantivo. No uses like not.",
+          "en": "**don't / doesn't like** + -ing or a noun. Do not use like not."
+        },
+        "table": [
+          {
+            "left": "I don't like waiting",
+            "right": "I/you/we/they",
+            "klass": "am"
+          },
+          {
+            "left": "He doesn't like waiting",
+            "right": "he/she/it",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Con he es doesn't like, y el -ing no cambia.",
+          "en": "With he it is doesn't like, and -ing does not change."
+        },
+        "bad": "He don't like waiting.",
+        "ok": "He doesn't like waiting."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "He ____ like waiting.",
+        "options": [
+          {
+            "id": "doesn't",
+            "label": "doesn't"
+          },
+          {
+            "id": "don't",
+            "label": "don't"
+          },
+          {
+            "id": "not",
+            "label": "not"
+          }
+        ],
+        "answer": "doesn't"
+      },
+      "formula": [
+        {
+          "text": "I"
+        },
+        {
+          "text": "don't like",
+          "klass": "am"
+        },
+        {
+          "text": "waiting"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "I",
+          "verb": "don't like",
+          "klass": "am",
+          "after": "waiting.",
+          "es": "No me gusta esperar."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "He",
+          "verb": "doesn't like",
+          "klass": "am",
+          "after": "waiting.",
+          "es": "A él no le gusta esperar."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "I don't like",
+          "to": "waiting"
+        },
+        {
+          "from": "she doesn't like",
+          "to": "waiting"
+        },
+        {
+          "from": "they don't like",
+          "to": "bugs"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "Me gusta el café.",
+        "en": "I like coffee."
+      },
+      "sentence": "I ____ coffee.",
+      "options": [
+        {
+          "id": "like",
+          "label": "like"
+        },
+        {
+          "id": "likes",
+          "label": "likes"
+        },
+        {
+          "id": "liking",
+          "label": "liking"
+        }
+      ],
+      "answer": "like"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "A ella le gusta el café.",
+        "en": "She likes coffee."
+      },
+      "sentence": "She ____ coffee.",
+      "options": [
+        {
+          "id": "likes",
+          "label": "likes"
+        },
+        {
+          "id": "like",
+          "label": "like"
+        },
+        {
+          "id": "liking",
+          "label": "liking"
+        }
+      ],
+      "answer": "likes"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "Me gusta programar.",
+        "en": "I like coding."
+      },
+      "sentence": "I like ____.",
+      "options": [
+        {
+          "id": "coding",
+          "label": "coding"
+        },
+        {
+          "id": "code",
+          "label": "code"
+        },
+        {
+          "id": "codes",
+          "label": "codes"
+        }
+      ],
+      "answer": "coding"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "A ella le encanta diseñar.",
+        "en": "She loves designing."
+      },
+      "sentence": "She loves ____.",
+      "options": [
+        {
+          "id": "designing",
+          "label": "designing"
+        },
+        {
+          "id": "design",
+          "label": "design"
+        },
+        {
+          "id": "designs",
+          "label": "designs"
+        }
+      ],
+      "answer": "designing"
+    },
+    {
+      "id": "e5",
+      "type": "fill",
+      "prompt": {
+        "es": "No me gusta esperar.",
+        "en": "I don't like waiting."
+      },
+      "sentence": "I don't like ____.",
+      "options": [
+        {
+          "id": "waiting",
+          "label": "waiting"
+        },
+        {
+          "id": "wait",
+          "label": "wait"
+        },
+        {
+          "id": "waits",
+          "label": "waits"
+        }
+      ],
+      "answer": "waiting"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "A él no le gusta esperar.",
+        "en": "He doesn't like waiting."
+      },
+      "sentence": "He ____ like waiting.",
+      "options": [
+        {
+          "id": "doesn't",
+          "label": "doesn't"
+        },
+        {
+          "id": "don't",
+          "label": "don't"
+        },
+        {
+          "id": "not",
+          "label": "not"
+        }
+      ],
+      "answer": "doesn't"
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": {
+        "es": "Ortografía.",
+        "en": "Spelling."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "coding"
+        },
+        {
+          "id": "bad",
+          "label": "codeing"
+        },
+        {
+          "id": "bad2",
+          "label": "codding"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": {
+        "es": "Ortografía de write.",
+        "en": "Spelling of write."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "writing"
+        },
+        {
+          "id": "bad",
+          "label": "writeing"
+        },
+        {
+          "id": "bad2",
+          "label": "writting"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e9",
+      "type": "fill",
+      "prompt": {
+        "es": "A ellos les gusta leer.",
+        "en": "They like reading."
+      },
+      "sentence": "They like ____.",
+      "options": [
+        {
+          "id": "reading",
+          "label": "reading"
+        },
+        {
+          "id": "read",
+          "label": "read"
+        },
+        {
+          "id": "reads",
+          "label": "reads"
+        }
+      ],
+      "answer": "reading"
+    },
+    {
+      "id": "e10",
+      "type": "fill",
+      "prompt": {
+        "es": "A Mia le encanta la música.",
+        "en": "Mia loves music."
+      },
+      "sentence": "Mia ____ music.",
+      "options": [
+        {
+          "id": "loves",
+          "label": "loves"
+        },
+        {
+          "id": "love",
+          "label": "love"
+        },
+        {
+          "id": "loving",
+          "label": "loving"
+        }
+      ],
+      "answer": "loves"
+    },
+    {
+      "id": "e11",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "I"
+        },
+        {
+          "id": "w1",
+          "label": "like"
+        },
+        {
+          "id": "w2",
+          "label": "coding"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "She"
+        },
+        {
+          "id": "w1",
+          "label": "loves"
+        },
+        {
+          "id": "w2",
+          "label": "designing"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "He doesn't like waiting."
+        },
+        {
+          "id": "bad",
+          "label": "He don't like waiting."
+        },
+        {
+          "id": "bad2",
+          "label": "He doesn't likes waiting."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e14",
+      "type": "fill",
+      "prompt": {
+        "es": "Me gusta escribir notas.",
+        "en": "I like writing notes."
+      },
+      "sentence": "I like ____ notes.",
+      "options": [
+        {
+          "id": "writing",
+          "label": "writing"
+        },
+        {
+          "id": "write",
+          "label": "write"
+        },
+        {
+          "id": "writes",
+          "label": "writes"
+        }
+      ],
+      "answer": "writing"
+    },
+    {
+      "id": "e15",
+      "type": "fill",
+      "prompt": {
+        "es": "Sentarse: sitting.",
+        "en": "Sitting."
+      },
+      "sentence": "She likes ____ near the window.",
+      "options": [
+        {
+          "id": "sitting",
+          "label": "sitting"
+        },
+        {
+          "id": "siting",
+          "label": "siting"
+        },
+        {
+          "id": "sit",
+          "label": "sit"
+        }
+      ],
+      "answer": "sitting"
+    },
+    {
+      "id": "e16",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "I like coding."
+        },
+        {
+          "id": "bad",
+          "label": "I like code."
+        },
+        {
+          "id": "bad2",
+          "label": "I like codes."
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e17",
+      "type": "fill",
+      "prompt": {
+        "es": "A Sam no le gustan los errores.",
+        "en": "Sam doesn't like bugs."
+      },
+      "sentence": "Sam ____ like bugs.",
+      "options": [
+        {
+          "id": "doesn't",
+          "label": "doesn't"
+        },
+        {
+          "id": "don't",
+          "label": "don't"
+        },
+        {
+          "id": "not",
+          "label": "not"
+        }
+      ],
+      "answer": "doesn't"
+    },
+    {
+      "id": "e18",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "I"
+        },
+        {
+          "id": "w1",
+          "label": "don't"
+        },
+        {
+          "id": "w2",
+          "label": "like"
+        },
+        {
+          "id": "w3",
+          "label": "waiting"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: ella trabaja.",
+        "en": "Review: she works."
+      },
+      "sentence": "She ____ every day.",
+      "options": [
+        {
+          "id": "works",
+          "label": "works"
+        },
+        {
+          "id": "work",
+          "label": "work"
+        },
+        {
+          "id": "working",
+          "label": "working"
+        }
+      ],
+      "answer": "works",
+      "review": 12
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "Odio esperar.",
+        "en": "I hate waiting."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "I hate waiting."
+        },
+        {
+          "id": "bad",
+          "label": "I hate wait."
+        },
+        {
+          "id": "bad2",
+          "label": "I hating wait."
+        }
+      ],
+      "answer": "ok"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "Lo que le gusta al equipo",
+        "en": "What the team likes"
+      },
+      "paragraphs": [
+        {
+          "text": "Lina likes the quiet office in the morning. She likes coffee, and she likes a clean desk.",
+          "heading": {
+            "es": "Me gusta",
+            "en": "I like it"
+          },
+          "image": "laptop-cafe",
+          "alt": "Laptop y café"
+        },
+        {
+          "text": "I like coding, she says. I like writing small notes too."
+        },
+        {
+          "text": "Tom loves testing. He loves finding a bug and fixing it before lunch."
+        },
+        {
+          "text": "Mia loves designing. She loves music, so she sometimes plays a soft song."
+        },
+        {
+          "text": "Sam likes reading reports. He doesn't like long meetings."
+        },
+        {
+          "text": "I don't like waiting, Lina says. I like starting the task."
+        },
+        {
+          "text": "Ana loves the team. She likes kind people, and she hates noisy calls."
+        },
+        {
+          "text": "Do you like working at home? she asks Tom. I sometimes like it, he says."
+        },
+        {
+          "text": "Mia doesn't like waiting for a slow page. She likes a fast button."
+        },
+        {
+          "text": "They like sharing files. They don't like losing a note."
+        },
+        {
+          "text": "After lunch, the talk turns to free time. Lina likes walking in the park.",
+          "heading": {
+            "es": "El verbo con -ing",
+            "en": "The -ing verb"
+          }
+        },
+        {
+          "text": "Tom likes cooking on Sunday. He doesn't like cooking on Monday."
+        },
+        {
+          "text": "Mia likes sitting near the window. She likes the light."
+        },
+        {
+          "text": "Sam hates missing the bus. He likes arriving early."
+        },
+        {
+          "text": "I love learning English, Lina says. I like reading short stories at night."
+        },
+        {
+          "text": "Code becomes coding. Write becomes writing. Sit becomes sitting."
+        },
+        {
+          "text": "She likes coding, not codeing. Ana writes the spelling on the board."
+        },
+        {
+          "text": "He doesn't like fixing the same bug twice. He likes a clean test."
+        },
+        {
+          "text": "We like this work, Tom says. We love the moment when the page opens."
+        },
+        {
+          "text": "Lina smiles. Like, love, and hate are easy when the next word ends in ing."
+        }
+      ],
+      "glossary": {
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "quiet": {
+          "es": "tranquilo",
+          "ipa": "/ˈkwaɪət/"
+        },
+        "office": {
+          "es": "oficina",
+          "ipa": "/ˈɒfɪs/"
+        },
+        "morning": {
+          "es": "mañana",
+          "ipa": "/ˈmɔːrnɪŋ/"
+        },
+        "coffee": {
+          "es": "café",
+          "ipa": "/ˈkɒfi/"
+        },
+        "clean": {
+          "es": "limpio",
+          "ipa": "/kliːn/"
+        },
+        "desk": {
+          "es": "escritorio",
+          "ipa": "/desk/"
+        },
+        "coding": {
+          "es": "programar",
+          "ipa": "/ˈkoʊdɪŋ/"
+        },
+        "writing": {
+          "es": "escribir",
+          "ipa": "/ˈraɪtɪŋ/"
+        },
+        "small": {
+          "es": "pequeño",
+          "ipa": "/smɔːl/"
+        },
+        "notes": {
+          "es": "notas",
+          "ipa": "/noʊts/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "loves": {
+          "es": "le encanta",
+          "ipa": "/lʌvz/"
+        },
+        "testing": {
+          "es": "probar",
+          "ipa": "/ˈtestɪŋ/"
+        },
+        "finding": {
+          "es": "encontrar",
+          "ipa": "/ˈfaɪndɪŋ/"
+        },
+        "bug": {
+          "es": "fallo",
+          "ipa": "/bʌɡ/"
+        },
+        "fixing": {
+          "es": "arreglar",
+          "ipa": "/ˈfɪksɪŋ/"
+        },
+        "before": {
+          "es": "antes",
+          "ipa": "/bɪˈfɔːr/"
+        },
+        "lunch": {
+          "es": "almuerzo",
+          "ipa": "/lʌntʃ/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "designing": {
+          "es": "diseñar",
+          "ipa": "/dɪˈzaɪnɪŋ/"
+        },
+        "music": {
+          "es": "música",
+          "ipa": "/ˈmjuːzɪk/"
+        },
+        "so": {
+          "es": "por eso",
+          "ipa": "/soʊ/"
+        },
+        "sometimes": {
+          "es": "a veces",
+          "ipa": "/ˈsʌmtaɪmz/"
+        },
+        "plays": {
+          "es": "juega",
+          "ipa": "/pleɪz/"
+        },
+        "soft": {
+          "es": "suave",
+          "ipa": "/sɔːft/"
+        },
+        "song": {
+          "es": "canción",
+          "ipa": "/sɔːŋ/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "reading": {
+          "es": "leer",
+          "ipa": "/ˈriːdɪŋ/"
+        },
+        "report": {
+          "es": "informe",
+          "ipa": "/rɪˈpɔːrt/"
+        },
+        "doesn't": {
+          "es": "no",
+          "ipa": "/ˈdʌzənt/"
+        },
+        "long": {
+          "es": "largo",
+          "ipa": "/lɔːŋ/"
+        },
+        "meetings": {
+          "es": "reuniones",
+          "ipa": "/ˈmiːtɪŋz/"
+        },
+        "waiting": {
+          "es": "esperar",
+          "ipa": "/ˈweɪtɪŋ/"
+        },
+        "starting": {
+          "es": "empezar",
+          "ipa": "/ˈstɑːrtɪŋ/"
+        },
+        "task": {
+          "es": "tarea",
+          "ipa": "/tæsk/"
+        },
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "team": {
+          "es": "equipo",
+          "ipa": "/tiːm/"
+        },
+        "kind": {
+          "es": "amable",
+          "ipa": "/kaɪnd/"
+        },
+        "people": {
+          "es": "gente",
+          "ipa": "/ˈpiːpəl/"
+        },
+        "hates": {
+          "es": "odia",
+          "ipa": "/heɪts/"
+        },
+        "noisy": {
+          "es": "ruidoso",
+          "ipa": "/ˈnɔɪzi/"
+        },
+        "calls": {
+          "es": "llama",
+          "ipa": "/kɔːlz/"
+        },
+        "working": {
+          "es": "trabajar",
+          "ipa": "/ˈwɜːrkɪŋ/"
+        },
+        "home": {
+          "es": "casa",
+          "ipa": "/hoʊm/"
+        },
+        "asks": {
+          "es": "pregunta",
+          "ipa": "/æsks/"
+        },
+        "slow": {
+          "es": "lento",
+          "ipa": "/sloʊ/"
+        },
+        "page": {
+          "es": "página",
+          "ipa": "/peɪdʒ/"
+        },
+        "fast": {
+          "es": "rápido",
+          "ipa": "/fæst/"
+        },
+        "button": {
+          "es": "botón",
+          "ipa": "/ˈbʌtən/"
+        },
+        "sharing": {
+          "es": "compartir",
+          "ipa": "/ˈʃerɪŋ/"
+        },
+        "files": {
+          "es": "archivos",
+          "ipa": "/faɪlz/"
+        },
+        "losing": {
+          "es": "perder",
+          "ipa": "/ˈluːzɪŋ/"
+        },
+        "note": {
+          "es": "nota",
+          "ipa": "/noʊt/"
+        },
+        "after": {
+          "es": "después",
+          "ipa": "/ˈæftər/"
+        },
+        "talk": {
+          "es": "hablar",
+          "ipa": "/tɔːk/"
+        },
+        "turns": {
+          "es": "pasa a",
+          "ipa": "/tɜːrnz/"
+        },
+        "free": {
+          "es": "libre",
+          "ipa": "/friː/"
+        },
+        "time": {
+          "es": "vez",
+          "ipa": "/taɪm/"
+        },
+        "walking": {
+          "es": "caminar",
+          "ipa": "/ˈwɔːkɪŋ/"
+        },
+        "park": {
+          "es": "parque",
+          "ipa": "/pɑːrk/"
+        },
+        "cooking": {
+          "es": "cocinar",
+          "ipa": "/ˈkʊkɪŋ/"
+        },
+        "sunday": {
+          "es": "domingo",
+          "ipa": "/ˈsʌndeɪ/"
+        },
+        "monday": {
+          "es": "lunes",
+          "ipa": "/ˈmʌndeɪ/"
+        },
+        "sitting": {
+          "es": "sentado, sentarse",
+          "ipa": "/ˈsɪtɪŋ/"
+        },
+        "window": {
+          "es": "ventana",
+          "ipa": "/ˈwɪndoʊ/"
+        },
+        "light": {
+          "es": "ligero",
+          "ipa": "/laɪt/"
+        },
+        "missing": {
+          "es": "perderse",
+          "ipa": "/ˈmɪsɪŋ/"
+        },
+        "bus": {
+          "es": "autobús",
+          "ipa": "/bʌs/"
+        },
+        "arriving": {
+          "es": "llegar",
+          "ipa": "/əˈraɪvɪŋ/"
+        },
+        "early": {
+          "es": "temprano",
+          "ipa": "/ˈɜːrli/"
+        },
+        "love": {
+          "es": "amar, encantar",
+          "ipa": "/lʌv/"
+        },
+        "learning": {
+          "es": "aprender",
+          "ipa": "/ˈlɜːrnɪŋ/"
+        },
+        "english": {
+          "es": "inglés",
+          "ipa": "/ˈɪŋɡlɪʃ/"
+        },
+        "short": {
+          "es": "corta",
+          "ipa": "/ʃɔːrt/"
+        },
+        "stories": {
+          "es": "cuentos",
+          "ipa": "/ˈstɔːriz/"
+        },
+        "night": {
+          "es": "noche",
+          "ipa": "/naɪt/"
+        },
+        "code": {
+          "es": "código / programar",
+          "ipa": "/koʊd/"
+        },
+        "becomes": {
+          "es": "se convierte en",
+          "ipa": "/bɪˈkʌmz/"
+        },
+        "write": {
+          "es": "escribir",
+          "ipa": "/raɪt/"
+        },
+        "sit": {
+          "es": "sentarse",
+          "ipa": "/sɪt/"
+        },
+        "codeing": {
+          "es": "codeing (incorrecto)",
+          "ipa": "/ˈkoʊdɪŋ/"
+        },
+        "spelling": {
+          "es": "ortografía",
+          "ipa": "/ˈspelɪŋ/"
+        },
+        "board": {
+          "es": "pizarra",
+          "ipa": "/bɔːrd/"
+        },
+        "twice": {
+          "es": "dos veces",
+          "ipa": "/twaɪs/"
+        },
+        "test": {
+          "es": "prueba",
+          "ipa": "/test/"
+        },
+        "work": {
+          "es": "trabajo",
+          "ipa": "/wɜːrk/"
+        },
+        "moment": {
+          "es": "momento",
+          "ipa": "/ˈmoʊmənt/"
+        },
+        "when": {
+          "es": "cuando",
+          "ipa": "/wen/"
+        },
+        "opens": {
+          "es": "abre",
+          "ipa": "/ˈoʊpənz/"
+        },
+        "smiles": {
+          "es": "sonríe",
+          "ipa": "/smaɪlz/"
+        },
+        "hate": {
+          "es": "odiar",
+          "ipa": "/heɪt/"
+        },
+        "easy": {
+          "es": "fácil",
+          "ipa": "/ˈiːzi/"
+        },
+        "word": {
+          "es": "palabra",
+          "ipa": "/wɜːrd/"
+        },
+        "ends": {
+          "es": "termina",
+          "ipa": "/endz/"
+        },
+        "ing": {
+          "es": "terminación -ing",
+          "ipa": "/ɪŋ/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Like, love, hate",
+      "en": "Like, love, hate"
+    },
+    "tracks": [
+      {
+        "id": "things",
+        "title": {
+          "es": "Cosas",
+          "en": "Things"
+        },
+        "sentences": [
+          "Lina talks about things she likes at the office.",
+          "I like coffee, and I like a clean desk.",
+          "Tom loves a quiet morning. Mia loves music.",
+          "Sam likes short reports, and Ana likes kind people.",
+          "With I, you, we, and they, the verb is like, love, or hate.",
+          "With he, she, and it, add s: likes, loves, hates.",
+          "She likes coffee. He loves music. Ana hates noisy calls.",
+          "Do not say she like coffee. Say she likes coffee.",
+          "A noun can follow the verb: coffee, music, reports, people.",
+          "Lina repeats, I like coffee. Mia repeats, She loves music.",
+          "The team hears the s with she and he.",
+          "Things are easy. The next step is activities.",
+          "But first they say three nouns they like.",
+          "Coffee, music, and a clean desk.",
+          "One more time. Lina talks about things she likes at the office.",
+          "One more time. I like coffee, and I like a clean desk.",
+          "One more time. Tom loves a quiet morning. Mia loves music.",
+          "One more time. Sam likes short reports, and Ana likes kind people.",
+          "One more time. With I, you, we, and they, the verb is like, love, or hate.",
+          "One more time. With he, she, and it, add s: likes, loves, hates.",
+          "One more time. She likes coffee. He loves music. Ana hates noisy calls.",
+          "One more time. Do not say she like coffee. Say she likes coffee.",
+          "One more time. A noun can follow the verb: coffee, music, reports, people.",
+          "One more time. Lina repeats, I like coffee. Mia repeats, She loves music.",
+          "One more time. The team hears the s with she and he.",
+          "One more time. Things are easy. The next step is activities.",
+          "One more time. But first they say three nouns they like.",
+          "One more time. Coffee, music, and a clean desk.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "A ella le gusta el café.",
+              "en": "She likes coffee."
+            },
+            "sentence": "She ____ coffee.",
+            "options": [
+              {
+                "id": "likes",
+                "label": "likes"
+              },
+              {
+                "id": "like",
+                "label": "like"
+              },
+              {
+                "id": "liking",
+                "label": "liking"
+              }
+            ],
+            "answer": "likes",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿A Ana le gustan las llamadas ruidosas?",
+              "en": "Does Ana like noisy calls?"
+            },
+            "options": [
+              {
+                "id": "no",
+                "label": "No, she hates them."
+              },
+              {
+                "id": "yes",
+                "label": "Yes, she loves them."
+              },
+              {
+                "id": "work",
+                "label": "She works them."
+              }
+            ],
+            "answer": "no",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Me gusta el café.",
+              "en": "I like coffee."
+            },
+            "sentence": "I ____ coffee.",
+            "options": [
+              {
+                "id": "like",
+                "label": "like"
+              },
+              {
+                "id": "likes",
+                "label": "likes"
+              },
+              {
+                "id": "liking",
+                "label": "liking"
+              }
+            ],
+            "answer": "like",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "She"
+              },
+              {
+                "id": "w1",
+                "label": "likes"
+              },
+              {
+                "id": "w2",
+                "label": "coffee"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "activities",
+        "title": {
+          "es": "Actividades",
+          "en": "Activities"
+        },
+        "sentences": [
+          "Now Ana asks for activities, not things.",
+          "I like coding, Lina says.",
+          "Tom loves testing, and he loves fixing a bug.",
+          "Mia loves designing pages.",
+          "Sam likes reading reports.",
+          "The activity uses ing: coding, testing, designing, reading.",
+          "I like coding, not I like code, when you mean the activity.",
+          "She loves designing. They like sharing files.",
+          "I don't like waiting, Lina says.",
+          "He doesn't like waiting for a slow page.",
+          "Don't like and doesn't like come before the ing word.",
+          "He doesn't like waiting is correct. He don't like waiting is not.",
+          "The team says one activity they love and one they don't like.",
+          "Lina loves learning English, and she doesn't like losing a note.",
+          "One more time. Now Ana asks for activities, not things.",
+          "One more time. I like coding, Lina says.",
+          "One more time. Tom loves testing, and he loves fixing a bug.",
+          "One more time. Mia loves designing pages.",
+          "One more time. Sam likes reading reports.",
+          "One more time. The activity uses ing: coding, testing, designing, reading.",
+          "One more time. I like coding, not I like code, when you mean the activity.",
+          "One more time. She loves designing. They like sharing files.",
+          "One more time. I don't like waiting, Lina says.",
+          "One more time. He doesn't like waiting for a slow page.",
+          "One more time. Don't like and doesn't like come before the ing word.",
+          "One more time. He doesn't like waiting is correct. He don't like waiting is not.",
+          "One more time. The team says one activity they love and one they don't like.",
+          "One more time. Lina loves learning English, and she doesn't like losing a note.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Me gusta programar.",
+              "en": "I like coding."
+            },
+            "sentence": "I like ____.",
+            "options": [
+              {
+                "id": "coding",
+                "label": "coding"
+              },
+              {
+                "id": "code",
+                "label": "code"
+              },
+              {
+                "id": "codes",
+                "label": "codes"
+              }
+            ],
+            "answer": "coding",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "A él no le gusta esperar.",
+              "en": "He doesn't like waiting."
+            },
+            "sentence": "He ____ like waiting.",
+            "options": [
+              {
+                "id": "doesn't",
+                "label": "doesn't"
+              },
+              {
+                "id": "don't",
+                "label": "don't"
+              },
+              {
+                "id": "not",
+                "label": "not"
+              }
+            ],
+            "answer": "doesn't",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "I like coding."
+              },
+              {
+                "id": "bad",
+                "label": "I like code."
+              },
+              {
+                "id": "bad2",
+                "label": "I like codes."
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "She"
+              },
+              {
+                "id": "w1",
+                "label": "loves"
+              },
+              {
+                "id": "w2",
+                "label": "designing"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "spell",
+        "title": {
+          "es": "La ortografía",
+          "en": "The spelling"
+        },
+        "sentences": [
+          "Ana writes the spelling of ing on the board.",
+          "Code ends in e, so drop the e: coding.",
+          "Write ends in e, so drop the e: writing.",
+          "Make ends in e, so drop the e: making.",
+          "Do not write codeing or writeing.",
+          "Sit is a short verb, so double the t: sitting.",
+          "Mia likes sitting near the window.",
+          "Lina likes writing notes and coding at her desk.",
+          "Tom likes making a plan before he starts.",
+          "The team repeats: coding, writing, making, sitting.",
+          "Hate and love use the same ing form.",
+          "I hate waiting. She loves designing.",
+          "The ing word does not change after don't or doesn't.",
+          "I don't like waiting. She doesn't like waiting.",
+          "One more time. Ana writes the spelling of ing on the board.",
+          "One more time. Code ends in e, so drop the e: coding.",
+          "One more time. Write ends in e, so drop the e: writing.",
+          "One more time. Make ends in e, so drop the e: making.",
+          "One more time. Do not write codeing or writeing.",
+          "One more time. Sit is a short verb, so double the t: sitting.",
+          "One more time. Mia likes sitting near the window.",
+          "One more time. Lina likes writing notes and coding at her desk.",
+          "One more time. Tom likes making a plan before he starts.",
+          "One more time. The team repeats: coding, writing, making, sitting.",
+          "One more time. Hate and love use the same ing form.",
+          "One more time. I hate waiting. She loves designing.",
+          "One more time. The ing word does not change after don't or doesn't.",
+          "One more time. I don't like waiting. She doesn't like waiting.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same."
+        ],
+        "questions": [
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Code + ing es…",
+              "en": "Code plus ing is…"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "coding"
+              },
+              {
+                "id": "bad",
+                "label": "codeing"
+              },
+              {
+                "id": "bad2",
+                "label": "codding"
+              }
+            ],
+            "answer": "ok",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "Sit + ing es…",
+              "en": "Sit plus ing is…"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "sitting"
+              },
+              {
+                "id": "bad",
+                "label": "siting"
+              },
+              {
+                "id": "bad2",
+                "label": "sittting"
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Me gusta escribir.",
+              "en": "I like writing."
+            },
+            "sentence": "I like ____.",
+            "options": [
+              {
+                "id": "writing",
+                "label": "writing"
+              },
+              {
+                "id": "writeing",
+                "label": "writeing"
+              },
+              {
+                "id": "write",
+                "label": "write"
+              }
+            ],
+            "answer": "writing",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "I"
+              },
+              {
+                "id": "w1",
+                "label": "don't"
+              },
+              {
+                "id": "w2",
+                "label": "like"
+              },
+              {
+                "id": "w3",
+                "label": "waiting"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre tus gustos en el trabajo o en casa. Usa like, love o hate con un verbo -ing, y don't like o doesn't like una vez.",
+      "en": "Write 2 or 3 paragraphs about what you like at work or at home. Use like, love, or hate with an -ing verb, and don't like or doesn't like once."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "I like coding. She loves designing. He doesn't like waiting.",
+      "en": "I like coding. She loves designing. He doesn't like waiting."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Di algo que te gusta, algo que te encanta y algo que no te gusta, con -ing.",
+      "en": "Say something you like, something you love, and something you do not like, with -ing."
+    },
+    "prompts": [
+      {
+        "say": "Say I like and a thing.",
+        "tip": {
+          "es": "I like coffee.",
+          "en": "I like coffee."
+        },
+        "keywords": [
+          "like"
+        ]
+      },
+      {
+        "say": "Say I like and an -ing verb.",
+        "tip": {
+          "es": "I like coding.",
+          "en": "I like coding."
+        },
+        "keywords": [
+          "coding"
+        ]
+      },
+      {
+        "say": "Say I love and an -ing verb.",
+        "tip": {
+          "es": "I love reading.",
+          "en": "I love reading."
+        },
+        "keywords": [
+          "love"
+        ]
+      },
+      {
+        "say": "Say I don't like and an -ing verb.",
+        "tip": {
+          "es": "I don't like waiting.",
+          "en": "I don't like waiting."
+        },
+        "keywords": [
+          "don't"
+        ]
+      },
+      {
+        "say": "Say what she likes. Use likes.",
+        "tip": {
+          "es": "She likes designing.",
+          "en": "She likes designing."
+        },
+        "keywords": [
+          "likes"
+        ]
+      },
+      {
+        "say": "Say what he hates or doesn't like.",
+        "tip": {
+          "es": "He doesn't like waiting.",
+          "en": "He doesn't like waiting."
+        },
+        "keywords": [
+          "doesn't"
+        ]
+      }
+    ]
+  }
+}

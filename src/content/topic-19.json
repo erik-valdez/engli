@@ -1,0 +1,1928 @@
+{
+  "id": 19,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "at",
+      "title": {
+        "es": "At",
+        "en": "At"
+      },
+      "highlight": "at",
+      "lead": {
+        "es": "At va con la hora del reloj, con night y con the weekend.",
+        "en": "At goes with clock time, with night, and with the weekend."
+      },
+      "lina": {
+        "es": "**At nine. At night. At the weekend.** Tres usos, una palabra.",
+        "en": "**At nine. At night. At the weekend.** Three uses, one word."
+      },
+      "rule": {
+        "text": {
+          "es": "**at** + hora, **at night**, **at the weekend**.",
+          "en": "**at** + clock time, **at night**, **at the weekend**."
+        },
+        "table": [
+          {
+            "left": "at 9:00",
+            "right": "at nine",
+            "klass": "am"
+          },
+          {
+            "left": "at night",
+            "right": "night",
+            "klass": "am"
+          },
+          {
+            "left": "at the weekend",
+            "right": "weekend",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No digas in the night para la noche en general. Di at night.",
+          "en": "Do not say in the night for night in general. Say at night."
+        },
+        "bad": "I study in the night.",
+        "ok": "I study at night."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "We start ____ nine.",
+        "options": [
+          {
+            "id": "at",
+            "label": "at"
+          },
+          {
+            "id": "on",
+            "label": "on"
+          },
+          {
+            "id": "in",
+            "label": "in"
+          }
+        ],
+        "answer": "at"
+      },
+      "formula": [
+        {
+          "text": "at"
+        },
+        {
+          "text": "nine",
+          "klass": "am"
+        },
+        {
+          "text": "at night"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "We start",
+          "verb": "at",
+          "klass": "am",
+          "after": "nine.",
+          "es": "Empezamos a las nueve."
+        },
+        {
+          "image": "laptop-cafe",
+          "alt": "Laptop",
+          "before": "She studies",
+          "verb": "at",
+          "klass": "am",
+          "after": "night.",
+          "es": "Ella estudia de noche."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "at nine",
+          "to": "clock"
+        },
+        {
+          "from": "at night",
+          "to": "night"
+        },
+        {
+          "from": "at the weekend",
+          "to": "weekend"
+        }
+      ]
+    },
+    {
+      "id": "on",
+      "title": {
+        "es": "On",
+        "en": "On"
+      },
+      "highlight": "on",
+      "lead": {
+        "es": "On va con los días y con las fechas.",
+        "en": "On goes with days and with dates."
+      },
+      "lina": {
+        "es": "**On Monday. On Friday. On the third of June.** El día tiene on.",
+        "en": "**On Monday. On Friday. On the third of June.** The day takes on."
+      },
+      "rule": {
+        "text": {
+          "es": "**on** + día o fecha: **on Monday, on the third of June**.",
+          "en": "**on** + day or date: **on Monday, on the third of June**."
+        },
+        "table": [
+          {
+            "left": "on Monday",
+            "right": "day",
+            "klass": "am"
+          },
+          {
+            "left": "on Friday",
+            "right": "day",
+            "klass": "am"
+          },
+          {
+            "left": "on the first of May",
+            "right": "date",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "On no va con la hora ni con el mes solo.",
+          "en": "On does not go with the clock or with the month alone."
+        },
+        "bad": "The meeting is on nine.",
+        "ok": "The meeting is on Monday."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "The meeting is ____ Monday.",
+        "options": [
+          {
+            "id": "on",
+            "label": "on"
+          },
+          {
+            "id": "at",
+            "label": "at"
+          },
+          {
+            "id": "in",
+            "label": "in"
+          }
+        ],
+        "answer": "on"
+      },
+      "formula": [
+        {
+          "text": "on"
+        },
+        {
+          "text": "Monday",
+          "klass": "am"
+        },
+        {
+          "text": "on Friday"
+        }
+      ],
+      "examples": [
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "The meeting is",
+          "verb": "on",
+          "klass": "am",
+          "after": "Monday.",
+          "es": "La reunión es el lunes."
+        },
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "The party is",
+          "verb": "on",
+          "klass": "am",
+          "after": "the third of June.",
+          "es": "La fiesta es el tres de junio."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "on Monday",
+          "to": "day"
+        },
+        {
+          "from": "on Friday",
+          "to": "day"
+        },
+        {
+          "from": "on the third of June",
+          "to": "date"
+        }
+      ]
+    },
+    {
+      "id": "in",
+      "title": {
+        "es": "In",
+        "en": "In"
+      },
+      "highlight": "in",
+      "lead": {
+        "es": "In va con las partes del día, los meses y los años.",
+        "en": "In goes with parts of the day, months, and years."
+      },
+      "lina": {
+        "es": "**In the morning. In June. In 2026.** Más largo que un día, usa in.",
+        "en": "**In the morning. In June. In 2026.** Longer than a day, use in."
+      },
+      "rule": {
+        "text": {
+          "es": "**in the morning / afternoon / evening**. **in June**. **in 2026**.",
+          "en": "**in the morning / afternoon / evening**. **in June**. **in 2026**."
+        },
+        "table": [
+          {
+            "left": "in the morning",
+            "right": "part",
+            "klass": "am"
+          },
+          {
+            "left": "in June",
+            "right": "month",
+            "klass": "am"
+          },
+          {
+            "left": "in the evening",
+            "right": "part",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Morning, afternoon y evening llevan in the. Night es at night.",
+          "en": "Morning, afternoon, and evening take in the. Night is at night."
+        },
+        "bad": "I work on the morning.",
+        "ok": "I work in the morning."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "I study ____ the evening.",
+        "options": [
+          {
+            "id": "in",
+            "label": "in"
+          },
+          {
+            "id": "on",
+            "label": "on"
+          },
+          {
+            "id": "at",
+            "label": "at"
+          }
+        ],
+        "answer": "in"
+      },
+      "formula": [
+        {
+          "text": "in"
+        },
+        {
+          "text": "the morning",
+          "klass": "am"
+        },
+        {
+          "text": "in June"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Laptop",
+          "before": "I read",
+          "verb": "in",
+          "klass": "am",
+          "after": "the morning.",
+          "es": "Leo por la mañana."
+        },
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Her birthday is",
+          "verb": "in",
+          "klass": "am",
+          "after": "June.",
+          "es": "Su cumpleaños es en junio."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "in the morning",
+          "to": "part of day"
+        },
+        {
+          "from": "in June",
+          "to": "month"
+        },
+        {
+          "from": "in the evening",
+          "to": "part of day"
+        }
+      ]
+    },
+    {
+      "id": "mix",
+      "title": {
+        "es": "Las tres juntas",
+        "en": "All three together"
+      },
+      "highlight": "at",
+      "lead": {
+        "es": "Una frase puede usar las tres: at the hour, on the day, in the month.",
+        "en": "One sentence can use all three: at the hour, on the day, in the month."
+      },
+      "lina": {
+        "es": "The meeting is **at nine on Monday in June**. Hora, día, mes.",
+        "en": "The meeting is **at nine on Monday in June**. Hour, day, month."
+      },
+      "rule": {
+        "text": {
+          "es": "Hora → **at**. Día → **on**. Mes, año o parte del día → **in**. Excepciones: **at night, at the weekend**.",
+          "en": "Clock → **at**. Day → **on**. Month, year, or part of the day → **in**. Exceptions: **at night, at the weekend**."
+        },
+        "table": [
+          {
+            "left": "at nine",
+            "right": "clock",
+            "klass": "am"
+          },
+          {
+            "left": "on Monday",
+            "right": "day",
+            "klass": "am"
+          },
+          {
+            "left": "in the morning",
+            "right": "part",
+            "klass": "am"
+          },
+          {
+            "left": "at night",
+            "right": "exception",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "Si dudas, pregunta: ¿es un reloj, un día o algo más largo?",
+          "en": "If you are not sure, ask: is it a clock, a day, or something longer?"
+        },
+        "bad": "in Monday at the morning",
+        "ok": "on Monday in the morning"
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "¿Cuál es correcta?",
+          "en": "Which one is correct?"
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "at nine on Monday"
+          },
+          {
+            "id": "bad",
+            "label": "on nine in Monday"
+          },
+          {
+            "id": "bad2",
+            "label": "in nine on the morning"
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "at nine"
+        },
+        {
+          "text": "on Monday",
+          "klass": "am"
+        },
+        {
+          "text": "in June"
+        }
+      ],
+      "examples": [
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "We meet",
+          "verb": "at",
+          "klass": "am",
+          "after": "nine on Monday.",
+          "es": "Nos vemos a las nueve el lunes."
+        },
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "She rests",
+          "verb": "at",
+          "klass": "am",
+          "after": "the weekend.",
+          "es": "Ella descansa el fin de semana."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "at nine",
+          "to": "clock"
+        },
+        {
+          "from": "on Monday",
+          "to": "day"
+        },
+        {
+          "from": "in June",
+          "to": "month"
+        },
+        {
+          "from": "at the weekend",
+          "to": "exception"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill",
+      "prompt": {
+        "es": "A las nueve.",
+        "en": "At nine."
+      },
+      "sentence": "We start ____ nine.",
+      "options": [
+        {
+          "id": "at",
+          "label": "at"
+        },
+        {
+          "id": "on",
+          "label": "on"
+        },
+        {
+          "id": "in",
+          "label": "in"
+        }
+      ],
+      "answer": "at"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "El lunes.",
+        "en": "On Monday."
+      },
+      "sentence": "The meeting is ____ Monday.",
+      "options": [
+        {
+          "id": "on",
+          "label": "on"
+        },
+        {
+          "id": "at",
+          "label": "at"
+        },
+        {
+          "id": "in",
+          "label": "in"
+        }
+      ],
+      "answer": "on"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "Por la mañana.",
+        "en": "In the morning."
+      },
+      "sentence": "I read ____ the morning.",
+      "options": [
+        {
+          "id": "in",
+          "label": "in"
+        },
+        {
+          "id": "on",
+          "label": "on"
+        },
+        {
+          "id": "at",
+          "label": "at"
+        }
+      ],
+      "answer": "in"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "De noche.",
+        "en": "At night."
+      },
+      "sentence": "She studies ____ night.",
+      "options": [
+        {
+          "id": "at",
+          "label": "at"
+        },
+        {
+          "id": "in",
+          "label": "in"
+        },
+        {
+          "id": "on",
+          "label": "on"
+        }
+      ],
+      "answer": "at"
+    },
+    {
+      "id": "e5",
+      "type": "fill",
+      "prompt": {
+        "es": "En junio.",
+        "en": "In June."
+      },
+      "sentence": "Her birthday is ____ June.",
+      "options": [
+        {
+          "id": "in",
+          "label": "in"
+        },
+        {
+          "id": "on",
+          "label": "on"
+        },
+        {
+          "id": "at",
+          "label": "at"
+        }
+      ],
+      "answer": "in"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "El fin de semana.",
+        "en": "At the weekend."
+      },
+      "sentence": "I rest ____ the weekend.",
+      "options": [
+        {
+          "id": "at",
+          "label": "at"
+        },
+        {
+          "id": "on",
+          "label": "on"
+        },
+        {
+          "id": "in",
+          "label": "in"
+        }
+      ],
+      "answer": "at"
+    },
+    {
+      "id": "e7",
+      "type": "fill",
+      "prompt": {
+        "es": "El tres de junio.",
+        "en": "On the third of June."
+      },
+      "sentence": "The party is ____ the third of June.",
+      "options": [
+        {
+          "id": "on",
+          "label": "on"
+        },
+        {
+          "id": "in",
+          "label": "in"
+        },
+        {
+          "id": "at",
+          "label": "at"
+        }
+      ],
+      "answer": "on"
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "in the morning"
+        },
+        {
+          "id": "bad",
+          "label": "on the morning"
+        },
+        {
+          "id": "bad2",
+          "label": "at the morning"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e9",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "at night"
+        },
+        {
+          "id": "bad",
+          "label": "in night"
+        },
+        {
+          "id": "bad2",
+          "label": "on night"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e10",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "at"
+        },
+        {
+          "id": "w1",
+          "label": "nine"
+        },
+        {
+          "id": "w2",
+          "label": "on"
+        },
+        {
+          "id": "w3",
+          "label": "Monday"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "fill",
+      "prompt": {
+        "es": "Por la tarde.",
+        "en": "In the afternoon."
+      },
+      "sentence": "The call is ____ the afternoon.",
+      "options": [
+        {
+          "id": "in",
+          "label": "in"
+        },
+        {
+          "id": "on",
+          "label": "on"
+        },
+        {
+          "id": "at",
+          "label": "at"
+        }
+      ],
+      "answer": "in"
+    },
+    {
+      "id": "e12",
+      "type": "fill",
+      "prompt": {
+        "es": "El viernes a las tres.",
+        "en": "On Friday at three."
+      },
+      "sentence": "The call is on Friday ____ three.",
+      "options": [
+        {
+          "id": "at",
+          "label": "at"
+        },
+        {
+          "id": "on",
+          "label": "on"
+        },
+        {
+          "id": "in",
+          "label": "in"
+        }
+      ],
+      "answer": "at"
+    },
+    {
+      "id": "e13",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "at the weekend"
+        },
+        {
+          "id": "bad",
+          "label": "in the weekend"
+        },
+        {
+          "id": "bad2",
+          "label": "on the weekend"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e14",
+      "type": "fill",
+      "prompt": {
+        "es": "En la noche no: at night.",
+        "en": "Not in the night: at night."
+      },
+      "sentence": "I sometimes read ____ night.",
+      "options": [
+        {
+          "id": "at",
+          "label": "at"
+        },
+        {
+          "id": "in",
+          "label": "in"
+        },
+        {
+          "id": "on",
+          "label": "on"
+        }
+      ],
+      "answer": "at"
+    },
+    {
+      "id": "e15",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "in"
+        },
+        {
+          "id": "w1",
+          "label": "the"
+        },
+        {
+          "id": "w2",
+          "label": "morning"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e16",
+      "type": "choice",
+      "prompt": {
+        "es": "Hora del reloj.",
+        "en": "A clock time."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "at half past one"
+        },
+        {
+          "id": "bad",
+          "label": "on half past one"
+        },
+        {
+          "id": "bad2",
+          "label": "in half past one"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e17",
+      "type": "fill",
+      "prompt": {
+        "es": "En 2026.",
+        "en": "In 2026."
+      },
+      "sentence": "The new office opens ____ 2026.",
+      "options": [
+        {
+          "id": "in",
+          "label": "in"
+        },
+        {
+          "id": "on",
+          "label": "on"
+        },
+        {
+          "id": "at",
+          "label": "at"
+        }
+      ],
+      "answer": "in"
+    },
+    {
+      "id": "e18",
+      "type": "fill",
+      "prompt": {
+        "es": "El domingo.",
+        "en": "On Sunday."
+      },
+      "sentence": "We don't work ____ Sunday.",
+      "options": [
+        {
+          "id": "on",
+          "label": "on"
+        },
+        {
+          "id": "in",
+          "label": "in"
+        },
+        {
+          "id": "at",
+          "label": "at"
+        }
+      ],
+      "answer": "on"
+    },
+    {
+      "id": "e19",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "at nine on Monday in June"
+        },
+        {
+          "id": "bad",
+          "label": "on nine in Monday at June"
+        },
+        {
+          "id": "bad2",
+          "label": "in nine on June at Monday"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e20",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: y media.",
+        "en": "Review: half past."
+      },
+      "sentence": "Lunch is at ____ past one.",
+      "options": [
+        {
+          "id": "half",
+          "label": "half"
+        },
+        {
+          "id": "quarter",
+          "label": "quarter"
+        },
+        {
+          "id": "on",
+          "label": "on"
+        }
+      ],
+      "answer": "half",
+      "review": 18
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "El horario completo",
+        "en": "The full schedule"
+      },
+      "paragraphs": [
+        {
+          "text": "Ana writes three small words on the board: at, on, and in.",
+          "heading": {
+            "es": "At, on, in",
+            "en": "At, on, in"
+          },
+          "image": "oficina",
+          "alt": "La oficina"
+        },
+        {
+          "text": "We start at nine, she says. At is for the clock."
+        },
+        {
+          "text": "Lunch is at half past one. The client calls at quarter past three."
+        },
+        {
+          "text": "The bus is at quarter to six. Every clock time takes at."
+        },
+        {
+          "text": "The meeting is on Monday. The release is on Friday. On is for days."
+        },
+        {
+          "text": "The party is on the third of June. A date also takes on."
+        },
+        {
+          "text": "I read emails in the morning, Lina says. I feel calm in the afternoon."
+        },
+        {
+          "text": "Tom studies English in the evening. In the morning he only codes."
+        },
+        {
+          "text": "Her birthday is in June, and the party is in June too."
+        },
+        {
+          "text": "The new office opens in 2026. A year takes in."
+        },
+        {
+          "text": "Now the exceptions. I study at night, not in the night.",
+          "heading": {
+            "es": "Las excepciones",
+            "en": "The exceptions"
+          }
+        },
+        {
+          "text": "We rest at the weekend, not on the weekend and not in the weekend."
+        },
+        {
+          "text": "In the morning is correct. On the morning is not."
+        },
+        {
+          "text": "At nine on Monday is a normal phrase. The time first, then the day."
+        },
+        {
+          "text": "The full line is at nine on Monday in June."
+        },
+        {
+          "text": "Mia never works at the weekend. She designs in the afternoon on Wednesday."
+        },
+        {
+          "text": "Sam sometimes leaves at six on Thursday. He always rests on Sunday."
+        },
+        {
+          "text": "Do not mix them, Ana says. Clock, day, month. At, on, in."
+        },
+        {
+          "text": "Lina writes the three lines in her notebook and reads them at night."
+        },
+        {
+          "text": "At the end of the day, the team can say the schedule without a mistake."
+        }
+      ],
+      "glossary": {
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "writes": {
+          "es": "escribe",
+          "ipa": "/raɪts/"
+        },
+        "three": {
+          "es": "tres",
+          "ipa": "/θriː/"
+        },
+        "small": {
+          "es": "pequeño",
+          "ipa": "/smɔːl/"
+        },
+        "words": {
+          "es": "palabras",
+          "ipa": "/wɜːrdz/"
+        },
+        "board": {
+          "es": "pizarra",
+          "ipa": "/bɔːrd/"
+        },
+        "start": {
+          "es": "empezar",
+          "ipa": "/stɑːrt/"
+        },
+        "nine": {
+          "es": "nueve",
+          "ipa": "/naɪn/"
+        },
+        "clock": {
+          "es": "reloj",
+          "ipa": "/klɑːk/"
+        },
+        "lunch": {
+          "es": "almuerzo",
+          "ipa": "/lʌntʃ/"
+        },
+        "half": {
+          "es": "media",
+          "ipa": "/hæf/"
+        },
+        "past": {
+          "es": "y cuarto, y media",
+          "ipa": "/pæst/"
+        },
+        "one": {
+          "es": "una",
+          "ipa": "/wʌn/"
+        },
+        "client": {
+          "es": "cliente",
+          "ipa": "/ˈklaɪənt/"
+        },
+        "calls": {
+          "es": "llama",
+          "ipa": "/kɔːlz/"
+        },
+        "quarter": {
+          "es": "cuarto",
+          "ipa": "/ˈkwɔːrtər/"
+        },
+        "bus": {
+          "es": "autobús",
+          "ipa": "/bʌs/"
+        },
+        "six": {
+          "es": "seis",
+          "ipa": "/sɪks/"
+        },
+        "every": {
+          "es": "cada",
+          "ipa": "/ˈevri/"
+        },
+        "time": {
+          "es": "vez",
+          "ipa": "/taɪm/"
+        },
+        "takes": {
+          "es": "toma",
+          "ipa": "/teɪks/"
+        },
+        "meeting": {
+          "es": "reunión",
+          "ipa": "/ˈmiːtɪŋ/"
+        },
+        "monday": {
+          "es": "lunes",
+          "ipa": "/ˈmʌndeɪ/"
+        },
+        "release": {
+          "es": "entrega",
+          "ipa": "/rɪˈliːs/"
+        },
+        "friday": {
+          "es": "viernes",
+          "ipa": "/ˈfraɪdeɪ/"
+        },
+        "party": {
+          "es": "fiesta",
+          "ipa": "/ˈpɑːrti/"
+        },
+        "third": {
+          "es": "tercero",
+          "ipa": "/θɜːrd/"
+        },
+        "june": {
+          "es": "junio",
+          "ipa": "/dʒuːn/"
+        },
+        "date": {
+          "es": "fecha",
+          "ipa": "/deɪt/"
+        },
+        "also": {
+          "es": "también",
+          "ipa": "/ˈɔːlsoʊ/"
+        },
+        "read": {
+          "es": "leer",
+          "ipa": "/riːd/"
+        },
+        "emails": {
+          "es": "correos",
+          "ipa": "/ˈiːmeɪlz/"
+        },
+        "morning": {
+          "es": "mañana",
+          "ipa": "/ˈmɔːrnɪŋ/"
+        },
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "feel": {
+          "es": "sentir",
+          "ipa": "/fiːl/"
+        },
+        "calm": {
+          "es": "tranquilo",
+          "ipa": "/kɑːm/"
+        },
+        "afternoon": {
+          "es": "tarde",
+          "ipa": "/ˌæftərˈnuːn/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "studies": {
+          "es": "estudia",
+          "ipa": "/ˈstʌdiz/"
+        },
+        "english": {
+          "es": "inglés",
+          "ipa": "/ˈɪŋɡlɪʃ/"
+        },
+        "evening": {
+          "es": "atardecer",
+          "ipa": "/ˈiːvnɪŋ/"
+        },
+        "only": {
+          "es": "solamente",
+          "ipa": "/ˈoʊnli/"
+        },
+        "codes": {
+          "es": "programa",
+          "ipa": "/koʊdz/"
+        },
+        "birthday": {
+          "es": "cumpleaños",
+          "ipa": "/ˈbɜːrθdeɪ/"
+        },
+        "office": {
+          "es": "oficina",
+          "ipa": "/ˈɒfɪs/"
+        },
+        "opens": {
+          "es": "abre",
+          "ipa": "/ˈoʊpənz/"
+        },
+        "year": {
+          "es": "año",
+          "ipa": "/jɪr/"
+        },
+        "exception": {
+          "es": "excepción",
+          "ipa": "/ɪkˈsepʃən/"
+        },
+        "study": {
+          "es": "estudiar",
+          "ipa": "/ˈstʌdi/"
+        },
+        "night": {
+          "es": "noche",
+          "ipa": "/naɪt/"
+        },
+        "rest": {
+          "es": "descansar",
+          "ipa": "/rest/"
+        },
+        "weekend": {
+          "es": "fin de semana",
+          "ipa": "/ˈwiːkend/"
+        },
+        "correct": {
+          "es": "correcto",
+          "ipa": "/kəˈrekt/"
+        },
+        "normal": {
+          "es": "normal",
+          "ipa": "/ˈnɔːrməl/"
+        },
+        "phrase": {
+          "es": "frase",
+          "ipa": "/freɪz/"
+        },
+        "then": {
+          "es": "entonces",
+          "ipa": "/ðen/"
+        },
+        "full": {
+          "es": "lleno",
+          "ipa": "/fʊl/"
+        },
+        "line": {
+          "es": "línea",
+          "ipa": "/laɪn/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "never": {
+          "es": "nunca",
+          "ipa": "/ˈnevər/"
+        },
+        "works": {
+          "es": "trabaja",
+          "ipa": "/wɜːrks/"
+        },
+        "designs": {
+          "es": "diseña",
+          "ipa": "/dɪˈzaɪnz/"
+        },
+        "wednesday": {
+          "es": "miércoles",
+          "ipa": "/ˈwenzdeɪ/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "sometimes": {
+          "es": "a veces",
+          "ipa": "/ˈsʌmtaɪmz/"
+        },
+        "leaves": {
+          "es": "se va",
+          "ipa": "/liːvz/"
+        },
+        "thursday": {
+          "es": "jueves",
+          "ipa": "/ˈθɜːrzdeɪ/"
+        },
+        "always": {
+          "es": "siempre",
+          "ipa": "/ˈɔːlweɪz/"
+        },
+        "sunday": {
+          "es": "domingo",
+          "ipa": "/ˈsʌndeɪ/"
+        },
+        "mix": {
+          "es": "mezclar",
+          "ipa": "/mɪks/"
+        },
+        "them": {
+          "es": "los, les",
+          "ipa": "/ðem/"
+        },
+        "month": {
+          "es": "mes",
+          "ipa": "/mʌnθ/"
+        },
+        "notebook": {
+          "es": "cuaderno",
+          "ipa": "/ˈnoʊtbʊk/"
+        },
+        "end": {
+          "es": "fin",
+          "ipa": "/end/"
+        },
+        "team": {
+          "es": "equipo",
+          "ipa": "/tiːm/"
+        },
+        "schedule": {
+          "es": "horario",
+          "ipa": "/ˈskedʒuːl/"
+        },
+        "without": {
+          "es": "sin",
+          "ipa": "/wɪˈðaʊt/"
+        },
+        "mistake": {
+          "es": "error",
+          "ipa": "/mɪˈsteɪk/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "In, on, at",
+      "en": "In, on, at"
+    },
+    "tracks": [
+      {
+        "id": "at-on",
+        "title": {
+          "es": "At y on",
+          "en": "At and on"
+        },
+        "sentences": [
+          "Ana starts with at and on.",
+          "At is for the clock. We start at nine.",
+          "Lunch is at half past one, and the call is at quarter past three.",
+          "The bus is at quarter to six.",
+          "On is for days. The meeting is on Monday.",
+          "The release is on Friday.",
+          "A date also takes on. The party is on the third of June.",
+          "Do not say the meeting is at Monday.",
+          "Do not say we start on nine.",
+          "At nine on Monday is correct.",
+          "Sam sometimes leaves at six on Thursday.",
+          "Lina has a test on Tuesday at two o'clock.",
+          "The team repeats at for time and on for days.",
+          "Those two words are the first half of the rule.",
+          "One more time. Ana starts with at and on.",
+          "One more time. At is for the clock. We start at nine.",
+          "One more time. Lunch is at half past one, and the call is at quarter past three.",
+          "One more time. The bus is at quarter to six.",
+          "One more time. On is for days. The meeting is on Monday.",
+          "One more time. The release is on Friday.",
+          "One more time. A date also takes on. The party is on the third of June.",
+          "One more time. Do not say the meeting is at Monday.",
+          "One more time. Do not say we start on nine.",
+          "One more time. At nine on Monday is correct.",
+          "One more time. Sam sometimes leaves at six on Thursday.",
+          "One more time. Lina has a test on Tuesday at two o'clock.",
+          "One more time. The team repeats at for time and on for days.",
+          "One more time. Those two words are the first half of the rule.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "A las nueve.",
+              "en": "At nine."
+            },
+            "sentence": "We start ____ nine.",
+            "options": [
+              {
+                "id": "at",
+                "label": "at"
+              },
+              {
+                "id": "on",
+                "label": "on"
+              },
+              {
+                "id": "in",
+                "label": "in"
+              }
+            ],
+            "answer": "at",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "El lunes.",
+              "en": "On Monday."
+            },
+            "sentence": "The meeting is ____ Monday.",
+            "options": [
+              {
+                "id": "on",
+                "label": "on"
+              },
+              {
+                "id": "at",
+                "label": "at"
+              },
+              {
+                "id": "in",
+                "label": "in"
+              }
+            ],
+            "answer": "on",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "at nine on Monday"
+              },
+              {
+                "id": "bad",
+                "label": "on nine at Monday"
+              },
+              {
+                "id": "bad2",
+                "label": "in nine on Monday"
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "on"
+              },
+              {
+                "id": "w1",
+                "label": "the"
+              },
+              {
+                "id": "w2",
+                "label": "third"
+              },
+              {
+                "id": "w3",
+                "label": "of"
+              },
+              {
+                "id": "w4",
+                "label": "June"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "in-parts",
+        "title": {
+          "es": "In",
+          "en": "In"
+        },
+        "sentences": [
+          "In is for something longer than a day, or for a part of the day.",
+          "I read emails in the morning.",
+          "Tom studies English in the evening.",
+          "Lina feels calm in the afternoon.",
+          "In the morning, in the afternoon, in the evening.",
+          "Months take in. Her birthday is in June.",
+          "Years take in. The new office opens in 2026.",
+          "Do not say on the morning. Say in the morning.",
+          "Do not say on June for the month. Say in June.",
+          "Mia designs in the afternoon on Wednesday.",
+          "The party is in June, on the third.",
+          "In June tells the month. On the third tells the date.",
+          "The team repeats in the morning and in June.",
+          "In is the wide word.",
+          "One more time. In is for something longer than a day, or for a part of the day.",
+          "One more time. I read emails in the morning.",
+          "One more time. Tom studies English in the evening.",
+          "One more time. Lina feels calm in the afternoon.",
+          "One more time. In the morning, in the afternoon, in the evening.",
+          "One more time. Months take in. Her birthday is in June.",
+          "One more time. Years take in. The new office opens in 2026.",
+          "One more time. Do not say on the morning. Say in the morning.",
+          "One more time. Do not say on June for the month. Say in June.",
+          "One more time. Mia designs in the afternoon on Wednesday.",
+          "One more time. The party is in June, on the third.",
+          "One more time. In June tells the month. On the third tells the date.",
+          "One more time. The team repeats in the morning and in June.",
+          "One more time. In is the wide word.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "Por la mañana.",
+              "en": "In the morning."
+            },
+            "sentence": "I read ____ the morning.",
+            "options": [
+              {
+                "id": "in",
+                "label": "in"
+              },
+              {
+                "id": "on",
+                "label": "on"
+              },
+              {
+                "id": "at",
+                "label": "at"
+              }
+            ],
+            "answer": "in",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "En junio.",
+              "en": "In June."
+            },
+            "sentence": "Her birthday is ____ June.",
+            "options": [
+              {
+                "id": "in",
+                "label": "in"
+              },
+              {
+                "id": "on",
+                "label": "on"
+              },
+              {
+                "id": "at",
+                "label": "at"
+              }
+            ],
+            "answer": "in",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "in the morning"
+              },
+              {
+                "id": "bad",
+                "label": "on the morning"
+              },
+              {
+                "id": "bad2",
+                "label": "at the morning"
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "in"
+              },
+              {
+                "id": "w1",
+                "label": "the"
+              },
+              {
+                "id": "w2",
+                "label": "evening"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "exceptions",
+        "title": {
+          "es": "Excepciones",
+          "en": "Exceptions"
+        },
+        "sentences": [
+          "Two phrases do not follow the long-time rule.",
+          "Night takes at. I study at night.",
+          "Do not say in the night for this idea.",
+          "The weekend takes at. We rest at the weekend.",
+          "Do not say in the weekend or on the weekend.",
+          "Mia never works at the weekend.",
+          "She designs in the afternoon, but she rests at the weekend.",
+          "At night and at the weekend are the exceptions.",
+          "Everything else stays the same.",
+          "Clock is at. Day is on. Month and part of the day are in.",
+          "The full example is at nine on Monday in June.",
+          "Lina writes it in her notebook and reads it at night.",
+          "Ana asks the team to say one sentence with all three.",
+          "Tom says, We start at nine on Monday in June.",
+          "One more time. Two phrases do not follow the long-time rule.",
+          "One more time. Night takes at. I study at night.",
+          "One more time. Do not say in the night for this idea.",
+          "One more time. The weekend takes at. We rest at the weekend.",
+          "One more time. Do not say in the weekend or on the weekend.",
+          "One more time. Mia never works at the weekend.",
+          "One more time. She designs in the afternoon, but she rests at the weekend.",
+          "One more time. At night and at the weekend are the exceptions.",
+          "One more time. Everything else stays the same.",
+          "One more time. Clock is at. Day is on. Month and part of the day are in.",
+          "One more time. The full example is at nine on Monday in June.",
+          "One more time. Lina writes it in her notebook and reads it at night.",
+          "One more time. Ana asks the team to say one sentence with all three.",
+          "One more time. Tom says, We start at nine on Monday in June.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "De noche.",
+              "en": "At night."
+            },
+            "sentence": "I study ____ night.",
+            "options": [
+              {
+                "id": "at",
+                "label": "at"
+              },
+              {
+                "id": "in",
+                "label": "in"
+              },
+              {
+                "id": "on",
+                "label": "on"
+              }
+            ],
+            "answer": "at",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "El fin de semana.",
+              "en": "At the weekend."
+            },
+            "sentence": "We rest ____ the weekend.",
+            "options": [
+              {
+                "id": "at",
+                "label": "at"
+              },
+              {
+                "id": "on",
+                "label": "on"
+              },
+              {
+                "id": "in",
+                "label": "in"
+              }
+            ],
+            "answer": "at",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "at the weekend"
+              },
+              {
+                "id": "bad",
+                "label": "in the weekend"
+              },
+              {
+                "id": "bad2",
+                "label": "on the weekend"
+              }
+            ],
+            "answer": "ok",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "at"
+              },
+              {
+                "id": "w1",
+                "label": "nine"
+              },
+              {
+                "id": "w2",
+                "label": "on"
+              },
+              {
+                "id": "w3",
+                "label": "Monday"
+              },
+              {
+                "id": "w4",
+                "label": "in"
+              },
+              {
+                "id": "w5",
+                "label": "June"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4",
+              "w5"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre tu semana. Usa at con una hora, on con un día y in con la mañana, un mes o el año. Incluye at night o at the weekend una vez.",
+      "en": "Write 2 or 3 paragraphs about your week. Use at with a clock time, on with a day, and in with the morning, a month, or the year. Include at night or at the weekend once."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "I start at nine. The meeting is on Monday. I study in the evening. I rest at the weekend.",
+      "en": "I start at nine. The meeting is on Monday. I study in the evening. I rest at the weekend."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Di una hora con at, un día con on y un mes o parte del día con in.",
+      "en": "Say a clock time with at, a day with on, and a month or part of the day with in."
+    },
+    "prompts": [
+      {
+        "say": "Say a clock time with at.",
+        "tip": {
+          "es": "I start at nine.",
+          "en": "I start at nine."
+        },
+        "keywords": [
+          "at"
+        ]
+      },
+      {
+        "say": "Say a day with on.",
+        "tip": {
+          "es": "The meeting is on Monday.",
+          "en": "The meeting is on Monday."
+        },
+        "keywords": [
+          "on"
+        ]
+      },
+      {
+        "say": "Say in the morning or in the evening.",
+        "tip": {
+          "es": "I study in the evening.",
+          "en": "I study in the evening."
+        },
+        "keywords": [
+          "in"
+        ]
+      },
+      {
+        "say": "Say a month with in.",
+        "tip": {
+          "es": "Her birthday is in June.",
+          "en": "Her birthday is in June."
+        },
+        "keywords": [
+          "june"
+        ]
+      },
+      {
+        "say": "Say at night or at the weekend.",
+        "tip": {
+          "es": "I rest at the weekend.",
+          "en": "I rest at the weekend."
+        },
+        "keywords": [
+          "weekend"
+        ]
+      },
+      {
+        "say": "Say one wrong phrase and correct it.",
+        "tip": {
+          "es": "Not on the morning. In the morning.",
+          "en": "Not on the morning. In the morning."
+        },
+        "keywords": [
+          "morning"
+        ]
+      }
+    ]
+  }
+}

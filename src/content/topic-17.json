@@ -1,0 +1,1947 @@
+{
+  "id": 17,
+  "status": "ready",
+  "grammar": [
+    {
+      "id": "days",
+      "title": {
+        "es": "Los días",
+        "en": "The days"
+      },
+      "highlight": "Monday",
+      "lead": {
+        "es": "Los días de la semana empiezan con mayúscula.",
+        "en": "The days of the week start with a capital letter."
+      },
+      "lina": {
+        "es": "**Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.** Siempre con mayúscula.",
+        "en": "**Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.** Always with a capital letter."
+      },
+      "rule": {
+        "text": {
+          "es": "Días con mayúscula: **Monday**, no monday. El trabajo va de **Monday** a **Friday**.",
+          "en": "Days take a capital: **Monday**, not monday. Work runs from **Monday** to **Friday**."
+        },
+        "table": [
+          {
+            "left": "Monday",
+            "right": "capital M",
+            "klass": "am"
+          },
+          {
+            "left": "friday",
+            "right": "wrong",
+            "klass": "am"
+          },
+          {
+            "left": "Friday",
+            "right": "capital F",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No uses minúscula en el nombre del día.",
+          "en": "Do not use a small letter for the day name."
+        },
+        "bad": "The meeting is on monday.",
+        "ok": "The meeting is on Monday."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "choice",
+        "prompt": {
+          "es": "¿Cuál es correcta?",
+          "en": "Which one is correct?"
+        },
+        "options": [
+          {
+            "id": "ok",
+            "label": "Monday"
+          },
+          {
+            "id": "bad",
+            "label": "monday"
+          },
+          {
+            "id": "bad2",
+            "label": "MONDAY day"
+          }
+        ],
+        "answer": "ok"
+      },
+      "formula": [
+        {
+          "text": "Today"
+        },
+        {
+          "text": "is",
+          "klass": "am"
+        },
+        {
+          "text": "Monday"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Today",
+          "verb": "is",
+          "klass": "am",
+          "after": "Monday.",
+          "es": "Hoy es lunes."
+        },
+        {
+          "image": "amigos",
+          "alt": "El equipo",
+          "before": "The meeting",
+          "verb": "is",
+          "klass": "am",
+          "after": "on Friday.",
+          "es": "La reunión es el viernes."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "Monday",
+          "to": "lunes"
+        },
+        {
+          "from": "Friday",
+          "to": "viernes"
+        },
+        {
+          "from": "Sunday",
+          "to": "domingo"
+        }
+      ]
+    },
+    {
+      "id": "months",
+      "title": {
+        "es": "Los meses",
+        "en": "The months"
+      },
+      "highlight": "June",
+      "lead": {
+        "es": "Los meses también llevan mayúscula. Hay doce.",
+        "en": "Months also take a capital letter. There are twelve."
+      },
+      "lina": {
+        "es": "**January** abre el año. **June** es el mes de Ana. **December** lo cierra.",
+        "en": "**January** opens the year. **June** is Ana's month. **December** closes it."
+      },
+      "rule": {
+        "text": {
+          "es": "Meses con mayúscula: **June**, **August**, **December**.",
+          "en": "Months take a capital: **June**, **August**, **December**."
+        },
+        "table": [
+          {
+            "left": "June",
+            "right": "capital",
+            "klass": "am"
+          },
+          {
+            "left": "june",
+            "right": "wrong",
+            "klass": "am"
+          },
+          {
+            "left": "in June",
+            "right": "month",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "In + mes, no on + mes.",
+          "en": "In + month, not on + month."
+        },
+        "bad": "Her birthday is on June.",
+        "ok": "Her birthday is in June."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "Her birthday is ____ June.",
+        "options": [
+          {
+            "id": "in",
+            "label": "in"
+          },
+          {
+            "id": "on",
+            "label": "on"
+          },
+          {
+            "id": "at",
+            "label": "at"
+          }
+        ],
+        "answer": "in"
+      },
+      "formula": [
+        {
+          "text": "in"
+        },
+        {
+          "text": "June",
+          "klass": "am"
+        },
+        {
+          "text": "Ana"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "Ana's birthday",
+          "verb": "is",
+          "klass": "am",
+          "after": "in June.",
+          "es": "El cumpleaños de Ana es en junio."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "The project",
+          "verb": "ends",
+          "klass": "am",
+          "after": "in December.",
+          "es": "El proyecto termina en diciembre."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "January",
+          "to": "1"
+        },
+        {
+          "from": "June",
+          "to": "6"
+        },
+        {
+          "from": "December",
+          "to": "12"
+        }
+      ]
+    },
+    {
+      "id": "on-in",
+      "title": {
+        "es": "On el día, in el mes",
+        "en": "On a day, in a month"
+      },
+      "highlight": "on",
+      "lead": {
+        "es": "On va con el día. In va con el mes.",
+        "en": "On goes with the day. In goes with the month."
+      },
+      "lina": {
+        "es": "The release is **on Friday**. The party is **in June**. Dos preposiciones, dos ideas.",
+        "en": "The release is **on Friday**. The party is **in June**. Two prepositions, two ideas."
+      },
+      "rule": {
+        "text": {
+          "es": "**on** + día. **in** + mes. **The meeting is on Monday. Her birthday is in June.**",
+          "en": "**on** + day. **in** + month. **The meeting is on Monday. Her birthday is in June.**"
+        },
+        "table": [
+          {
+            "left": "on Monday",
+            "right": "day",
+            "klass": "am"
+          },
+          {
+            "left": "in June",
+            "right": "month",
+            "klass": "am"
+          },
+          {
+            "left": "on Friday",
+            "right": "day",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "No cambies on e in.",
+          "en": "Do not swap on and in."
+        },
+        "bad": "The meeting is in Monday.",
+        "ok": "The meeting is on Monday."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "The meeting is ____ Monday.",
+        "options": [
+          {
+            "id": "on",
+            "label": "on"
+          },
+          {
+            "id": "in",
+            "label": "in"
+          },
+          {
+            "id": "at",
+            "label": "at"
+          }
+        ],
+        "answer": "on"
+      },
+      "formula": [
+        {
+          "text": "on"
+        },
+        {
+          "text": "Friday",
+          "klass": "am"
+        },
+        {
+          "text": "in June"
+        }
+      ],
+      "examples": [
+        {
+          "image": "laptop-cafe",
+          "alt": "Laptop",
+          "before": "The release",
+          "verb": "is",
+          "klass": "am",
+          "after": "on Friday.",
+          "es": "La entrega es el viernes."
+        },
+        {
+          "image": "amigos",
+          "alt": "Amigos",
+          "before": "The party",
+          "verb": "is",
+          "klass": "am",
+          "after": "in June.",
+          "es": "La fiesta es en junio."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "on Monday",
+          "to": "day"
+        },
+        {
+          "from": "in June",
+          "to": "month"
+        },
+        {
+          "from": "on Sunday",
+          "to": "day"
+        }
+      ]
+    },
+    {
+      "id": "dates",
+      "title": {
+        "es": "La fecha",
+        "en": "The date"
+      },
+      "highlight": "third",
+      "lead": {
+        "es": "La fecha usa el número ordinal: the first, the second, the third.",
+        "en": "The date uses the ordinal number: the first, the second, the third."
+      },
+      "lina": {
+        "es": "Ana's birthday is **on the third of June**. Día y mes juntos.",
+        "en": "Ana's birthday is **on the third of June**. Day and month together."
+      },
+      "rule": {
+        "text": {
+          "es": "**on the** + ordinal + **of** + mes: **on the third of June**.",
+          "en": "**on the** + ordinal + **of** + month: **on the third of June**."
+        },
+        "table": [
+          {
+            "left": "1 June",
+            "right": "the first of June",
+            "klass": "am"
+          },
+          {
+            "left": "3 June",
+            "right": "the third of June",
+            "klass": "am"
+          },
+          {
+            "left": "on Friday",
+            "right": "the day",
+            "klass": "am"
+          }
+        ],
+        "tip": {
+          "es": "El ordinal lleva the: the third, no third of June solo.",
+          "en": "The ordinal takes the: the third, not third of June alone."
+        },
+        "bad": "Her birthday is in the third June.",
+        "ok": "Her birthday is on the third of June."
+      },
+      "quiz": {
+        "id": "quiz",
+        "type": "fill",
+        "prompt": {
+          "es": "Quiz rápido",
+          "en": "Quick quiz"
+        },
+        "sentence": "It is on the ____ of June.",
+        "options": [
+          {
+            "id": "third",
+            "label": "third"
+          },
+          {
+            "id": "three",
+            "label": "three"
+          },
+          {
+            "id": "June",
+            "label": "June"
+          }
+        ],
+        "answer": "third"
+      },
+      "formula": [
+        {
+          "text": "on the"
+        },
+        {
+          "text": "third",
+          "klass": "am"
+        },
+        {
+          "text": "of June"
+        }
+      ],
+      "examples": [
+        {
+          "image": "lina-saludo",
+          "alt": "Lina",
+          "before": "The party",
+          "verb": "is",
+          "klass": "am",
+          "after": "on the third of June.",
+          "es": "La fiesta es el tres de junio."
+        },
+        {
+          "image": "tom",
+          "alt": "Tom",
+          "before": "The release",
+          "verb": "is",
+          "klass": "am",
+          "after": "on the first of May.",
+          "es": "La entrega es el primero de mayo."
+        }
+      ],
+      "pairs": [
+        {
+          "from": "1",
+          "to": "the first"
+        },
+        {
+          "from": "2",
+          "to": "the second"
+        },
+        {
+          "from": "3",
+          "to": "the third"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": {
+        "es": "Mayúscula.",
+        "en": "A capital letter."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "Monday"
+        },
+        {
+          "id": "bad",
+          "label": "monday"
+        },
+        {
+          "id": "bad2",
+          "label": "the monday"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e2",
+      "type": "fill",
+      "prompt": {
+        "es": "Hoy es lunes.",
+        "en": "Today is Monday."
+      },
+      "sentence": "Today is ____.",
+      "options": [
+        {
+          "id": "Monday",
+          "label": "Monday"
+        },
+        {
+          "id": "monday",
+          "label": "monday"
+        },
+        {
+          "id": "June",
+          "label": "June"
+        }
+      ],
+      "answer": "Monday"
+    },
+    {
+      "id": "e3",
+      "type": "fill",
+      "prompt": {
+        "es": "La reunión es el viernes.",
+        "en": "The meeting is on Friday."
+      },
+      "sentence": "The meeting is ____ Friday.",
+      "options": [
+        {
+          "id": "on",
+          "label": "on"
+        },
+        {
+          "id": "in",
+          "label": "in"
+        },
+        {
+          "id": "at",
+          "label": "at"
+        }
+      ],
+      "answer": "on"
+    },
+    {
+      "id": "e4",
+      "type": "fill",
+      "prompt": {
+        "es": "Su cumpleaños es en junio.",
+        "en": "Her birthday is in June."
+      },
+      "sentence": "Her birthday is ____ June.",
+      "options": [
+        {
+          "id": "in",
+          "label": "in"
+        },
+        {
+          "id": "on",
+          "label": "on"
+        },
+        {
+          "id": "at",
+          "label": "at"
+        }
+      ],
+      "answer": "in"
+    },
+    {
+      "id": "e5",
+      "type": "fill",
+      "prompt": {
+        "es": "El tres de junio.",
+        "en": "The third of June."
+      },
+      "sentence": "It is on the ____ of June.",
+      "options": [
+        {
+          "id": "third",
+          "label": "third"
+        },
+        {
+          "id": "three",
+          "label": "three"
+        },
+        {
+          "id": "thirdly",
+          "label": "thirdly"
+        }
+      ],
+      "answer": "third"
+    },
+    {
+      "id": "e6",
+      "type": "fill",
+      "prompt": {
+        "es": "El primero de mayo.",
+        "en": "The first of May."
+      },
+      "sentence": "The release is on the ____ of May.",
+      "options": [
+        {
+          "id": "first",
+          "label": "first"
+        },
+        {
+          "id": "one",
+          "label": "one"
+        },
+        {
+          "id": "May",
+          "label": "May"
+        }
+      ],
+      "answer": "first"
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "on Monday"
+        },
+        {
+          "id": "bad",
+          "label": "in Monday"
+        },
+        {
+          "id": "bad2",
+          "label": "at Monday"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "in June"
+        },
+        {
+          "id": "bad",
+          "label": "on June"
+        },
+        {
+          "id": "bad2",
+          "label": "at June"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e9",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Today"
+        },
+        {
+          "id": "w1",
+          "label": "is"
+        },
+        {
+          "id": "w2",
+          "label": "Monday"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "on"
+        },
+        {
+          "id": "w1",
+          "label": "the"
+        },
+        {
+          "id": "w2",
+          "label": "third"
+        },
+        {
+          "id": "w3",
+          "label": "of"
+        },
+        {
+          "id": "w4",
+          "label": "June"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "fill",
+      "prompt": {
+        "es": "El domingo no trabajamos.",
+        "en": "We don't work on Sunday."
+      },
+      "sentence": "We don't work ____ Sunday.",
+      "options": [
+        {
+          "id": "on",
+          "label": "on"
+        },
+        {
+          "id": "in",
+          "label": "in"
+        },
+        {
+          "id": "at",
+          "label": "at"
+        }
+      ],
+      "answer": "on"
+    },
+    {
+      "id": "e12",
+      "type": "fill",
+      "prompt": {
+        "es": "El proyecto termina en diciembre.",
+        "en": "The project ends in December."
+      },
+      "sentence": "It ends ____ December.",
+      "options": [
+        {
+          "id": "in",
+          "label": "in"
+        },
+        {
+          "id": "on",
+          "label": "on"
+        },
+        {
+          "id": "at",
+          "label": "at"
+        }
+      ],
+      "answer": "in"
+    },
+    {
+      "id": "e13",
+      "type": "choice",
+      "prompt": {
+        "es": "Mes con mayúscula.",
+        "en": "A month with a capital."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "August"
+        },
+        {
+          "id": "bad",
+          "label": "august"
+        },
+        {
+          "id": "bad2",
+          "label": "the august"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e14",
+      "type": "fill",
+      "prompt": {
+        "es": "La entrega es el viernes.",
+        "en": "The release is on Friday."
+      },
+      "sentence": "The release is on ____.",
+      "options": [
+        {
+          "id": "Friday",
+          "label": "Friday"
+        },
+        {
+          "id": "friday",
+          "label": "friday"
+        },
+        {
+          "id": "June",
+          "label": "June"
+        }
+      ],
+      "answer": "Friday"
+    },
+    {
+      "id": "e15",
+      "type": "fill",
+      "prompt": {
+        "es": "El segundo día.",
+        "en": "The second day."
+      },
+      "sentence": "Tuesday is the ____ day of the work week.",
+      "options": [
+        {
+          "id": "second",
+          "label": "second"
+        },
+        {
+          "id": "two",
+          "label": "two"
+        },
+        {
+          "id": "twice",
+          "label": "twice"
+        }
+      ],
+      "answer": "second"
+    },
+    {
+      "id": "e16",
+      "type": "choice",
+      "prompt": {
+        "es": "¿Cuál es correcta?",
+        "en": "Which one is correct?"
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "on the third of June"
+        },
+        {
+          "id": "bad",
+          "label": "in the third of June"
+        },
+        {
+          "id": "bad2",
+          "label": "on third June"
+        }
+      ],
+      "answer": "ok"
+    },
+    {
+      "id": "e17",
+      "type": "fill",
+      "prompt": {
+        "es": "Mañana es martes.",
+        "en": "Tomorrow is Tuesday."
+      },
+      "sentence": "Tomorrow is ____.",
+      "options": [
+        {
+          "id": "Tuesday",
+          "label": "Tuesday"
+        },
+        {
+          "id": "tuesday",
+          "label": "tuesday"
+        },
+        {
+          "id": "June",
+          "label": "June"
+        }
+      ],
+      "answer": "Tuesday"
+    },
+    {
+      "id": "e18",
+      "type": "order",
+      "prompt": {
+        "es": "Ordena.",
+        "en": "Order."
+      },
+      "options": [
+        {
+          "id": "w0",
+          "label": "Her"
+        },
+        {
+          "id": "w1",
+          "label": "birthday"
+        },
+        {
+          "id": "w2",
+          "label": "is"
+        },
+        {
+          "id": "w3",
+          "label": "in"
+        },
+        {
+          "id": "w4",
+          "label": "June"
+        }
+      ],
+      "answer": [
+        "w0",
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "id": "e19",
+      "type": "fill",
+      "prompt": {
+        "es": "Repaso: on + día.",
+        "en": "Review: on + day."
+      },
+      "sentence": "The test is ____ Thursday.",
+      "options": [
+        {
+          "id": "on",
+          "label": "on"
+        },
+        {
+          "id": "in",
+          "label": "in"
+        },
+        {
+          "id": "at",
+          "label": "at"
+        }
+      ],
+      "answer": "on"
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "prompt": {
+        "es": "Doce meses.",
+        "en": "Twelve months."
+      },
+      "options": [
+        {
+          "id": "ok",
+          "label": "December is a month."
+        },
+        {
+          "id": "bad",
+          "label": "Monday is a month."
+        },
+        {
+          "id": "bad2",
+          "label": "Friday is a month."
+        }
+      ],
+      "answer": "ok"
+    }
+  ],
+  "readings": [
+    {
+      "id": "main",
+      "title": {
+        "es": "El calendario de Ana",
+        "en": "Ana's calendar"
+      },
+      "paragraphs": [
+        {
+          "text": "Ana opens the calendar on Monday morning. Today is Monday, she says, and the week is new.",
+          "heading": {
+            "es": "Los días",
+            "en": "The days"
+          },
+          "image": "oficina",
+          "alt": "La oficina"
+        },
+        {
+          "text": "The days start with a capital letter. Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday."
+        },
+        {
+          "text": "We work from Monday to Friday, Tom says. On Saturday and Sunday we rest."
+        },
+        {
+          "text": "The big meeting is on Friday. The release is on Friday too."
+        },
+        {
+          "text": "Tomorrow is Tuesday. Lina has a test on Tuesday afternoon."
+        },
+        {
+          "text": "Wednesday is a quiet day. Mia designs, and Sam reads reports."
+        },
+        {
+          "text": "On Thursday the team checks the whole app. They usually finish the big task on Thursday."
+        },
+        {
+          "text": "Months also take a capital letter. January opens the year, and December closes it."
+        },
+        {
+          "text": "Ana's birthday is in June. She likes June because the days are long."
+        },
+        {
+          "text": "The summer party is in August. The office is quiet in August."
+        },
+        {
+          "text": "After the break, they talk about dates. The party is on the third of June.",
+          "heading": {
+            "es": "La fecha",
+            "en": "The date"
+          }
+        },
+        {
+          "text": "The first of May is the old release. The new release is on the first of September."
+        },
+        {
+          "text": "Lina writes, on the third of June, not in the third June."
+        },
+        {
+          "text": "On Friday we show the page. In June we have the party. The two words are different."
+        },
+        {
+          "text": "The second meeting is on Wednesday. The third meeting is on Friday."
+        },
+        {
+          "text": "Tom's family visits in December. He doesn't work on the twenty-fifth, but that date comes later."
+        },
+        {
+          "text": "Today is Monday the second. Tomorrow is Tuesday the third."
+        },
+        {
+          "text": "Please write Monday, not monday, Ana says. Please write June, not june."
+        },
+        {
+          "text": "The calendar on the wall has all the days and all the months."
+        },
+        {
+          "text": "Lina smiles. On tells the day. In tells the month. The date uses the third of June."
+        }
+      ],
+      "glossary": {
+        "ana": {
+          "es": "Ana (jefa)",
+          "ipa": "/ˈɑːnə/"
+        },
+        "opens": {
+          "es": "abre",
+          "ipa": "/ˈoʊpənz/"
+        },
+        "calendar": {
+          "es": "calendario",
+          "ipa": "/ˈkælɪndər/"
+        },
+        "monday": {
+          "es": "lunes",
+          "ipa": "/ˈmʌndeɪ/"
+        },
+        "morning": {
+          "es": "mañana",
+          "ipa": "/ˈmɔːrnɪŋ/"
+        },
+        "week": {
+          "es": "semana",
+          "ipa": "/wiːk/"
+        },
+        "start": {
+          "es": "empezar",
+          "ipa": "/stɑːrt/"
+        },
+        "capital": {
+          "es": "mayúscula",
+          "ipa": "/ˈkæpɪtəl/"
+        },
+        "letter": {
+          "es": "letra",
+          "ipa": "/ˈletər/"
+        },
+        "tuesday": {
+          "es": "martes",
+          "ipa": "/ˈtuːzdeɪ/"
+        },
+        "wednesday": {
+          "es": "miércoles",
+          "ipa": "/ˈwenzdeɪ/"
+        },
+        "thursday": {
+          "es": "jueves",
+          "ipa": "/ˈθɜːrzdeɪ/"
+        },
+        "friday": {
+          "es": "viernes",
+          "ipa": "/ˈfraɪdeɪ/"
+        },
+        "saturday": {
+          "es": "sábado",
+          "ipa": "/ˈsætərdeɪ/"
+        },
+        "sunday": {
+          "es": "domingo",
+          "ipa": "/ˈsʌndeɪ/"
+        },
+        "work": {
+          "es": "trabajo",
+          "ipa": "/wɜːrk/"
+        },
+        "tom": {
+          "es": "Tom (desarrollador)",
+          "ipa": "/tɑːm/"
+        },
+        "rest": {
+          "es": "descansar",
+          "ipa": "/rest/"
+        },
+        "big": {
+          "es": "grande",
+          "ipa": "/bɪɡ/"
+        },
+        "meeting": {
+          "es": "reunión",
+          "ipa": "/ˈmiːtɪŋ/"
+        },
+        "release": {
+          "es": "entrega",
+          "ipa": "/rɪˈliːs/"
+        },
+        "tomorrow": {
+          "es": "mañana",
+          "ipa": "/təˈmɑːroʊ/"
+        },
+        "lina": {
+          "es": "Lina (desarrolladora)",
+          "ipa": "/ˈliːnə/"
+        },
+        "test": {
+          "es": "prueba",
+          "ipa": "/test/"
+        },
+        "afternoon": {
+          "es": "tarde",
+          "ipa": "/ˌæftərˈnuːn/"
+        },
+        "quiet": {
+          "es": "tranquilo",
+          "ipa": "/ˈkwaɪət/"
+        },
+        "mia": {
+          "es": "Mia (diseñadora)",
+          "ipa": "/ˈmiːə/"
+        },
+        "designs": {
+          "es": "diseña",
+          "ipa": "/dɪˈzaɪnz/"
+        },
+        "sam": {
+          "es": "Sam",
+          "ipa": "/sæm/"
+        },
+        "reads": {
+          "es": "lee",
+          "ipa": "/riːdz/"
+        },
+        "report": {
+          "es": "informe",
+          "ipa": "/rɪˈpɔːrt/"
+        },
+        "team": {
+          "es": "equipo",
+          "ipa": "/tiːm/"
+        },
+        "checks": {
+          "es": "revisa",
+          "ipa": "/tʃeks/"
+        },
+        "whole": {
+          "es": "entero",
+          "ipa": "/hoʊl/"
+        },
+        "app": {
+          "es": "aplicación",
+          "ipa": "/æp/"
+        },
+        "usually": {
+          "es": "normalmente",
+          "ipa": "/ˈjuːʒuəli/"
+        },
+        "finish": {
+          "es": "terminar",
+          "ipa": "/ˈfɪnɪʃ/"
+        },
+        "task": {
+          "es": "tarea",
+          "ipa": "/tæsk/"
+        },
+        "months": {
+          "es": "meses",
+          "ipa": "/mʌnθs/"
+        },
+        "also": {
+          "es": "también",
+          "ipa": "/ˈɔːlsoʊ/"
+        },
+        "take": {
+          "es": "tomar",
+          "ipa": "/teɪk/"
+        },
+        "january": {
+          "es": "enero",
+          "ipa": "/ˈdʒænjuəri/"
+        },
+        "year": {
+          "es": "año",
+          "ipa": "/jɪr/"
+        },
+        "december": {
+          "es": "diciembre",
+          "ipa": "/dɪˈsembər/"
+        },
+        "closes": {
+          "es": "cierra",
+          "ipa": "/ˈkloʊzɪz/"
+        },
+        "birthday": {
+          "es": "cumpleaños",
+          "ipa": "/ˈbɜːrθdeɪ/"
+        },
+        "june": {
+          "es": "junio",
+          "ipa": "/dʒuːn/"
+        },
+        "long": {
+          "es": "largo",
+          "ipa": "/lɔːŋ/"
+        },
+        "summer": {
+          "es": "verano",
+          "ipa": "/ˈsʌmər/"
+        },
+        "party": {
+          "es": "fiesta",
+          "ipa": "/ˈpɑːrti/"
+        },
+        "august": {
+          "es": "agosto",
+          "ipa": "/ˈɔːɡəst/"
+        },
+        "office": {
+          "es": "oficina",
+          "ipa": "/ˈɒfɪs/"
+        },
+        "after": {
+          "es": "después",
+          "ipa": "/ˈæftər/"
+        },
+        "break": {
+          "es": "descanso",
+          "ipa": "/breɪk/"
+        },
+        "talk": {
+          "es": "hablar",
+          "ipa": "/tɔːk/"
+        },
+        "about": {
+          "es": "alrededor de",
+          "ipa": "/əˈbaʊt/"
+        },
+        "dates": {
+          "es": "fechas",
+          "ipa": "/deɪts/"
+        },
+        "third": {
+          "es": "tercero",
+          "ipa": "/θɜːrd/"
+        },
+        "may": {
+          "es": "mayo",
+          "ipa": "/meɪ/"
+        },
+        "old": {
+          "es": "viejo",
+          "ipa": "/oʊld/"
+        },
+        "september": {
+          "es": "septiembre",
+          "ipa": "/sepˈtembər/"
+        },
+        "writes": {
+          "es": "escribe",
+          "ipa": "/raɪts/"
+        },
+        "show": {
+          "es": "mostrar",
+          "ipa": "/ʃoʊ/"
+        },
+        "page": {
+          "es": "página",
+          "ipa": "/peɪdʒ/"
+        },
+        "two": {
+          "es": "dos",
+          "ipa": "/tuː/"
+        },
+        "words": {
+          "es": "palabras",
+          "ipa": "/wɜːrdz/"
+        },
+        "different": {
+          "es": "diferente",
+          "ipa": "/ˈdɪfrənt/"
+        },
+        "second": {
+          "es": "segundo",
+          "ipa": "/ˈsekənd/"
+        },
+        "family": {
+          "es": "familia",
+          "ipa": "/ˈfæməli/"
+        },
+        "visits": {
+          "es": "visita",
+          "ipa": "/ˈvɪzɪts/"
+        },
+        "doesn't": {
+          "es": "no",
+          "ipa": "/ˈdʌzənt/"
+        },
+        "twenty-fifth": {
+          "es": "vigésimo quinto",
+          "ipa": "/ˌtwentiˈfɪfθ/"
+        },
+        "date": {
+          "es": "fecha",
+          "ipa": "/deɪt/"
+        },
+        "comes": {
+          "es": "viene",
+          "ipa": "/kʌmz/"
+        },
+        "later": {
+          "es": "más tarde",
+          "ipa": "/ˈleɪtər/"
+        },
+        "please": {
+          "es": "por favor",
+          "ipa": "/pliːz/"
+        },
+        "write": {
+          "es": "escribir",
+          "ipa": "/raɪt/"
+        },
+        "wall": {
+          "es": "pared",
+          "ipa": "/wɔːl/"
+        },
+        "all": {
+          "es": "todos",
+          "ipa": "/ɔːl/"
+        },
+        "smiles": {
+          "es": "sonríe",
+          "ipa": "/smaɪlz/"
+        },
+        "tells": {
+          "es": "dice",
+          "ipa": "/telz/"
+        },
+        "month": {
+          "es": "mes",
+          "ipa": "/mʌnθ/"
+        },
+        "uses": {
+          "es": "usa",
+          "ipa": "/ˈjuːzɪz/"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "title": {
+      "es": "Días y fechas",
+      "en": "Days and dates"
+    },
+    "tracks": [
+      {
+        "id": "days",
+        "title": {
+          "es": "Los días",
+          "en": "The days"
+        },
+        "sentences": [
+          "Ana opens the calendar and says, Today is Monday.",
+          "The days of the week take a capital letter.",
+          "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.",
+          "We work from Monday to Friday.",
+          "On Saturday and on Sunday the team rests.",
+          "The big meeting is on Friday.",
+          "Tomorrow is Tuesday, and Lina has a test on Tuesday.",
+          "Wednesday is quiet. Thursday is the check day.",
+          "Do not write monday with a small m.",
+          "The name of the day is a name, so it is Monday.",
+          "On goes with the day: on Monday, on Friday, on Sunday.",
+          "Lina repeats the seven days slowly.",
+          "Tom says, I never work on Sunday.",
+          "The week is clear when the capital letters are clear.",
+          "One more time. Ana opens the calendar and says, Today is Monday.",
+          "One more time. The days of the week take a capital letter.",
+          "One more time. Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.",
+          "One more time. We work from Monday to Friday.",
+          "One more time. On Saturday and on Sunday the team rests.",
+          "One more time. The big meeting is on Friday.",
+          "One more time. Tomorrow is Tuesday, and Lina has a test on Tuesday.",
+          "One more time. Wednesday is quiet. Thursday is the check day.",
+          "One more time. Do not write monday with a small m.",
+          "One more time. The name of the day is a name, so it is Monday.",
+          "One more time. On goes with the day: on Monday, on Friday, on Sunday.",
+          "One more time. Lina repeats the seven days slowly.",
+          "One more time. Tom says, I never work on Sunday.",
+          "One more time. The week is clear when the capital letters are clear.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly."
+        ],
+        "questions": [
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "Monday"
+              },
+              {
+                "id": "bad",
+                "label": "monday"
+              },
+              {
+                "id": "bad2",
+                "label": "the monday"
+              }
+            ],
+            "answer": "ok",
+            "id": "q1"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "La reunión es el viernes.",
+              "en": "The meeting is on Friday."
+            },
+            "sentence": "The meeting is ____ Friday.",
+            "options": [
+              {
+                "id": "on",
+                "label": "on"
+              },
+              {
+                "id": "in",
+                "label": "in"
+              },
+              {
+                "id": "at",
+                "label": "at"
+              }
+            ],
+            "answer": "on",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuándo descansa el equipo?",
+              "en": "When does the team rest?"
+            },
+            "options": [
+              {
+                "id": "sun",
+                "label": "on Saturday and Sunday"
+              },
+              {
+                "id": "mon",
+                "label": "on Monday"
+              },
+              {
+                "id": "nine",
+                "label": "at nine only"
+              }
+            ],
+            "answer": "sun",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "Today"
+              },
+              {
+                "id": "w1",
+                "label": "is"
+              },
+              {
+                "id": "w2",
+                "label": "Monday"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "months",
+        "title": {
+          "es": "Los meses",
+          "en": "The months"
+        },
+        "sentences": [
+          "Months take a capital letter too.",
+          "January opens the year, and December closes it.",
+          "Ana's birthday is in June.",
+          "She likes June because the days are long.",
+          "The summer party is in August.",
+          "In goes with the month: in June, in August, in December.",
+          "Do not say on June for the month alone.",
+          "Her birthday is in June, not on June.",
+          "The old release is in May. The new plan is in September.",
+          "There are twelve months, and each one starts with a capital.",
+          "Lina writes June, August, and December on a note.",
+          "Tom says, My family visits in December.",
+          "Ana repeats, in June, in August, in December.",
+          "The month word is in, and the day word is on.",
+          "One more time. Months take a capital letter too.",
+          "One more time. January opens the year, and December closes it.",
+          "One more time. Ana's birthday is in June.",
+          "One more time. She likes June because the days are long.",
+          "One more time. The summer party is in August.",
+          "One more time. In goes with the month: in June, in August, in December.",
+          "One more time. Do not say on June for the month alone.",
+          "One more time. Her birthday is in June, not on June.",
+          "One more time. The old release is in May. The new plan is in September.",
+          "One more time. There are twelve months, and each one starts with a capital.",
+          "One more time. Lina writes June, August, and December on a note.",
+          "One more time. Tom says, My family visits in December.",
+          "One more time. Ana repeats, in June, in August, in December.",
+          "One more time. The month word is in, and the day word is on.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "El cumpleaños es en junio.",
+              "en": "The birthday is in June."
+            },
+            "sentence": "Her birthday is ____ June.",
+            "options": [
+              {
+                "id": "in",
+                "label": "in"
+              },
+              {
+                "id": "on",
+                "label": "on"
+              },
+              {
+                "id": "at",
+                "label": "at"
+              }
+            ],
+            "answer": "in",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "in June"
+              },
+              {
+                "id": "bad",
+                "label": "on June"
+              },
+              {
+                "id": "bad2",
+                "label": "at June"
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Qué mes le gusta a Ana?",
+              "en": "Which month does Ana like?"
+            },
+            "options": [
+              {
+                "id": "june",
+                "label": "June"
+              },
+              {
+                "id": "monday",
+                "label": "Monday"
+              },
+              {
+                "id": "friday",
+                "label": "Friday"
+              }
+            ],
+            "answer": "june",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "Her"
+              },
+              {
+                "id": "w1",
+                "label": "birthday"
+              },
+              {
+                "id": "w2",
+                "label": "is"
+              },
+              {
+                "id": "w3",
+                "label": "in"
+              },
+              {
+                "id": "w4",
+                "label": "June"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4"
+            ],
+            "id": "q4"
+          }
+        ]
+      },
+      {
+        "id": "dates",
+        "title": {
+          "es": "Las fechas",
+          "en": "The dates"
+        },
+        "sentences": [
+          "A date needs an ordinal and a month.",
+          "The party is on the third of June.",
+          "The first of May is the old release.",
+          "The new release is on the first of September.",
+          "Say on the third of June, not in the third June.",
+          "The ordinal takes the: the first, the second, the third.",
+          "Monday the second and Tuesday the third are this week.",
+          "On Friday we show the page. In June we have the party.",
+          "The day uses on. The month uses in. The full date uses on the.",
+          "Ana's birthday is on the third of June.",
+          "Lina writes the date on the calendar.",
+          "Tom checks the first of September in his notes.",
+          "The second meeting is on Wednesday.",
+          "The third meeting is on Friday, and the party is in June.",
+          "One more time. A date needs an ordinal and a month.",
+          "One more time. The party is on the third of June.",
+          "One more time. The first of May is the old release.",
+          "One more time. The new release is on the first of September.",
+          "One more time. Say on the third of June, not in the third June.",
+          "One more time. The ordinal takes the: the first, the second, the third.",
+          "One more time. Monday the second and Tuesday the third are this week.",
+          "One more time. On Friday we show the page. In June we have the party.",
+          "One more time. The day uses on. The month uses in. The full date uses on the.",
+          "One more time. Ana's birthday is on the third of June.",
+          "One more time. Lina writes the date on the calendar.",
+          "One more time. Tom checks the first of September in his notes.",
+          "One more time. The second meeting is on Wednesday.",
+          "One more time. The third meeting is on Friday, and the party is in June.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same.",
+          "Tom repeats the idea in a calm voice.",
+          "Mia nods. She hears every word.",
+          "Sam says the same facts one last time.",
+          "Ana asks the team to listen again, slowly and clearly.",
+          "Yes, says Lina. The words stay the same."
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "El tres de junio.",
+              "en": "The third of June."
+            },
+            "sentence": "It is on the ____ of June.",
+            "options": [
+              {
+                "id": "third",
+                "label": "third"
+              },
+              {
+                "id": "three",
+                "label": "three"
+              },
+              {
+                "id": "June",
+                "label": "June"
+              }
+            ],
+            "answer": "third",
+            "id": "q1"
+          },
+          {
+            "type": "choice",
+            "prompt": {
+              "es": "¿Cuál es correcta?",
+              "en": "Which one is correct?"
+            },
+            "options": [
+              {
+                "id": "ok",
+                "label": "on the third of June"
+              },
+              {
+                "id": "bad",
+                "label": "in the third of June"
+              },
+              {
+                "id": "bad2",
+                "label": "on third June"
+              }
+            ],
+            "answer": "ok",
+            "id": "q2"
+          },
+          {
+            "type": "fill",
+            "prompt": {
+              "es": "El primero de mayo.",
+              "en": "The first of May."
+            },
+            "sentence": "The old release is on the ____ of May.",
+            "options": [
+              {
+                "id": "first",
+                "label": "first"
+              },
+              {
+                "id": "one",
+                "label": "one"
+              },
+              {
+                "id": "May",
+                "label": "May"
+              }
+            ],
+            "answer": "first",
+            "id": "q3"
+          },
+          {
+            "type": "order",
+            "prompt": {
+              "es": "Ordena.",
+              "en": "Order."
+            },
+            "options": [
+              {
+                "id": "w0",
+                "label": "on"
+              },
+              {
+                "id": "w1",
+                "label": "the"
+              },
+              {
+                "id": "w2",
+                "label": "third"
+              },
+              {
+                "id": "w3",
+                "label": "of"
+              },
+              {
+                "id": "w4",
+                "label": "June"
+              }
+            ],
+            "answer": [
+              "w0",
+              "w1",
+              "w2",
+              "w3",
+              "w4"
+            ],
+            "id": "q4"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "prompt": {
+      "es": "Escribe 2 o 3 párrafos sobre tu semana y un mes importante. Usa los días con mayúscula, on Monday y in June, y una fecha como the third of June.",
+      "en": "Write 2 or 3 paragraphs about your week and an important month. Use days with a capital letter, on Monday and in June, and a date like the third of June."
+    },
+    "minParagraphs": 2,
+    "minWords": 40,
+    "hint": {
+      "es": "The meeting is on Monday. Her birthday is in June, on the third of June.",
+      "en": "The meeting is on Monday. Her birthday is in June, on the third of June."
+    }
+  },
+  "speaking": {
+    "minutes": 15,
+    "intro": {
+      "es": "Di el día de hoy, un mes y una fecha.",
+      "en": "Say today's day, a month, and a date."
+    },
+    "prompts": [
+      {
+        "say": "Say the seven days from Monday to Sunday.",
+        "tip": {
+          "es": "Monday, Tuesday, Wednesday.",
+          "en": "Monday, Tuesday, Wednesday."
+        },
+        "keywords": [
+          "monday"
+        ]
+      },
+      {
+        "say": "Say today and tomorrow.",
+        "tip": {
+          "es": "Today is Monday.",
+          "en": "Today is Monday."
+        },
+        "keywords": [
+          "today"
+        ]
+      },
+      {
+        "say": "Say a month.",
+        "tip": {
+          "es": "My birthday is in June.",
+          "en": "My birthday is in June."
+        },
+        "keywords": [
+          "june"
+        ]
+      },
+      {
+        "say": "Say a date with the third or the first.",
+        "tip": {
+          "es": "The meeting is on the third of June.",
+          "en": "The meeting is on the third of June."
+        },
+        "keywords": [
+          "third"
+        ]
+      },
+      {
+        "say": "Use on with a day.",
+        "tip": {
+          "es": "The release is on Friday.",
+          "en": "The release is on Friday."
+        },
+        "keywords": [
+          "friday"
+        ]
+      },
+      {
+        "say": "Use in with a month.",
+        "tip": {
+          "es": "The trip is in August.",
+          "en": "The trip is in August."
+        },
+        "keywords": [
+          "august"
+        ]
+      }
+    ]
+  }
+}
